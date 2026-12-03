@@ -1,0 +1,233 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "button": 211128,
+          "buttonName": "default",
+          "action": 0,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "ac2ab5a4fdc6fa720c9488f214f638996cff473513c3c1732aa1e0ac57459bb4",
+      "0624f80bc528461ec221b9a844b82be55ab797e8c717357b9f7c5cdf52364f96"
+    ],
+    "event": 6913544,
+    "scene": 6913124,
+    "donor": 6426656,
+    "pageName": "360StartScreen"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "button": 211128,
+          "buttonName": "default",
+          "action": 1,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "ac2ab5a4fdc6fa720c9488f214f638996cff473513c3c1732aa1e0ac57459bb4",
+      "effbf3f9085b5f9678de8a92388bfad3cef6898657d42674c44b8608414544a5"
+    ],
+    "event": 6913544,
+    "scene": 6913124,
+    "donor": 6426856,
+    "pageName": "360StartScreen"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "button": 211128,
+          "buttonName": "default",
+          "action": 6,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "ac2ab5a4fdc6fa720c9488f214f638996cff473513c3c1732aa1e0ac57459bb4",
+      "a25287f69c8fc0ea0359bb67bc83b0d15b4739bbde99c943d178d81e64d06f13"
+    ],
+    "event": 6913544,
+    "scene": 6913124,
+    "donor": 6424056,
+    "pageName": "360StartScreen"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "button": 211128,
+          "buttonName": "default",
+          "action": 7,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "ac2ab5a4fdc6fa720c9488f214f638996cff473513c3c1732aa1e0ac57459bb4",
+      "51ebbc3984ba25d082dae0ba9e119574a6633b8724799b2552c274642d57bf50"
+    ],
+    "event": 6913544,
+    "scene": 6913124,
+    "donor": 6424256,
+    "pageName": "360StartScreen"
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 14471200,
+          "page": 3904064,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 14471200,
+          "page": 3904064,
+          "button": 226244,
+          "buttonName": "Text.find_public_match_title",
+          "action": 0,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "d56e94eae443a3cab2445e9ae5e8270b1006c135edac1f631fc4603154b2616f",
+      "24f7a628e8a3ce526682aa1741182b0bfd41e3f2f9fd4da10f03b79784ff9350"
+    ],
+    "event": 4974016,
+    "scene": 4973584,
+    "donor": 4470692,
+    "pageName": "Competitive_Lobby"
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 2949152,
+          "page": 817728,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 2949152,
+          "page": 817728,
+          "button": 51700,
+          "buttonName": "button1",
+          "action": 0,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "0c727deda218ba3266ae112fbb673fa710e6487b04f3e4baee1af5aac1dc5fc1",
+      "f5e3cf7a1663e65c0424c76432dfe83d0fd322a5f880c0086a6a81af27d64ea8"
+    ],
+    "event": 993648,
+    "scene": 993232,
+    "donor": 921076,
+    "pageName": "Error_Message"
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 13742112,
+          "page": 1953896,
+          "name": "V482_ButtonScene",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 13742112,
+          "page": 1953896,
+          "button": 100736,
+          "buttonName": "default",
+          "action": 0,
+          "sceneName": "V482_ButtonScene"
+        }
+      }
+    ],
+    "hashes": [
+      "388819a4a759ffb39b78163df340a4f3ac1e60eb7441090cda3bc9f3c6f73aad",
+      "cc4bf092b33abf785dd207f6af0eb4d3191783f4cd559d1ba9924fe5f8af9ab7"
+    ],
+    "event": 2450624,
+    "scene": 2450208,
+    "donor": 2227624,
+    "pageName": "Map"
+  }
+]

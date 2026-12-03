@@ -1,0 +1,2714 @@
+{
+  "total": 146,
+  "classes": {
+    "CButton": 951,
+    "CbuttonBackPage": 110,
+    "CbuttonTxtInput": 8,
+    "CbuttonSlider": 123,
+    "CbuttonPage": 146
+  },
+  "passing": [
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4451500,
+      "donorName": "Text.PC_Friends",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "PC_Friends"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4451288,
+      "donorName": "Text.privacy",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "options_privacy_settings"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4451076,
+      "donorName": "Text.cmp_lobby_options",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "PC_Settings"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4451712,
+      "donorName": "Text.cmp_lobby_tutorials",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "tutorials"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4451924,
+      "donorName": "Text.cmp_lobby_manage_profile",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "profile"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4452136,
+      "donorName": "Text.leaderboards_title",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": "leaderboards"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "pageName": "Competitive_Lobby",
+      "donor": 4452348,
+      "donorName": "Text.quit_lobby",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3569964,
+          "name": "Text.Lobby"
+        },
+        {
+          "object": 3572176,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3572492,
+          "name": "Text.cmp_lobby_options (2)"
+        },
+        {
+          "object": 3572808,
+          "name": "Text.find_public_match_title (2)"
+        },
+        {
+          "object": 3573756,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3574072,
+          "name": "Text.PC_Esc_btn"
+        },
+        {
+          "object": 3581340,
+          "name": "Text.freedrive"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3897744,
+      "pageName": "icon_select",
+      "donor": 4456800,
+      "donorName": "HorizontalEmpty",
+      "visualClass": "CObjectEmpty2D",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3028384,
+          "name": "icongroup1_null_select"
+        },
+        {
+          "object": 3028556,
+          "name": "icongroup1_null_deselect"
+        },
+        {
+          "object": 3028728,
+          "name": "icongroup2_null_deselect"
+        },
+        {
+          "object": 3028900,
+          "name": "icongroup2_null_select"
+        },
+        {
+          "object": 3029072,
+          "name": "icongroup3_null_deselect"
+        },
+        {
+          "object": 3029244,
+          "name": "icongroup3_null_select"
+        },
+        {
+          "object": 3029416,
+          "name": "icongroup4_null_deselect"
+        },
+        {
+          "object": 3029588,
+          "name": "icongroup4_null_select"
+        },
+        {
+          "object": 3030104,
+          "name": "deselect_null_2"
+        },
+        {
+          "object": 3030276,
+          "name": "back_null_select"
+        },
+        {
+          "object": 3030448,
+          "name": "back_null_deselect"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3898376,
+      "pageName": "leaderboards_selected",
+      "donor": 4454680,
+      "donorName": "SortByScoreTime",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3661288,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3661604,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3661920,
+          "name": "Text.LAN1"
+        },
+        {
+          "object": 3662236,
+          "name": "Text.rank"
+        },
+        {
+          "object": 3662552,
+          "name": "Text.gamertag"
+        },
+        {
+          "object": 3664132,
+          "name": "Text.leaderboard_1"
+        },
+        {
+          "object": 3664448,
+          "name": "Text.leaderboard_2"
+        },
+        {
+          "object": 3664764,
+          "name": "Text.leaderboard_3"
+        },
+        {
+          "object": 3665080,
+          "name": "Text.leaderboard_4"
+        },
+        {
+          "object": 3665396,
+          "name": "Text.leaderboard_5"
+        },
+        {
+          "object": 3665712,
+          "name": "Text.leaderboard_6"
+        },
+        {
+          "object": 3666028,
+          "name": "Text.leaderboard_8"
+        },
+        {
+          "object": 3666344,
+          "name": "Text.leaderboard_7"
+        },
+        {
+          "object": 3666660,
+          "name": "Text.leaderboard_9"
+        },
+        {
+          "object": 3669820,
+          "name": "Text.XP_P1"
+        },
+        {
+          "object": 3670136,
+          "name": "Text.XP_P2"
+        },
+        {
+          "object": 3670452,
+          "name": "Text.XP_P3"
+        },
+        {
+          "object": 3670768,
+          "name": "Text.XP_P4"
+        },
+        {
+          "object": 3671084,
+          "name": "Text.XP_P5"
+        },
+        {
+          "object": 3671400,
+          "name": "Text.XP_P6"
+        },
+        {
+          "object": 3671716,
+          "name": "Text.XP_P7"
+        },
+        {
+          "object": 3672032,
+          "name": "Text.XP_P8"
+        },
+        {
+          "object": 3672348,
+          "name": "Text.XP_P9"
+        },
+        {
+          "object": 3672664,
+          "name": "Text.2P_Score_P1"
+        },
+        {
+          "object": 3672980,
+          "name": "Text.2P_Score_P2"
+        },
+        {
+          "object": 3673296,
+          "name": "Text.2P_Score_P3"
+        },
+        {
+          "object": 3673612,
+          "name": "Text.2P_Score_P4"
+        },
+        {
+          "object": 3673928,
+          "name": "Text.2P_Score_P5"
+        },
+        {
+          "object": 3674244,
+          "name": "Text.2P_Score_P6"
+        },
+        {
+          "object": 3674560,
+          "name": "Text.2P_Score_P7"
+        },
+        {
+          "object": 3674876,
+          "name": "Text.2P_Score_P8"
+        },
+        {
+          "object": 3675192,
+          "name": "Text.2P_Score_P9"
+        },
+        {
+          "object": 3675508,
+          "name": "Text.3P_Score_P1"
+        },
+        {
+          "object": 3675824,
+          "name": "Text.3P_Score_P2"
+        },
+        {
+          "object": 3676140,
+          "name": "Text.3P_Score_P3"
+        },
+        {
+          "object": 3676456,
+          "name": "Text.3P_Score_P4"
+        },
+        {
+          "object": 3676772,
+          "name": "Text.3P_Score_P5"
+        },
+        {
+          "object": 3677088,
+          "name": "Text.3P_Score_P6"
+        },
+        {
+          "object": 3677404,
+          "name": "Text.3P_Score_P7"
+        },
+        {
+          "object": 3677720,
+          "name": "Text.3P_Score_P8"
+        },
+        {
+          "object": 3678036,
+          "name": "Text.3P_Score_P9"
+        },
+        {
+          "object": 3678352,
+          "name": "Text.4P_Score_P1"
+        },
+        {
+          "object": 3678668,
+          "name": "Text.4P_Score_P2"
+        },
+        {
+          "object": 3678984,
+          "name": "Text.4P_Score_P3"
+        },
+        {
+          "object": 3679300,
+          "name": "Text.4P_Score_P4"
+        },
+        {
+          "object": 3679616,
+          "name": "Text.4P_Score_P5"
+        },
+        {
+          "object": 3679932,
+          "name": "Text.4P_Score_P6"
+        },
+        {
+          "object": 3680248,
+          "name": "Text.4P_Score_P7"
+        },
+        {
+          "object": 3680564,
+          "name": "Text.4P_Score_P8"
+        },
+        {
+          "object": 3680880,
+          "name": "Text.4P_Score_P9"
+        },
+        {
+          "object": 3681196,
+          "name": "Text.filter_leaderboards"
+        },
+        {
+          "object": 3681512,
+          "name": "Text.right_and_left_sorting"
+        },
+        {
+          "object": 3681828,
+          "name": "Text.ButtonYTriangle"
+        },
+        {
+          "object": 3682144,
+          "name": "Text.console_button_dpad_R"
+        },
+        {
+          "object": 3682460,
+          "name": "Text.console_button_dpad_L"
+        },
+        {
+          "object": 3682776,
+          "name": "Text.scroll_page"
+        },
+        {
+          "object": 3683092,
+          "name": "Text.L1_left_trigger"
+        },
+        {
+          "object": 3683408,
+          "name": "Text.R1_right_trigger"
+        },
+        {
+          "object": 3683724,
+          "name": "Text.profile_position"
+        },
+        {
+          "object": 3684040,
+          "name": "Text.ButtonXSquare"
+        },
+        {
+          "object": 3684356,
+          "name": "Text.gamertag1"
+        },
+        {
+          "object": 3684672,
+          "name": "Text.gamertag2"
+        },
+        {
+          "object": 3684988,
+          "name": "Text.gamertag3"
+        },
+        {
+          "object": 3685304,
+          "name": "Text.gamertag4"
+        },
+        {
+          "object": 3685620,
+          "name": "Text.gamertag5"
+        },
+        {
+          "object": 3685936,
+          "name": "Text.gamertag6"
+        },
+        {
+          "object": 3686252,
+          "name": "Text.gamertag7"
+        },
+        {
+          "object": 3686568,
+          "name": "Text.gamertag8"
+        },
+        {
+          "object": 3686884,
+          "name": "Text.gamertag9"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3899008,
+      "pageName": "options",
+      "donor": 4452560,
+      "donorName": "button1",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3657180,
+          "name": "Text.options"
+        },
+        {
+          "object": 3658128,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 3658444,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 3658760,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3659076,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3660024,
+          "name": "Text.ButtonYTriangle"
+        }
+      ],
+      "destination": "controls"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3899008,
+      "pageName": "options",
+      "donor": 4452772,
+      "donorName": "button2",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3657180,
+          "name": "Text.options"
+        },
+        {
+          "object": 3658128,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 3658444,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 3658760,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3659076,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3660024,
+          "name": "Text.ButtonYTriangle"
+        }
+      ],
+      "destination": "vibration"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3899008,
+      "pageName": "options",
+      "donor": 4452984,
+      "donorName": "button3",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3657180,
+          "name": "Text.options"
+        },
+        {
+          "object": 3658128,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 3658444,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 3658760,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3659076,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3660024,
+          "name": "Text.ButtonYTriangle"
+        }
+      ],
+      "destination": "volume"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3899008,
+      "pageName": "options",
+      "donor": 4453196,
+      "donorName": "button4",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3657180,
+          "name": "Text.options"
+        },
+        {
+          "object": 3658128,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 3658444,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 3658760,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3659076,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3660024,
+          "name": "Text.ButtonYTriangle"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4460616,
+      "donorName": "Text.playerlist_menu_player_01",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4460828,
+      "donorName": "Text.playerlist_menu_player_02",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4461040,
+      "donorName": "Text.playerlist_menu_player_03",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4461252,
+      "donorName": "Text.playerlist_menu_player_04",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4461464,
+      "donorName": "Text.playerlist_menu_player_05",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4461676,
+      "donorName": "Text.playerlist_menu_player_06",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4461888,
+      "donorName": "Text.playerlist_menu_player_07",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4462100,
+      "donorName": "Text.playerlist_menu_player_08",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3884788,
+      "pageName": "player_list",
+      "donor": 4462312,
+      "donorName": "Text.playerlist_menu_player_09",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3821816,
+          "name": "Text.party"
+        },
+        {
+          "object": 3822132,
+          "name": "Text.Player_Level_01"
+        },
+        {
+          "object": 3822764,
+          "name": "Text.Player_Level_02"
+        },
+        {
+          "object": 3823396,
+          "name": "Text.Player_Level_03"
+        },
+        {
+          "object": 3824028,
+          "name": "Text.Player_Level_04"
+        },
+        {
+          "object": 3824660,
+          "name": "Text.Player_Level_05"
+        },
+        {
+          "object": 3825292,
+          "name": "Text.Player_Level_06"
+        },
+        {
+          "object": 3825924,
+          "name": "Text.Player_Level_07"
+        },
+        {
+          "object": 3826556,
+          "name": "Text.Player_Level_08"
+        },
+        {
+          "object": 3827188,
+          "name": "Text.Player_Level_09"
+        },
+        {
+          "object": 3827504,
+          "name": "Text.other_players1"
+        },
+        {
+          "object": 3827820,
+          "name": "Text.other_players2"
+        },
+        {
+          "object": 3828136,
+          "name": "Text.other_players3"
+        },
+        {
+          "object": 3828452,
+          "name": "Text.other_players4"
+        },
+        {
+          "object": 3828768,
+          "name": "Text.other_players5"
+        },
+        {
+          "object": 3829084,
+          "name": "Text.other_players6"
+        },
+        {
+          "object": 3829400,
+          "name": "Text.other_players7"
+        },
+        {
+          "object": 3829716,
+          "name": "Text.other_players8"
+        },
+        {
+          "object": 3830032,
+          "name": "Text.other_players9"
+        },
+        {
+          "object": 3830348,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3830664,
+          "name": "Text.invite_player"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3885736,
+      "pageName": "private_match_not_enough_players",
+      "donor": 4462736,
+      "donorName": "Text.no",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 3821500,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 3833508,
+          "name": "Text.quit_to_main_menu_sub"
+        },
+        {
+          "object": 3834140,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3834456,
+          "name": "Text.quit_to_main_menu"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3888264,
+      "pageName": "vehicle_profile",
+      "donor": 4465068,
+      "donorName": "Text.Slot_text_01",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3864160,
+          "name": "Text.VehicleSelect"
+        },
+        {
+          "object": 3865108,
+          "name": "Text.vehicle_name_01"
+        },
+        {
+          "object": 3865424,
+          "name": "Text.vehicle_name_02"
+        },
+        {
+          "object": 3865740,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3866056,
+          "name": "Text.PC_ESC"
+        },
+        {
+          "object": 3866372,
+          "name": "Text.ButtonACross"
+        }
+      ],
+      "destination": "vehicle_select"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3888264,
+      "pageName": "vehicle_profile",
+      "donor": 4465280,
+      "donorName": "Text.Slot_text_02",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 3864160,
+          "name": "Text.VehicleSelect"
+        },
+        {
+          "object": 3865108,
+          "name": "Text.vehicle_name_01"
+        },
+        {
+          "object": 3865424,
+          "name": "Text.vehicle_name_02"
+        },
+        {
+          "object": 3865740,
+          "name": "Text.ButtonBCircle"
+        },
+        {
+          "object": 3866056,
+          "name": "Text.PC_ESC"
+        },
+        {
+          "object": 3866372,
+          "name": "Text.ButtonACross"
+        }
+      ],
+      "destination": "vehicle_select"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 879492,
+      "pageName": "FootageEditor",
+      "donor": 980872,
+      "donorName": "button3",
+      "visualClass": "CObjectSprite",
+      "aux": false,
+      "targets": [
+        {
+          "object": 777104,
+          "name": "Spr.Icon_01"
+        },
+        {
+          "object": 777496,
+          "name": "Spr.Icon_02"
+        },
+        {
+          "object": 778672,
+          "name": "Spr.Icon_03"
+        },
+        {
+          "object": 778868,
+          "name": "Spr.Icon_04"
+        },
+        {
+          "object": 779064,
+          "name": "Spr.Icon_05"
+        },
+        {
+          "object": 779260,
+          "name": "Spr.Icon_06"
+        },
+        {
+          "object": 779456,
+          "name": "Spr.Icon_07"
+        },
+        {
+          "object": 779652,
+          "name": "Spr.Replay_tint (2)"
+        },
+        {
+          "object": 779848,
+          "name": "Spr.Img.icon_replays_generic_ON (3)"
+        },
+        {
+          "object": 780044,
+          "name": "iconRedCross_upload"
+        },
+        {
+          "object": 780240,
+          "name": "iconRedCross_save"
+        },
+        {
+          "object": 780436,
+          "name": "iconRedCross_editCamera"
+        },
+        {
+          "object": 788668,
+          "name": "Spr.Img.icon_replays_generic_ON (2)"
+        }
+      ],
+      "destination": "FootageEditor_TrimMode"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954528,
+      "pageName": "PauseMenu_Options",
+      "donor": 2221208,
+      "donorName": "button1",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 1838720,
+          "name": "Text.PauseScreen_Options_Musicvol"
+        },
+        {
+          "object": 1839036,
+          "name": "Text.PauseScreen_Options_Gamevol"
+        },
+        {
+          "object": 1839352,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 1839668,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 1839984,
+          "name": "Text.TwoBumpers"
+        },
+        {
+          "object": 1840300,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 1840616,
+          "name": "Text.Options_Title"
+        },
+        {
+          "object": 1840932,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 1841248,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 1841564,
+          "name": "Text.ButtonBCircle"
+        }
+      ],
+      "destination": "PauseMenu_Options_Controls_Presets"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954528,
+      "pageName": "PauseMenu_Options",
+      "donor": 2221420,
+      "donorName": "button2",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 1838720,
+          "name": "Text.PauseScreen_Options_Musicvol"
+        },
+        {
+          "object": 1839036,
+          "name": "Text.PauseScreen_Options_Gamevol"
+        },
+        {
+          "object": 1839352,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 1839668,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 1839984,
+          "name": "Text.TwoBumpers"
+        },
+        {
+          "object": 1840300,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 1840616,
+          "name": "Text.Options_Title"
+        },
+        {
+          "object": 1840932,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 1841248,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 1841564,
+          "name": "Text.ButtonBCircle"
+        }
+      ],
+      "destination": "PauseMenu_Options_Vibration"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954528,
+      "pageName": "PauseMenu_Options",
+      "donor": 2221632,
+      "donorName": "button3",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 1838720,
+          "name": "Text.PauseScreen_Options_Musicvol"
+        },
+        {
+          "object": 1839036,
+          "name": "Text.PauseScreen_Options_Gamevol"
+        },
+        {
+          "object": 1839352,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 1839668,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 1839984,
+          "name": "Text.TwoBumpers"
+        },
+        {
+          "object": 1840300,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 1840616,
+          "name": "Text.Options_Title"
+        },
+        {
+          "object": 1840932,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 1841248,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 1841564,
+          "name": "Text.ButtonBCircle"
+        }
+      ],
+      "destination": "PauseMenu_Options_Volumes_Popup"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954528,
+      "pageName": "PauseMenu_Options",
+      "donor": 2221844,
+      "donorName": "button4",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 1838720,
+          "name": "Text.PauseScreen_Options_Musicvol"
+        },
+        {
+          "object": 1839036,
+          "name": "Text.PauseScreen_Options_Gamevol"
+        },
+        {
+          "object": 1839352,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 1839668,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 1839984,
+          "name": "Text.TwoBumpers"
+        },
+        {
+          "object": 1840300,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 1840616,
+          "name": "Text.Options_Title"
+        },
+        {
+          "object": 1840932,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 1841248,
+          "name": "Text.ButtonACross"
+        },
+        {
+          "object": 1841564,
+          "name": "Text.ButtonBCircle"
+        }
+      ],
+      "destination": "PauseMenu_Options_Subtitles"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5742228,
+      "pageName": "BonusContent",
+      "donor": 6412432,
+      "donorName": "button2",
+      "visualClass": "CObjectMesh2D",
+      "aux": false,
+      "targets": [
+        {
+          "object": 4704152,
+          "name": "Msh.unlockables_iconBG (5)"
+        },
+        {
+          "object": 4704364,
+          "name": "Msh.yellowBars"
+        },
+        {
+          "object": 4711572,
+          "name": "Msh.unlockables_iconBG (4)"
+        },
+        {
+          "object": 4711996,
+          "name": "Msh.unlockables_iconBG"
+        },
+        {
+          "object": 4712420,
+          "name": "Msh.unlockables_iconBG (2)"
+        },
+        {
+          "object": 4712844,
+          "name": "Msh.unlockables_iconBG (3)"
+        },
+        {
+          "object": 4713056,
+          "name": "Msh.unlockables_selectHighlight"
+        },
+        {
+          "object": 4713268,
+          "name": "scrollArrowTop"
+        },
+        {
+          "object": 4713480,
+          "name": "scrollArrowBottom"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5742228,
+      "pageName": "BonusContent",
+      "donor": 6412008,
+      "donorName": "button3",
+      "visualClass": "CObjectMesh2D",
+      "aux": false,
+      "targets": [
+        {
+          "object": 4704152,
+          "name": "Msh.unlockables_iconBG (5)"
+        },
+        {
+          "object": 4704364,
+          "name": "Msh.yellowBars"
+        },
+        {
+          "object": 4711572,
+          "name": "Msh.unlockables_iconBG (4)"
+        },
+        {
+          "object": 4711996,
+          "name": "Msh.unlockables_iconBG"
+        },
+        {
+          "object": 4712420,
+          "name": "Msh.unlockables_iconBG (2)"
+        },
+        {
+          "object": 4712844,
+          "name": "Msh.unlockables_iconBG (3)"
+        },
+        {
+          "object": 4713056,
+          "name": "Msh.unlockables_selectHighlight"
+        },
+        {
+          "object": 4713268,
+          "name": "scrollArrowTop"
+        },
+        {
+          "object": 4713480,
+          "name": "scrollArrowBottom"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5742228,
+      "pageName": "BonusContent",
+      "donor": 6412220,
+      "donorName": "button4",
+      "visualClass": "CObjectMesh2D",
+      "aux": false,
+      "targets": [
+        {
+          "object": 4704152,
+          "name": "Msh.unlockables_iconBG (5)"
+        },
+        {
+          "object": 4704364,
+          "name": "Msh.yellowBars"
+        },
+        {
+          "object": 4711572,
+          "name": "Msh.unlockables_iconBG (4)"
+        },
+        {
+          "object": 4711996,
+          "name": "Msh.unlockables_iconBG"
+        },
+        {
+          "object": 4712420,
+          "name": "Msh.unlockables_iconBG (2)"
+        },
+        {
+          "object": 4712844,
+          "name": "Msh.unlockables_iconBG (3)"
+        },
+        {
+          "object": 4713056,
+          "name": "Msh.unlockables_selectHighlight"
+        },
+        {
+          "object": 4713268,
+          "name": "scrollArrowTop"
+        },
+        {
+          "object": 4713480,
+          "name": "scrollArrowBottom"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5742228,
+      "pageName": "BonusContent",
+      "donor": 6411796,
+      "donorName": "button5",
+      "visualClass": "CObjectMesh2D",
+      "aux": false,
+      "targets": [
+        {
+          "object": 4704152,
+          "name": "Msh.unlockables_iconBG (5)"
+        },
+        {
+          "object": 4704364,
+          "name": "Msh.yellowBars"
+        },
+        {
+          "object": 4711572,
+          "name": "Msh.unlockables_iconBG (4)"
+        },
+        {
+          "object": 4711996,
+          "name": "Msh.unlockables_iconBG"
+        },
+        {
+          "object": 4712420,
+          "name": "Msh.unlockables_iconBG (2)"
+        },
+        {
+          "object": 4712844,
+          "name": "Msh.unlockables_iconBG (3)"
+        },
+        {
+          "object": 4713056,
+          "name": "Msh.unlockables_selectHighlight"
+        },
+        {
+          "object": 4713268,
+          "name": "scrollArrowTop"
+        },
+        {
+          "object": 4713480,
+          "name": "scrollArrowBottom"
+        }
+      ],
+      "destination": ""
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "donor": 6415824,
+      "donorName": "button4",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 5422008,
+          "name": "Text.MainMenu_Uplay"
+        },
+        {
+          "object": 5423904,
+          "name": "Text.Txt.PC_VersionNumber"
+        },
+        {
+          "object": 5424220,
+          "name": "Text.MainMenu_Link"
+        },
+        {
+          "object": 5424536,
+          "name": "Text.MainMenu_XboxLiveParty"
+        },
+        {
+          "object": 5442548,
+          "name": "Text.NewsTickerScroller"
+        }
+      ],
+      "destination": "ChallengeSelect"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "donor": 6416036,
+      "donorName": "button5",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 5422008,
+          "name": "Text.MainMenu_Uplay"
+        },
+        {
+          "object": 5423904,
+          "name": "Text.Txt.PC_VersionNumber"
+        },
+        {
+          "object": 5424220,
+          "name": "Text.MainMenu_Link"
+        },
+        {
+          "object": 5424536,
+          "name": "Text.MainMenu_XboxLiveParty"
+        },
+        {
+          "object": 5442548,
+          "name": "Text.NewsTickerScroller"
+        }
+      ],
+      "destination": "PC_Settings"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "donor": 6416248,
+      "donorName": "button7",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 5422008,
+          "name": "Text.MainMenu_Uplay"
+        },
+        {
+          "object": 5423904,
+          "name": "Text.Txt.PC_VersionNumber"
+        },
+        {
+          "object": 5424220,
+          "name": "Text.MainMenu_Link"
+        },
+        {
+          "object": 5424536,
+          "name": "Text.MainMenu_XboxLiveParty"
+        },
+        {
+          "object": 5442548,
+          "name": "Text.NewsTickerScroller"
+        }
+      ],
+      "destination": "Extras"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "donor": 6416460,
+      "donorName": "button8",
+      "visualClass": "CObjectText",
+      "aux": true,
+      "targets": [
+        {
+          "object": 5422008,
+          "name": "Text.MainMenu_Uplay"
+        },
+        {
+          "object": 5423904,
+          "name": "Text.Txt.PC_VersionNumber"
+        },
+        {
+          "object": 5424220,
+          "name": "Text.MainMenu_Link"
+        },
+        {
+          "object": 5424536,
+          "name": "Text.MainMenu_XboxLiveParty"
+        },
+        {
+          "object": 5442548,
+          "name": "Text.NewsTickerScroller"
+        }
+      ],
+      "destination": "PC_QuitPopUp"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6413492,
+      "donorName": "button1",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_Controls_Presets"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6413704,
+      "donorName": "button2",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_Vibration"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6413916,
+      "donorName": "button3",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_Volumes_Popup"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6414128,
+      "donorName": "button4",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_Subtitles"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6414340,
+      "donorName": "button5",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_SpokenLanguage"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5723268,
+      "pageName": "PauseMenu_Options",
+      "donor": 6414552,
+      "donorName": "button6",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5391988,
+          "name": "Text.ButtonStickL"
+        },
+        {
+          "object": 5392304,
+          "name": "Text.ButtonACross (2)"
+        },
+        {
+          "object": 5392620,
+          "name": "Text.ButPrompt_ZapControls"
+        },
+        {
+          "object": 5393568,
+          "name": "Text.Options_Title_"
+        },
+        {
+          "object": 5394832,
+          "name": "Text.Controls_Presets_DisplayLabel"
+        },
+        {
+          "object": 5395464,
+          "name": "Text.Controls_Preset_SubLabel"
+        },
+        {
+          "object": 5396096,
+          "name": "Text.ButtonBCircle (2)"
+        }
+      ],
+      "destination": "PauseMenu_Options_TextLanguage"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5734012,
+      "pageName": "PC_2_QuitPopUp",
+      "donor": 6415188,
+      "donorName": "button1",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5399572,
+          "name": "Text.PauseMenu_ActiveMission_Popup_Title"
+        },
+        {
+          "object": 5399888,
+          "name": "Text.QUIT GAME"
+        },
+        {
+          "object": 5400204,
+          "name": "Text.QUIT GAME2"
+        }
+      ],
+      "destination": "Main Menu"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5735908,
+      "pageName": "PC_Profiles_CreatePopUp",
+      "donor": 6415612,
+      "donorName": "button1",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5432436,
+          "name": "Text.PauseMenu_ActiveMission_Popup_Title"
+        },
+        {
+          "object": 5432752,
+          "name": "Text.CREATE PROFILE"
+        },
+        {
+          "object": 5433068,
+          "name": "Text.NEW PROFILE"
+        },
+        {
+          "object": 5433384,
+          "name": "Text.NEW PROFILE NAME"
+        }
+      ],
+      "destination": "PC_Profiles"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5729272,
+      "pageName": "press_start_popup",
+      "donor": 6421124,
+      "donorName": "continue",
+      "visualClass": "CObjectText",
+      "aux": false,
+      "targets": [
+        {
+          "object": 5581588,
+          "name": "Text.Autosave"
+        },
+        {
+          "object": 5581904,
+          "name": "Text.Autosave_description"
+        },
+        {
+          "object": 5582220,
+          "name": "Text.PauseMenu_ActiveMission_Popup_Title"
+        },
+        {
+          "object": 5582852,
+          "name": "Text.select_prompt"
+        },
+        {
+          "object": 5583168,
+          "name": "Text.ButtonACross"
+        }
+      ],
+      "destination": "Main Menu"
+    }
+  ],
+  "fail": {
+    "input mode": 8,
+    "list shape": 22,
+    "button shape": 52,
+    "visual": 14,
+    "private74": 3
+  }
+}

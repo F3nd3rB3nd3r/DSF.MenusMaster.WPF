@@ -1,0 +1,36 @@
+{
+  "version": "0.44.0",
+  "baseline": "0.43.0",
+  "baselineFiles": 638,
+  "baselinePreserved": 638,
+  "modifiedBaselineFiles": [
+    "Core/TransformAuthoringCompiler.cs",
+    "Directory.Build.props",
+    "Editor/ManagedWorkspace.cs",
+    "Editor/ManagedWorkspaceViewport.cs",
+    "Editor/WorkspacePropertyPane.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "newBatchReferences": 6,
+  "independentlyReconstructedObjects": 18,
+  "historicalRecordedWriteReplay": {
+    "managed-transform-authoring-oracle.json": 24,
+    "managed-visual-layout-oracle.json": 12,
+    "managed-visual-align-oracle.json": 16
+  },
+  "syntheticGeometryChecks": 10,
+  "nativeRendererChanged": false,
+  "nativeAbi": "0x0002000C",
+  "runtimeScriptSourceFiles": [],
+  "staticDelimiterCheckFiles": 8,
+  "managedAcceptanceGroups": 93,
+  "managedCompilation": "not executed \u2014 SDK unavailable",
+  "managedAcceptance": "not executed",
+  "wpf": "not executed",
+  "gpu": "not executed",
+  "inGame": "not executed",
+  "scope": "Independent fixed-field binary reconstructions; historical recorded word replay; synthetic bounds math; not C# or GPU execution.",
+  "repositoryFiles": 646,
+  "archiveIntegrity": "see external verification"
+}

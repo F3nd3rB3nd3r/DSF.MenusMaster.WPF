@@ -1,0 +1,142 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 20029472,
+  "pageName": "V492_AnimatedPage",
+  "page": 6913124,
+  "blankSha": "66a19b7b654ca13abac0748289d8c7ac386e6399103731df2958d033b572c055",
+  "placements": [
+    {
+      "kind": "page",
+      "name": "V492_Open",
+      "text": "OPEN",
+      "x": 0.25,
+      "y": 0.25,
+      "feedbackOffset": 0.125,
+      "object": 6915348,
+      "resource": 6916472,
+      "hashes": [
+        "30a3893786b40532776daaab7a4b17f4249d4cecad9aa0563a1de8f104d56bb1",
+        "81f0a7e57007b7c9dc2ba97c89e9de6c1a166b9be92409b6ac6f4c70791396a0",
+        "493a58276f024a30e617abf9ffbd7330943877c5a36855f1ae2a810e21e5c4da",
+        "6a37324be46def6c1430267dc861f5567159184b3f20fb2ffe74098bc4ce22fa",
+        "18825a0404836e320b5760fa998a265e00668f59b4d2fd63699f88800ea8ce14",
+        "11710a46e3255276f7f69f6b9a31cd06295e671e9939c1d33a939722b15e368c",
+        "938684ae1f43a3b07d42469fd86d1784383f469d8c0fb3b29e66a02dad5711cd",
+        "d960e09b7fcdc2fed1bfb77594be8d818ef80e94c9acef66a9f9aa43f07092cc",
+        "008072d06fb0c2f308652dc3f2b0eb74a21fd9284cc03ce0b2ad600fe1b75146",
+        "a3485981410f48c191bfcdbda9a60200e3746872f5c4cbc55deee3722a007a2a",
+        "6c6d84d79015873a068be28cc5bd9e8b359db04212bce1a16d3145b5d2ecbeee"
+      ],
+      "priorScenes": 1,
+      "preservedAllocations": 0,
+      "destination": 5740964,
+      "button": 6938264,
+      "index": 0,
+      "outputSha": "6c6d84d79015873a068be28cc5bd9e8b359db04212bce1a16d3145b5d2ecbeee",
+      "sceneCount": 3
+    },
+    {
+      "kind": "text",
+      "name": "V492_Title",
+      "text": "CUSTOM",
+      "x": 0.25,
+      "y": 0.125,
+      "feedbackOffset": 0,
+      "object": 6940724,
+      "resource": 6941876,
+      "hashes": [
+        "4a2a78372ea4d27305d5c717d94a8aec8fa237baebf8fbb463353b07ad2aec89",
+        "d9279960fae5c37c0880ccfcee6f944a98cb8adee19b27014e56a76c823b95df",
+        "510a1144aca788a7fdf2dfbf074ff8d6912242fd4089f9cc628ba12e042d2125",
+        "73826a6dba953034ea64795dfe25c56949392c8c4adc4a7e0027493dffd16a8b"
+      ],
+      "priorScenes": 3,
+      "preservedAllocations": 22,
+      "destination": -1,
+      "outputSha": "73826a6dba953034ea64795dfe25c56949392c8c4adc4a7e0027493dffd16a8b",
+      "sceneCount": 3
+    },
+    {
+      "kind": "back",
+      "name": "V492_Return",
+      "text": "RETURN",
+      "x": 0.25,
+      "y": 0.75,
+      "feedbackOffset": 0.0625,
+      "object": 6963480,
+      "resource": 6964660,
+      "hashes": [
+        "3ce43f253235f37fa19564e4195ed10293f3d7b946a63342d03fdb87a5115032",
+        "cc39c06d877d0daaa656690a702e2c3c9537d028c4f724a3c83001db7e8a7a14",
+        "53fac99adba4c0b5d90839b30bcedc7d8821c4d12df419966738df1bb4659efb",
+        "56d98f7ec2c79e402821244ac0fbd8c50b4007801d2ef1473b3a82054a4a2267",
+        "b380fbb43f8f0cd29744faf27b949193a74f64c6cef6c8e1c8337836417101aa",
+        "b06f2527a6ea51d06cdae3147541066bd8207c783e4351cf3ff04eb15d5eaa8b",
+        "46208666afbf63d261974a072a9f025232a4614f997a72cb9619356a4d398400",
+        "b071ccd0ebb1ea2ce0c171fcdb1dae0535a75e87f9a46030722b1dd284b03bfd",
+        "cd08b6c8d3ebf96bae3c1d96abce0df48ce7015a602e59ff22a9538f76731135",
+        "f234256f305d280aa5418e45162b4d8b66ff1155089ac8ed7d68a7fc486dfe86",
+        "1a8b8d2d22d4646e22cec4756b83e247a52f1167b57eb2942ece19b551971995"
+      ],
+      "priorScenes": 3,
+      "preservedAllocations": 22,
+      "destination": -1,
+      "button": 6986284,
+      "index": 1,
+      "outputSha": "1a8b8d2d22d4646e22cec4756b83e247a52f1167b57eb2942ece19b551971995",
+      "sceneCount": 5
+    },
+    {
+      "kind": "button",
+      "name": "V492_Confirm",
+      "text": "CONFIRM",
+      "x": 0.25,
+      "y": 0.5,
+      "feedbackOffset": 0,
+      "object": 6988744,
+      "resource": 6989956,
+      "hashes": [
+        "65a8ca5c134953ac3c6a174c43d38e4c496327527112ea629be7a71691b98766",
+        "6d89f8175f5f097da16a597eddc2a37c35fe5a74364d91041ebbdcc78bdc5da1",
+        "8e316691a77fba75da4b25da556307b709ba5b322d2dab591d892e1780cc36a2",
+        "db66e5f210934dfea711edc0b6fb8003e1632c970b1525fc80cd15589f8802f1",
+        "58b82831d262ec3c0e59e64fa6643c6f9ec9eb07c3a14044e7afe9d8601c5fba"
+      ],
+      "priorScenes": 5,
+      "preservedAllocations": 44,
+      "destination": -1,
+      "button": 7011596,
+      "index": 2,
+      "outputSha": "58b82831d262ec3c0e59e64fa6643c6f9ec9eb07c3a14044e7afe9d8601c5fba",
+      "sceneCount": 5
+    }
+  ],
+  "groupMove": {
+    "edits": [
+      {
+        "object": 6915348,
+        "name": "V492_Open",
+        "x": 0.3125,
+        "y": 0.375
+      },
+      {
+        "object": 6940724,
+        "name": "V492_Title",
+        "x": 0.3125,
+        "y": 0.25
+      },
+      {
+        "object": 6963480,
+        "name": "V492_Return",
+        "x": 0.3125,
+        "y": 0.875
+      }
+    ],
+    "outputSha": "d317935ac90d40731ef9e3283a96cc72e7380049c3e74f143d38987eda77a202",
+    "changedWords": 26,
+    "keyValues": 8,
+    "resetValues": 6,
+    "constantValues": 6
+  }
+}

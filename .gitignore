@@ -1,0 +1,11 @@
+build/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Local game research captures and extracted material definitions
+/Research/MenusMasterStudio/frames/
+/Research/MenusMasterStudio/historical_material_xml/
+/evidence/*.r32f

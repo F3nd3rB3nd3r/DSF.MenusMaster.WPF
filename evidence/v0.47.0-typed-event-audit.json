@@ -1,0 +1,334 @@
+[
+  {
+    "function": "PlaySoundEvent",
+    "signature": [
+      1,
+      7
+    ],
+    "cacheCount": 0,
+    "occurrences": 1679,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "page": 189444,
+      "pageName": "Error_Message",
+      "button": 8896,
+      "event": 213832,
+      "item": 86616,
+      "values": [
+        1,
+        "Menu_select"
+      ]
+    }
+  },
+  {
+    "function": "DoAction",
+    "signature": [
+      1,
+      7
+    ],
+    "cacheCount": 1,
+    "occurrences": 1511,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "page": 189760,
+      "pageName": "Error_Message_With_Selection",
+      "button": 9876,
+      "event": 214144,
+      "item": 87304,
+      "values": [
+        1,
+        "buttonDeselect"
+      ]
+    }
+  },
+  {
+    "function": "SetObjectVisible",
+    "signature": [
+      1,
+      7,
+      1
+    ],
+    "cacheCount": 1,
+    "occurrences": 116,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 812040,
+      "pageName": "socialMedia_TwitterOrFacebook",
+      "button": 55228,
+      "event": 937344,
+      "item": 356628,
+      "values": [
+        1,
+        "Msh.main_menu_panel",
+        1
+      ]
+    }
+  },
+  {
+    "function": "DoAction",
+    "signature": [
+      1,
+      7,
+      7,
+      7
+    ],
+    "cacheCount": 2,
+    "occurrences": 101,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 818992,
+      "pageName": "OnlinePass",
+      "button": 917276,
+      "event": 925416,
+      "item": 343316,
+      "values": [
+        1,
+        "moveHighlight",
+        "",
+        "deselected"
+      ]
+    }
+  },
+  {
+    "function": "GoBackPage",
+    "signature": [
+      1,
+      1,
+      1
+    ],
+    "cacheCount": 0,
+    "occurrences": 67,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 814884,
+      "pageName": "socialMedia_AutomaticUpdates",
+      "button": 53464,
+      "event": 934536,
+      "item": 355348,
+      "values": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "function": "SetObjectVisible",
+    "signature": [
+      1,
+      7,
+      1,
+      1
+    ],
+    "cacheCount": 1,
+    "occurrences": 62,
+    "example": {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3889528,
+      "pageName": "custom_playlist",
+      "button": 226636,
+      "event": 4559672,
+      "item": 1382536,
+      "values": [
+        1,
+        "null_select",
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "function": "SceneStop",
+    "signature": [
+      1,
+      7,
+      7
+    ],
+    "cacheCount": 2,
+    "occurrences": 61,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 814568,
+      "pageName": "socialMedia_AccountLogIn",
+      "button": 51504,
+      "event": 934152,
+      "item": 348164,
+      "values": [
+        1,
+        "button3_select",
+        ""
+      ]
+    }
+  },
+  {
+    "function": "DoAction",
+    "signature": [
+      1,
+      7,
+      7,
+      7,
+      7,
+      1
+    ],
+    "cacheCount": 2,
+    "occurrences": 9,
+    "example": {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1738380,
+      "pageName": "CategorySelect_Abilities",
+      "button": 77180,
+      "event": 1934232,
+      "item": 587696,
+      "values": [
+        1,
+        "chooseCategory",
+        "",
+        "CategorySelect_Abilities",
+        "AbilitiesDataList",
+        1
+      ]
+    }
+  },
+  {
+    "function": "ChangePage",
+    "signature": [
+      1,
+      7,
+      7,
+      1,
+      1
+    ],
+    "cacheCount": 2,
+    "occurrences": 9,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 880124,
+      "pageName": "FootageEditor_EditCameraMode",
+      "button": 44320,
+      "event": 1003980,
+      "item": 358144,
+      "values": [
+        1,
+        "FootageEditor_DropCamOptions",
+        "",
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "function": "DoAction",
+    "signature": [
+      1,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "cacheCount": 2,
+    "occurrences": 5,
+    "example": {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1739012,
+      "pageName": "CategorySelect_Challenges",
+      "button": 81100,
+      "event": 1928712,
+      "item": 612432,
+      "values": [
+        1,
+        "populateItems",
+        "",
+        "populateChallenges",
+        "ChallengesDataList",
+        "ChallengesNew"
+      ]
+    }
+  },
+  {
+    "function": "DoAction",
+    "signature": [
+      1,
+      7,
+      7,
+      7,
+      7
+    ],
+    "cacheCount": 2,
+    "occurrences": 4,
+    "example": {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5743808,
+      "pageName": "ChallengeSelect",
+      "button": 224064,
+      "event": 6490912,
+      "item": 1617364,
+      "values": [
+        1,
+        "chooseCategory",
+        "",
+        "CategorySelect_Challenges",
+        "ChallengesDataList"
+      ]
+    }
+  },
+  {
+    "function": "ChangePage",
+    "signature": [
+      1,
+      7,
+      7,
+      1
+    ],
+    "cacheCount": 2,
+    "occurrences": 2,
+    "example": {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5728008,
+      "pageName": "PC_testEditBox",
+      "button": 263264,
+      "event": 6577960,
+      "item": 1694212,
+      "values": [
+        1,
+        "Main menu",
+        "",
+        1
+      ]
+    }
+  },
+  {
+    "function": "ChangePage",
+    "signature": [
+      1,
+      7
+    ],
+    "cacheCount": 1,
+    "occurrences": 1,
+    "example": {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5719160,
+      "pageName": "Extras",
+      "button": 231512,
+      "event": 6517312,
+      "item": 1653636,
+      "values": [
+        1,
+        "Statistics"
+      ]
+    }
+  }
+]

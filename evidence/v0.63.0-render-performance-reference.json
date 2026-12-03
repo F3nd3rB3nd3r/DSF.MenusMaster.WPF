@@ -1,0 +1,114 @@
+{
+  "version": "0.63.0",
+  "scope": "source-level work audit, not a benchmark",
+  "source": "evidence/native-parity-inventory.json (historical stock inventory)",
+  "blocks": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "relocations": 257366,
+      "classes": 63433,
+      "total": 320799
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "relocations": 53070,
+      "classes": 11504,
+      "total": 64574
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "relocations": 347207,
+      "classes": 80062,
+      "total": 427269
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "relocations": 26508,
+      "classes": 5244,
+      "total": 31752
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "relocations": 257366,
+      "classes": 63433,
+      "total": 320799
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "relocations": 253139,
+      "classes": 60276,
+      "total": 313415
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 20705312,
+      "relocations": 232437,
+      "classes": 54685,
+      "total": 287122
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "relocations": 10070,
+      "classes": 1556,
+      "total": 11626
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "relocations": 48885,
+      "classes": 10142,
+      "total": 59027
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "relocations": 257366,
+      "classes": 63433,
+      "total": 320799
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "relocations": 124088,
+      "classes": 27773,
+      "total": 151861
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "relocations": 100992,
+      "classes": 22305,
+      "total": 123297
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sdf": 6836256,
+      "relocations": 228081,
+      "classes": 68973,
+      "total": 297054
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sdf": 12431392,
+      "relocations": 73952,
+      "classes": 17676,
+      "total": 91628
+    }
+  ],
+  "stockGraphRetentionRecordLimit": 500000,
+  "tenRepeatedPrimaryFrontEndPrepares": {
+    "recordVisitsWithoutReuse": 4272690,
+    "recordVisitsWithReuse": 427269,
+    "avoided": 3845421
+  },
+  "defaultFontLocalizationGlobalBytes": 2506752,
+  "managedExecuted": false,
+  "gpuExecuted": false
+}

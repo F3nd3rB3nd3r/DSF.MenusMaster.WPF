@@ -1,0 +1,61 @@
+{
+  "platform": "linux",
+  "windowsGpuTested": false,
+  "csharpExecuted": false,
+  "cases": [
+    {
+      "name": "17 captured SfxMisc effect pairs, 34 token streams authenticated",
+      "pass": true,
+      "pairs": 17,
+      "streams": 34
+    },
+    {
+      "name": "2D shader pair byte-identical across SfxSprite and SfxMisc",
+      "pass": true
+    },
+    {
+      "name": "3D shader pair fallback from SfxMisc is byte-identical",
+      "pass": true
+    },
+    {
+      "name": "Unchanged fallback and normalized 2D projection Main Menu",
+      "pass": true,
+      "packets": 163,
+      "vertices": 1842,
+      "candidates2d": 138,
+      "candidates3d": 0
+    },
+    {
+      "name": "Unchanged fallback and normalized 2D projection ChallengeBrowser",
+      "pass": true,
+      "packets": 891,
+      "vertices": 6789,
+      "candidates2d": 161,
+      "candidates3d": 568
+    },
+    {
+      "name": "Unchanged fallback and normalized 2D projection MediaSelect",
+      "pass": true,
+      "packets": 212,
+      "vertices": 2385,
+      "candidates2d": 58,
+      "candidates3d": 89
+    },
+    {
+      "name": "Unchanged fallback and normalized 2D projection PC_Settings",
+      "pass": true,
+      "packets": 115,
+      "vertices": 1944,
+      "candidates2d": 88,
+      "candidates3d": 0
+    },
+    {
+      "name": "SfxMisc authenticated dependency discovery and ambiguity handling",
+      "pass": true
+    },
+    {
+      "name": "Original files unchanged",
+      "pass": true
+    }
+  ]
+}

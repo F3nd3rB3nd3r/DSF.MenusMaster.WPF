@@ -1,0 +1,47 @@
+{
+  "scope": "independent raw membership, activation and deactivation state hashes",
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "activated_states": 37,
+      "deactivated_states": 64,
+      "pages": 37
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "activated_states": 92,
+      "deactivated_states": 163,
+      "pages": 92
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "activated_states": 74,
+      "deactivated_states": 136,
+      "pages": 74
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "activated_states": 34,
+      "deactivated_states": 59,
+      "pages": 34
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "activated_states": 41,
+      "deactivated_states": 70,
+      "pages": 41
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "activated_states": 19,
+      "deactivated_states": 31,
+      "pages": 19
+    }
+  ],
+  "csharpExecuted": false,
+  "totals": {
+    "activated_states": 297,
+    "deactivated_states": 523,
+    "pages": 297
+  }
+}

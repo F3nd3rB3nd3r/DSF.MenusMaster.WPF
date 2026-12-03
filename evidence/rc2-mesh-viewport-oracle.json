@@ -1,0 +1,845 @@
+{
+  "scope": "Independent original CHNK/MACO/MARP byte authentication, candidate active-state translation and archived capture consensus; not new capture or C# execution.",
+  "stateOrder": [
+    "ZENABLE",
+    "ZWRITEENABLE",
+    "ZFUNC",
+    "ALPHATESTENABLE",
+    "CULLMODE",
+    "STENCILENABLE",
+    "COLORWRITEENABLE",
+    "ALPHABLENDENABLE",
+    "SRCBLEND",
+    "DESTBLEND",
+    "BLENDOP",
+    "SEPARATEALPHABLENDENABLE",
+    "SRCBLENDALPHA",
+    "DESTBLENDALPHA",
+    "BLENDOPALPHA"
+  ],
+  "states": [
+    1,
+    0,
+    4,
+    0,
+    1,
+    0,
+    15,
+    1,
+    5,
+    6,
+    1,
+    1,
+    5,
+    6,
+    1
+  ],
+  "capturedDraws": 303,
+  "captureVariants": 2,
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha256": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "passes": [
+        {
+          "uid": "00122184e1daac28",
+          "offset": 4479552,
+          "effect": "3d53b8e264000000",
+          "materialSha": "3b8ce541f99d54fcd24321a4a38f75cf9b8568fa080e5267ff9b3c4e7da232a4",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00123cee4e9a5e26",
+          "offset": 4485056,
+          "effect": "3d53b8e264000000",
+          "materialSha": "500a2519ef6cb618d7a1bb5b7349db7908b98b19fe27c351a56d96ec3138302b",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "30127c5f27abde2c",
+          "offset": 4488720,
+          "effect": "3d53b8e264000000",
+          "materialSha": "fa82f346bbf25cab04fbb15ef990bbba3f3e4c3f586cd5ab016796b7ea4197a9",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "601221cf4cd1c22d",
+          "offset": 4492000,
+          "effect": "3d53b8e264000000",
+          "materialSha": "5e52fc6f94a64a622a5a07122d1e22d6b13ebe3d19a579064ec12223a60ac331",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "passes": [
+        {
+          "uid": "00122184e1daac28",
+          "offset": 19137632,
+          "effect": "3d53b8e264000000",
+          "materialSha": "22ed25ecf26c533b4135636563ff14f77ef441f75a46679211e33b5c925f24fb",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00125a0400f5d228",
+          "offset": 19141856,
+          "effect": "3d53b8e264000000",
+          "materialSha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00127c595001d32c",
+          "offset": 19145520,
+          "effect": "3d53b8e264000000",
+          "materialSha": "97e6b8b61091701b6b818e0e202d40e4e73af492d1d9b4b6c4ce11c7462bc3e0",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "30127c5f27abde2c",
+          "offset": 19149376,
+          "effect": "3d53b8e264000000",
+          "materialSha": "7510b6a116da65a2a952ca16cd07e6ecc83141d7bebc0bec1dad621be65e4978",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "0012888955938624",
+          "offset": 19152640,
+          "effect": "3d53b8e264000000",
+          "materialSha": "587acf5472c4586e23e9f8b58024f6fef03f1a507646ae99a269caf88737dabd",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "passes": [
+        {
+          "uid": "00122184e1daac28",
+          "offset": 6468752,
+          "effect": "3d53b8e264000000",
+          "materialSha": "22ed25ecf26c533b4135636563ff14f77ef441f75a46679211e33b5c925f24fb",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00123cee4e9a5e26",
+          "offset": 6474256,
+          "effect": "3d53b8e264000000",
+          "materialSha": "be3e318cb5890100d63f6dc918eff067ddca62a975c8bf6376f46c0137401130",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "30127c5f27abde2c",
+          "offset": 6477920,
+          "effect": "3d53b8e264000000",
+          "materialSha": "7510b6a116da65a2a952ca16cd07e6ecc83141d7bebc0bec1dad621be65e4978",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00127c595001d32c",
+          "offset": 6481200,
+          "effect": "3d53b8e264000000",
+          "materialSha": "97e6b8b61091701b6b818e0e202d40e4e73af492d1d9b4b6c4ce11c7462bc3e0",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "0012888955938624",
+          "offset": 6485040,
+          "effect": "3d53b8e264000000",
+          "materialSha": "587acf5472c4586e23e9f8b58024f6fef03f1a507646ae99a269caf88737dabd",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha256": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "passes": [
+        {
+          "uid": "00122184e1daac28",
+          "offset": 2526976,
+          "effect": "3d53b8e264000000",
+          "materialSha": "22ed25ecf26c533b4135636563ff14f77ef441f75a46679211e33b5c925f24fb",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "601221cf4cd1c22d",
+          "offset": 2531216,
+          "effect": "3d53b8e264000000",
+          "materialSha": "e205adafce47a6b113b036041125cbd353e7a094aef7c101bcd4b804ec51f730",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "30127c5f27abde2c",
+          "offset": 2535072,
+          "effect": "3d53b8e264000000",
+          "materialSha": "7510b6a116da65a2a952ca16cd07e6ecc83141d7bebc0bec1dad621be65e4978",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00125a0400f5d228",
+          "offset": 2538336,
+          "effect": "3d53b8e264000000",
+          "materialSha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "0012888955938624",
+          "offset": 2541984,
+          "effect": "3d53b8e264000000",
+          "materialSha": "587acf5472c4586e23e9f8b58024f6fef03f1a507646ae99a269caf88737dabd",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha256": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "passes": [
+        {
+          "uid": "00122184e1daac28",
+          "offset": 5830960,
+          "effect": "3d53b8e264000000",
+          "materialSha": "22ed25ecf26c533b4135636563ff14f77ef441f75a46679211e33b5c925f24fb",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00123cee4e9a5e26",
+          "offset": 5836464,
+          "effect": "3d53b8e264000000",
+          "materialSha": "be3e318cb5890100d63f6dc918eff067ddca62a975c8bf6376f46c0137401130",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "30127c5f27abde2c",
+          "offset": 5840128,
+          "effect": "3d53b8e264000000",
+          "materialSha": "7510b6a116da65a2a952ca16cd07e6ecc83141d7bebc0bec1dad621be65e4978",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "0012888955938624",
+          "offset": 5843392,
+          "effect": "3d53b8e264000000",
+          "materialSha": "587acf5472c4586e23e9f8b58024f6fef03f1a507646ae99a269caf88737dabd",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "601221cf4cd1c22d",
+          "offset": 5847440,
+          "effect": "3d53b8e264000000",
+          "materialSha": "e205adafce47a6b113b036041125cbd353e7a094aef7c101bcd4b804ec51f730",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha256": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "passes": [
+        {
+          "uid": "00127c595001d32c",
+          "offset": 15600,
+          "effect": "3d53b8e264000000",
+          "materialSha": "97e6b8b61091701b6b818e0e202d40e4e73af492d1d9b4b6c4ce11c7462bc3e0",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "ALPHATESTENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "00127c0aedf3d22c",
+          "offset": 19456,
+          "effect": "3d53b8e264000000",
+          "materialSha": "75ee48ec0ab8be724a2f7376c453a4dfb43491522cbd3a749fe85e94b275a159",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            },
+            {
+              "state": "ALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            },
+            {
+              "state": "SEPARATEALPHABLENDENABLE",
+              "candidate": 0,
+              "captured": 1
+            }
+          ]
+        },
+        {
+          "uid": "0012888955938624",
+          "offset": 22720,
+          "effect": "3d53b8e264000000",
+          "materialSha": "587acf5472c4586e23e9f8b58024f6fef03f1a507646ae99a269caf88737dabd",
+          "differences": [
+            {
+              "state": "ZWRITEENABLE",
+              "candidate": 1,
+              "captured": 0
+            },
+            {
+              "state": "CULLMODE",
+              "candidate": 2,
+              "captured": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "differenceCounts": {
+    "ZWRITEENABLE": 27,
+    "ALPHATESTENABLE": 11,
+    "CULLMODE": 27,
+    "ALPHABLENDENABLE": 22,
+    "SEPARATEALPHABLENDENABLE": 22
+  }
+}

@@ -1,0 +1,1526 @@
+{
+  "scope": "Independent FP16 bloom graph and token/closed-form checks. Capture state and shared destination authentic; texture-to-surface ownership hypothesized; no GPU or C# execution.",
+  "sourceSha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+  "cases": [
+    {
+      "pattern": 0,
+      "luminance": 0.25,
+      "threshold": 0.125,
+      "requestBytes": 7468268,
+      "requestSha256": "41e5993ae1f5b6540a584d706273dbabb3affd9a20dd8025e4266514f2de2586",
+      "outputBytes": 8788800,
+      "stages": [
+        {
+          "step": 14,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": -1,
+          "accumulationSeedStep": -1,
+          "offset": 0,
+          "bytes": 1013760,
+          "requestSha256": "29c1f0eed7e36859d4349f2d8672e1d732fc6b63b45799e13e4ad520db0e4e52",
+          "expectedSha256": "2b576a0293bec72fe580138cb185390e47cfa7709c639c461e1c317e70197213",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 14,
+          "accumulationSeedStep": -1,
+          "offset": 1013760,
+          "bytes": 1013760,
+          "requestSha256": "75430d680bfe2bbbcb74ca69f00bfd5da7bc199d86377c4d937233fa373a7a7e",
+          "expectedSha256": "2b576a0293bec72fe580138cb185390e47cfa7709c639c461e1c317e70197213",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "width": 240,
+          "height": 135,
+          "format": 113,
+          "sourceStep": 15,
+          "accumulationSeedStep": -1,
+          "offset": 2027520,
+          "bytes": 259200,
+          "requestSha256": "a32a40e0a6f4b4bf4099681cca980d1e58aba2b7a6a7e83cc282d693ce2813b5",
+          "expectedSha256": "ae249409f7c1e8c70606da02753e9b2a7879b765c3a7518024998377a9223278",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 120,
+              "y": 67,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 239,
+              "y": 134,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "width": 240,
+          "height": 135,
+          "format": 113,
+          "sourceStep": 16,
+          "accumulationSeedStep": -1,
+          "offset": 2286720,
+          "bytes": 259200,
+          "requestSha256": "37432744f0a91ff77412d4be9a53482b9956afa750dd85ba4676a221ee6fb21d",
+          "expectedSha256": "ae249409f7c1e8c70606da02753e9b2a7879b765c3a7518024998377a9223278",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 120,
+              "y": 67,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 239,
+              "y": 134,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "width": 120,
+          "height": 67,
+          "format": 113,
+          "sourceStep": 17,
+          "accumulationSeedStep": -1,
+          "offset": 2545920,
+          "bytes": 64320,
+          "requestSha256": "dba73d348719d10671007b2a6a2647b0b2fc44bb91eac92479ab288eabfdc00c",
+          "expectedSha256": "0a45601dc51a0ccea6df16e1e01f922ee14f5d2da9bb149f116fc923b621491b",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 60,
+              "y": 33,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 119,
+              "y": 66,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "width": 120,
+          "height": 67,
+          "format": 113,
+          "sourceStep": 18,
+          "accumulationSeedStep": -1,
+          "offset": 2610240,
+          "bytes": 64320,
+          "requestSha256": "ad53ba9c07b5c7a19259694d84f0d5479afb0d597605fcc32bd2a4ecd02fd759",
+          "expectedSha256": "0a45601dc51a0ccea6df16e1e01f922ee14f5d2da9bb149f116fc923b621491b",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 60,
+              "y": 33,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 119,
+              "y": 66,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "width": 60,
+          "height": 33,
+          "format": 113,
+          "sourceStep": 19,
+          "accumulationSeedStep": -1,
+          "offset": 2674560,
+          "bytes": 15840,
+          "requestSha256": "9423b815e2951f814f5928f7d649aa515618a03fd08df76207b7c8967ef594b6",
+          "expectedSha256": "495e4a182dbcd62cce811aec35035a3163005028f6cead81955e6ea8a1f39f34",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 30,
+              "y": 16,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 59,
+              "y": 32,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "width": 60,
+          "height": 33,
+          "format": 113,
+          "sourceStep": 20,
+          "accumulationSeedStep": -1,
+          "offset": 2690400,
+          "bytes": 15840,
+          "requestSha256": "5f73836011c2e3bceaa1de7c605dfc494d7c29ad85b0bc7abacecc07e387d2f9",
+          "expectedSha256": "495e4a182dbcd62cce811aec35035a3163005028f6cead81955e6ea8a1f39f34",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 30,
+              "y": 16,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 59,
+              "y": 32,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 21,
+          "accumulationSeedStep": -1,
+          "offset": 2706240,
+          "bytes": 1013760,
+          "requestSha256": "07fa398e8d25cadd8a0e496d8a3ba64039f5e5d1d9d35c78dbc23c9e8a6ef8ce",
+          "expectedSha256": "2b576a0293bec72fe580138cb185390e47cfa7709c639c461e1c317e70197213",
+          "mean": [
+            0.25,
+            0.5,
+            0.75,
+            0.173583984375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.25,
+                0.5,
+                0.75,
+                0.173583984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 20,
+          "accumulationSeedStep": 22,
+          "offset": 3720000,
+          "bytes": 1013760,
+          "requestSha256": "6a236b8f3eda7959a682fcc299c3994eae1de333cb11b5cf4e94fdc2d3cac21e",
+          "expectedSha256": "73d74f31e3d22f7da203ead11014c6785475fa670aed5dcf48d6244820723e93",
+          "mean": [
+            0.5,
+            1.0,
+            1.5,
+            0.34716796875
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.5,
+                1.0,
+                1.5,
+                0.34716796875
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.5,
+                1.0,
+                1.5,
+                0.34716796875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.5,
+                1.0,
+                1.5,
+                0.34716796875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 19,
+          "accumulationSeedStep": 23,
+          "offset": 4733760,
+          "bytes": 1013760,
+          "requestSha256": "b127b0581418cd520eed4e616433707de3cebef502cae3b067691588fda45f8a",
+          "expectedSha256": "be0908dd8c8be085a5496c216c056810fa0fbd15484619e0928cb83f46c139cf",
+          "mean": [
+            0.75,
+            1.5,
+            2.25,
+            0.5205078125
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.75,
+                1.5,
+                2.25,
+                0.5205078125
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.75,
+                1.5,
+                2.25,
+                0.5205078125
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.75,
+                1.5,
+                2.25,
+                0.5205078125
+              ]
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 18,
+          "accumulationSeedStep": 24,
+          "offset": 5747520,
+          "bytes": 1013760,
+          "requestSha256": "89157ec1c9bc7cbc8c1fc6e4ddacbe961694d7a818b46654d3f67bd904c4959a",
+          "expectedSha256": "9c27ce68acd72a4ad9a35cd0ed0e8f4d41ea4ee8850c586a13f7ec717ebc99a4",
+          "mean": [
+            1.0,
+            2.0,
+            3.0,
+            0.6943359375
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                1.0,
+                2.0,
+                3.0,
+                0.6943359375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                1.0,
+                2.0,
+                3.0,
+                0.6943359375
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.0,
+                2.0,
+                3.0,
+                0.6943359375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 17,
+          "accumulationSeedStep": 25,
+          "offset": 6761280,
+          "bytes": 1013760,
+          "requestSha256": "dd5dda527a73e80f0dfb2f6a1e022efd9dc45480b1ca595d6cad1518bfb75bee",
+          "expectedSha256": "a099b872cca3003bbdb6d6e5e66950316e6fa0f51ee2cb846152b86b9dd0592b",
+          "mean": [
+            1.25,
+            2.5,
+            3.75,
+            0.8681640625
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                1.25,
+                2.5,
+                3.75,
+                0.8681640625
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                1.25,
+                2.5,
+                3.75,
+                0.8681640625
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.25,
+                2.5,
+                3.75,
+                0.8681640625
+              ]
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 16,
+          "accumulationSeedStep": 26,
+          "offset": 7775040,
+          "bytes": 1013760,
+          "requestSha256": "88fd8d52fd73a539af58aa0251567becebf2e5639e2012c2824a0cc5b98eeac9",
+          "expectedSha256": "4cdf79a20a09a1ca1f051863f2285c780a1bcbb2c9e5c2f2c5d85b5d0c69584e",
+          "mean": [
+            1.5,
+            3.0,
+            4.5,
+            1.0419921875
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                1.5,
+                3.0,
+                4.5,
+                1.0419921875
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                1.5,
+                3.0,
+                4.5,
+                1.0419921875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.5,
+                3.0,
+                4.5,
+                1.0419921875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "pattern": 1,
+      "luminance": 0.25,
+      "threshold": 0.125,
+      "requestBytes": 7468268,
+      "requestSha256": "bc6ab93f15a09e6ca5a282daebeb67a00d82d63769604997cb386c6743d0eb22",
+      "outputBytes": 8788800,
+      "stages": [
+        {
+          "step": 14,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": -1,
+          "accumulationSeedStep": -1,
+          "offset": 0,
+          "bytes": 1013760,
+          "requestSha256": "557dd9b54968c7f4f9cce63cc5243455367cdcabb50a8bd0982224d573d9cb04",
+          "expectedSha256": "c5631554e82a4bd5582537431be0604efacd1b990b6845c138887da03aed8018",
+          "mean": [
+            0.937499753393308,
+            0.7499977805397727,
+            0.6249961775962752,
+            0.5039222961423373
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.3125,
+                0.34375,
+                0.4375,
+                0.0
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.625,
+                0.40625,
+                0.5625,
+                0.23388671875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.296875,
+                0.78125,
+                0.671875,
+                0.59375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 14,
+          "accumulationSeedStep": -1,
+          "offset": 1013760,
+          "bytes": 1013760,
+          "requestSha256": "36211f6c813c98aeb03a78b76e48cc9173e39dba117bf1ab4b5ef5d9e636d512",
+          "expectedSha256": "a2ad2f40726036ee587ab44de3a0b0b8a7ddeb2907cbe92db3458db21be6d8a1",
+          "mean": [
+            0.9374827067057292,
+            0.7499981716425732,
+            0.6249964126432785,
+            0.5039226474183979
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.57373046875,
+                0.456298828125,
+                0.51513671875,
+                0.170654296875
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.9111328125,
+                0.64892578125,
+                0.6259765625,
+                0.44580078125
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.1787109375,
+                0.712890625,
+                0.6845703125,
+                0.54833984375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "width": 240,
+          "height": 135,
+          "format": 113,
+          "sourceStep": 15,
+          "accumulationSeedStep": -1,
+          "offset": 2027520,
+          "bytes": 259200,
+          "requestSha256": "6c4c52c4ca010840004c9c5c29fd94cbd095adb58cfa882aa71a2f8dd5977c02",
+          "expectedSha256": "f3e9dd8ea61b8f5cc70777ebe81058b20ae3ef1abf69a7b259667687142fae6e",
+          "mean": [
+            0.9374836787471065,
+            0.749999080705054,
+            0.624995704933449,
+            0.5039230158299576
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.82470703125,
+                0.6513671875,
+                0.5751953125,
+                0.389404296875
+              ]
+            },
+            {
+              "x": 120,
+              "y": 67,
+              "expected": [
+                0.9345703125,
+                0.7529296875,
+                0.634765625,
+                0.50048828125
+              ]
+            },
+            {
+              "x": 239,
+              "y": 134,
+              "expected": [
+                1.0400390625,
+                0.71044921875,
+                0.662109375,
+                0.5185546875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "width": 240,
+          "height": 135,
+          "format": 113,
+          "sourceStep": 16,
+          "accumulationSeedStep": -1,
+          "offset": 2286720,
+          "bytes": 259200,
+          "requestSha256": "cb6bb4186c9a1117fb1cac14c581453e4c9a8ee628c77f6e42b04c058b1a6c71",
+          "expectedSha256": "6bce3090ffbe620959385773354351026763849c4e906a6aaaca25961a72a26f",
+          "mean": [
+            0.9374866325472608,
+            0.7499981011284722,
+            0.6249947404272762,
+            0.5039233925901814
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.86376953125,
+                0.69287109375,
+                0.59326171875,
+                0.4306640625
+              ]
+            },
+            {
+              "x": 120,
+              "y": 67,
+              "expected": [
+                0.93701171875,
+                0.75,
+                0.625,
+                0.497802734375
+              ]
+            },
+            {
+              "x": 239,
+              "y": 134,
+              "expected": [
+                0.998046875,
+                0.72314453125,
+                0.6455078125,
+                0.51318359375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "width": 120,
+          "height": 67,
+          "format": 113,
+          "sourceStep": 17,
+          "accumulationSeedStep": -1,
+          "offset": 2545920,
+          "bytes": 64320,
+          "requestSha256": "8b4057442f15e19d4a6310e8416f87efa47f84758890d79ec560b253f326d9d2",
+          "expectedSha256": "f49cdb5b36389f82486acebce7c0983fa466cff126c869e59da71f2924c92d60",
+          "mean": [
+            0.9374854244402985,
+            0.7499993926850125,
+            0.6249941697761194,
+            0.503922556407416
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.90478515625,
+                0.72607421875,
+                0.60888671875,
+                0.465087890625
+              ]
+            },
+            {
+              "x": 60,
+              "y": 33,
+              "expected": [
+                0.9375,
+                0.75,
+                0.625,
+                0.498046875
+              ]
+            },
+            {
+              "x": 119,
+              "y": 66,
+              "expected": [
+                0.9638671875,
+                0.73876953125,
+                0.62939453125,
+                0.51123046875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "width": 120,
+          "height": 67,
+          "format": 113,
+          "sourceStep": 18,
+          "accumulationSeedStep": -1,
+          "offset": 2610240,
+          "bytes": 64320,
+          "requestSha256": "db7d268b26ce811d11fa7472639646fb5d894e23d9fc25050ac8750f751afdce",
+          "expectedSha256": "64cfa18466a81feec07f4c2e27c45883bdbcdff1a5e698109de73a8f8e66c847",
+          "mean": [
+            0.9374973278140547,
+            0.7499992712220149,
+            0.6249932588036381,
+            0.5039200967817165
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.91552734375,
+                0.73388671875,
+                0.6142578125,
+                0.475830078125
+              ]
+            },
+            {
+              "x": 60,
+              "y": 33,
+              "expected": [
+                0.9375,
+                0.75,
+                0.625,
+                0.4990234375
+              ]
+            },
+            {
+              "x": 119,
+              "y": 66,
+              "expected": [
+                0.95458984375,
+                0.7421875,
+                0.6279296875,
+                0.51025390625
+              ]
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "width": 60,
+          "height": 33,
+          "format": 113,
+          "sourceStep": 19,
+          "accumulationSeedStep": -1,
+          "offset": 2674560,
+          "bytes": 15840,
+          "requestSha256": "d0dc22d05298fac03387eed45d9e7728ab70c971dc4066cb073ce3e7fef3e2d5",
+          "expectedSha256": "3d644a0a8daa3ab8677a9a2fd4127fa6bc6071ba4f103f030e65c361bc1a0f8e",
+          "mean": [
+            0.9374982737531565,
+            0.7499972873263889,
+            0.6249898891256314,
+            0.5039163608743686
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.92724609375,
+                0.74267578125,
+                0.6201171875,
+                0.48583984375
+              ]
+            },
+            {
+              "x": 30,
+              "y": 16,
+              "expected": [
+                0.9375,
+                0.75,
+                0.625,
+                0.4990234375
+              ]
+            },
+            {
+              "x": 59,
+              "y": 32,
+              "expected": [
+                0.94482421875,
+                0.74658203125,
+                0.62646484375,
+                0.5107421875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "width": 60,
+          "height": 33,
+          "format": 113,
+          "sourceStep": 20,
+          "accumulationSeedStep": -1,
+          "offset": 2690400,
+          "bytes": 15840,
+          "requestSha256": "469132c2c835ae25b70e57978f2b078cb5edac30097ccc25696924524127c164",
+          "expectedSha256": "76a7dfa159788d115182579d7d82f02ece3fc4a65b85a7bef5c983da9822f134",
+          "mean": [
+            0.9374987669665404,
+            0.7499963008996212,
+            0.6249901357323232,
+            0.5039168540877526
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.9306640625,
+                0.7451171875,
+                0.62158203125,
+                0.489990234375
+              ]
+            },
+            {
+              "x": 30,
+              "y": 16,
+              "expected": [
+                0.9375,
+                0.75,
+                0.625,
+                0.5
+              ]
+            },
+            {
+              "x": 59,
+              "y": 32,
+              "expected": [
+                0.9423828125,
+                0.748046875,
+                0.6259765625,
+                0.5107421875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 21,
+          "accumulationSeedStep": -1,
+          "offset": 2706240,
+          "bytes": 1013760,
+          "requestSha256": "ad66d4beb2be8b78d3a977477ec8bae4588153179dbb5063c6132893950e0874",
+          "expectedSha256": "66bba2c74adb31f2a1cecb9549156677bd315991daaef57f2c059cde4bf12814",
+          "mean": [
+            0.9374990675184461,
+            0.7499953684180674,
+            0.6249902089436848,
+            0.5039124980117335
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                0.931640625,
+                0.74560546875,
+                0.6220703125,
+                0.4912109375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                0.9375,
+                0.75,
+                0.625,
+                0.50146484375
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                0.94189453125,
+                0.74853515625,
+                0.6259765625,
+                0.5107421875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 20,
+          "accumulationSeedStep": 22,
+          "offset": 3720000,
+          "bytes": 1013760,
+          "requestSha256": "c59b99c0b8126f21b5b012a9a80d9fa5d907734c0caab7bec68c223335b0d693",
+          "expectedSha256": "f34adec8e9b5a8397d5dacc8a85ef87fb674a036024c7996bcc23fe98a919896",
+          "mean": [
+            1.874997988614169,
+            1.4999918003274937,
+            1.2499811577074456,
+            1.0078269842899208
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                1.861328125,
+                1.490234375,
+                1.2431640625,
+                0.97998046875
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                1.875,
+                1.5,
+                1.25,
+                1.0029296875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                1.884765625,
+                1.49609375,
+                1.251953125,
+                1.021484375
+              ]
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 19,
+          "accumulationSeedStep": 23,
+          "offset": 4733760,
+          "bytes": 1013760,
+          "requestSha256": "b4d81c2955441e1833b2c061f2a00c6f999ecda9a0e6ec069db5fd8590463dbc",
+          "expectedSha256": "1fd03f2b3b4b4f42bdf9fbbd746bf2e7302dfafbacde91ec0800b212036ee590",
+          "mean": [
+            2.8124963779642123,
+            2.249989041415128,
+            1.8749738519841974,
+            1.5117445897574378
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                2.779296875,
+                2.2265625,
+                1.859375,
+                1.458984375
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                2.8125,
+                2.25,
+                1.875,
+                1.5029296875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                2.8359375,
+                2.240234375,
+                1.87890625,
+                1.53125
+              ]
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 18,
+          "accumulationSeedStep": 24,
+          "offset": 5747520,
+          "bytes": 1013760,
+          "requestSha256": "0164ead31ca0e5433cb119768685c74c1cefd545c2d39037e389e682aae9da48",
+          "expectedSha256": "3765bd3a70f33f71b432b624903dbf79dcdbe874d50dfd6a22fd867a821577af",
+          "mean": [
+            3.749995591905382,
+            2.999986683238636,
+            2.4999672475487293,
+            2.015665142945569
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                3.693359375,
+                2.958984375,
+                2.47265625,
+                1.9306640625
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                3.75,
+                3.0,
+                2.5,
+                2.001953125
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                3.79296875,
+                2.982421875,
+                2.5078125,
+                2.04296875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 17,
+          "accumulationSeedStep": 25,
+          "offset": 6761280,
+          "bytes": 1013760,
+          "requestSha256": "3e81e23d54e21abe2a6ce17d67333023d2ba3a63184b933c8295ee8656ddd88c",
+          "expectedSha256": "74bc033c0960359333019dfccbec9fcbb83ed9acb02a2e53e002dd0ee610784f",
+          "mean": [
+            4.687494636304451,
+            3.749985850941051,
+            3.124961483117306,
+            2.5196016099717884
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                4.5703125,
+                3.6640625,
+                3.072265625,
+                2.373046875
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                4.6875,
+                3.75,
+                3.125,
+                2.5
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                4.77734375,
+                3.708984375,
+                3.1484375,
+                2.5546875
+              ]
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "width": 480,
+          "height": 264,
+          "format": 113,
+          "sourceStep": 16,
+          "accumulationSeedStep": 26,
+          "offset": 7775040,
+          "bytes": 1013760,
+          "requestSha256": "4cb84fed7a8b6cee24124eb9df5a81cedfc6c440d47d8357e75f34bb0e535392",
+          "expectedSha256": "be40d22480d04a8b37eb436fee3016bd062c9f826f166209d2f5c807de696291",
+          "mean": [
+            5.624993711529356,
+            4.499983970565025,
+            3.749956319789694,
+            3.0235181403882576
+          ],
+          "samples": [
+            {
+              "x": 0,
+              "y": 0,
+              "expected": [
+                5.4296875,
+                4.34375,
+                3.65625,
+                2.791015625
+              ]
+            },
+            {
+              "x": 240,
+              "y": 132,
+              "expected": [
+                5.625,
+                4.5,
+                3.75,
+                2.998046875
+              ]
+            },
+            {
+              "x": 479,
+              "y": 263,
+              "expected": [
+                5.7890625,
+                4.43359375,
+                3.791015625,
+                3.072265625
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "capturedAccumulations": [
+    {
+      "frame": 2285,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 2568,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 2802,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 3127,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 3665,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 4080,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 4430,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 4790,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 5008,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 5459,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 5642,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 5991,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    },
+    {
+      "frame": 6305,
+      "pid": 15452,
+      "target": "0x052C5C60",
+      "firstRow": 62,
+      "lastRow": 67
+    }
+  ],
+  "validGraphs": 2,
+  "nodes": 28,
+  "textureLinks": 26,
+  "accumulationLinks": 10,
+  "malformedRejected": 268,
+  "pixels": 2197200,
+  "tokenChecks": 84
+}

@@ -1,0 +1,414 @@
+[
+  {
+    "group": {
+      "classes": {
+        "CObjectEmpty2D": 1,
+        "CObjectText": 1,
+        "CObjectMesh2D": 1
+      },
+      "textRegistryCount": 17,
+      "textRegistryClones": 1,
+      "resourceMappings": [
+        {
+          "source": 1841248,
+          "clone": 2450732,
+          "kind": "CObjectText",
+          "node": 2381680,
+          "font": 2381240,
+          "textPrivate": 2451364
+        },
+        {
+          "source": 1666292,
+          "clone": 2451472,
+          "kind": "CObjectMesh2D",
+          "node": 2413040,
+          "font": null,
+          "textPrivate": null
+        }
+      ],
+      "depth": 1,
+      "parent": null,
+      "sourceRootSuccessor": null,
+      "rootGroups": 1,
+      "sceneFreeMembers": 1,
+      "hierarchy": [
+        {
+          "source": 1548208,
+          "clone": 2450208,
+          "sourceParent": null,
+          "cloneParent": null,
+          "sourceChildren": [
+            1841248,
+            1666292
+          ],
+          "cloneChildren": [
+            2450732,
+            2451472
+          ],
+          "sourceNext": null,
+          "cloneNext": null
+        },
+        {
+          "source": 1841248,
+          "clone": 2450732,
+          "sourceParent": 1548208,
+          "cloneParent": 2450208,
+          "sourceChildren": [],
+          "cloneChildren": [],
+          "sourceNext": 1666292,
+          "cloneNext": 2451472
+        },
+        {
+          "source": 1666292,
+          "clone": 2451472,
+          "sourceParent": 1548208,
+          "cloneParent": 2450208,
+          "sourceChildren": [],
+          "cloneChildren": [],
+          "sourceNext": null,
+          "cloneNext": null
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1954528,
+      "root": 1548208,
+      "name": "null_selected",
+      "newName": "V034_Visual_4",
+      "x": 0.125,
+      "y": 0.25,
+      "members": [
+        {
+          "source": 1548208,
+          "clone": 2450208,
+          "name": "V034_Visual_4",
+          "uid": 1465
+        },
+        {
+          "source": 1841248,
+          "clone": 2450732,
+          "name": "V034_Visual_4_1",
+          "uid": 1466
+        },
+        {
+          "source": 1666292,
+          "clone": 2451472,
+          "name": "V034_Visual_4_2",
+          "uid": 1467
+        }
+      ],
+      "privateAllocations": 75,
+      "sceneMemberships": 4,
+      "renderMemberships": 6,
+      "constantTracks": 0,
+      "floatTracks": 4,
+      "keyframes": 12,
+      "sharedSourceHolders": 4,
+      "sourcePayload": 2450208,
+      "outputPayload": 2454164,
+      "outputSha": "141ed48f69dff42e73713fb7f3fd3e7429b1c38262d23bc500dc8b4a6fa9683f",
+      "outputBytes": 16809984,
+      "tracks": [
+        {
+          "scene": 2023816,
+          "sourceObject": 1666292,
+          "cloneObject": 2451472,
+          "sourceTrack": 154424,
+          "cloneTrack": 2453132,
+          "channel": 58,
+          "sourceAnimator": 205024,
+          "cloneAnimator": 2453156,
+          "sourceHolder": 16484,
+          "cloneHolder": 2453196,
+          "sourceKeys": [
+            794132,
+            794176,
+            794220
+          ],
+          "cloneKeys": [
+            2453252,
+            2453296,
+            2453340
+          ],
+          "allocationMap": [
+            [
+              154424,
+              2453132,
+              24
+            ],
+            [
+              205024,
+              2453156,
+              40
+            ],
+            [
+              16484,
+              2453196,
+              24
+            ],
+            [
+              1373204,
+              2453220,
+              4
+            ],
+            [
+              19480,
+              2453224,
+              28
+            ],
+            [
+              794132,
+              2453252,
+              44
+            ],
+            [
+              794176,
+              2453296,
+              44
+            ],
+            [
+              794220,
+              2453340,
+              44
+            ]
+          ]
+        },
+        {
+          "scene": 2023816,
+          "sourceObject": 1666292,
+          "cloneObject": 2451472,
+          "sourceTrack": 153560,
+          "cloneTrack": 2453384,
+          "channel": 59,
+          "sourceAnimator": 205224,
+          "cloneAnimator": 2453408,
+          "sourceHolder": 16508,
+          "cloneHolder": 2453448,
+          "sourceKeys": [
+            794264,
+            794308,
+            794352
+          ],
+          "cloneKeys": [
+            2453504,
+            2453548,
+            2453592
+          ],
+          "allocationMap": [
+            [
+              153560,
+              2453384,
+              24
+            ],
+            [
+              205224,
+              2453408,
+              40
+            ],
+            [
+              16508,
+              2453448,
+              24
+            ],
+            [
+              1373200,
+              2453472,
+              4
+            ],
+            [
+              20096,
+              2453476,
+              28
+            ],
+            [
+              794264,
+              2453504,
+              44
+            ],
+            [
+              794308,
+              2453548,
+              44
+            ],
+            [
+              794352,
+              2453592,
+              44
+            ]
+          ]
+        },
+        {
+          "scene": 2023816,
+          "sourceObject": 1666292,
+          "cloneObject": 2451472,
+          "sourceTrack": 153584,
+          "cloneTrack": 2453636,
+          "channel": 60,
+          "sourceAnimator": 205144,
+          "cloneAnimator": 2453660,
+          "sourceHolder": 16532,
+          "cloneHolder": 2453700,
+          "sourceKeys": [
+            794396,
+            794440,
+            794484
+          ],
+          "cloneKeys": [
+            2453756,
+            2453800,
+            2453844
+          ],
+          "allocationMap": [
+            [
+              153584,
+              2453636,
+              24
+            ],
+            [
+              205144,
+              2453660,
+              40
+            ],
+            [
+              16532,
+              2453700,
+              24
+            ],
+            [
+              1373196,
+              2453724,
+              4
+            ],
+            [
+              19928,
+              2453728,
+              28
+            ],
+            [
+              794396,
+              2453756,
+              44
+            ],
+            [
+              794440,
+              2453800,
+              44
+            ],
+            [
+              794484,
+              2453844,
+              44
+            ]
+          ]
+        },
+        {
+          "scene": 2023816,
+          "sourceObject": 1666292,
+          "cloneObject": 2451472,
+          "sourceTrack": 153608,
+          "cloneTrack": 2453888,
+          "channel": 61,
+          "sourceAnimator": 206184,
+          "cloneAnimator": 2453912,
+          "sourceHolder": 16556,
+          "cloneHolder": 2453952,
+          "sourceKeys": [
+            794528,
+            794572,
+            794616
+          ],
+          "cloneKeys": [
+            2454008,
+            2454052,
+            2454096
+          ],
+          "allocationMap": [
+            [
+              153608,
+              2453888,
+              24
+            ],
+            [
+              206184,
+              2453912,
+              40
+            ],
+            [
+              16556,
+              2453952,
+              24
+            ],
+            [
+              1373192,
+              2453976,
+              4
+            ],
+            [
+              20068,
+              2453980,
+              28
+            ],
+            [
+              794528,
+              2454008,
+              44
+            ],
+            [
+              794572,
+              2454052,
+              44
+            ],
+            [
+              794616,
+              2454096,
+              44
+            ]
+          ]
+        }
+      ],
+      "edit": {
+        "sourceSlot": 794156,
+        "cloneSlot": 2453276,
+        "originalWord": 1065221632,
+        "editedWord": 1052770304,
+        "editedSha": "2c1aca658cc1dce5e7038a3c7afd33e41f16afa15da5b8fde0e9a199212b933a",
+        "track": 2453132,
+        "scene": 2023816,
+        "object": 2451472
+      },
+      "managerCounts": [
+        {
+          "manager": 22812,
+          "original": 130,
+          "output": 134
+        }
+      ]
+    },
+    "button": {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "141ed48f69dff42e73713fb7f3fd3e7429b1c38262d23bc500dc8b4a6fa9683f",
+      "outputSha": "9c0e9ccc2c1262d0da22d7486dd47ef1e33f19a6a05b94a1341f810996ad39a4",
+      "outputBytes": 16809984,
+      "sdf": 13742112,
+      "page": 1954528,
+      "pageName": "PauseMenu_Options",
+      "donor": 2221208,
+      "donorName": "button1",
+      "visual": 2450732,
+      "visualName": "V034_Visual_4_1",
+      "visualClass": "CObjectText",
+      "name": "V034_Combined_4",
+      "destination": 1954844,
+      "destinationName": "PauseMenu_Options_Controls_Presets",
+      "button": 2454164,
+      "eventCount": 14,
+      "auxiliary": false,
+      "buttonCount": 7,
+      "addedPayload": 684,
+      "changedOriginalWords": 2,
+      "addedClass": 15,
+      "addedRelocations": 47
+    }
+  }
+]

@@ -1,0 +1,224 @@
+{
+  "scope": "reference-only explicit Main Menu start action; no native lifecycle",
+  "csharpExecuted": false,
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5720740,
+      "completed": true,
+      "calls": 42,
+      "commands": [
+        1626068,
+        1626084,
+        1626100,
+        1626116,
+        1626132,
+        1626148,
+        1626164,
+        1626180,
+        1626196,
+        1626228,
+        1626244,
+        1626260,
+        1626276,
+        1626292,
+        1626308,
+        1601184,
+        1626212,
+        1626324,
+        1626340,
+        1592344,
+        1626388,
+        1626356,
+        1625940,
+        1613140,
+        1613156,
+        1613188,
+        1613204,
+        1613220,
+        1599424,
+        1613236,
+        1590584,
+        1613268,
+        1613284,
+        1613252,
+        1613300,
+        1626372,
+        1626404,
+        1626420,
+        1626436,
+        1601204,
+        1626452,
+        1626500,
+        1626484,
+        1626532,
+        1626548,
+        1599324,
+        1626516,
+        1626564,
+        1626580,
+        1626596,
+        1626612,
+        1626628
+      ],
+      "visibility": [
+        {
+          "object": 4704576,
+          "visible": true,
+          "name": "challenge_new"
+        },
+        {
+          "object": 4706484,
+          "visible": true,
+          "name": "story_new"
+        },
+        {
+          "object": 5423588,
+          "visible": false,
+          "name": "Text.dev_menu"
+        }
+      ],
+      "texts": [],
+      "customObjects": [],
+      "host": {
+        "applied": true,
+        "version": "1.04.1114",
+        "versionResource": 5837116,
+        "hiddenObject": 5423588,
+        "disabledButton": "button9",
+        "variable": "enableDevMenu",
+        "value": 0,
+        "exeSha256": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+        "scope": "Explicit partial retail host fixture; version setter and authored dev visibility/enable expression only. Not full start action or live host state."
+      }
+    },
+    {
+      "file": "GUI_FrontEnd_ChapterSelect_NewButton.fchunk",
+      "sha": "c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd",
+      "sdf": 20029472,
+      "page": 5720740,
+      "completed": true,
+      "calls": 43,
+      "commands": [
+        1626068,
+        1626084,
+        1626100,
+        1626116,
+        1626132,
+        1626148,
+        1626164,
+        1626180,
+        1626196,
+        1626228,
+        1626244,
+        1626260,
+        1626276,
+        1626292,
+        1626308,
+        1601184,
+        1626212,
+        1626324,
+        1626340,
+        1592344,
+        1626388,
+        1626356,
+        1625940,
+        1613140,
+        1613156,
+        1613188,
+        1613204,
+        1613220,
+        1599424,
+        1613236,
+        1590584,
+        1613268,
+        1613284,
+        1613252,
+        1613300,
+        1626372,
+        1626404,
+        1626420,
+        1626436,
+        1601204,
+        1626452,
+        1626500,
+        1626484,
+        1626532,
+        1626548,
+        1599324,
+        1626516,
+        1626564,
+        1626580,
+        1626596,
+        1626612,
+        1626628,
+        6945536
+      ],
+      "visibility": [
+        {
+          "object": 4704576,
+          "visible": true,
+          "name": "challenge_new"
+        },
+        {
+          "object": 4706484,
+          "visible": true,
+          "name": "story_new"
+        },
+        {
+          "object": 5423588,
+          "visible": false,
+          "name": "Text.dev_menu"
+        }
+      ],
+      "texts": [],
+      "customObjects": [
+        {
+          "name": "Text.buttonChapterSelect",
+          "offset": 6915748,
+          "flags": 163845,
+          "explicitVisibility": null,
+          "explicitText": null
+        },
+        {
+          "name": "buttonChapterSelect_null_deselect",
+          "offset": 6916440,
+          "flags": 16389,
+          "explicitVisibility": null,
+          "explicitText": null
+        },
+        {
+          "name": "buttonChapterSelect_null_select",
+          "offset": 6916840,
+          "flags": 16389,
+          "explicitVisibility": null,
+          "explicitText": null
+        },
+        {
+          "name": "buttonChapterSelect_area",
+          "offset": 6917240,
+          "flags": 131077,
+          "explicitVisibility": null,
+          "explicitText": null
+        },
+        {
+          "name": "buttonChapterSelect_deselect",
+          "offset": 6917784,
+          "flags": 131077,
+          "explicitVisibility": null,
+          "explicitText": null
+        },
+        {
+          "name": "buttonChapterSelect_select",
+          "offset": 6918332,
+          "flags": 131077,
+          "explicitVisibility": null,
+          "explicitText": null
+        }
+      ],
+      "host": null
+    }
+  ]
+}

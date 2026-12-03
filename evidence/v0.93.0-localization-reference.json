@@ -1,0 +1,55 @@
+{
+  "method": "Independent little-endian CHNK and SLRH/SLRC/SLRS parsing; no C# execution",
+  "files": [
+    {
+      "file": "loc(2).sp",
+      "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "entry_counts": [
+        468,
+        18,
+        2,
+        33,
+        67,
+        60,
+        97,
+        75,
+        64,
+        69,
+        78,
+        12,
+        3,
+        982
+      ],
+      "unique_ids": 2028,
+      "id_236686": [
+        "EXIT"
+      ]
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "entry_counts": [
+        4537
+      ],
+      "unique_ids": 4537,
+      "id_236686": []
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "entry_counts": [],
+      "unique_ids": 0,
+      "id_236686": []
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "entry_counts": [],
+      "unique_ids": 0,
+      "id_236686": []
+    }
+  ],
+  "fixture_id": "236686",
+  "resolved_value": "EXIT",
+  "conflict_free_in_test_sets": true
+}

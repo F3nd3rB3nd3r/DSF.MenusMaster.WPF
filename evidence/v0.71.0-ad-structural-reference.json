@@ -1,0 +1,6034 @@
+{
+  "acceptanceRegistered": 140,
+  "adScope": 138,
+  "byClass": {
+    "CObjectEmpty2D": {
+      "activationProfile": 1733,
+      "entryActivationAndLists": 1733,
+      "entryShape": 1758,
+      "leaf": 152,
+      "listOwnershipProfile": 1758,
+      "newEntryOrListCandidates": 203,
+      "nonemptyGroup": 1606,
+      "objects": 1758,
+      "terminalChildWithoutPair": 45,
+      "terminalRender": 30,
+      "terminalRoot": 34
+    },
+    "CObjectMesh2D": {
+      "activationProfile": 5077,
+      "entryActivationAndLists": 4835,
+      "entryShape": 5294,
+      "leaf": 5294,
+      "listOwnershipProfile": 5507,
+      "newEntryOrListCandidates": 4835,
+      "objects": 5527,
+      "terminalChildWithoutPair": 1271,
+      "terminalRender": 22,
+      "terminalRoot": 59
+    },
+    "CObjectSprite": {
+      "activationProfile": 5347,
+      "entryActivationAndLists": 4563,
+      "entryShape": 5211,
+      "leaf": 5211,
+      "listOwnershipProfile": 4942,
+      "newEntryOrListCandidates": 4563,
+      "objects": 5480,
+      "singletonPage": 24,
+      "singletonRender": 101,
+      "terminalChildWithoutPair": 733,
+      "terminalRender": 252,
+      "terminalRoot": 89
+    },
+    "CObjectText": {
+      "activationProfile": 4642,
+      "entryActivationAndLists": 3603,
+      "entryShape": 3736,
+      "leaf": 3736,
+      "listOwnershipProfile": 4740,
+      "missingPositionReset": 185,
+      "newEntryOrListCandidates": 3603,
+      "objects": 4776,
+      "singletonPage": 1,
+      "singletonRender": 17,
+      "terminalChildWithoutPair": 775,
+      "terminalRender": 138,
+      "terminalRoot": 101
+    }
+  },
+  "censusSha256": "8a0c9b5b579fbfe0d3e7da08c2fea777edb67e3345ba30d7c23059173fb0a095",
+  "counts": {
+    "activationProfile": 16799,
+    "blocks": 12,
+    "commonClass": 17541,
+    "entryActivationAndLists": 14734,
+    "entryShape": 15999,
+    "leaf": 14393,
+    "listOwnershipProfile": 16947,
+    "missingPositionReset": 185,
+    "newEntryOrListCandidates": 13204,
+    "nonemptyGroup": 1606,
+    "objects": 20372,
+    "pages": 297,
+    "singletonPage": 25,
+    "singletonRender": 118,
+    "terminalChildWithoutPair": 2824,
+    "terminalRender": 442,
+    "terminalRoot": 283
+  },
+  "files": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "fixtureCandidates": 114,
+  "fullPlannerCensusExecuted": false,
+  "graphWitnesses": {
+    "cases": [
+      {
+        "head": 4485336,
+        "kind": "root",
+        "newNode": 6913124,
+        "oldNode": 4492192,
+        "ownersAfter": [
+          [
+            4492196,
+            6913124
+          ]
+        ],
+        "passGraph": true,
+        "tailSlot": null
+      },
+      {
+        "head": 4689036,
+        "kind": "M",
+        "newNode": 6913140,
+        "oldNode": 4548000,
+        "ownersAfter": [
+          [
+            4548004,
+            6913140
+          ],
+          [
+            4689044,
+            6913140
+          ]
+        ],
+        "passGraph": true,
+        "tailSlot": 4689044
+      },
+      {
+        "head": 4688924,
+        "kind": "D",
+        "newNode": 6913156,
+        "oldNode": 4653680,
+        "ownersAfter": [
+          [
+            4653684,
+            6913156
+          ],
+          [
+            4688932,
+            6913156
+          ]
+        ],
+        "passGraph": true,
+        "tailSlot": 4688932
+      },
+      {
+        "kind": "terminalChild",
+        "newChildren": [
+          407100,
+          407296,
+          407492,
+          407688,
+          407884,
+          408080,
+          408276,
+          408472,
+          408668,
+          408864,
+          409060,
+          589444
+        ],
+        "object": 409060,
+        "oldChildren": [
+          407100,
+          407296,
+          407492,
+          407688,
+          407884,
+          408080,
+          408276,
+          408472,
+          408668,
+          408864,
+          409060
+        ],
+        "pair": 585348,
+        "parent": 381088,
+        "passGraph": true
+      }
+    ],
+    "scope": "Sparse graph witnesses using authenticated original list nodes; not full FCHUNK reconstruction or managed tests"
+  },
+  "managedExecuted": false,
+  "pages": [
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "grain_and_scratches",
+      "objects": 14,
+      "page": 4105652,
+      "sdf": 5906464
+    },
+    {
+      "counts": {
+        "activationProfile": 1991,
+        "commonClass": 2118,
+        "entryActivationAndLists": 1775,
+        "entryShape": 1983,
+        "leaf": 1890,
+        "listOwnershipProfile": 2036,
+        "missingPositionReset": 40,
+        "newEntryOrListCandidates": 1683,
+        "nonemptyGroup": 93,
+        "singletonRender": 13,
+        "terminalChildWithoutPair": 187,
+        "terminalRender": 29,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Master",
+      "objects": 2149,
+      "page": 4105020,
+      "sdf": 5906464
+    },
+    {
+      "counts": {
+        "activationProfile": 24,
+        "commonClass": 24,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 16,
+        "listOwnershipProfile": 24,
+        "newEntryOrListCandidates": 17,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Overlays",
+      "objects": 24,
+      "page": 4104704,
+      "sdf": 5906464
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 4,
+        "entryActivationAndLists": 2,
+        "entryShape": 4,
+        "leaf": 2,
+        "listOwnershipProfile": 4,
+        "newEntryOrListCandidates": 2,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "PIP",
+      "objects": 4,
+      "page": 4105336,
+      "sdf": 5906464
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Changed_Storage_Screen",
+      "objects": 15,
+      "page": 870644,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 34,
+        "commonClass": 34,
+        "entryActivationAndLists": 28,
+        "entryShape": 28,
+        "leaf": 26,
+        "listOwnershipProfile": 34,
+        "missingPositionReset": 5,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "chooseSaveSlot",
+      "objects": 35,
+      "page": 870328,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 19,
+        "commonClass": 21,
+        "entryActivationAndLists": 15,
+        "entryShape": 21,
+        "leaf": 21,
+        "listOwnershipProfile": 17,
+        "newEntryOrListCandidates": 15,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Error_Message",
+      "objects": 23,
+      "page": 877912,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Error_Message_With_Selection",
+      "objects": 16,
+      "page": 879176,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 33,
+        "commonClass": 33,
+        "entryActivationAndLists": 31,
+        "entryShape": 31,
+        "leaf": 29,
+        "listOwnershipProfile": 33,
+        "newEntryOrListCandidates": 29,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor",
+      "objects": 34,
+      "page": 879492,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 15,
+        "entryShape": 15,
+        "leaf": 15,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 15,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_CameraResizeMode",
+      "objects": 15,
+      "page": 877280,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 27,
+        "commonClass": 27,
+        "entryActivationAndLists": 27,
+        "entryShape": 27,
+        "leaf": 27,
+        "listOwnershipProfile": 27,
+        "newEntryOrListCandidates": 27,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_CameraSelect",
+      "objects": 28,
+      "page": 877596,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 36,
+        "commonClass": 36,
+        "entryActivationAndLists": 36,
+        "entryShape": 36,
+        "leaf": 35,
+        "listOwnershipProfile": 36,
+        "newEntryOrListCandidates": 36,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_DropCamOptions",
+      "objects": 36,
+      "page": 879808,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 45,
+        "commonClass": 45,
+        "entryActivationAndLists": 45,
+        "entryShape": 45,
+        "leaf": 43,
+        "listOwnershipProfile": 45,
+        "newEntryOrListCandidates": 44,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_EditCameraMode",
+      "objects": 46,
+      "page": 880124,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 21,
+        "commonClass": 21,
+        "entryActivationAndLists": 21,
+        "entryShape": 21,
+        "leaf": 21,
+        "listOwnershipProfile": 21,
+        "newEntryOrListCandidates": 21,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_PlaybackSpeedSelect",
+      "objects": 22,
+      "page": 880440,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 20,
+        "entryActivationAndLists": 20,
+        "entryShape": 20,
+        "leaf": 20,
+        "listOwnershipProfile": 20,
+        "newEntryOrListCandidates": 20,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "FootageEditor_TrimMode",
+      "objects": 20,
+      "page": 878228,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "grain_and_scratches",
+      "objects": 14,
+      "page": 878544,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 11,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "infoPage_fileSaved",
+      "objects": 12,
+      "page": 878860,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 11,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "infoPage_fileSent",
+      "objects": 12,
+      "page": 870960,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 16,
+        "commonClass": 17,
+        "entryActivationAndLists": 12,
+        "entryShape": 17,
+        "leaf": 17,
+        "listOwnershipProfile": 13,
+        "newEntryOrListCandidates": 12,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Message_Connecting",
+      "objects": 19,
+      "page": 871276,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 32,
+        "commonClass": 32,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 24,
+        "listOwnershipProfile": 32,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "MultiplayerLabels",
+      "objects": 32,
+      "page": 871592,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 32,
+        "commonClass": 32,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 24,
+        "listOwnershipProfile": 32,
+        "newEntryOrListCandidates": 25,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "MutliplayerIcons",
+      "objects": 32,
+      "page": 871908,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 15,
+        "entryShape": 15,
+        "leaf": 13,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 14,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "New_Device_Screen",
+      "objects": 16,
+      "page": 872224,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "No_Storage_Screen",
+      "objects": 10,
+      "page": 872540,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 2,
+        "entryActivationAndLists": 2,
+        "entryShape": 2,
+        "leaf": 2,
+        "listOwnershipProfile": 2,
+        "newEntryOrListCandidates": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "noUI",
+      "objects": 2,
+      "page": 872856,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "PC_Mouse_page",
+      "objects": 1,
+      "page": 873172,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Popup_Save",
+      "objects": 15,
+      "page": 873488,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 873804,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 5,
+        "commonClass": 5,
+        "entryActivationAndLists": 5,
+        "entryShape": 5,
+        "leaf": 5,
+        "listOwnershipProfile": 5,
+        "newEntryOrListCandidates": 5,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "ReplayMovieViewer",
+      "objects": 5,
+      "page": 874120,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 7,
+        "commonClass": 7,
+        "entryActivationAndLists": 7,
+        "entryShape": 7,
+        "leaf": 7,
+        "listOwnershipProfile": 7,
+        "newEntryOrListCandidates": 7,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "savingFile",
+      "objects": 8,
+      "page": 874436,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 11,
+        "entryActivationAndLists": 11,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 11,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "sendingFile",
+      "objects": 12,
+      "page": 874752,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 22,
+        "entryActivationAndLists": 15,
+        "entryShape": 21,
+        "leaf": 21,
+        "listOwnershipProfile": 18,
+        "newEntryOrListCandidates": 15,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "SocialMedia_Profanity",
+      "objects": 23,
+      "page": 875068,
+      "sdf": 11935776
+    },
+    {
+      "counts": {},
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "start",
+      "objects": 0,
+      "page": 875384,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 34,
+        "entryActivationAndLists": 26,
+        "entryShape": 34,
+        "leaf": 31,
+        "listOwnershipProfile": 34,
+        "newEntryOrListCandidates": 23,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "Timeline",
+      "objects": 34,
+      "page": 875700,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 7,
+        "commonClass": 7,
+        "entryActivationAndLists": 7,
+        "entryShape": 7,
+        "leaf": 7,
+        "listOwnershipProfile": 7,
+        "newEntryOrListCandidates": 7,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "trimmingClip",
+      "objects": 8,
+      "page": 876016,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 10,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "warning_noAccount",
+      "objects": 11,
+      "page": 876332,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "warning_overwriteFile",
+      "objects": 15,
+      "page": 876648,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 13,
+        "commonClass": 14,
+        "entryActivationAndLists": 13,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "name": "warning_problemSending",
+      "objects": 14,
+      "page": 876964,
+      "sdf": 11935776
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 7,
+        "entryShape": 7,
+        "leaf": 7,
+        "listOwnershipProfile": 8,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 7,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "360StartScreen",
+      "objects": 8,
+      "page": 5740964,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 71,
+        "commonClass": 76,
+        "entryActivationAndLists": 63,
+        "entryShape": 72,
+        "leaf": 68,
+        "listOwnershipProfile": 72,
+        "missingPositionReset": 2,
+        "newEntryOrListCandidates": 59,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "AchievementsTrophies",
+      "objects": 78,
+      "page": 5741280,
+      "sdf": 20029472
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "backgroundMain",
+      "objects": 0,
+      "page": 5741596,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "BlackTextCursorScene",
+      "objects": 1,
+      "page": 5741912,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 37,
+        "commonClass": 37,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 32,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 32,
+        "terminalChildWithoutPair": 6,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "BonusContent",
+      "objects": 38,
+      "page": 5742228,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "CategorySelect_Background",
+      "objects": 264,
+      "page": 5742544,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 102,
+        "commonClass": 102,
+        "entryActivationAndLists": 91,
+        "entryShape": 91,
+        "leaf": 83,
+        "listOwnershipProfile": 102,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 83,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeBrowser",
+      "objects": 452,
+      "page": 5742860,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 14,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 13,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeBrowser_OLD",
+      "objects": 526,
+      "page": 5743176,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 64,
+        "entryActivationAndLists": 63,
+        "entryShape": 64,
+        "leaf": 58,
+        "listOwnershipProfile": 63,
+        "newEntryOrListCandidates": 58,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 6,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengePopup",
+      "objects": 65,
+      "page": 5743492,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 31,
+        "commonClass": 31,
+        "entryActivationAndLists": 29,
+        "entryShape": 29,
+        "leaf": 27,
+        "listOwnershipProfile": 31,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 27,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeSelect",
+      "objects": 32,
+      "page": 5743808,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 14,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeSelect_OLD",
+      "objects": 527,
+      "page": 5744124,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 35,
+        "commonClass": 35,
+        "entryActivationAndLists": 35,
+        "entryShape": 35,
+        "leaf": 33,
+        "listOwnershipProfile": 35,
+        "newEntryOrListCandidates": 33,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChapterSelect",
+      "objects": 110,
+      "page": 5744440,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 64,
+        "entryActivationAndLists": 46,
+        "entryShape": 46,
+        "leaf": 43,
+        "listOwnershipProfile": 64,
+        "newEntryOrListCandidates": 44,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 20,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ControllerOverlays_Presets",
+      "objects": 64,
+      "page": 5744756,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Corrupted_Save_Game",
+      "objects": 10,
+      "page": 5745072,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 13,
+        "commonClass": 13,
+        "entryActivationAndLists": 11,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 13,
+        "newEntryOrListCandidates": 11,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Credits",
+      "objects": 13,
+      "page": 5718212,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "cursorPulse",
+      "objects": 1,
+      "page": 5718528,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 6,
+        "commonClass": 6,
+        "entryActivationAndLists": 6,
+        "entryShape": 6,
+        "leaf": 6,
+        "listOwnershipProfile": 6,
+        "newEntryOrListCandidates": 6,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Error_Message",
+      "objects": 7,
+      "page": 5718844,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 53,
+        "commonClass": 54,
+        "entryActivationAndLists": 41,
+        "entryShape": 46,
+        "leaf": 33,
+        "listOwnershipProfile": 49,
+        "newEntryOrListCandidates": 29,
+        "nonemptyGroup": 13,
+        "terminalChildWithoutPair": 21,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Extras",
+      "objects": 56,
+      "page": 5719160,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 4,
+        "commonClass": 4,
+        "entryActivationAndLists": 4,
+        "entryShape": 4,
+        "leaf": 4,
+        "listOwnershipProfile": 4,
+        "newEntryOrListCandidates": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ForegroundMain",
+      "objects": 4,
+      "page": 5719476,
+      "sdf": 20029472
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ForegroundMainOnWhite",
+      "objects": 0,
+      "page": 5719792,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 107,
+        "commonClass": 107,
+        "entryActivationAndLists": 88,
+        "entryShape": 90,
+        "leaf": 86,
+        "listOwnershipProfile": 105,
+        "newEntryOrListCandidates": 84,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 15,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "LeaderBoards",
+      "objects": 108,
+      "page": 5720108,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 2,
+        "entryActivationAndLists": 2,
+        "entryShape": 2,
+        "leaf": 2,
+        "listOwnershipProfile": 2,
+        "newEntryOrListCandidates": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Legal",
+      "objects": 2,
+      "page": 5720424,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 61,
+        "commonClass": 62,
+        "entryActivationAndLists": 47,
+        "entryShape": 53,
+        "leaf": 38,
+        "listOwnershipProfile": 57,
+        "newEntryOrListCandidates": 32,
+        "nonemptyGroup": 15,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 21,
+        "terminalRender": 3,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Main Menu",
+      "objects": 65,
+      "page": 5720740,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 5,
+        "commonClass": 5,
+        "entryActivationAndLists": 5,
+        "entryShape": 5,
+        "leaf": 5,
+        "listOwnershipProfile": 5,
+        "newEntryOrListCandidates": 5,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Manual",
+      "objects": 5,
+      "page": 5721056,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 29,
+        "commonClass": 29,
+        "entryActivationAndLists": 25,
+        "entryShape": 25,
+        "leaf": 23,
+        "listOwnershipProfile": 29,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 23,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 5,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MediaSelect",
+      "objects": 129,
+      "page": 5721372,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 11,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 12,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 11,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MissionBrowser",
+      "objects": 86,
+      "page": 5721688,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 17,
+        "commonClass": 17,
+        "entryActivationAndLists": 16,
+        "entryShape": 16,
+        "leaf": 16,
+        "listOwnershipProfile": 17,
+        "newEntryOrListCandidates": 16,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MissionPopup",
+      "objects": 17,
+      "page": 5722004,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 10,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "New_Device_Screen",
+      "objects": 11,
+      "page": 5722320,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 18,
+        "commonClass": 20,
+        "entryActivationAndLists": 17,
+        "entryShape": 20,
+        "leaf": 17,
+        "listOwnershipProfile": 19,
+        "newEntryOrListCandidates": 15,
+        "nonemptyGroup": 3,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "News_Message",
+      "objects": 21,
+      "page": 5722636,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "No_Storage_Screen",
+      "objects": 10,
+      "page": 5722952,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 29,
+        "commonClass": 30,
+        "entryActivationAndLists": 23,
+        "entryShape": 28,
+        "leaf": 25,
+        "listOwnershipProfile": 26,
+        "newEntryOrListCandidates": 20,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options",
+      "objects": 32,
+      "page": 5723268,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 20,
+        "entryActivationAndLists": 18,
+        "entryShape": 18,
+        "leaf": 15,
+        "listOwnershipProfile": 20,
+        "newEntryOrListCandidates": 16,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_Controls_Presets",
+      "objects": 21,
+      "page": 5723584,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 25,
+        "commonClass": 25,
+        "entryActivationAndLists": 23,
+        "entryShape": 23,
+        "leaf": 20,
+        "listOwnershipProfile": 25,
+        "newEntryOrListCandidates": 21,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_SpokenLanguage",
+      "objects": 26,
+      "page": 5723900,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 10,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_Subtitles",
+      "objects": 16,
+      "page": 5724216,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 25,
+        "commonClass": 25,
+        "entryActivationAndLists": 23,
+        "entryShape": 23,
+        "leaf": 20,
+        "listOwnershipProfile": 25,
+        "newEntryOrListCandidates": 20,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_TextLanguage",
+      "objects": 26,
+      "page": 5724532,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 10,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_Vibration",
+      "objects": 16,
+      "page": 5724848,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 52,
+        "commonClass": 56,
+        "entryActivationAndLists": 46,
+        "entryShape": 54,
+        "leaf": 51,
+        "listOwnershipProfile": 52,
+        "newEntryOrListCandidates": 44,
+        "nonemptyGroup": 3,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_Options_Volumes_Popup",
+      "objects": 61,
+      "page": 5725164,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 18,
+        "commonClass": 18,
+        "entryActivationAndLists": 17,
+        "entryShape": 17,
+        "leaf": 13,
+        "listOwnershipProfile": 18,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PauseMenu_PopUp",
+      "objects": 19,
+      "page": 5733696,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 8,
+        "entryShape": 8,
+        "leaf": 8,
+        "listOwnershipProfile": 8,
+        "newEntryOrListCandidates": 8,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_2_QuitPopUp",
+      "objects": 9,
+      "page": 5734012,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 11,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_AttentionPopUp",
+      "objects": 12,
+      "page": 5734328,
+      "sdf": 20029472
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_DeviceLostPage",
+      "objects": 0,
+      "page": 5734644,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_mouse_cursor",
+      "objects": 1,
+      "page": 5734960,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 29,
+        "commonClass": 29,
+        "entryActivationAndLists": 25,
+        "entryShape": 25,
+        "leaf": 23,
+        "listOwnershipProfile": 29,
+        "newEntryOrListCandidates": 23,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Player_Details",
+      "objects": 31,
+      "page": 5735276,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 67,
+        "commonClass": 68,
+        "entryActivationAndLists": 52,
+        "entryShape": 57,
+        "leaf": 42,
+        "listOwnershipProfile": 64,
+        "newEntryOrListCandidates": 37,
+        "nonemptyGroup": 15,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Profiles",
+      "objects": 70,
+      "page": 5735592,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 10,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Profiles_CreatePopUp",
+      "objects": 11,
+      "page": 5735908,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Profiles_DeletePopUp",
+      "objects": 13,
+      "page": 5736224,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 16,
+        "commonClass": 16,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 16,
+        "newEntryOrListCandidates": 13,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Profiles_PopUP",
+      "objects": 16,
+      "page": 5736540,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 11,
+        "entryActivationAndLists": 7,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 7,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_QuitPopUp",
+      "objects": 12,
+      "page": 5736856,
+      "sdf": 20029472
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Reset",
+      "objects": 0,
+      "page": 5737172,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 56,
+        "commonClass": 58,
+        "entryActivationAndLists": 46,
+        "entryShape": 48,
+        "leaf": 32,
+        "listOwnershipProfile": 58,
+        "newEntryOrListCandidates": 30,
+        "nonemptyGroup": 16,
+        "terminalChildWithoutPair": 26,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings",
+      "objects": 59,
+      "page": 5737488,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 78,
+        "commonClass": 82,
+        "entryActivationAndLists": 67,
+        "entryShape": 75,
+        "leaf": 65,
+        "listOwnershipProfile": 78,
+        "newEntryOrListCandidates": 57,
+        "nonemptyGroup": 10,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 17,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Audio",
+      "objects": 86,
+      "page": 5737804,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 41,
+        "commonClass": 42,
+        "entryActivationAndLists": 34,
+        "entryShape": 36,
+        "leaf": 28,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 8,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 14,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Keyboard",
+      "objects": 44,
+      "page": 5738120,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Keyboard_List",
+      "objects": 82,
+      "page": 5738436,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Keyboard_List_Shift",
+      "objects": 82,
+      "page": 5738752,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 40,
+        "commonClass": 40,
+        "entryActivationAndLists": 29,
+        "entryShape": 33,
+        "leaf": 30,
+        "listOwnershipProfile": 36,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Languages",
+      "objects": 41,
+      "page": 5739068,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 34,
+        "commonClass": 34,
+        "entryActivationAndLists": 28,
+        "entryShape": 28,
+        "leaf": 20,
+        "listOwnershipProfile": 34,
+        "newEntryOrListCandidates": 20,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Pad",
+      "objects": 35,
+      "page": 5739384,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Pad_List",
+      "objects": 82,
+      "page": 5739700,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Pad_List_Shift",
+      "objects": 82,
+      "page": 5740016,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 64,
+        "entryActivationAndLists": 58,
+        "entryShape": 58,
+        "leaf": 45,
+        "listOwnershipProfile": 64,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 13,
+        "terminalChildWithoutPair": 18,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Video",
+      "objects": 65,
+      "page": 5740332,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 26,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 24,
+        "listOwnershipProfile": 26,
+        "newEntryOrListCandidates": 24,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_VideoPopUp",
+      "objects": 27,
+      "page": 5740648,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 38,
+        "commonClass": 38,
+        "entryActivationAndLists": 31,
+        "entryShape": 31,
+        "leaf": 21,
+        "listOwnershipProfile": 38,
+        "newEntryOrListCandidates": 21,
+        "nonemptyGroup": 10,
+        "terminalChildWithoutPair": 17,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Wheel",
+      "objects": 39,
+      "page": 5726428,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 84,
+        "commonClass": 88,
+        "entryActivationAndLists": 67,
+        "entryShape": 76,
+        "leaf": 64,
+        "listOwnershipProfile": 83,
+        "newEntryOrListCandidates": 55,
+        "nonemptyGroup": 12,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 20,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Wheel_Advanced",
+      "objects": 93,
+      "page": 5726744,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 63,
+        "commonClass": 65,
+        "entryActivationAndLists": 50,
+        "entryShape": 57,
+        "leaf": 47,
+        "listOwnershipProfile": 60,
+        "newEntryOrListCandidates": 40,
+        "nonemptyGroup": 10,
+        "singletonRender": 2,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 3,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Wheel_ForceFeedback",
+      "objects": 68,
+      "page": 5727060,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Wheel_List",
+      "objects": 82,
+      "page": 5727376,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 33,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_Settings_Wheel_List_Shift",
+      "objects": 82,
+      "page": 5727692,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 8,
+        "entryShape": 8,
+        "leaf": 8,
+        "listOwnershipProfile": 8,
+        "newEntryOrListCandidates": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_testEditBox",
+      "objects": 8,
+      "page": 5728008,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 12,
+        "entryShape": 12,
+        "leaf": 12,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_UniqueKeysPopUp",
+      "objects": 13,
+      "page": 5728324,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 5728640,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 7,
+        "commonClass": 7,
+        "entryActivationAndLists": 6,
+        "entryShape": 6,
+        "leaf": 6,
+        "listOwnershipProfile": 7,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 6,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Press_start",
+      "objects": 7,
+      "page": 5728956,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 10,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 9,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 9,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "press_start_popup",
+      "objects": 11,
+      "page": 5729272,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "RegisterWithUplay_Screen1",
+      "objects": 15,
+      "page": 5729588,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "RegisterWithUplay_Screen2",
+      "objects": 15,
+      "page": 5729904,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Removed_Storage_Screen",
+      "objects": 10,
+      "page": 5730220,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "screen_calibration",
+      "objects": 1,
+      "page": 5730536,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 6,
+        "commonClass": 6,
+        "entryActivationAndLists": 6,
+        "entryShape": 6,
+        "leaf": 6,
+        "listOwnershipProfile": 6,
+        "newEntryOrListCandidates": 6,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "screenShotViewer",
+      "objects": 6,
+      "page": 5730852,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 44,
+        "commonClass": 45,
+        "entryActivationAndLists": 27,
+        "entryShape": 32,
+        "leaf": 30,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 25,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 15,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Statistics",
+      "objects": 47,
+      "page": 5731168,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 28,
+        "commonClass": 29,
+        "entryActivationAndLists": 22,
+        "entryShape": 27,
+        "leaf": 24,
+        "listOwnershipProfile": 25,
+        "newEntryOrListCandidates": 19,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Story_mode",
+      "objects": 31,
+      "page": 5731484,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 14,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 14,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_ActivationFailed",
+      "objects": 14,
+      "page": 5731800,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 26,
+        "entryActivationAndLists": 23,
+        "entryShape": 23,
+        "leaf": 23,
+        "listOwnershipProfile": 26,
+        "newEntryOrListCandidates": 23,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_EnterYourCode",
+      "objects": 26,
+      "page": 5732116,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_Login",
+      "objects": 15,
+      "page": 5732432,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 7,
+        "commonClass": 7,
+        "entryActivationAndLists": 7,
+        "entryShape": 7,
+        "leaf": 7,
+        "listOwnershipProfile": 7,
+        "newEntryOrListCandidates": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_PleaseWait",
+      "objects": 7,
+      "page": 5732748,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 12,
+        "entryShape": 12,
+        "leaf": 12,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 12,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_Success",
+      "objects": 13,
+      "page": 5733064,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 14,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 14,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "UniqueKey_ValidationFailed",
+      "objects": 15,
+      "page": 5733380,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 13,
+        "commonClass": 13,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 13,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "uPlay_Login",
+      "objects": 14,
+      "page": 5725480,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 8,
+        "entryShape": 8,
+        "leaf": 8,
+        "listOwnershipProfile": 8,
+        "newEntryOrListCandidates": 8,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "uPlay_signingIn",
+      "objects": 9,
+      "page": 5725796,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "Xbox360_Profile_Popup",
+      "objects": 10,
+      "page": 5726112,
+      "sdf": 20029472
+    },
+    {
+      "counts": {
+        "activationProfile": 68,
+        "commonClass": 68,
+        "entryActivationAndLists": 68,
+        "entryShape": 68,
+        "leaf": 50,
+        "listOwnershipProfile": 68,
+        "newEntryOrListCandidates": 51,
+        "nonemptyGroup": 18,
+        "terminalChildWithoutPair": 18,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChapterSelect",
+      "objects": 69,
+      "page": 460644,
+      "sdf": 28655648
+    },
+    {
+      "counts": {
+        "activationProfile": 56,
+        "commonClass": 213,
+        "entryActivationAndLists": 55,
+        "entryShape": 173,
+        "leaf": 145,
+        "listOwnershipProfile": 212,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 28,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 63,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "eManualDetails",
+      "objects": 214,
+      "page": 459696,
+      "sdf": 28655648
+    },
+    {
+      "counts": {
+        "activationProfile": 4,
+        "commonClass": 4,
+        "entryActivationAndLists": 4,
+        "entryShape": 4,
+        "leaf": 4,
+        "listOwnershipProfile": 4,
+        "newEntryOrListCandidates": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ForegroundMain",
+      "objects": 4,
+      "page": 459380,
+      "sdf": 28655648
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PC_mouse",
+      "objects": 1,
+      "page": 460960,
+      "sdf": 28655648
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 460012,
+      "sdf": 28655648
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "start",
+      "objects": 0,
+      "page": 460328,
+      "sdf": 28655648
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "grain_and_scratches",
+      "objects": 14,
+      "page": 4103680,
+      "sdf": 8441888
+    },
+    {
+      "counts": {
+        "activationProfile": 1991,
+        "commonClass": 2118,
+        "entryActivationAndLists": 1775,
+        "entryShape": 1983,
+        "leaf": 1890,
+        "listOwnershipProfile": 2036,
+        "missingPositionReset": 40,
+        "newEntryOrListCandidates": 1683,
+        "nonemptyGroup": 93,
+        "singletonRender": 13,
+        "terminalChildWithoutPair": 187,
+        "terminalRender": 29,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "Master",
+      "objects": 2149,
+      "page": 4103048,
+      "sdf": 8441888
+    },
+    {
+      "counts": {
+        "activationProfile": 24,
+        "commonClass": 24,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 16,
+        "listOwnershipProfile": 24,
+        "newEntryOrListCandidates": 17,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "Overlays",
+      "objects": 24,
+      "page": 4103996,
+      "sdf": 8441888
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 4,
+        "entryActivationAndLists": 2,
+        "entryShape": 4,
+        "leaf": 2,
+        "listOwnershipProfile": 4,
+        "newEntryOrListCandidates": 2,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PIP",
+      "objects": 4,
+      "page": 4103364,
+      "sdf": 8441888
+    },
+    {
+      "counts": {
+        "activationProfile": 7,
+        "commonClass": 7,
+        "entryActivationAndLists": 5,
+        "entryShape": 5,
+        "leaf": 5,
+        "listOwnershipProfile": 7,
+        "newEntryOrListCandidates": 5,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "backgroundMain",
+      "objects": 7,
+      "page": 3904380,
+      "sdf": 14471200
+    },
+    {
+      "counts": {},
+      "file": "GUI_Online(3).fchunk",
+      "name": "Blank",
+      "objects": 0,
+      "page": 3904696,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 36,
+        "commonClass": 37,
+        "entryActivationAndLists": 26,
+        "entryShape": 26,
+        "leaf": 23,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 23,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "Competitive_Lobby",
+      "objects": 38,
+      "page": 3904064,
+      "sdf": 14471200
+    },
+    {
+      "counts": {},
+      "file": "GUI_Online(3).fchunk",
+      "name": "Competitive_Lobby_Player_List",
+      "objects": 0,
+      "page": 3883524,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 78,
+        "commonClass": 78,
+        "entryActivationAndLists": 77,
+        "entryShape": 77,
+        "leaf": 77,
+        "listOwnershipProfile": 78,
+        "newEntryOrListCandidates": 77,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "connecting_game",
+      "objects": 78,
+      "page": 3883840,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 68,
+        "commonClass": 68,
+        "entryActivationAndLists": 50,
+        "entryShape": 50,
+        "leaf": 47,
+        "listOwnershipProfile": 68,
+        "newEntryOrListCandidates": 48,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "ControllerOverlays_Presets",
+      "objects": 68,
+      "page": 3903432,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 18,
+        "commonClass": 19,
+        "entryActivationAndLists": 17,
+        "entryShape": 17,
+        "leaf": 16,
+        "listOwnershipProfile": 19,
+        "newEntryOrListCandidates": 16,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "controls",
+      "objects": 20,
+      "page": 3903748,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 75,
+        "commonClass": 75,
+        "entryActivationAndLists": 63,
+        "entryShape": 63,
+        "leaf": 57,
+        "listOwnershipProfile": 75,
+        "newEntryOrListCandidates": 57,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 17,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "custom_playlist",
+      "objects": 76,
+      "page": 3889528,
+      "sdf": 14471200
+    },
+    {
+      "counts": {},
+      "file": "GUI_Online(3).fchunk",
+      "name": "Free_drive",
+      "objects": 0,
+      "page": 3889844,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 77,
+        "commonClass": 77,
+        "entryActivationAndLists": 60,
+        "entryShape": 60,
+        "leaf": 53,
+        "listOwnershipProfile": 77,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 7,
+        "terminalChildWithoutPair": 24,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "freeforall_playlist",
+      "objects": 78,
+      "page": 3890160,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 82,
+        "commonClass": 82,
+        "entryActivationAndLists": 75,
+        "entryShape": 75,
+        "leaf": 66,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 66,
+        "nonemptyGroup": 9,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "icon_select",
+      "objects": 84,
+      "page": 3897744,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 37,
+        "commonClass": 37,
+        "entryActivationAndLists": 28,
+        "entryShape": 28,
+        "leaf": 21,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 22,
+        "nonemptyGroup": 7,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "leaderboards",
+      "objects": 38,
+      "page": 3898060,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 117,
+        "commonClass": 117,
+        "entryActivationAndLists": 112,
+        "entryShape": 112,
+        "leaf": 110,
+        "listOwnershipProfile": 117,
+        "newEntryOrListCandidates": 110,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "leaderboards_selected",
+      "objects": 123,
+      "page": 3898376,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 75,
+        "commonClass": 76,
+        "entryActivationAndLists": 67,
+        "entryShape": 68,
+        "leaf": 52,
+        "listOwnershipProfile": 76,
+        "newEntryOrListCandidates": 51,
+        "nonemptyGroup": 16,
+        "terminalChildWithoutPair": 17,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "match_options",
+      "objects": 77,
+      "page": 3898692,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 20,
+        "entryActivationAndLists": 18,
+        "entryShape": 18,
+        "leaf": 17,
+        "listOwnershipProfile": 20,
+        "newEntryOrListCandidates": 17,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "options",
+      "objects": 21,
+      "page": 3899008,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 22,
+        "commonClass": 22,
+        "entryActivationAndLists": 16,
+        "entryShape": 20,
+        "leaf": 18,
+        "listOwnershipProfile": 18,
+        "newEntryOrListCandidates": 14,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "options_playlist",
+      "objects": 23,
+      "page": 3899324,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 26,
+        "entryActivationAndLists": 16,
+        "entryShape": 19,
+        "leaf": 17,
+        "listOwnershipProfile": 23,
+        "newEntryOrListCandidates": 14,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "options_privacy_settings",
+      "objects": 27,
+      "page": 3899640,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "options_quit",
+      "objects": 15,
+      "page": 3899956,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 20,
+        "entryActivationAndLists": 14,
+        "entryShape": 18,
+        "leaf": 16,
+        "listOwnershipProfile": 16,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "options_quit_party",
+      "objects": 21,
+      "page": 3900272,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 19,
+        "commonClass": 21,
+        "entryActivationAndLists": 13,
+        "entryShape": 15,
+        "leaf": 13,
+        "listOwnershipProfile": 21,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "pause_menu",
+      "objects": 22,
+      "page": 3900588,
+      "sdf": 14471200
+    },
+    {
+      "counts": {},
+      "file": "GUI_Online(3).fchunk",
+      "name": "Pause_Menu_Player_List",
+      "objects": 0,
+      "page": 3900904,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 52,
+        "commonClass": 52,
+        "entryActivationAndLists": 52,
+        "entryShape": 52,
+        "leaf": 52,
+        "listOwnershipProfile": 52,
+        "newEntryOrListCandidates": 52,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PauseMenu_Options_Controls_Presets_overlay",
+      "objects": 52,
+      "page": 3901220,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 16,
+        "commonClass": 16,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 14,
+        "listOwnershipProfile": 16,
+        "newEntryOrListCandidates": 14,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_AttentionPopUp",
+      "objects": 17,
+      "page": 3901536,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 116,
+        "commonClass": 116,
+        "entryActivationAndLists": 90,
+        "entryShape": 90,
+        "leaf": 70,
+        "listOwnershipProfile": 116,
+        "newEntryOrListCandidates": 70,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 29,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_BlockedList",
+      "objects": 116,
+      "page": 3901852,
+      "sdf": 14471200
+    },
+    {
+      "counts": {},
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_DeviceLostPage",
+      "objects": 0,
+      "page": 3902168,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 140,
+        "commonClass": 140,
+        "entryActivationAndLists": 114,
+        "entryShape": 114,
+        "leaf": 94,
+        "listOwnershipProfile": 140,
+        "newEntryOrListCandidates": 94,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 29,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Friends",
+      "objects": 140,
+      "page": 3902484,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 44,
+        "commonClass": 44,
+        "entryActivationAndLists": 38,
+        "entryShape": 38,
+        "leaf": 36,
+        "listOwnershipProfile": 44,
+        "newEntryOrListCandidates": 36,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Friends_Details",
+      "objects": 46,
+      "page": 3902800,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 30,
+        "commonClass": 30,
+        "entryActivationAndLists": 26,
+        "entryShape": 26,
+        "leaf": 20,
+        "listOwnershipProfile": 30,
+        "newEntryOrListCandidates": 20,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Friends_Search",
+      "objects": 31,
+      "page": 3903116,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Invitation_PopUp",
+      "objects": 15,
+      "page": 3890476,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_InviteFriend_PopUp",
+      "objects": 15,
+      "page": 3890792,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_JoinFriendsGame_PopUp",
+      "objects": 15,
+      "page": 3891108,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Mouse_blue",
+      "objects": 1,
+      "page": 3891424,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 41,
+        "commonClass": 41,
+        "entryActivationAndLists": 37,
+        "entryShape": 37,
+        "leaf": 35,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 35,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Player_Details",
+      "objects": 43,
+      "page": 3891740,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 17,
+        "commonClass": 17,
+        "entryActivationAndLists": 17,
+        "entryShape": 17,
+        "leaf": 15,
+        "listOwnershipProfile": 17,
+        "newEntryOrListCandidates": 15,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_PopUp_Editbox",
+      "objects": 17,
+      "page": 3892056,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 12,
+        "entryShape": 12,
+        "leaf": 10,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 10,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_PopUp_Simple",
+      "objects": 12,
+      "page": 3892372,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_RemoveFriend_PopUp",
+      "objects": 15,
+      "page": 3892688,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 18,
+        "commonClass": 18,
+        "entryActivationAndLists": 17,
+        "entryShape": 17,
+        "leaf": 15,
+        "listOwnershipProfile": 18,
+        "newEntryOrListCandidates": 15,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_SearchByTag_PopUp",
+      "objects": 18,
+      "page": 3893004,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 55,
+        "commonClass": 57,
+        "entryActivationAndLists": 48,
+        "entryShape": 50,
+        "leaf": 34,
+        "listOwnershipProfile": 57,
+        "newEntryOrListCandidates": 32,
+        "nonemptyGroup": 16,
+        "terminalChildWithoutPair": 23,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings",
+      "objects": 58,
+      "page": 3893320,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 85,
+        "entryActivationAndLists": 71,
+        "entryShape": 79,
+        "leaf": 69,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 61,
+        "nonemptyGroup": 10,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Audio",
+      "objects": 89,
+      "page": 3893636,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 44,
+        "commonClass": 45,
+        "entryActivationAndLists": 38,
+        "entryShape": 40,
+        "leaf": 32,
+        "listOwnershipProfile": 44,
+        "newEntryOrListCandidates": 30,
+        "nonemptyGroup": 8,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Keyboard",
+      "objects": 47,
+      "page": 3893952,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Keyboard_List",
+      "objects": 85,
+      "page": 3894268,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Keyboard_List_Shift",
+      "objects": 85,
+      "page": 3894584,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 40,
+        "commonClass": 40,
+        "entryActivationAndLists": 29,
+        "entryShape": 33,
+        "leaf": 30,
+        "listOwnershipProfile": 36,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Languages",
+      "objects": 41,
+      "page": 3894900,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 37,
+        "commonClass": 37,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 24,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 24,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Pad",
+      "objects": 38,
+      "page": 3895216,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Pad_List",
+      "objects": 85,
+      "page": 3895532,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Pad_List_Shift",
+      "objects": 85,
+      "page": 3895848,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 64,
+        "entryActivationAndLists": 58,
+        "entryShape": 58,
+        "leaf": 45,
+        "listOwnershipProfile": 64,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 13,
+        "terminalChildWithoutPair": 18,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Video",
+      "objects": 65,
+      "page": 3896164,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 26,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 24,
+        "listOwnershipProfile": 26,
+        "newEntryOrListCandidates": 24,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_VideoPopUp",
+      "objects": 27,
+      "page": 3896480,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 41,
+        "commonClass": 41,
+        "entryActivationAndLists": 35,
+        "entryShape": 35,
+        "leaf": 25,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 25,
+        "nonemptyGroup": 10,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Wheel",
+      "objects": 42,
+      "page": 3896796,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 87,
+        "commonClass": 91,
+        "entryActivationAndLists": 71,
+        "entryShape": 80,
+        "leaf": 68,
+        "listOwnershipProfile": 86,
+        "newEntryOrListCandidates": 59,
+        "nonemptyGroup": 12,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Wheel_Advanced",
+      "objects": 96,
+      "page": 3897112,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 66,
+        "commonClass": 68,
+        "entryActivationAndLists": 54,
+        "entryShape": 61,
+        "leaf": 51,
+        "listOwnershipProfile": 63,
+        "newEntryOrListCandidates": 44,
+        "nonemptyGroup": 10,
+        "singletonRender": 2,
+        "terminalChildWithoutPair": 15,
+        "terminalRender": 3,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Wheel_ForceFeedback",
+      "objects": 71,
+      "page": 3897428,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Wheel_List",
+      "objects": 85,
+      "page": 3884156,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 85,
+        "commonClass": 85,
+        "entryActivationAndLists": 73,
+        "entryShape": 73,
+        "leaf": 53,
+        "listOwnershipProfile": 85,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "PC_Settings_Wheel_List_Shift",
+      "objects": 85,
+      "page": 3884472,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 89,
+        "commonClass": 89,
+        "entryActivationAndLists": 79,
+        "entryShape": 79,
+        "leaf": 78,
+        "listOwnershipProfile": 89,
+        "newEntryOrListCandidates": 78,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 11,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "player_list",
+      "objects": 90,
+      "page": 3884788,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "popupBackground",
+      "objects": 1,
+      "page": 3885104,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 51,
+        "commonClass": 51,
+        "entryActivationAndLists": 46,
+        "entryShape": 46,
+        "leaf": 36,
+        "listOwnershipProfile": 51,
+        "newEntryOrListCandidates": 36,
+        "nonemptyGroup": 10,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "private_match",
+      "objects": 52,
+      "page": 3885420,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 13,
+        "commonClass": 14,
+        "entryActivationAndLists": 7,
+        "entryShape": 12,
+        "leaf": 11,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 7,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "private_match_not_enough_players",
+      "objects": 16,
+      "page": 3885736,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 57,
+        "commonClass": 57,
+        "entryActivationAndLists": 45,
+        "entryShape": 45,
+        "leaf": 35,
+        "listOwnershipProfile": 57,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 35,
+        "nonemptyGroup": 10,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "private_match_playlist",
+      "objects": 58,
+      "page": 3886052,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 41,
+        "commonClass": 41,
+        "entryActivationAndLists": 33,
+        "entryShape": 33,
+        "leaf": 27,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 28,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "profile",
+      "objects": 42,
+      "page": 3886368,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 13,
+        "commonClass": 16,
+        "entryActivationAndLists": 11,
+        "entryShape": 15,
+        "leaf": 15,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "profile_overlay",
+      "objects": 17,
+      "page": 3886684,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 42,
+        "commonClass": 42,
+        "entryActivationAndLists": 34,
+        "entryShape": 34,
+        "leaf": 27,
+        "listOwnershipProfile": 42,
+        "newEntryOrListCandidates": 28,
+        "nonemptyGroup": 7,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "statistics",
+      "objects": 43,
+      "page": 3887000,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 50,
+        "commonClass": 50,
+        "entryActivationAndLists": 43,
+        "entryShape": 43,
+        "leaf": 38,
+        "listOwnershipProfile": 50,
+        "newEntryOrListCandidates": 38,
+        "nonemptyGroup": 5,
+        "terminalChildWithoutPair": 11,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "tutorials",
+      "objects": 51,
+      "page": 3887316,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 11,
+        "entryActivationAndLists": 8,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 8,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "upgrade_information",
+      "objects": 11,
+      "page": 3887632,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 50,
+        "commonClass": 50,
+        "entryActivationAndLists": 34,
+        "entryShape": 34,
+        "leaf": 31,
+        "listOwnershipProfile": 50,
+        "newEntryOrListCandidates": 31,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 15,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "upgrades",
+      "objects": 51,
+      "page": 3887948,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 25,
+        "commonClass": 25,
+        "entryActivationAndLists": 22,
+        "entryShape": 22,
+        "leaf": 20,
+        "listOwnershipProfile": 25,
+        "newEntryOrListCandidates": 21,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "vehicle_profile",
+      "objects": 26,
+      "page": 3888264,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 67,
+        "entryActivationAndLists": 53,
+        "entryShape": 59,
+        "leaf": 54,
+        "listOwnershipProfile": 64,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 5,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "vehicle_select",
+      "objects": 69,
+      "page": 3888580,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 15,
+        "entryActivationAndLists": 12,
+        "entryShape": 13,
+        "leaf": 12,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "vibration",
+      "objects": 16,
+      "page": 3888896,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 46,
+        "commonClass": 49,
+        "entryActivationAndLists": 30,
+        "entryShape": 41,
+        "leaf": 39,
+        "listOwnershipProfile": 41,
+        "newEntryOrListCandidates": 28,
+        "nonemptyGroup": 2,
+        "singletonRender": 3,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 4,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "volume",
+      "objects": 53,
+      "page": 3889212,
+      "sdf": 14471200
+    },
+    {
+      "counts": {
+        "activationProfile": 24,
+        "commonClass": 24,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 16,
+        "listOwnershipProfile": 24,
+        "newEntryOrListCandidates": 18,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "Info",
+      "objects": 24,
+      "page": 3658172,
+      "sdf": 20705312
+    },
+    {
+      "counts": {
+        "activationProfile": 2136,
+        "commonClass": 2231,
+        "entryActivationAndLists": 1829,
+        "entryShape": 2083,
+        "leaf": 1921,
+        "listOwnershipProfile": 2047,
+        "missingPositionReset": 42,
+        "newEntryOrListCandidates": 1668,
+        "nonemptyGroup": 162,
+        "singletonRender": 6,
+        "terminalChildWithoutPair": 259,
+        "terminalRender": 17,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "name": "Online",
+      "objects": 2250,
+      "page": 3657856,
+      "sdf": 20705312
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 11,
+        "entryActivationAndLists": 11,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 11,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Error_Message",
+      "objects": 12,
+      "page": 189444,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 16,
+        "commonClass": 16,
+        "entryActivationAndLists": 15,
+        "entryShape": 15,
+        "leaf": 13,
+        "listOwnershipProfile": 16,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Error_Message_With_Selection",
+      "objects": 17,
+      "page": 189760,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 20,
+        "commonClass": 20,
+        "entryActivationAndLists": 17,
+        "entryShape": 17,
+        "leaf": 15,
+        "listOwnershipProfile": 20,
+        "newEntryOrListCandidates": 15,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Garage_Message",
+      "objects": 21,
+      "page": 188812,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 12,
+        "entryShape": 12,
+        "leaf": 12,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Message_Connecting",
+      "objects": 13,
+      "page": 190076,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "PC_Mouse_page",
+      "objects": 1,
+      "page": 190392,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 189128,
+      "sdf": 2658336
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "backgroundMain",
+      "objects": 1,
+      "page": 817096,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "DeviceLostPage",
+      "objects": 1,
+      "page": 817412,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 11,
+        "entryActivationAndLists": 10,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Error_Message",
+      "objects": 12,
+      "page": 817728,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 21,
+        "commonClass": 21,
+        "entryActivationAndLists": 14,
+        "entryShape": 18,
+        "leaf": 16,
+        "listOwnershipProfile": 17,
+        "newEntryOrListCandidates": 12,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Error_Message_With_Selection",
+      "objects": 22,
+      "page": 818044,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 56,
+        "commonClass": 56,
+        "entryActivationAndLists": 54,
+        "entryShape": 54,
+        "leaf": 53,
+        "listOwnershipProfile": 56,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 53,
+        "nonemptyGroup": 1,
+        "terminalChildWithoutPair": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "loading",
+      "objects": 56,
+      "page": 818360,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 8,
+        "entryShape": 8,
+        "leaf": 8,
+        "listOwnershipProfile": 8,
+        "newEntryOrListCandidates": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "Message_Connecting",
+      "objects": 9,
+      "page": 818676,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 17,
+        "commonClass": 17,
+        "entryActivationAndLists": 16,
+        "entryShape": 16,
+        "leaf": 14,
+        "listOwnershipProfile": 17,
+        "newEntryOrListCandidates": 15,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "OnlinePass",
+      "objects": 17,
+      "page": 818992,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "PC_mouse_page",
+      "objects": 1,
+      "page": 819308,
+      "sdf": 2949152
+    },
+    {
+      "counts": {},
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "PC_Reset",
+      "objects": 0,
+      "page": 813620,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 813936,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 11,
+        "commonClass": 12,
+        "entryActivationAndLists": 10,
+        "entryShape": 12,
+        "leaf": 12,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "sendingFile",
+      "objects": 13,
+      "page": 814252,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 58,
+        "commonClass": 60,
+        "entryActivationAndLists": 54,
+        "entryShape": 58,
+        "leaf": 49,
+        "listOwnershipProfile": 58,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 9,
+        "terminalChildWithoutPair": 11,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_AccountLogIn",
+      "objects": 61,
+      "page": 814568,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 19,
+        "commonClass": 19,
+        "entryActivationAndLists": 18,
+        "entryShape": 18,
+        "leaf": 12,
+        "listOwnershipProfile": 19,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_AutomaticUpdates",
+      "objects": 19,
+      "page": 814884,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 9,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "SocialMedia_LoginFacebook_PopUp",
+      "objects": 15,
+      "page": 815200,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 14,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 14,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_logInFailed",
+      "objects": 15,
+      "page": 815516,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 11,
+        "entryActivationAndLists": 10,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "SocialMedia_logInSuccessful",
+      "objects": 11,
+      "page": 815832,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 9,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "SocialMedia_LoginTwitter_PopUp",
+      "objects": 15,
+      "page": 816148,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_messageNotSent",
+      "objects": 14,
+      "page": 816464,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 11,
+        "entryActivationAndLists": 9,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_messageSent",
+      "objects": 11,
+      "page": 816780,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 37,
+        "commonClass": 37,
+        "entryActivationAndLists": 33,
+        "entryShape": 33,
+        "leaf": 25,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 25,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 10,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_Options",
+      "objects": 37,
+      "page": 810776,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 11,
+        "entryActivationAndLists": 10,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 10,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "SocialMedia_Profanity",
+      "objects": 11,
+      "page": 811092,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 59,
+        "commonClass": 59,
+        "entryActivationAndLists": 56,
+        "entryShape": 56,
+        "leaf": 50,
+        "listOwnershipProfile": 59,
+        "newEntryOrListCandidates": 51,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_SendUpdate",
+      "objects": 59,
+      "page": 811408,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 14,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 14,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_StatusUpdate",
+      "objects": 15,
+      "page": 811724,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 23,
+        "commonClass": 23,
+        "entryActivationAndLists": 23,
+        "entryShape": 23,
+        "leaf": 17,
+        "listOwnershipProfile": 23,
+        "newEntryOrListCandidates": 18,
+        "nonemptyGroup": 6,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_TwitterOrFacebook",
+      "objects": 24,
+      "page": 812040,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 10,
+        "commonClass": 10,
+        "entryActivationAndLists": 10,
+        "entryShape": 10,
+        "leaf": 10,
+        "listOwnershipProfile": 10,
+        "newEntryOrListCandidates": 10,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "socialMedia_Verifying",
+      "objects": 11,
+      "page": 812356,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 23,
+        "commonClass": 23,
+        "entryActivationAndLists": 19,
+        "entryShape": 23,
+        "leaf": 23,
+        "listOwnershipProfile": 19,
+        "newEntryOrListCandidates": 19,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "SS_popup_loading",
+      "objects": 23,
+      "page": 812672,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 9,
+        "entryActivationAndLists": 8,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "warning_noAccount",
+      "objects": 10,
+      "page": 812988,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 13,
+        "entryShape": 13,
+        "leaf": 11,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 11,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "name": "warning_problemSending",
+      "objects": 15,
+      "page": 813304,
+      "sdf": 2949152
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "grain_and_scratches",
+      "objects": 14,
+      "page": 4103680,
+      "sdf": 7712800
+    },
+    {
+      "counts": {
+        "activationProfile": 1991,
+        "commonClass": 2118,
+        "entryActivationAndLists": 1775,
+        "entryShape": 1983,
+        "leaf": 1890,
+        "listOwnershipProfile": 2036,
+        "missingPositionReset": 40,
+        "newEntryOrListCandidates": 1683,
+        "nonemptyGroup": 93,
+        "singletonRender": 13,
+        "terminalChildWithoutPair": 187,
+        "terminalRender": 29,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "Master",
+      "objects": 2149,
+      "page": 4103048,
+      "sdf": 7712800
+    },
+    {
+      "counts": {
+        "activationProfile": 24,
+        "commonClass": 24,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 16,
+        "listOwnershipProfile": 24,
+        "newEntryOrListCandidates": 17,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "Overlays",
+      "objects": 24,
+      "page": 4103996,
+      "sdf": 7712800
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 4,
+        "entryActivationAndLists": 2,
+        "entryShape": 4,
+        "leaf": 2,
+        "listOwnershipProfile": 4,
+        "newEntryOrListCandidates": 2,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PIP",
+      "objects": 4,
+      "page": 4103364,
+      "sdf": 7712800
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "backgroundMain",
+      "objects": 1,
+      "page": 1952000,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 46,
+        "commonClass": 46,
+        "entryActivationAndLists": 46,
+        "entryShape": 46,
+        "leaf": 42,
+        "listOwnershipProfile": 46,
+        "newEntryOrListCandidates": 43,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "backgroundPauseMap",
+      "objects": 46,
+      "page": 1952316,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 64,
+        "commonClass": 64,
+        "entryActivationAndLists": 46,
+        "entryShape": 46,
+        "leaf": 43,
+        "listOwnershipProfile": 64,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "ControllerOverlays_Presets",
+      "objects": 64,
+      "page": 1952632,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "cursorPulse",
+      "objects": 1,
+      "page": 1952948,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 9,
+        "entryActivationAndLists": 9,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 9,
+        "newEntryOrListCandidates": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "ForegroundMain",
+      "objects": 9,
+      "page": 1953264,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 2,
+        "commonClass": 2,
+        "entryActivationAndLists": 2,
+        "entryShape": 2,
+        "leaf": 2,
+        "listOwnershipProfile": 2,
+        "newEntryOrListCandidates": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "grain_and_scratches",
+      "objects": 2,
+      "page": 1953580,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 8,
+        "commonClass": 8,
+        "entryActivationAndLists": 8,
+        "entryShape": 8,
+        "leaf": 8,
+        "listOwnershipProfile": 8,
+        "newEntryOrListCandidates": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "Map",
+      "objects": 8,
+      "page": 1953896,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 40,
+        "commonClass": 40,
+        "entryActivationAndLists": 40,
+        "entryShape": 40,
+        "leaf": 37,
+        "listOwnershipProfile": 40,
+        "newEntryOrListCandidates": 37,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu",
+      "objects": 41,
+      "page": 1954212,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 28,
+        "commonClass": 28,
+        "entryActivationAndLists": 28,
+        "entryShape": 28,
+        "leaf": 26,
+        "listOwnershipProfile": 28,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_Options",
+      "objects": 29,
+      "page": 1954528,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 21,
+        "commonClass": 21,
+        "entryActivationAndLists": 21,
+        "entryShape": 21,
+        "leaf": 19,
+        "listOwnershipProfile": 21,
+        "newEntryOrListCandidates": 19,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_Options_Controls_Presets",
+      "objects": 22,
+      "page": 1954844,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 15,
+        "entryShape": 15,
+        "leaf": 13,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_Options_Subtitles",
+      "objects": 16,
+      "page": 1955160,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 15,
+        "entryShape": 15,
+        "leaf": 13,
+        "listOwnershipProfile": 15,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_Options_Vibration",
+      "objects": 16,
+      "page": 1955476,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 53,
+        "commonClass": 57,
+        "entryActivationAndLists": 45,
+        "entryShape": 53,
+        "leaf": 51,
+        "listOwnershipProfile": 53,
+        "newEntryOrListCandidates": 43,
+        "nonemptyGroup": 2,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 6,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_Options_Volumes_Popup",
+      "objects": 62,
+      "page": 1955792,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 14,
+        "commonClass": 14,
+        "entryActivationAndLists": 14,
+        "entryShape": 14,
+        "leaf": 12,
+        "listOwnershipProfile": 14,
+        "newEntryOrListCandidates": 13,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PauseMenu_PopUp",
+      "objects": 15,
+      "page": 1956108,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 9,
+        "commonClass": 11,
+        "entryActivationAndLists": 7,
+        "entryShape": 9,
+        "leaf": 9,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 7,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_AttentionPopUp",
+      "objects": 12,
+      "page": 1956424,
+      "sdf": 13742112
+    },
+    {
+      "counts": {},
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_DeviceLostPage",
+      "objects": 0,
+      "page": 1956740,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_mouse_cursor",
+      "objects": 1,
+      "page": 1957056,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 29,
+        "commonClass": 29,
+        "entryActivationAndLists": 25,
+        "entryShape": 25,
+        "leaf": 23,
+        "listOwnershipProfile": 29,
+        "newEntryOrListCandidates": 23,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Player_Details",
+      "objects": 31,
+      "page": 1957372,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 51,
+        "commonClass": 53,
+        "entryActivationAndLists": 44,
+        "entryShape": 46,
+        "leaf": 30,
+        "listOwnershipProfile": 53,
+        "newEntryOrListCandidates": 28,
+        "nonemptyGroup": 16,
+        "terminalChildWithoutPair": 23,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings",
+      "objects": 54,
+      "page": 1957688,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 77,
+        "commonClass": 81,
+        "entryActivationAndLists": 67,
+        "entryShape": 75,
+        "leaf": 65,
+        "listOwnershipProfile": 77,
+        "newEntryOrListCandidates": 57,
+        "nonemptyGroup": 10,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Audio",
+      "objects": 85,
+      "page": 1946312,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 40,
+        "commonClass": 41,
+        "entryActivationAndLists": 34,
+        "entryShape": 36,
+        "leaf": 28,
+        "listOwnershipProfile": 40,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 8,
+        "singletonRender": 1,
+        "terminalChildWithoutPair": 13,
+        "terminalRender": 2,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Keyboard",
+      "objects": 43,
+      "page": 1946628,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Keyboard_List",
+      "objects": 81,
+      "page": 1946944,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Keyboard_List_Shift",
+      "objects": 81,
+      "page": 1947260,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 39,
+        "commonClass": 39,
+        "entryActivationAndLists": 29,
+        "entryShape": 33,
+        "leaf": 30,
+        "listOwnershipProfile": 35,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 7,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Languages",
+      "objects": 40,
+      "page": 1947576,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 33,
+        "commonClass": 33,
+        "entryActivationAndLists": 28,
+        "entryShape": 28,
+        "leaf": 20,
+        "listOwnershipProfile": 33,
+        "newEntryOrListCandidates": 20,
+        "nonemptyGroup": 8,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Pad",
+      "objects": 34,
+      "page": 1947892,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Pad_List",
+      "objects": 81,
+      "page": 1948208,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Pad_List_Shift",
+      "objects": 81,
+      "page": 1948524,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 63,
+        "commonClass": 63,
+        "entryActivationAndLists": 58,
+        "entryShape": 58,
+        "leaf": 45,
+        "listOwnershipProfile": 63,
+        "newEntryOrListCandidates": 45,
+        "nonemptyGroup": 13,
+        "terminalChildWithoutPair": 17,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Video",
+      "objects": 64,
+      "page": 1948840,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 26,
+        "commonClass": 26,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 24,
+        "listOwnershipProfile": 26,
+        "newEntryOrListCandidates": 24,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_VideoPopUp",
+      "objects": 27,
+      "page": 1949156,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 37,
+        "commonClass": 37,
+        "entryActivationAndLists": 31,
+        "entryShape": 31,
+        "leaf": 21,
+        "listOwnershipProfile": 37,
+        "newEntryOrListCandidates": 21,
+        "nonemptyGroup": 10,
+        "terminalChildWithoutPair": 16,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Wheel",
+      "objects": 38,
+      "page": 1949472,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 83,
+        "commonClass": 87,
+        "entryActivationAndLists": 67,
+        "entryShape": 76,
+        "leaf": 64,
+        "listOwnershipProfile": 82,
+        "newEntryOrListCandidates": 55,
+        "nonemptyGroup": 12,
+        "singletonRender": 4,
+        "terminalChildWithoutPair": 19,
+        "terminalRender": 5,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Wheel_Advanced",
+      "objects": 92,
+      "page": 1949788,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 62,
+        "commonClass": 64,
+        "entryActivationAndLists": 50,
+        "entryShape": 57,
+        "leaf": 47,
+        "listOwnershipProfile": 59,
+        "newEntryOrListCandidates": 40,
+        "nonemptyGroup": 10,
+        "singletonRender": 2,
+        "terminalChildWithoutPair": 15,
+        "terminalRender": 3,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Wheel_ForceFeedback",
+      "objects": 67,
+      "page": 1950104,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Wheel_List",
+      "objects": 81,
+      "page": 1950420,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 81,
+        "commonClass": 81,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 49,
+        "listOwnershipProfile": 81,
+        "newEntryOrListCandidates": 49,
+        "nonemptyGroup": 20,
+        "terminalChildWithoutPair": 32,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "PC_Settings_Wheel_List_Shift",
+      "objects": 81,
+      "page": 1950736,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "popupBackground",
+      "objects": 1,
+      "page": 1951052,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 29,
+        "commonClass": 29,
+        "entryActivationAndLists": 29,
+        "entryShape": 29,
+        "leaf": 24,
+        "listOwnershipProfile": 29,
+        "newEntryOrListCandidates": 25,
+        "nonemptyGroup": 5,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "Replays",
+      "objects": 30,
+      "page": 1951368,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 3,
+        "commonClass": 3,
+        "entryActivationAndLists": 3,
+        "entryShape": 3,
+        "leaf": 3,
+        "listOwnershipProfile": 3,
+        "newEntryOrListCandidates": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "name": "WillpowerDisplay",
+      "objects": 3,
+      "page": 1951684,
+      "sdf": 13742112
+    },
+    {
+      "counts": {
+        "activationProfile": 12,
+        "commonClass": 12,
+        "entryActivationAndLists": 11,
+        "entryShape": 11,
+        "leaf": 11,
+        "listOwnershipProfile": 12,
+        "newEntryOrListCandidates": 11,
+        "terminalChildWithoutPair": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "afterBuyPopUp",
+      "objects": 13,
+      "page": 1737432,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 15,
+        "commonClass": 15,
+        "entryActivationAndLists": 9,
+        "entryShape": 13,
+        "leaf": 13,
+        "listOwnershipProfile": 11,
+        "newEntryOrListCandidates": 9,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "afterBuyPopUp_noSelection",
+      "objects": 15,
+      "page": 1737748,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "Background",
+      "objects": 1,
+      "page": 1738064,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 28,
+        "commonClass": 28,
+        "entryActivationAndLists": 26,
+        "entryShape": 26,
+        "leaf": 24,
+        "listOwnershipProfile": 28,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 24,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Abilities",
+      "objects": 29,
+      "page": 1738380,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Background",
+      "objects": 264,
+      "page": 1738696,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 30,
+        "commonClass": 30,
+        "entryActivationAndLists": 24,
+        "entryShape": 24,
+        "leaf": 22,
+        "listOwnershipProfile": 30,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 22,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 8,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Challenges",
+      "objects": 31,
+      "page": 1739012,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 34,
+        "commonClass": 34,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 30,
+        "listOwnershipProfile": 34,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 30,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 4,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Vehicles",
+      "objects": 35,
+      "page": 1739328,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 69,
+        "commonClass": 69,
+        "entryActivationAndLists": 69,
+        "entryShape": 69,
+        "leaf": 65,
+        "listOwnershipProfile": 69,
+        "newEntryOrListCandidates": 65,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 5,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "ChallengePopup",
+      "objects": 70,
+      "page": 1739644,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 3,
+        "commonClass": 3,
+        "entryActivationAndLists": 3,
+        "entryShape": 3,
+        "leaf": 3,
+        "listOwnershipProfile": 3,
+        "newEntryOrListCandidates": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "Cityscape",
+      "objects": 3,
+      "page": 1739960,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 32,
+        "commonClass": 32,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 30,
+        "listOwnershipProfile": 32,
+        "newEntryOrListCandidates": 30,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "GarageSelect",
+      "objects": 33,
+      "page": 1740276,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 52,
+        "commonClass": 52,
+        "entryActivationAndLists": 52,
+        "entryShape": 52,
+        "leaf": 50,
+        "listOwnershipProfile": 52,
+        "newEntryOrListCandidates": 50,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "GarageSelect_OLD",
+      "objects": 54,
+      "page": 1740592,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 35,
+        "commonClass": 35,
+        "entryActivationAndLists": 29,
+        "entryShape": 29,
+        "leaf": 26,
+        "listOwnershipProfile": 35,
+        "newEntryOrListCandidates": 26,
+        "nonemptyGroup": 3,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "InGarage",
+      "objects": 36,
+      "page": 1740908,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 88,
+        "commonClass": 88,
+        "entryActivationAndLists": 81,
+        "entryShape": 81,
+        "leaf": 74,
+        "listOwnershipProfile": 88,
+        "missingPositionReset": 1,
+        "newEntryOrListCandidates": 74,
+        "nonemptyGroup": 7,
+        "terminalChildWithoutPair": 12,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "ItemBrowser",
+      "objects": 438,
+      "page": 1741224,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 32,
+        "commonClass": 32,
+        "entryActivationAndLists": 32,
+        "entryShape": 32,
+        "leaf": 30,
+        "listOwnershipProfile": 32,
+        "newEntryOrListCandidates": 30,
+        "nonemptyGroup": 2,
+        "terminalChildWithoutPair": 2,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "JumpToGarage",
+      "objects": 33,
+      "page": 1741540,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 96,
+        "commonClass": 96,
+        "entryActivationAndLists": 83,
+        "entryShape": 85,
+        "leaf": 81,
+        "listOwnershipProfile": 94,
+        "newEntryOrListCandidates": 79,
+        "nonemptyGroup": 4,
+        "terminalChildWithoutPair": 9,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "LeaderBoards",
+      "objects": 97,
+      "page": 1741856,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "PC_Mouse_page",
+      "objects": 1,
+      "page": 1742172,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "PopupBackground",
+      "objects": 1,
+      "page": 1742488,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 1,
+        "commonClass": 1,
+        "entryActivationAndLists": 1,
+        "entryShape": 1,
+        "leaf": 1,
+        "listOwnershipProfile": 1,
+        "newEntryOrListCandidates": 1,
+        "singletonPage": 1,
+        "singletonRender": 1,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "popupBG",
+      "objects": 1,
+      "page": 1742804,
+      "sdf": 2285600
+    },
+    {
+      "counts": {
+        "activationProfile": 3,
+        "commonClass": 3,
+        "entryActivationAndLists": 3,
+        "entryShape": 3,
+        "leaf": 3,
+        "listOwnershipProfile": 3,
+        "newEntryOrListCandidates": 3,
+        "terminalRender": 1,
+        "terminalRoot": 1
+      },
+      "file": "menusmaster(6).sp",
+      "name": "Start",
+      "objects": 3,
+      "page": 1743120,
+      "sdf": 2285600
+    }
+  ],
+  "scope": "AD only; independent list and ownership census, not complete planner eligibility. Flags overlap. Exact source-plan eligibility is measured by the new managed API when executed.",
+  "selectedFixtureRows": [
+    {
+      "activationProfile": true,
+      "children": 0,
+      "className": "CObjectSprite",
+      "entryActivationAndLists": true,
+      "entryShape": true,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "hierarchyPair": null,
+      "leaf": true,
+      "listOwnershipProfile": true,
+      "missingPositionReset": false,
+      "name": "logo",
+      "nonemptyGroup": false,
+      "object": 4872020,
+      "page": 5740964,
+      "pageName": "360StartScreen",
+      "parent": null,
+      "pivot": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.148840993642807,
+        0.16567499935626984
+      ],
+      "resetChannels": [
+        0,
+        1,
+        25,
+        34,
+        35
+      ],
+      "sdf": 20029472,
+      "singletonPage": false,
+      "singletonRender": false,
+      "terminalChildWithoutPair": false,
+      "terminalRender": false,
+      "terminalRoot": false
+    },
+    {
+      "activationProfile": true,
+      "children": 0,
+      "className": "CObjectText",
+      "entryActivationAndLists": true,
+      "entryShape": true,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "hierarchyPair": null,
+      "leaf": true,
+      "listOwnershipProfile": true,
+      "missingPositionReset": true,
+      "name": "Text.AchievementsUnlockedLabelNumber",
+      "nonemptyGroup": false,
+      "object": 5343956,
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "parent": 5343640,
+      "pivot": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        -0.0012229999992996454
+      ],
+      "resetChannels": [
+        1,
+        4,
+        5,
+        25
+      ],
+      "sdf": 20029472,
+      "singletonPage": false,
+      "singletonRender": false,
+      "terminalChildWithoutPair": true,
+      "terminalRender": false,
+      "terminalRoot": false
+    },
+    {
+      "activationProfile": true,
+      "children": 0,
+      "className": "CObjectSprite",
+      "entryActivationAndLists": true,
+      "entryShape": true,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "hierarchyPair": null,
+      "leaf": true,
+      "listOwnershipProfile": true,
+      "missingPositionReset": false,
+      "name": "19_screenshot",
+      "nonemptyGroup": false,
+      "object": 409060,
+      "page": 459696,
+      "pageName": "eManualDetails",
+      "parent": 381088,
+      "pivot": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        -0.011718999594449997,
+        0.12222199887037277
+      ],
+      "resetChannels": [
+        0,
+        1,
+        25,
+        34,
+        35
+      ],
+      "sdf": 28655648,
+      "singletonPage": false,
+      "singletonRender": false,
+      "terminalChildWithoutPair": true,
+      "terminalRender": false,
+      "terminalRoot": false
+    }
+  ],
+  "version": "0.71.0"
+}

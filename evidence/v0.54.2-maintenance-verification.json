@@ -1,0 +1,109 @@
+{
+  "version": "0.54.2",
+  "basedOn": "0.54.1",
+  "windowsLog": {
+    "registered": 117,
+    "passed": 113,
+    "failed": 4,
+    "sumGroupMilliseconds": 5134387,
+    "failures": [
+      {
+        "status": "failed",
+        "name": "Legacy combined material baseline",
+        "milliseconds": 699
+      },
+      {
+        "status": "failed",
+        "name": "ManagedStencilTests.Run",
+        "milliseconds": 2573
+      },
+      {
+        "status": "failed",
+        "name": "ManagedLifecycleTests.Run",
+        "milliseconds": 654
+      },
+      {
+        "status": "failed",
+        "name": "ManagedLifecycleRequestTests.Run",
+        "milliseconds": 504
+      }
+    ],
+    "slowest": [
+      {
+        "status": "passed",
+        "name": "Guarded recursive hierarchy deletion, movement and ordering",
+        "milliseconds": 562739
+      },
+      {
+        "status": "passed",
+        "name": "Animated page duplication and native feedback",
+        "milliseconds": 314215
+      },
+      {
+        "status": "passed",
+        "name": "Native controlled subtree transfer and populated-page duplication",
+        "milliseconds": 289433
+      },
+      {
+        "status": "passed",
+        "name": "Multi-scene placement and animation-aware group translation",
+        "milliseconds": 244648
+      },
+      {
+        "status": "passed",
+        "name": "Main FrontEnd and bounded integer expressions",
+        "milliseconds": 206228
+      },
+      {
+        "status": "passed",
+        "name": "Independent first navigation button and page sound event",
+        "milliseconds": 199695
+      },
+      {
+        "status": "passed",
+        "name": "Independent named menu integer authoring",
+        "milliseconds": 180771
+      },
+      {
+        "status": "passed",
+        "name": "Atomic structural sequences and safe retargeting",
+        "milliseconds": 167329
+      },
+      {
+        "status": "passed",
+        "name": "Independent manual local action authoring",
+        "milliseconds": 160541
+      },
+      {
+        "status": "passed",
+        "name": "Ordinary and back-page control registration",
+        "milliseconds": 150590
+      }
+    ]
+  },
+  "findings": {
+    "chapterSelect": {
+      "sdf": 20029472,
+      "page": 5744440,
+      "name": "populateItems",
+      "globalAction": 10716,
+      "localAction": 8412,
+      "legacyPickerExcludedBoth": true,
+      "exactIdExecutionImplemented": true,
+      "internalNameRulePreserved": true,
+      "newSyntheticGuards": 5
+    },
+    "stencil": {
+      "historicalSteps": 31,
+      "historicalCopies": 29,
+      "newBloomRuns": 13,
+      "historicalReportPreserved": true,
+      "manifestSha256": "5bfc5f8564ae4d3a8f0419cb951a5249f37adaf565a6456f3327d0b5167f1553"
+    },
+    "legacyMaterialCorrection": "already included since v0.50.9"
+  },
+  "managedAcceptanceGroups": 122,
+  "managedCompilationExecutedHere": false,
+  "managedTestsExecutedHere": false,
+  "nativeGameExecution": false
+}

@@ -1,0 +1,950 @@
+{
+  "checkpoint": "WPF animation and action authoring",
+  "testCaseCount": 68,
+  "passed": 68,
+  "counts": {
+    "key-structure-update": 12,
+    "tcb-update": 9,
+    "action-insert-update": 10,
+    "key-structure-independent": 14,
+    "keyframe-regression-studio": 10,
+    "compiler-regression-studio": 5,
+    "button-regression-studio": 8
+  },
+  "suites": {
+    "key-structure-update": {
+      "cases": [
+        {
+          "name": "Insert/remove round trip GUI_FrontEnd(10).fchunk",
+          "pass": true,
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "inserted": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+          "removed": "4bb1765de296fc18457c7b7e09bc3e24351f9e999642d0bb540b11df3a020cf2",
+          "insert": {
+            "op": "key-insert",
+            "sdf": 20029472,
+            "page": 5740964,
+            "index": 1,
+            "frame": 25,
+            "value": 0.12300000339746475,
+            "donorOffset": 1710884,
+            "id": "5892960:4699700:299236",
+            "scene": "Main",
+            "object": "Msh.yellowBarUnderline",
+            "channel": 0,
+            "keysBefore": 2,
+            "keysAfter": 3,
+            "newOffset": 6913124,
+            "retiredOffset": null,
+            "envelope": 45700,
+            "changedWords": [
+              1710800,
+              1710892,
+              45712
+            ],
+            "newClasses": 1,
+            "newRelocations": 2,
+            "sourceBytes": 29372416,
+            "outputBytes": 29372416,
+            "nativeValidated": false
+          },
+          "remove": {
+            "op": "key-remove",
+            "sdf": 20029472,
+            "page": 5740964,
+            "index": 1,
+            "id": "5892960:4699700:299236",
+            "scene": "Main",
+            "object": "Msh.yellowBarUnderline",
+            "channel": 0,
+            "keysBefore": 3,
+            "keysAfter": 2,
+            "newOffset": null,
+            "retiredOffset": 6913124,
+            "envelope": 45700,
+            "changedWords": [
+              1710800,
+              1710892,
+              45712
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 29372416,
+            "outputBytes": 29372416,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Two structural transactions replay byte-identically",
+          "pass": true
+        },
+        {
+          "name": "Reject endpoint removal",
+          "pass": true
+        },
+        {
+          "name": "Reject duplicate frame",
+          "pass": true
+        },
+        {
+          "name": "Reject unknown curve",
+          "pass": true
+        },
+        {
+          "name": "Reject nonfinite",
+          "pass": true
+        },
+        {
+          "name": "Reject mixed structural transaction",
+          "pass": true
+        },
+        {
+          "name": "Insert/remove round trip GUI_Online(3).fchunk",
+          "pass": true,
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "inserted": "d1206a9fc6d5ab7b214f6f7833cdb36c8ea13bc18450f7670df8903097743df2",
+          "removed": "ba8014664aaec9a815841ea5a2249907c413e8b00467432b397f0cfb6eb763c5",
+          "insert": {
+            "op": "key-insert",
+            "sdf": 8441888,
+            "page": 4103680,
+            "index": 1,
+            "frame": 49,
+            "value": 0.12300000339746475,
+            "donorOffset": 1836884,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 10,
+            "newOffset": 4741672,
+            "retiredOffset": null,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836892,
+              96852
+            ],
+            "newClasses": 1,
+            "newRelocations": 2,
+            "sourceBytes": 26038272,
+            "outputBytes": 26038272,
+            "nativeValidated": false
+          },
+          "remove": {
+            "op": "key-remove",
+            "sdf": 8441888,
+            "page": 4103680,
+            "index": 1,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 10,
+            "keysAfter": 9,
+            "newOffset": null,
+            "retiredOffset": 4741672,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836892,
+              96852
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 26038272,
+            "outputBytes": 26038272,
+            "nativeValidated": false
+          },
+          "originalRemove": {
+            "op": "key-remove",
+            "sdf": 8441888,
+            "page": 4103680,
+            "index": 1,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 8,
+            "newOffset": null,
+            "retiredOffset": 1836884,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836936,
+              96852
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 26038272,
+            "outputBytes": 26038272,
+            "nativeValidated": false
+          },
+          "originalRemoved": "c1f9e60d0108220e6530160f4f7019cb76d01d2716c3ef032fa6377d2f5370a4"
+        },
+        {
+          "name": "Insert/remove round trip GUI_SinglePlayer(3).fchunk",
+          "pass": true,
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "inserted": "eca83382f26f3fbbdc611ca496e3a08de2cc9ac21427ce793bdf3f1f89a6fae4",
+          "removed": "ddba6d8d86bc77980009a29c8927e922e9e5fa1edec77ac4cde03832afcb4c8d",
+          "insert": {
+            "op": "key-insert",
+            "sdf": 7712800,
+            "page": 4103680,
+            "index": 1,
+            "frame": 49,
+            "value": 0.12300000339746475,
+            "donorOffset": 1836884,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 10,
+            "newOffset": 4741672,
+            "retiredOffset": null,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836892,
+              96852
+            ],
+            "newClasses": 1,
+            "newRelocations": 2,
+            "sourceBytes": 16805888,
+            "outputBytes": 16805888,
+            "nativeValidated": false
+          },
+          "remove": {
+            "op": "key-remove",
+            "sdf": 7712800,
+            "page": 4103680,
+            "index": 1,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 10,
+            "keysAfter": 9,
+            "newOffset": null,
+            "retiredOffset": 4741672,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836892,
+              96852
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 16805888,
+            "outputBytes": 16805888,
+            "nativeValidated": false
+          },
+          "originalRemove": {
+            "op": "key-remove",
+            "sdf": 7712800,
+            "page": 4103680,
+            "index": 1,
+            "id": "4201440:3775336:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 8,
+            "newOffset": null,
+            "retiredOffset": 1836884,
+            "envelope": 96840,
+            "changedWords": [
+              1836844,
+              1836936,
+              96852
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 16805888,
+            "outputBytes": 16805888,
+            "nativeValidated": false
+          },
+          "originalRemoved": "d1a00dc417f7f8f955123b163bcb3ea920152747be410893388b27d27eb11d57"
+        },
+        {
+          "name": "Insert/remove round trip GUI_FilmDirector(2).fchunk",
+          "pass": true,
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "inserted": "63856f6cf7de475d6921e85cec79ad6bd4dd067871ff509ce1fb8b721d74abe7",
+          "removed": "23aee0bfc2efddef0c8ff8b15e5c665618aa26be31dd39a3d9578a51c1d673e7",
+          "insert": {
+            "op": "key-insert",
+            "sdf": 5906464,
+            "page": 4105652,
+            "index": 1,
+            "frame": 49,
+            "value": 0.12300000339746475,
+            "donorOffset": 1836384,
+            "id": "4203096:3776992:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 10,
+            "newOffset": 4741536,
+            "retiredOffset": null,
+            "envelope": 97092,
+            "changedWords": [
+              1836344,
+              1836392,
+              97104
+            ],
+            "newClasses": 1,
+            "newRelocations": 2,
+            "sourceBytes": 13258752,
+            "outputBytes": 13258752,
+            "nativeValidated": false
+          },
+          "remove": {
+            "op": "key-remove",
+            "sdf": 5906464,
+            "page": 4105652,
+            "index": 1,
+            "id": "4203096:3776992:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 10,
+            "keysAfter": 9,
+            "newOffset": null,
+            "retiredOffset": 4741536,
+            "envelope": 97092,
+            "changedWords": [
+              1836344,
+              1836392,
+              97104
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 13258752,
+            "outputBytes": 13258752,
+            "nativeValidated": false
+          },
+          "originalRemove": {
+            "op": "key-remove",
+            "sdf": 5906464,
+            "page": 4105652,
+            "index": 1,
+            "id": "4203096:3776992:323924",
+            "scene": "base_scratch",
+            "object": "grain_stripe",
+            "channel": 0,
+            "keysBefore": 9,
+            "keysAfter": 8,
+            "newOffset": null,
+            "retiredOffset": 1836384,
+            "envelope": 97092,
+            "changedWords": [
+              1836344,
+              1836436,
+              97104
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 13258752,
+            "outputBytes": 13258752,
+            "nativeValidated": false
+          },
+          "originalRemoved": "1418c83cfeddde8e7b734b0d81cf4780e3fb1e93ad0cfd9fca93da5408d01d91"
+        },
+        {
+          "name": "Insert/remove round trip GUI_Permanent(3).fchunk",
+          "pass": true,
+          "file": "GUI_Permanent(3).fchunk",
+          "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "inserted": "93f6347462a9758d41e44c76244f27d153bcd7c9ff2d2784ca85d7d55a604192",
+          "removed": "9fdc7ee1b28899e18772493900132f4ae7fa18168e95c58e133d5ec6257fd0be",
+          "insert": {
+            "op": "key-insert",
+            "sdf": 2658336,
+            "page": 189444,
+            "index": 1,
+            "frame": 23,
+            "value": 0.12300000339746475,
+            "donorOffset": 98744,
+            "id": "207496:184388:14452",
+            "scene": "Main",
+            "object": "Text.Error_Message_Title",
+            "channel": 0,
+            "keysBefore": 2,
+            "keysAfter": 3,
+            "newOffset": 239836,
+            "retiredOffset": null,
+            "envelope": 4320,
+            "changedWords": [
+              98704,
+              98752,
+              4332
+            ],
+            "newClasses": 1,
+            "newRelocations": 2,
+            "sourceBytes": 4182016,
+            "outputBytes": 4182016,
+            "nativeValidated": false
+          },
+          "remove": {
+            "op": "key-remove",
+            "sdf": 2658336,
+            "page": 189444,
+            "index": 1,
+            "id": "207496:184388:14452",
+            "scene": "Main",
+            "object": "Text.Error_Message_Title",
+            "channel": 0,
+            "keysBefore": 3,
+            "keysAfter": 2,
+            "newOffset": null,
+            "retiredOffset": 239836,
+            "envelope": 4320,
+            "changedWords": [
+              98704,
+              98752,
+              4332
+            ],
+            "newClasses": -1,
+            "newRelocations": -2,
+            "sourceBytes": 4182016,
+            "outputBytes": 4182016,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Garage streamed container safely rejected",
+          "pass": true
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "tcb-update": {
+      "cases": [
+        {
+          "name": "TCB changes interpolation, not key values",
+          "pass": true,
+          "sample": 7.5,
+          "old": 0.18472200632095337,
+          "modified": 0.1814164579001575
+        },
+        {
+          "name": "Curve samples match existing evaluator",
+          "pass": true,
+          "samples": 17
+        },
+        {
+          "name": "TCB binary reparse and bounded byte changes",
+          "pass": true,
+          "sha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+          "changed": 12,
+          "writes": [
+            {
+              "offset": 10689076,
+              "before": 0,
+              "after": 1058642330
+            },
+            {
+              "offset": 10689080,
+              "before": 0,
+              "after": 3197737370
+            },
+            {
+              "offset": 10689084,
+              "before": 0,
+              "after": 1053609165
+            }
+          ]
+        },
+        {
+          "name": "TCB journal replay exact",
+          "pass": true
+        },
+        {
+          "name": "Reject out of range",
+          "pass": true
+        },
+        {
+          "name": "Reject wrong arity",
+          "pass": true
+        },
+        {
+          "name": "Reject nonfinite",
+          "pass": true
+        },
+        {
+          "name": "Reject non-TCB key",
+          "pass": true
+        },
+        {
+          "name": "Original source unchanged",
+          "pass": true
+        }
+      ],
+      "oracle": [
+        {
+          "file": "GUI_Online(3).fchunk",
+          "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "sdf": 8441888,
+          "page": 4103048,
+          "id": "4344016:3784156:611204",
+          "index": 1,
+          "key": 2247140,
+          "tcb": [
+            0.6,
+            -0.3,
+            0.4
+          ],
+          "expectedSha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+          "writes": [
+            {
+              "offset": 10689076,
+              "before": 0,
+              "after": 1058642330
+            },
+            {
+              "offset": 10689080,
+              "before": 0,
+              "after": 3197737370
+            },
+            {
+              "offset": 10689084,
+              "before": 0,
+              "after": 1053609165
+            }
+          ]
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "action-insert-update": {
+      "cases": [
+        {
+          "name": "Main Menu eligible action catalog",
+          "pass": true,
+          "targets": 33,
+          "donors": 40
+        },
+        {
+          "name": "Append sound call to existing local action",
+          "pass": true,
+          "report": {
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+            "inputBytes": 29372416,
+            "outputBytes": 29372416,
+            "layout": 0,
+            "logic": 0,
+            "navigation": 0,
+            "reset": 0,
+            "keyframes": 0,
+            "structural": {
+              "op": "action-append",
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "local:22556",
+              "donor": "event:6516952:0x18d7b4",
+              "callback": "PlaySoundEvent",
+              "args": [
+                1,
+                "Menu_move"
+              ],
+              "commandsBefore": 2,
+              "commandsAfter": 3,
+              "newItem": 6913124,
+              "newExpr": 6913140,
+              "newClasses": 1,
+              "newRelocations": 6,
+              "privateCaches": 0,
+              "changedWords": [
+                1625656,
+                1498368
+              ],
+              "sourceBytes": 29372416,
+              "outputBytes": 29372416,
+              "nativeValidated": false
+            },
+            "offlineButtonProof": false,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Local action trace executes additional sound request",
+          "pass": true,
+          "calls": 3
+        },
+        {
+          "name": "Append scene call with two independent caches to button event",
+          "pass": true,
+          "report": {
+            "inputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+            "outputSha": "3fcf75913d600d814ffad3cd94a827f8525c2a6ba088575f428485c3dbbe637a",
+            "inputBytes": 29372416,
+            "outputBytes": 29372416,
+            "layout": 0,
+            "logic": 0,
+            "navigation": 0,
+            "reset": 0,
+            "keyframes": 0,
+            "structural": {
+              "op": "action-append",
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "event:6492928",
+              "donor": "local:22236:0x18d194",
+              "callback": "SceneStop",
+              "args": [
+                1,
+                "button1_deselect",
+                ""
+              ],
+              "commandsBefore": 1,
+              "commandsAfter": 2,
+              "newItem": 6913216,
+              "newExpr": 6913232,
+              "newClasses": 1,
+              "newRelocations": 11,
+              "privateCaches": 2,
+              "changedWords": [
+                1628136,
+                1493256
+              ],
+              "sourceBytes": 29372416,
+              "outputBytes": 29372416,
+              "nativeValidated": false
+            },
+            "offlineButtonProof": false,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Appended button event trace completes",
+          "pass": true,
+          "calls": 2
+        },
+        {
+          "name": "Action insertion journal replay byte-identical",
+          "pass": true
+        },
+        {
+          "name": "Reject control-flow target",
+          "pass": true
+        },
+        {
+          "name": "Reject arbitrary donor",
+          "pass": true
+        },
+        {
+          "name": "Reject mixed structural operation",
+          "pass": true
+        },
+        {
+          "name": "Original unchanged",
+          "pass": true
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "key-structure-independent": {
+      "cases": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "op": "insert",
+          "sha": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+          "pass": true
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "op": "remove-after-insert",
+          "sha": "4bb1765de296fc18457c7b7e09bc3e24351f9e999642d0bb540b11df3a020cf2",
+          "pass": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "op": "insert",
+          "sha": "d1206a9fc6d5ab7b214f6f7833cdb36c8ea13bc18450f7670df8903097743df2",
+          "pass": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "op": "remove-after-insert",
+          "sha": "ba8014664aaec9a815841ea5a2249907c413e8b00467432b397f0cfb6eb763c5",
+          "pass": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "op": "remove-original",
+          "sha": "c1f9e60d0108220e6530160f4f7019cb76d01d2716c3ef032fa6377d2f5370a4",
+          "pass": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "op": "insert",
+          "sha": "eca83382f26f3fbbdc611ca496e3a08de2cc9ac21427ce793bdf3f1f89a6fae4",
+          "pass": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "op": "remove-after-insert",
+          "sha": "ddba6d8d86bc77980009a29c8927e922e9e5fa1edec77ac4cde03832afcb4c8d",
+          "pass": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "op": "remove-original",
+          "sha": "d1a00dc417f7f8f955123b163bcb3ea920152747be410893388b27d27eb11d57",
+          "pass": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "op": "insert",
+          "sha": "63856f6cf7de475d6921e85cec79ad6bd4dd067871ff509ce1fb8b721d74abe7",
+          "pass": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "op": "remove-after-insert",
+          "sha": "23aee0bfc2efddef0c8ff8b15e5c665618aa26be31dd39a3d9578a51c1d673e7",
+          "pass": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "op": "remove-original",
+          "sha": "1418c83cfeddde8e7b734b0d81cf4780e3fb1e93ad0cfd9fca93da5408d01d91",
+          "pass": true
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "op": "insert",
+          "sha": "93f6347462a9758d41e44c76244f27d153bcd7c9ff2d2784ca85d7d55a604192",
+          "pass": true
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "op": "remove-after-insert",
+          "sha": "9fdc7ee1b28899e18772493900132f4ae7fa18168e95c58e133d5ec6257fd0be",
+          "pass": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "op": "tcb",
+          "sha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+          "pass": true
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "keyframe-regression-studio": {
+      "cases": [
+        {
+          "name": "Six PC packages audited",
+          "pass": true
+        },
+        {
+          "name": "Projected animation key and original preservation",
+          "pass": true
+        },
+        {
+          "name": "Binary keyframe export and exact changed byte bounds",
+          "pass": true,
+          "changed": 5,
+          "sha": "ff96743590ed22deed0e2e7a42000c61c21fa50b8103ef48e9d7d6214fca5645",
+          "writes": [
+            {
+              "offset": 21752576,
+              "before": 0,
+              "after": 1065353216
+            },
+            {
+              "offset": 21752588,
+              "before": 3215638424,
+              "after": 3204448256
+            }
+          ]
+        },
+        {
+          "name": "New journal deterministic replay",
+          "pass": true
+        },
+        {
+          "name": "Combined keyframe/layout/navigation export",
+          "pass": true,
+          "report": {
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "77e965447a2be36650edda48562caba20996118837acbea838eabbf16c75f5f0",
+            "inputBytes": 29372416,
+            "outputBytes": 29372416,
+            "layout": 2,
+            "logic": 0,
+            "navigation": 1,
+            "reset": 0,
+            "keyframes": 2,
+            "structural": null,
+            "offlineButtonProof": false,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Reject shared envelope",
+          "pass": true
+        },
+        {
+          "name": "Reject duplicate frame",
+          "pass": true
+        },
+        {
+          "name": "Reject outside scene",
+          "pass": true
+        },
+        {
+          "name": "Reject bad value",
+          "pass": true
+        },
+        {
+          "name": "Headless preview changes and exact draw restoration",
+          "pass": true,
+          "packets": 163
+        }
+      ],
+      "packages": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "pages": 92,
+          "total": 356,
+          "eligible": 120,
+          "keys": 246
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "pages": 74,
+          "total": 7763,
+          "eligible": 1859,
+          "keys": 4612
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "pages": 41,
+          "total": 3648,
+          "eligible": 655,
+          "keys": 1844
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "pages": 37,
+          "total": 3663,
+          "eligible": 684,
+          "keys": 2028
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "pages": 34,
+          "total": 170,
+          "eligible": 53,
+          "keys": 146
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "pages": 19,
+          "total": 196,
+          "eligible": 62,
+          "keys": 124
+        }
+      ]
+    },
+    "compiler-regression-studio": {
+      "cases": [
+        {
+          "name": "Stage 225 existing journal replay",
+          "pass": true,
+          "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+        },
+        {
+          "name": "C# position compiler oracle unchanged",
+          "pass": true,
+          "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+        },
+        {
+          "name": "Tampered journal rejection",
+          "pass": true
+        },
+        {
+          "name": "Untrusted source rejection",
+          "pass": true
+        },
+        {
+          "name": "Invalid destination rejection",
+          "pass": true
+        }
+      ]
+    },
+    "button-regression-studio": {
+      "cases": [
+        {
+          "name": "Proof project matches previous detached proof hash",
+          "pass": true,
+          "sha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70"
+        },
+        {
+          "name": "Combined cloned-button move, label and destination edit",
+          "pass": true,
+          "sha": "50bb64c45f4ef3767be1cd38bbc816f69838fb0f796d72181bd6d8bbff867c4b",
+          "reset": 2,
+          "position": [
+            0.46,
+            0.78
+          ],
+          "label": "CUSTOM AUDIO OPTIONS"
+        },
+        {
+          "name": "Original Settings identity and label preserved",
+          "pass": true
+        },
+        {
+          "name": "Rebuilt start trace includes cloned scene stop",
+          "pass": true,
+          "calls": 43
+        },
+        {
+          "name": "Two-transaction journal replay byte-identical",
+          "pass": true
+        },
+        {
+          "name": "Reject proof disguised as ordinary project",
+          "pass": true
+        },
+        {
+          "name": "Reject unverified modified input",
+          "pass": true
+        },
+        {
+          "name": "Reject tampered experimental journal",
+          "pass": true
+        }
+      ],
+      "nativeValidated": false
+    }
+  },
+  "xamlSourceContract": {
+    "namedControls": 66,
+    "eventHandlers": 56,
+    "passed": true
+  },
+  "windowsBuildExecuted": false,
+  "csharpRuntimeParityExecuted": false,
+  "gpuValidationExecuted": false,
+  "newNativeGameValidationExecuted": false,
+  "fullRendererRegressionRerun": false
+}

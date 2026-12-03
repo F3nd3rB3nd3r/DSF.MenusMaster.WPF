@@ -1,0 +1,18 @@
+{
+  "scope": "independent source binary spool, authored resource joins and reference fixture projection; interpreter visibility reused, no C# or GPU execution",
+  "csharpExecuted": false,
+  "stats": {
+    "spool_rows": 921,
+    "name_hashes": 829,
+    "catalog_matches": 685,
+    "card_roots": 40,
+    "header_joins": 40,
+    "text_joins": 80,
+    "carousels": 2,
+    "panel_joins": 280,
+    "entry_joins": 72,
+    "fixtures": 12,
+    "hidden_identities": 2929,
+    "texture_bindings": 54
+  }
+}

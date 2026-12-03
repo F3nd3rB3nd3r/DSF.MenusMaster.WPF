@@ -1,0 +1,210 @@
+[
+  {
+    "case": "combined",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "meshForkEditV541": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "object": 4758424,
+        "name": "Msh.yellowBarUnderline",
+        "resourceName": "V540_Underline",
+        "vertices": [
+          {
+            "index": 0,
+            "position": [
+              -208.1219482421875,
+              -19.50496482849121
+            ],
+            "color": [
+              0.125,
+              0.5,
+              0.75,
+              1
+            ]
+          }
+        ],
+        "states": [
+          {
+            "pass": 2,
+            "parameter": "rs_cullmode",
+            "value": 2
+          }
+        ]
+      }
+    },
+    "forkSha": "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4",
+    "outputSha": "b7e25717e4453242d3e0d4369ff22974be541a026bd2a2bc72fcc88a3766ac44",
+    "outputBytes": 30212096,
+    "newSdf": 20852768,
+    "model": "00122bff3f8fdb95",
+    "material": "00125a04bf5f1a77",
+    "oldModel": "00122bffb5902829",
+    "vertexCount": 16,
+    "editedVertices": [
+      0
+    ],
+    "changedWords": 5,
+    "bounds": [
+      -212.23992919921875,
+      -30.881834030151367,
+      213.15176391601562,
+      30.64728355407715
+    ],
+    "changedOffsets": [
+      19158532,
+      19824160,
+      19824168,
+      19824172,
+      19824176
+    ],
+    "expectedVertices": [
+      {
+        "index": 0,
+        "values": [
+          -208.1219482421875,
+          -19.50496482849121,
+          0.125,
+          0.5,
+          0.75,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "material-only",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "meshForkEditV541": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "object": 4758424,
+        "name": "Msh.yellowBarUnderline",
+        "resourceName": "V540_Underline",
+        "vertices": [],
+        "states": [
+          {
+            "pass": 2,
+            "parameter": "rs_cullmode",
+            "value": 1
+          }
+        ]
+      }
+    },
+    "forkSha": "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4",
+    "outputSha": "45bdd95e0c1f072ad12cf3b3c2ef6a5f004391bf9470731774a1952ba3c917a6",
+    "outputBytes": 30212096,
+    "newSdf": 20852768,
+    "model": "00122bff3f8fdb95",
+    "material": "00125a04bf5f1a77",
+    "oldModel": "00122bffb5902829",
+    "vertexCount": 16,
+    "editedVertices": [],
+    "changedWords": 1,
+    "bounds": [
+      -212.23992919921875,
+      -30.881834030151367,
+      213.15176391601562,
+      30.64728355407715
+    ],
+    "changedOffsets": [
+      19158532
+    ],
+    "expectedVertices": []
+  },
+  {
+    "case": "geometry-only",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "meshForkEditV541": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "object": 4707332,
+        "name": "selected",
+        "resourceName": "V540_Selection",
+        "vertices": [
+          {
+            "index": 0,
+            "position": [
+              399.3792724609375,
+              55.592620849609375
+            ],
+            "color": [
+              0.25,
+              0.5,
+              0.75,
+              0.5
+            ]
+          },
+          {
+            "index": 5,
+            "color": [
+              0.25,
+              0.5,
+              0.75,
+              1
+            ]
+          }
+        ],
+        "states": []
+      }
+    },
+    "forkSha": "ab1327dabfc8985da841bf2a5822cbef40c38729b3fbf4e59df5ace8de672d42",
+    "outputSha": "7971d7c679f659789c2fea2ed829bed2c878d88fbe5aa866abb874c05171f370",
+    "outputBytes": 30212096,
+    "newSdf": 20852768,
+    "model": "801f2de3f7957f20",
+    "material": "00125a04247d51ee",
+    "oldModel": "801f2de3ed34552a",
+    "vertexCount": 8,
+    "editedVertices": [
+      0,
+      5
+    ],
+    "changedWords": 8,
+    "bounds": [
+      -402.700439453125,
+      -58.53886795043945,
+      402.7004089355469,
+      58.538917541503906
+    ],
+    "changedOffsets": [
+      19916896,
+      19916904,
+      19916908,
+      19916912,
+      19916916,
+      19917024,
+      19917028,
+      19917032
+    ],
+    "expectedVertices": [
+      {
+        "index": 0,
+        "values": [
+          399.3792724609375,
+          55.592620849609375,
+          0.25,
+          0.5,
+          0.75,
+          0.5
+        ]
+      },
+      {
+        "index": 5,
+        "values": [
+          394.395263671875,
+          26.542707443237305,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ]
+      }
+    ]
+  }
+]

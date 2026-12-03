@@ -1,0 +1,157 @@
+{
+  "version": "0.47.5",
+  "baseline": "0.47.4",
+  "baselineSha256": "6b73fb074a2380a4e3349d323934ca3fc2d14ab9de21644b0f4a6ca4f35baa9b",
+  "originalResourcesMatched": 13,
+  "resourceChecks": [
+    {
+      "file": "Fonts.fchunk",
+      "sha256": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2",
+      "matches": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha256": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "matches": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "matches": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "matches": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha256": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "matches": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha256": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "matches": true
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sha256": "8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7",
+      "matches": true
+    },
+    {
+      "file": "SfxMisc(5).fchunk",
+      "sha256": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+      "matches": true
+    },
+    {
+      "file": "SfxSprite(5).fchunk",
+      "sha256": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651",
+      "matches": true
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "matches": true
+    },
+    {
+      "file": "gui(4).sp",
+      "sha256": "aadb62925387307af7e2bc5091d5e583823e553c23d4e71c5dd6bb71936da11f",
+      "matches": true
+    },
+    {
+      "file": "loc(2).sp",
+      "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "matches": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha256": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "matches": true
+    }
+  ],
+  "independent": {
+    "existingListReferences": 14,
+    "firstControlReferences": 14,
+    "repeatedControlWorkflows": 4,
+    "newActionBindingWorkflow": 1,
+    "uniqueNewOutputHashes": 34,
+    "packages": 5,
+    "historicalActionAndShellHashesMatched": 2,
+    "inventory": {
+      "CButton total": 870,
+      "CButton eligible": 121,
+      "CButton visual": 121,
+      "CbuttonBackPage total": 106,
+      "CbuttonBackPage eligible": 23,
+      "CbuttonBackPage visual": 23
+    },
+    "emptyInput": {
+      "emptyPages": 69,
+      "CButton donors": 116,
+      "CButton donor with destination": 116,
+      "CbuttonBackPage donors": 22,
+      "CbuttonBackPage donor with destination": 22
+    },
+    "storedIndexAudit": {
+      "CbuttonSlider all": 123,
+      "CbuttonSlider match": 84,
+      "CButton all": 870,
+      "CButton match": 870,
+      "CbuttonBackPage all": 106,
+      "CbuttonBackPage match": 106,
+      "CbuttonPage all": 145,
+      "CbuttonPage match": 145,
+      "CbuttonTxtInput all": 8,
+      "CbuttonTxtInput match": 8
+    }
+  },
+  "static": {
+    "baselineFilesPreserved": 695,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/FirstNavigationCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/RegisteredNavigationCompiler.cs",
+      "Core/WorkspaceLogic.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceLogicPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/GeneralControlCompiler.cs",
+      "README_WPF_v0.47.5.md",
+      "Tests/GeneralControlTests.cs",
+      "Tests/fixtures/v0.47.5-generated-controls.json",
+      "evidence/v0.47.5-control-audit.json",
+      "evidence/v0.47.5-control-index-audit.json",
+      "evidence/v0.47.5-control-reference.json",
+      "evidence/v0.47.5-control-workflow.json",
+      "evidence/v0.47.5-first-control-audit.json",
+      "evidence/v0.47.5-first-control-reference.json",
+      "evidence/v0.47.5-repeat-control-reference.json",
+      "evidence/v0.47.5-verification.json"
+    ],
+    "managedAcceptanceGroupsRegistered": 103,
+    "historicalGroupsPreserved": 101,
+    "nativeFilesChanged": 0,
+    "runtimeJsPyHtmlFiles": 0,
+    "jsonFilesParsed": 368,
+    "projectXmlParsed": 4
+  },
+  "execution": {
+    "managedCompilation": "not run (SDK unavailable)",
+    "managedAcceptance": "not run",
+    "Wpf": "not run",
+    "game": "not run",
+    "generatedPageFixture": "managed integration fixture only; not executed"
+  },
+  "limitations": [
+    "Strict donor profile, ordinary CHNK SDF 173 only",
+    "No independent hit areas, focus/navigation input or visual feedback events",
+    "Back stack semantics not tested",
+    "Legacy navigation authoring stored index risk documented; old journals unchanged",
+    "Copy visuals before general control registration"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "format": "DSF-MM-SC2-HIERARCHY-1",
+  "blocks": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "objects": 4439,
+      "nodes": 2804,
+      "orderedHierarchySha": "a9df4e7d678d0f303bcef5ec2d5b2b10be104d85dfd421e5188785bc96915b7c"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 28655648,
+      "objects": 289,
+      "nodes": 157,
+      "orderedHierarchySha": "020f51fb3d13fa948d13fb3c844db28d88ac5a124b4c0649cbf9e8b9dd3c5da0"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "objects": 2191,
+      "nodes": 1350,
+      "orderedHierarchySha": "7e58af6d3598bdfc5578c91c8d62117da1362350c49961a58f6a6fd64eb3d141"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "objects": 3049,
+      "nodes": 1087,
+      "orderedHierarchySha": "6731a1591a9ff723b40d53ab87d67a1bff5765720b347d3c7e60b49df51bb363"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 20705312,
+      "objects": 2274,
+      "nodes": 1585,
+      "orderedHierarchySha": "68a6c416c5fa6419a8469da2b5fc1fcffb75629b6697c69cd735f5bacbeadbd3"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "objects": 2191,
+      "nodes": 1350,
+      "orderedHierarchySha": "7e58af6d3598bdfc5578c91c8d62117da1362350c49961a58f6a6fd64eb3d141"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "objects": 1440,
+      "nodes": 606,
+      "orderedHierarchySha": "de884713e08d0dbb398696a458a564122bc6c89c582039bae92189f0709eabee"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "objects": 2191,
+      "nodes": 1350,
+      "orderedHierarchySha": "8a5d35c69dfa42325d80d85e1f6a9a02e7556d4a5e0eff086dc1c017a459bdca"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 11935776,
+      "objects": 586,
+      "nodes": 187,
+      "orderedHierarchySha": "d5cab7595d6952f4c8ded72ecb9f464e38f2efb78922c8a0b3101c3b5d2967fc"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2658336,
+      "objects": 65,
+      "nodes": 16,
+      "orderedHierarchySha": "f00a04920b346af5290437a0af09def02c709569a8a24b31b0c0c56714ae3d57"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2949152,
+      "objects": 499,
+      "nodes": 113,
+      "orderedHierarchySha": "fed0c31ec6f8bab3359028953e909f23089e274d7caf0951f3ad5ee73e473846"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "sdf": 2285600,
+      "objects": 1158,
+      "nodes": 764,
+      "orderedHierarchySha": "9d8f4d064e73ff251cbd14363450cab3279fd8d9a75270a4f88e4eb4efb840c5"
+    }
+  ]
+}

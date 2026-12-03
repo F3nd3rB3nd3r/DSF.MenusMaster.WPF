@@ -1,0 +1,1108 @@
+{
+  "affectedPages": 82,
+  "affectedScenes": 117,
+  "channel": 62,
+  "classes": {
+    "CObjectCursor": 1,
+    "CObjectEmpty2D": 20,
+    "CObjectMesh2D": 150,
+    "CObjectSprite": 136,
+    "CObjectText": 22
+  },
+  "keyBehaviors": {
+    "1/1": 305
+  },
+  "packages": [
+    {
+      "counts": {
+        "constant": 11,
+        "eligible": 61,
+        "keyed": 50,
+        "maskConsumerTracks": 2,
+        "maskProducerTracks": 0,
+        "observed": 61,
+        "tracksWithEligibilityChange": 49,
+        "ungated": 61,
+        "varying": 50
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "counts": {
+        "constant": 3,
+        "eligible": 19,
+        "keyed": 16,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 19,
+        "tracksWithEligibilityChange": 16,
+        "ungated": 19,
+        "varying": 16
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "counts": {
+        "constant": 8,
+        "eligible": 148,
+        "keyed": 140,
+        "maskConsumerTracks": 4,
+        "maskProducerTracks": 0,
+        "observed": 148,
+        "tracksWithEligibilityChange": 138,
+        "ungated": 148,
+        "varying": 140
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "counts": {
+        "eligible": 31,
+        "keyed": 31,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 31,
+        "tracksWithEligibilityChange": 30,
+        "ungated": 31,
+        "varying": 30
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "counts": {
+        "constant": 1,
+        "eligible": 65,
+        "keyed": 64,
+        "maskConsumerTracks": 2,
+        "maskProducerTracks": 0,
+        "observed": 66,
+        "protected": 1,
+        "tracksWithEligibilityChange": 51,
+        "ungated": 65,
+        "varying": 49
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "counts": {
+        "eligible": 4,
+        "keyed": 4,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 4,
+        "tracksWithEligibilityChange": 4,
+        "ungated": 4,
+        "varying": 4
+      },
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "scope": "AD discrete channel candidate; no native setter or pixel parity assertion",
+  "storedComparison": {
+    "constantMatchesStored": 23,
+    "constantTotal": 23,
+    "firstKeyMatchesStored": 105,
+    "keyedTotal": 305,
+    "lastKeyMatchesStored": 207
+  },
+  "totals": {
+    "constant": 23,
+    "eligible": 328,
+    "keyed": 305,
+    "maskConsumerTracks": 8,
+    "maskProducerTracks": 0,
+    "observed": 329,
+    "protected": 1,
+    "tracksWithEligibilityChange": 288,
+    "ungated": 328,
+    "varying": 289
+  },
+  "witnessMembershipChecks": 15,
+  "witnessSamples": 63,
+  "witnesses": [
+    {
+      "class": "CObjectEmpty2D",
+      "constant": null,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "flagsAfterActivation": 16385,
+      "keys": [
+        [
+          20.0,
+          0,
+          3
+        ],
+        [
+          20.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3537172,
+          "zone": null
+        }
+      ],
+      "object": 3537172,
+      "objectName": "map_flash_null",
+      "page": 4105020,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.5,
+          "value": 3
+        }
+      ],
+      "scene": 4349016,
+      "sceneFirst": 0.0,
+      "sceneLast": 20.5,
+      "sceneName": "minimap_show",
+      "sdf": 5906464,
+      "stored": 0,
+      "track": 611492
+    },
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          3.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4044960,
+          "zone": null
+        }
+      ],
+      "object": 4044960,
+      "objectName": "minimap_button",
+      "page": 4105020,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 1.75,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 3.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4345976,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "expand_map",
+      "sdf": 5906464,
+      "stored": 3,
+      "track": 610460
+    },
+    {
+      "class": "CObjectSprite",
+      "constant": null,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          0.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3912624,
+          "zone": null
+        }
+      ],
+      "object": 3912624,
+      "objectName": "minimap_flash_white_right",
+      "page": 4105020,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.25,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4338072,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "minimap_flash_expand",
+      "sdf": 5906464,
+      "stored": 3,
+      "track": 556772
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          0,
+          3
+        ],
+        [
+          0.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 4,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3668928,
+          "zone": null
+        }
+      ],
+      "object": 3668928,
+      "objectName": "2d_cardamage_red",
+      "page": 4105020,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 30.0,
+          "value": 3
+        }
+      ],
+      "scene": 4293080,
+      "sceneFirst": 0.0,
+      "sceneLast": 30.0,
+      "sceneName": "car_damage_display",
+      "sdf": 5906464,
+      "stored": 0,
+      "track": 510356
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          27.5,
+          0,
+          3
+        ],
+        [
+          28.0,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4725564,
+          "zone": null
+        }
+      ],
+      "object": 4725564,
+      "objectName": "selected",
+      "page": 5733696,
+      "pageName": "PauseMenu_PopUp",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 27.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 27.75,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 28.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 100.0,
+          "value": 3
+        }
+      ],
+      "scene": 5904512,
+      "sceneFirst": 0.0,
+      "sceneLast": 100.0,
+      "sceneName": "Main",
+      "sdf": 20029472,
+      "stored": 3,
+      "track": 380764
+    },
+    {
+      "class": "CObjectEmpty2D",
+      "constant": null,
+      "file": "GUI_Online(3).fchunk",
+      "flagsAfterActivation": 16385,
+      "keys": [
+        [
+          20.0,
+          0,
+          3
+        ],
+        [
+          20.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3535516,
+          "zone": null
+        }
+      ],
+      "object": 3535516,
+      "objectName": "map_flash_null",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.5,
+          "value": 3
+        }
+      ],
+      "scene": 4347360,
+      "sceneFirst": 0.0,
+      "sceneLast": 20.5,
+      "sceneName": "minimap_show",
+      "sdf": 8441888,
+      "stored": 0,
+      "track": 613076
+    },
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_Online(3).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          3.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4042356,
+          "zone": null
+        }
+      ],
+      "object": 4042356,
+      "objectName": "minimap_button",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 1.75,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 3.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4344320,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "expand_map",
+      "sdf": 8441888,
+      "stored": 3,
+      "track": 612044
+    },
+    {
+      "class": "CObjectSprite",
+      "constant": null,
+      "file": "GUI_Online(3).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          0.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3910968,
+          "zone": null
+        }
+      ],
+      "object": 3910968,
+      "objectName": "minimap_flash_white_right",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.25,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4336416,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "minimap_flash_expand",
+      "sdf": 8441888,
+      "stored": 3,
+      "track": 555428
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "GUI_Online(3).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          0,
+          3
+        ],
+        [
+          0.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 4,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3667272,
+          "zone": null
+        }
+      ],
+      "object": 3667272,
+      "objectName": "2d_cardamage_red",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 30.0,
+          "value": 3
+        }
+      ],
+      "scene": 4267712,
+      "sceneFirst": 0.0,
+      "sceneLast": 30.0,
+      "sceneName": "car_damage_display",
+      "sdf": 8441888,
+      "stored": 0,
+      "track": 511940
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "GUI_Permanent(3).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          19.5,
+          0,
+          3
+        ],
+        [
+          20.0,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 175604,
+          "zone": null
+        }
+      ],
+      "object": 175604,
+      "objectName": "selected",
+      "page": 189760,
+      "pageName": "Error_Message_With_Selection",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 19.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 19.75,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 20.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 80.0,
+          "value": 3
+        }
+      ],
+      "scene": 204760,
+      "sceneFirst": 0.0,
+      "sceneLast": 80.0,
+      "sceneName": "Main",
+      "sdf": 2658336,
+      "stored": 3,
+      "track": 13132
+    },
+    {
+      "class": "CObjectEmpty2D",
+      "constant": null,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "flagsAfterActivation": 16385,
+      "keys": [
+        [
+          20.0,
+          0,
+          3
+        ],
+        [
+          20.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3535516,
+          "zone": null
+        }
+      ],
+      "object": 3535516,
+      "objectName": "map_flash_null",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 20.5,
+          "value": 3
+        }
+      ],
+      "scene": 4347360,
+      "sceneFirst": 0.0,
+      "sceneLast": 20.5,
+      "sceneName": "minimap_show",
+      "sdf": 7712800,
+      "stored": 0,
+      "track": 613076
+    },
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          3.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4042356,
+          "zone": null
+        }
+      ],
+      "object": 4042356,
+      "objectName": "minimap_button",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 1.75,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 3.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4344320,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "expand_map",
+      "sdf": 7712800,
+      "stored": 3,
+      "track": 612044
+    },
+    {
+      "class": "CObjectSprite",
+      "constant": null,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          3,
+          3
+        ],
+        [
+          0.5,
+          0,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3910968,
+          "zone": null
+        }
+      ],
+      "object": 3910968,
+      "objectName": "minimap_flash_white_right",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 0.25,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 15.0,
+          "value": 0
+        }
+      ],
+      "scene": 4336416,
+      "sceneFirst": 0.0,
+      "sceneLast": 15.0,
+      "sceneName": "minimap_flash_expand",
+      "sdf": 7712800,
+      "stored": 3,
+      "track": 555428
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          0.0,
+          0,
+          3
+        ],
+        [
+          0.5,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 4,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3667272,
+          "zone": null
+        }
+      ],
+      "object": 3667272,
+      "objectName": "2d_cardamage_red",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": false,
+          "frame": 0.25,
+          "value": 0
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "baselineEligible": false,
+          "eligible": true,
+          "frame": 30.0,
+          "value": 3
+        }
+      ],
+      "scene": 4267712,
+      "sceneFirst": 0.0,
+      "sceneLast": 30.0,
+      "sceneName": "car_damage_display",
+      "sdf": 7712800,
+      "stored": 0,
+      "track": 511940
+    },
+    {
+      "class": "CObjectMesh2D",
+      "constant": null,
+      "file": "menusmaster(6).sp",
+      "flagsAfterActivation": 131073,
+      "keys": [
+        [
+          39.5,
+          0,
+          3
+        ],
+        [
+          40.0,
+          3,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 1458984,
+          "zone": null
+        }
+      ],
+      "object": 1458984,
+      "objectName": "selected",
+      "page": 1737432,
+      "pageName": "afterBuyPopUp",
+      "samples": [
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 0.0,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 39.5,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": false,
+          "frame": 39.75,
+          "value": 0
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 40.0,
+          "value": 3
+        },
+        {
+          "baselineEligible": true,
+          "eligible": true,
+          "frame": 55.0,
+          "value": 3
+        }
+      ],
+      "scene": 1789612,
+      "sceneFirst": 0.0,
+      "sceneLast": 55.0,
+      "sceneName": "Main",
+      "sdf": 2285600,
+      "stored": 3,
+      "track": 95564
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "counts": {
+    "CButton_pure_sound_controls": 348,
+    "back_total": 106,
+    "back_with_GoBackPage": 3,
+    "back_with_ChangePage": 0,
+    "back_no_callback": 8,
+    "CbuttonBackPage_pure_sound_controls": 71,
+    "CbuttonPage_pure_sound_controls": 50
+  },
+  "sounds": {
+    "('CbuttonBackPage', 2, 'Menu_select')": 14,
+    "('CButton', 2, 'Menu_select')": 273,
+    "('CButton', 0, 'Menu_move')": 4,
+    "('CbuttonPage', 2, 'Menu_select')": 38,
+    "('CbuttonBackPage', 2, 'Menu_back')": 49,
+    "('CButton', 2, 'Menu_back')": 5,
+    "('CbuttonPage', 0, 'Menu_move')": 5,
+    "('CButton', 2, 'Menu_Select')": 70,
+    "('CbuttonPage', 6, 'Menu_Move')": 1,
+    "('CbuttonPage', 2, 'Menu_Select')": 12,
+    "('CButton', 6, 'Menu_Move')": 7,
+    "('CButton', 0, 'Menu_Move')": 6,
+    "('CbuttonBackPage', 2, 'Menu_Select')": 8,
+    "('CbuttonBackPage', 0, 'Menu_move')": 1
+  },
+  "backNavigationCallbackExamples": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "chooseSaveSlot",
+      "button": "button6",
+      "calls": [
+        "ButtonSelect",
+        "PlaySoundEvent",
+        "GoBackPage",
+        "DoAction",
+        "ButtonGetObject",
+        "GetObjectWorldX",
+        "GetObjectWorldY",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "DoAction",
+        "PlaySoundEvent",
+        "ButtonGetObject",
+        "GetObjectWorldX",
+        "GetObjectWorldY",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel"
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "PC_JoinFriendsGame_PopUp",
+      "button": "Cancel",
+      "calls": [
+        "ButtonSelect",
+        "PlaySoundEvent",
+        "GoBackPage",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "PlaySoundEvent"
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "PC_SearchByTag_PopUp",
+      "button": "Cancel",
+      "calls": [
+        "ButtonSelect",
+        "PlaySoundEvent",
+        "GoBackPage",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "UpdateObjectChannel",
+        "PlaySoundEvent"
+      ]
+    }
+  ]
+}

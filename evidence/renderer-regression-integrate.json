@@ -1,0 +1,285 @@
+{
+  "platform": "linux",
+  "windowsGpuTested": false,
+  "csharpExecuted": false,
+  "cases": [
+    {
+      "name": "Reproduce screenshot missing-dependency state",
+      "pass": true,
+      "vertices": 1038,
+      "draws": 29,
+      "text": 0,
+      "missing": {
+        "missing localization ID": 10,
+        "CObjectSprite": 4,
+        "missing font atlas": 2
+      },
+      "files": 0,
+      "localizedStrings": 0,
+      "fontAtlases": 0
+    },
+    {
+      "name": "Restore original bitmap font and localization data",
+      "pass": true,
+      "vertices": 1842,
+      "draws": 163,
+      "text": 12,
+      "missing": {
+        "CObjectSprite": 4
+      },
+      "files": 3,
+      "localizedStrings": 6565,
+      "fontAtlases": 3
+    },
+    {
+      "name": "Authored Main end pose",
+      "pass": true,
+      "vertices": 1074,
+      "draws": 104,
+      "text": 8,
+      "missing": {},
+      "files": 3,
+      "localizedStrings": 6565,
+      "fontAtlases": 3
+    },
+    {
+      "name": "Explicit authored selection button1",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button2",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button4",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button5",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button7",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button8",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Explicit authored selection button9",
+      "pass": true,
+      "vertices": 1104,
+      "conflicts": 0,
+      "skipped": {}
+    },
+    {
+      "name": "Frame clamping and invalid-scene rejection",
+      "pass": true,
+      "scene": "Main",
+      "first": 0,
+      "last": 75
+    },
+    {
+      "name": "Queued layout preview, repeated drag and scene projection",
+      "pass": true,
+      "position": [
+        0.46000704169273376,
+        0.4421299397945404
+      ],
+      "second": [
+        0.4725070595741272,
+        0.45324113965034485
+      ],
+      "sourceUnchanged": true
+    },
+    {
+      "name": "Exact restoration after clearing preview edits",
+      "pass": true
+    },
+    {
+      "name": "Coordinated ChallengeBrowser fixture index 0",
+      "pass": true,
+      "vertices": 3006,
+      "draws": 264,
+      "report": {
+        "count": 3,
+        "index": 0,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 27,
+        "omittedPanelFormats": [],
+        "selectedItemState": 4,
+        "actionSteps": 158,
+        "visibilityWrites": 6,
+        "frame": 0,
+        "internalTitles": 3,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Coordinated ChallengeBrowser fixture index 1",
+      "pass": true,
+      "vertices": 2922,
+      "draws": 244,
+      "report": {
+        "count": 3,
+        "index": 1,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 27,
+        "omittedPanelFormats": [],
+        "selectedItemState": 4,
+        "actionSteps": 158,
+        "visibilityWrites": 6,
+        "frame": 14.736842155456543,
+        "internalTitles": 3,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Coordinated ChallengeBrowser fixture index 2",
+      "pass": true,
+      "vertices": 2697,
+      "draws": 210,
+      "report": {
+        "count": 3,
+        "index": 2,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 27,
+        "omittedPanelFormats": [],
+        "selectedItemState": 4,
+        "actionSteps": 176,
+        "visibilityWrites": 6,
+        "frame": 29.473684310913086,
+        "internalTitles": 3,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Coordinated ItemBrowser fixture index 0",
+      "pass": true,
+      "vertices": 8286,
+      "draws": 308,
+      "report": {
+        "count": 3,
+        "index": 0,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 24,
+        "omittedPanelFormats": [
+          "Spr3D.browserPanelBG%d_UL"
+        ],
+        "selectedItemState": 2,
+        "actionSteps": 347,
+        "visibilityWrites": 68,
+        "frame": 0,
+        "internalTitles": 0,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Coordinated ItemBrowser fixture index 1",
+      "pass": true,
+      "vertices": 8274,
+      "draws": 300,
+      "report": {
+        "count": 3,
+        "index": 1,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 24,
+        "omittedPanelFormats": [
+          "Spr3D.browserPanelBG%d_UL"
+        ],
+        "selectedItemState": 1,
+        "actionSteps": 335,
+        "visibilityWrites": 66,
+        "frame": 14.736842155456543,
+        "internalTitles": 0,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Coordinated ItemBrowser fixture index 2",
+      "pass": true,
+      "vertices": 3015,
+      "draws": 185,
+      "report": {
+        "count": 3,
+        "index": 2,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 24,
+        "omittedPanelFormats": [
+          "Spr3D.browserPanelBG%d_UL"
+        ],
+        "selectedItemState": 4,
+        "actionSteps": 364,
+        "visibilityWrites": 66,
+        "frame": 29.473684310913086,
+        "internalTitles": 0,
+        "scope": "explicit offline fixture; preview only"
+      }
+    },
+    {
+      "name": "Dependency search avoids ambiguous language and optional spool auto-selection",
+      "pass": true
+    }
+  ]
+}

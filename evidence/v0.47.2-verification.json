@@ -1,0 +1,63 @@
+{
+  "version": "0.47.2",
+  "baselineSha256": "206590a2788289b5fe4e55ea4b11ff78f0a39e479e83190188aa0e5568b20c94",
+  "independent": {
+    "resourcesMatched": 13,
+    "manualActions": 412,
+    "conditionDonors": 142,
+    "conditionCompatiblePages": 6,
+    "conditionTargets": 13,
+    "branchContainingActions": 527,
+    "branchShapes": 228,
+    "branchTargets": 8,
+    "conditionReferenceOutputs": 6,
+    "branchReferenceOutputs": 6,
+    "branchOutcomeTraces": 12,
+    "packagesWithReferenceOutputs": [
+      "GUI_FilmDirector(2).fchunk",
+      "GUI_Online(3).fchunk",
+      "GUI_SinglePlayer(3).fchunk"
+    ]
+  },
+  "static": {
+    "baselineFiles": 668,
+    "baselineFilesUnchanged": 661,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceLogic.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceLogicPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFilesIncludingVerification": [
+      "Core/ConditionalActionCompiler.cs",
+      "Core/ConditionalBranchCompiler.cs",
+      "README_WPF_v0.47.2.md",
+      "Tests/ConditionalActionTests.cs",
+      "Tests/ConditionalBranchTests.cs",
+      "evidence/v0.47.2-branch-reference.json",
+      "evidence/v0.47.2-condition-audit.json",
+      "evidence/v0.47.2-condition-reference.json",
+      "evidence/v0.47.2-verification.json"
+    ],
+    "nativeFilesChanged": 0,
+    "nativeAbi": "0x0002000C",
+    "managedAcceptanceGroupsRegistered": 98,
+    "historicalGroupsPreserved": 96,
+    "runtimeJsPyHtmlNewFiles": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (SDK unavailable)",
+    "managedAcceptance": "not run",
+    "WPF": "not run (Windows unavailable)",
+    "game": "not run"
+  },
+  "limitations": [
+    "bounded same-page cache-free variable/integer condition",
+    "terminal if/else over a private linear list",
+    "no generalized expressions, variable authoring, nonlinear append or indirect recursion protection",
+    "no game verification; create-then-condition managed test registered but not executed"
+  ]
+}

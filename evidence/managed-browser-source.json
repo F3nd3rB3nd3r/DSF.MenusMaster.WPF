@@ -1,0 +1,44 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Core/DSF.MenusMaster.Core.csproj",
+    "Core/DependencyDiscovery.cs",
+    "Core/RenderCamera.cs",
+    "Core/RenderGeometry.cs",
+    "Editor/ManagedPreview.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/BrowserCatalog.json",
+    "Core/ManagedBrowser.cs",
+    "Editor/ManagedBrowserWindow.cs",
+    "README_WPF_MANAGED_BROWSER_UPDATE.md",
+    "Tests/ManagedBrowserTests.cs",
+    "Tests/managed-browser-oracle.js",
+    "Tests/managed-browser-packets.js",
+    "Tests/verify-managed-browser.py",
+    "evidence/managed-browser-action-regression.json",
+    "evidence/managed-browser-independent.json",
+    "evidence/managed-browser-oracle.json",
+    "evidence/managed-browser-packets.json",
+    "evidence/managed-browser-source.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

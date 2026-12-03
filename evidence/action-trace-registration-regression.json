@@ -1,0 +1,61 @@
+{
+  "cases": [
+    {
+      "name": "Main Menu pageIn complete trace",
+      "pass": true,
+      "calls": 5,
+      "visibility": [
+        {
+          "object": 5422640,
+          "name": "Text.Split_Screen",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "MediaSelect showArrows trace",
+      "pass": true,
+      "calls": 10,
+      "visibility": 4,
+      "texts": 1
+    },
+    {
+      "name": "Unsupported initialization stops without committing",
+      "pass": true,
+      "error": "0x18d0f4: 0x18cf54: 0x189d94: Unsupported callback ButtonEnable",
+      "calls": 25
+    },
+    {
+      "name": "Original vs queued sound-event trace",
+      "pass": true,
+      "original": {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_select"
+        ]
+      },
+      "modified": {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_move"
+        ]
+      },
+      "originalCompleted": false,
+      "modifiedCompleted": false
+    },
+    {
+      "name": "No original file mutation",
+      "pass": true
+    },
+    {
+      "name": "Fixture cannot override selected scope",
+      "pass": true
+    },
+    {
+      "name": "Invalid action identity rejected",
+      "pass": true
+    }
+  ]
+}

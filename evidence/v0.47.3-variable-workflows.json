@@ -1,0 +1,277 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "name": "V473_TestState",
+          "initial": -7
+        }
+      },
+      {
+        "appendIntegerAssignment": {
+          "sdf": 5906464,
+          "page": 4105020,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "value": 23
+        }
+      },
+      {
+        "setNamedIntegerCondition": {
+          "sdf": 5906464,
+          "page": 4105020,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "literal": -7,
+          "comparison": 14
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 5906464,
+          "page": 4105020,
+          "name": "V473_SecondState",
+          "initial": 17
+        }
+      }
+    ],
+    "action": 4040,
+    "actionPageName": "Master",
+    "firstPageName": "grain_and_scratches",
+    "assignmentItem": 4759336,
+    "hashes": [
+      "9edd941edce9e9dc73bac4aebe17718adf26e3ecf499d9a4fcfc6d3e3df197b7",
+      "ce3caac3ad75e6766f9c0aa7e73085294bde1aed8df293f592f683b75fcbb367",
+      "2f44d2fdd1e6e8b97e6fe844606856cd4626365f880d28f96bc6927f98def7ea",
+      "b4c3f4d3129e67f5c19f50a2d1d64a127fde1ec112a451ec5383cedea95e8c57"
+    ],
+    "outputSha": "b4c3f4d3129e67f5c19f50a2d1d64a127fde1ec112a451ec5383cedea95e8c57",
+    "outputBytes": 13295616,
+    "finalReference": 4762436,
+    "secondRetargetedSlots": 2925
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 28655648,
+          "page": 460644,
+          "name": "V473_TestState",
+          "initial": -7
+        }
+      },
+      {
+        "appendIntegerAssignment": {
+          "sdf": 28655648,
+          "page": 460644,
+          "name": "back",
+          "variable": "V473_TestState",
+          "value": 23
+        }
+      },
+      {
+        "setNamedIntegerCondition": {
+          "sdf": 28655648,
+          "page": 460644,
+          "name": "back",
+          "variable": "V473_TestState",
+          "literal": -7,
+          "comparison": 14
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 28655648,
+          "page": 460644,
+          "name": "V473_SecondState",
+          "initial": 17
+        }
+      }
+    ],
+    "action": 1752,
+    "actionPageName": "ChapterSelect",
+    "firstPageName": "ChapterSelect",
+    "assignmentItem": 586684,
+    "hashes": [
+      "17adef21fa56c88051d0b22de202ed387712fa044011eb155d8dbc8a90e644be",
+      "32316b788c5572347be817bc0dffeb706fefb23f3d02bdd4b8384e7c9defd275",
+      "ccf257fadde49bc9e85cbdafb52e673940d42e5bde745d972a0b401e303ce19f",
+      "059bd27994d0736b44ea105da719cd3de65a92b2ef9dbb9827dfe679655bf784"
+    ],
+    "outputSha": "059bd27994d0736b44ea105da719cd3de65a92b2ef9dbb9827dfe679655bf784",
+    "outputBytes": 29376512,
+    "finalReference": 587040,
+    "secondRetargetedSlots": 231
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "name": "V473_TestState",
+          "initial": 0
+        }
+      },
+      {
+        "appendIntegerAssignment": {
+          "sdf": 8441888,
+          "page": 4103048,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "value": 23
+        }
+      },
+      {
+        "setNamedIntegerCondition": {
+          "sdf": 8441888,
+          "page": 4103048,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "literal": 0,
+          "comparison": 14
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 8441888,
+          "page": 4103048,
+          "name": "V473_SecondState",
+          "initial": 17
+        }
+      }
+    ],
+    "action": 3720,
+    "actionPageName": "Master",
+    "firstPageName": "grain_and_scratches",
+    "assignmentItem": 4759472,
+    "hashes": [
+      "9699f115cf4971fa733c8abeacba688a6f07a7f0effc37bee69a1afda824d10e",
+      "93e22d479afc68cca130d28296e3a2ec59ef9098f9a0b609d894acc57a19de8e",
+      "5bebd03d36759c031d8688b528bc9daa3da5b222cc278046ebb3ce25b9ced0c7",
+      "0430cae32e3fce1bb86e49330bb5f7a0537edc6f6d79389efc5e8b5f50d3ac27"
+    ],
+    "outputSha": "0430cae32e3fce1bb86e49330bb5f7a0537edc6f6d79389efc5e8b5f50d3ac27",
+    "outputBytes": 26075136,
+    "finalReference": 4762572,
+    "secondRetargetedSlots": 2925
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 2949152,
+          "page": 817096,
+          "name": "V473_TestState",
+          "initial": 0
+        }
+      },
+      {
+        "appendIntegerAssignment": {
+          "sdf": 2949152,
+          "page": 817728,
+          "name": "HIDE_Xbox",
+          "variable": "V473_TestState",
+          "value": 23
+        }
+      },
+      {
+        "setNamedIntegerCondition": {
+          "sdf": 2949152,
+          "page": 817728,
+          "name": "HIDE_Xbox",
+          "variable": "V473_TestState",
+          "literal": 0,
+          "comparison": 14
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 2949152,
+          "page": 817728,
+          "name": "V473_SecondState",
+          "initial": 17
+        }
+      }
+    ],
+    "action": 3220,
+    "actionPageName": "Error_Message",
+    "firstPageName": "backgroundMain",
+    "assignmentItem": 994808,
+    "hashes": [
+      "a88c70df8106ece2c77540cb7887ccc7e73c6fc973793f8735d4a50ffee199b4",
+      "ed6452ef81adbe05d15e2b96a2623ea5f56010834cbd1e313efcc0db858639d1",
+      "e63d2cb90a5a21eaea5c122bbd00e46b659a0d73894b818082a21a2342462f3c",
+      "bc93f75919bad498f58aee7224ce29925ab7aac0263dae055f07ddc71280c808"
+    ],
+    "outputSha": "bc93f75919bad498f58aee7224ce29925ab7aac0263dae055f07ddc71280c808",
+    "outputBytes": 4186112,
+    "finalReference": 995204,
+    "secondRetargetedSlots": 428
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "name": "V473_TestState",
+          "initial": -7
+        }
+      },
+      {
+        "appendIntegerAssignment": {
+          "sdf": 7712800,
+          "page": 4103048,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "value": 23
+        }
+      },
+      {
+        "setNamedIntegerCondition": {
+          "sdf": 7712800,
+          "page": 4103048,
+          "name": "EVENT_Expand_Map",
+          "variable": "V473_TestState",
+          "literal": -7,
+          "comparison": 14
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 7712800,
+          "page": 4103048,
+          "name": "V473_SecondState",
+          "initial": 17
+        }
+      }
+    ],
+    "action": 3720,
+    "actionPageName": "Master",
+    "firstPageName": "grain_and_scratches",
+    "assignmentItem": 4759472,
+    "hashes": [
+      "51deaf51cbabcc209e5e9fd1236f373b726104b1a0f349e92b096596e9125ab3",
+      "b33beeeb52b33d5e589848a5c25e73dc59d6e54adecbc55575e62f579a3c4ca3",
+      "8c3ec2f0663a97958cbe797d3b7b5ed585697840428dc6ddba7813fc98c35715",
+      "b3c7e186f70ca547e35d7979e0f7d71e3789c5db5e3ec5019a9944242361a060"
+    ],
+    "outputSha": "b3c7e186f70ca547e35d7979e0f7d71e3789c5db5e3ec5019a9944242361a060",
+    "outputBytes": 16842752,
+    "finalReference": 4762572,
+    "secondRetargetedSlots": 2925
+  }
+]

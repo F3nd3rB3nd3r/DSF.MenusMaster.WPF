@@ -1,0 +1,34 @@
+<Project>
+  <!-- CMake remains the single source of truth for the renderer. The original
+       Build.ps1 flow does not opt in to this separate development build. -->
+  <PropertyGroup>
+    <DsfBuildNativeRenderer Condition="'$(DsfBuildNativeRenderer)' == '' and '$(BuildingInsideVisualStudio)' == 'true'">true</DsfBuildNativeRenderer>
+    <DsfBuildNativeRenderer Condition="'$(DsfBuildNativeRenderer)' == ''">false</DsfBuildNativeRenderer>
+    <DsfCMakeExe Condition="'$(DsfCMakeExe)' == ''">cmake</DsfCMakeExe>
+    <DsfNativeSourceDir>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory).'))</DsfNativeSourceDir>
+    <DsfNativeBuildDir Condition="'$(DsfNativeBuildDir)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../build/native-vs'))</DsfNativeBuildDir>
+    <DsfNativeGeneratorArgs Condition="'$(DsfNativeGenerator)' != ''">-G &quot;$(DsfNativeGenerator)&quot;</DsfNativeGeneratorArgs>
+    <!-- Native source changes are invisible to the managed fast up-to-date check. -->
+    <DisableFastUpToDateCheck Condition="'$(DsfBuildNativeRenderer)' == 'true'">true</DisableFastUpToDateCheck>
+  </PropertyGroup>
+  <Target Name="BuildDsfNativeRenderer" AfterTargets="Build"
+          Condition="'$(DsfBuildNativeRenderer)' == 'true' and '$(DesignTimeBuild)' != 'true' and '$(IsCrossTargetingBuild)' != 'true'">
+    <Error Condition="'$(OS)' != 'Windows_NT'" Text="The native renderer requires Windows and the x64 Visual C++ toolchain." />
+    <Error Condition="'$(Configuration)' != 'Debug' and '$(Configuration)' != 'Release'" Text="Use Debug or Release for the native renderer." />
+    <Error Condition="'$(TargetDir)' == ''" Text="Cannot determine the editor output directory." />
+    <Message Importance="high" Text="Building x64 DSF renderer through CMake ($(Configuration))" />
+    <Exec Command="&quot;$(DsfCMakeExe)&quot; -S &quot;$(DsfNativeSourceDir)&quot; -B &quot;$(DsfNativeBuildDir)&quot; -A x64 $(DsfNativeGeneratorArgs)" WorkingDirectory="$(DsfNativeSourceDir)" />
+    <Exec Command="&quot;$(DsfCMakeExe)&quot; --build &quot;$(DsfNativeBuildDir)&quot; --config $(Configuration) --target DSFMenusD3D9" WorkingDirectory="$(DsfNativeSourceDir)" />
+    <PropertyGroup>
+      <_DsfNativeDll>$(DsfNativeBuildDir)/$(Configuration)/DSFMenusD3D9_v2.dll</_DsfNativeDll>
+      <_DsfNativePdb>$(DsfNativeBuildDir)/$(Configuration)/DSFMenusD3D9_v2.pdb</_DsfNativePdb>
+    </PropertyGroup>
+    <Error Condition="!Exists('$(_DsfNativeDll)')" Text="CMake did not produce the expected versioned renderer DLL: $(_DsfNativeDll)" />
+    <Copy SourceFiles="$(_DsfNativeDll)" DestinationFolder="$(TargetDir)" />
+    <Copy Condition="Exists('$(_DsfNativePdb)')" SourceFiles="$(_DsfNativePdb)" DestinationFolder="$(TargetDir)" />
+    <ItemGroup>
+      <FileWrites Include="$(TargetDir)DSFMenusD3D9_v2.dll" />
+      <FileWrites Include="$(TargetDir)DSFMenusD3D9_v2.pdb" Condition="Exists('$(_DsfNativePdb)')" />
+    </ItemGroup>
+  </Target>
+</Project>

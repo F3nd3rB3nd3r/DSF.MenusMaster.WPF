@@ -1,0 +1,89 @@
+{
+  "scope": "independent binary scene, track, key and schedule audit",
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "pages": 37,
+      "scenes": 565,
+      "omitted_tracks": 2283,
+      "tracks": 12085,
+      "keys": 38204,
+      "scheduled_events": 2722,
+      "mask_zones": 25,
+      "unmatched": 4,
+      "unsupported_pages": 0
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "pages": 92,
+      "scenes": 496,
+      "omitted_tracks": 2889,
+      "tracks": 3932,
+      "keys": 3393,
+      "scheduled_events": 2757,
+      "mask_zones": 23,
+      "unmatched": 1,
+      "unsupported_pages": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "pages": 74,
+      "scenes": 1376,
+      "omitted_tracks": 2346,
+      "tracks": 22838,
+      "keys": 69753,
+      "scheduled_events": 7293,
+      "mask_zones": 52,
+      "unmatched": 4,
+      "unsupported_pages": 1
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "pages": 34,
+      "scenes": 120,
+      "omitted_tracks": 417,
+      "tracks": 1037,
+      "keys": 1294,
+      "scheduled_events": 534,
+      "mask_zones": 1,
+      "unmatched": 1,
+      "unsupported_pages": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "pages": 41,
+      "scenes": 774,
+      "omitted_tracks": 1913,
+      "tracks": 11775,
+      "keys": 38718,
+      "scheduled_events": 3555,
+      "mask_zones": 37,
+      "unmatched": 4,
+      "unsupported_pages": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "pages": 19,
+      "scenes": 58,
+      "omitted_tracks": 726,
+      "tracks": 853,
+      "keys": 1169,
+      "scheduled_events": 530,
+      "mask_zones": 0,
+      "unmatched": 0,
+      "unsupported_pages": 0
+    }
+  ],
+  "csharpExecuted": false,
+  "totals": {
+    "pages": 297,
+    "scenes": 3389,
+    "omitted_tracks": 10574,
+    "tracks": 52520,
+    "keys": 152531,
+    "scheduled_events": 17391,
+    "mask_zones": 138,
+    "unmatched": 14,
+    "unsupported_pages": 1
+  }
+}

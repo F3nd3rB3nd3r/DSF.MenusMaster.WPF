@@ -1,0 +1,1589 @@
+{
+  "counts": {
+    "blocks": 12,
+    "depthTargetsExcluded": 2066,
+    "descendantTargetsExcluded": 272,
+    "eligibleDestinationPairs": 16473,
+    "eligibleObjects": 198,
+    "eligiblePages": 17,
+    "hierarchyAcceptedPages": 297,
+    "maxSubtreeMembers": 71,
+    "multiSceneEligibleObjects": 194,
+    "objects": 20372,
+    "pages": 297
+  },
+  "files": [
+    {
+      "counts": {
+        "blocks": 2,
+        "depthTargetsExcluded": 18,
+        "descendantTargetsExcluded": 18,
+        "eligibleDestinationPairs": 1209,
+        "eligibleObjects": 15,
+        "eligiblePages": 1,
+        "hierarchyAcceptedPages": 37,
+        "maxSubtreeMembers": 25,
+        "multiSceneEligibleObjects": 15,
+        "objects": 2777,
+        "pages": 37
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "depthTargetsExcluded": 0,
+        "descendantTargetsExcluded": 41,
+        "eligibleDestinationPairs": 698,
+        "eligibleObjects": 37,
+        "eligiblePages": 6,
+        "hierarchyAcceptedPages": 92,
+        "maxSubtreeMembers": 71,
+        "multiSceneEligibleObjects": 36,
+        "objects": 4728,
+        "pages": 92
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "counts": {
+        "blocks": 3,
+        "depthTargetsExcluded": 2030,
+        "descendantTargetsExcluded": 181,
+        "eligibleDestinationPairs": 13232,
+        "eligibleObjects": 117,
+        "eligiblePages": 5,
+        "hierarchyAcceptedPages": 74,
+        "maxSubtreeMembers": 65,
+        "multiSceneEligibleObjects": 116,
+        "objects": 7514,
+        "pages": 74
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "hierarchyAcceptedPages": 34,
+        "objects": 564,
+        "pages": 34
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "depthTargetsExcluded": 18,
+        "descendantTargetsExcluded": 32,
+        "eligibleDestinationPairs": 1334,
+        "eligibleObjects": 29,
+        "eligiblePages": 5,
+        "hierarchyAcceptedPages": 41,
+        "maxSubtreeMembers": 31,
+        "multiSceneEligibleObjects": 27,
+        "objects": 3631,
+        "pages": 41
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "counts": {
+        "blocks": 1,
+        "hierarchyAcceptedPages": 19,
+        "objects": 1158,
+        "pages": 19
+      },
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "scope": "AD only; nonterminal subtree cross-parent moves; structural screening and independent fixed-size pointer rewrites; native execution not tested",
+  "version": "0.76.2",
+  "witnesses": [
+    {
+      "changes": [
+        {
+          "new": 3657268,
+          "old": 3527540,
+          "slot": 3247844
+        },
+        {
+          "new": 3527540,
+          "old": 3527368,
+          "slot": 3253972
+        },
+        {
+          "new": 3527368,
+          "old": 3657268,
+          "slot": 3254856
+        },
+        {
+          "new": 3524444,
+          "old": 3525132,
+          "slot": 3527428
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3527368
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "head",
+      "members": [
+        3527368,
+        3639460
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3527368,
+        3657268,
+        3657480
+      ],
+      "newSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527540
+      ],
+      "object": 3527368,
+      "oldDestinationOrder": [
+        3657268,
+        3657480
+      ],
+      "oldIndex": 5,
+      "oldParent": 3525132,
+      "oldSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527368,
+        3527540
+      ],
+      "outputSha": "57257809c574975b1b0a1c430ca537408378590c669a0ce302635bb91a335169",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3524444,
+      "sceneCount": 481,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 3657480,
+          "old": 3527540,
+          "slot": 3247844
+        },
+        {
+          "new": 3527540,
+          "old": 3527368,
+          "slot": 3253972
+        },
+        {
+          "new": 3527368,
+          "old": 3657480,
+          "slot": 3254868
+        },
+        {
+          "new": 3524444,
+          "old": 3525132,
+          "slot": 3527428
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3527368
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "height": 2,
+      "index": 1,
+      "kind": "interior",
+      "members": [
+        3527368,
+        3639460
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3657268,
+        3527368,
+        3657480
+      ],
+      "newSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527540
+      ],
+      "object": 3527368,
+      "oldDestinationOrder": [
+        3657268,
+        3657480
+      ],
+      "oldIndex": 5,
+      "oldParent": 3525132,
+      "oldSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527368,
+        3527540
+      ],
+      "outputSha": "9793e818a17b30724d541c4453f6e35ce52a24978e95942e530a70ce886fd60e",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3524444,
+      "sceneCount": 481,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 3780520,
+          "old": 3527540,
+          "slot": 3247844
+        },
+        {
+          "new": 3527540,
+          "old": 3527368,
+          "slot": 3253972
+        },
+        {
+          "new": 3527368,
+          "old": 3780520,
+          "slot": 3254872
+        },
+        {
+          "new": 3524616,
+          "old": 3525132,
+          "slot": 3527428
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3527368
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "sourceInterior",
+      "members": [
+        3527368,
+        3639460
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3527368,
+        3780520,
+        3780716,
+        3780912,
+        3781108,
+        3781304,
+        3781500,
+        3781696,
+        3781892,
+        3782088,
+        3782284,
+        3782480,
+        3782676,
+        3782872,
+        3783068,
+        3783264,
+        3783460,
+        3783656,
+        3783852,
+        3784048,
+        3784244,
+        3784440,
+        3784636,
+        3784832
+      ],
+      "newSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527540
+      ],
+      "object": 3527368,
+      "oldDestinationOrder": [
+        3780520,
+        3780716,
+        3780912,
+        3781108,
+        3781304,
+        3781500,
+        3781696,
+        3781892,
+        3782088,
+        3782284,
+        3782480,
+        3782676,
+        3782872,
+        3783068,
+        3783264,
+        3783460,
+        3783656,
+        3783852,
+        3784048,
+        3784244,
+        3784440,
+        3784636,
+        3784832
+      ],
+      "oldIndex": 5,
+      "oldParent": 3525132,
+      "oldSourceOrder": [
+        3525304,
+        3525820,
+        3525992,
+        3526164,
+        3526680,
+        3527368,
+        3527540
+      ],
+      "outputSha": "670e556b773ae63d37cf139734c1d7d96a92707211c9afce168163b8aece5149",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3524616,
+      "sceneCount": 481,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 3528228,
+          "old": 3527884,
+          "slot": 3247848
+        },
+        {
+          "new": 3657268,
+          "old": 3528228,
+          "slot": 3247860
+        },
+        {
+          "new": 3527884,
+          "old": 3657268,
+          "slot": 3254856
+        },
+        {
+          "new": 3524444,
+          "old": 3527712,
+          "slot": 3527944
+        }
+      ],
+      "depthExcludedTargets": [
+        3527196,
+        3540784
+      ],
+      "descendantTargets": [
+        3527884,
+        3528056
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "height": 3,
+      "index": 0,
+      "kind": "nested",
+      "members": [
+        3527884,
+        3528056,
+        3639672,
+        3639884,
+        3640096,
+        3640308,
+        3640520,
+        3640732,
+        3640944,
+        3822072,
+        3986500,
+        3986816
+      ],
+      "name": "dare_list_pos_6",
+      "newDestinationOrder": [
+        3527884,
+        3657268,
+        3657480
+      ],
+      "newSourceOrder": [
+        3528228,
+        3528400,
+        3528572,
+        3529260,
+        3529948,
+        3822856
+      ],
+      "object": 3527884,
+      "oldDestinationOrder": [
+        3657268,
+        3657480
+      ],
+      "oldIndex": 0,
+      "oldParent": 3527712,
+      "oldSourceOrder": [
+        3527884,
+        3528228,
+        3528400,
+        3528572,
+        3529260,
+        3529948,
+        3822856
+      ],
+      "outputSha": "14a33d54cd6d63d3fa9c2c5e6e3c172840641e7149e0f5ef88b8c7464947a135",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3524444,
+      "sceneCount": 481,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 4394872,
+          "old": 4713904,
+          "slot": 3587472
+        },
+        {
+          "new": 4395044,
+          "old": 4394872,
+          "slot": 3587912
+        },
+        {
+          "new": 4713904,
+          "old": 4395044,
+          "slot": 3587924
+        },
+        {
+          "new": 4394012,
+          "old": 4394700,
+          "slot": 4394932
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        4394872
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "head",
+      "members": [
+        4394872,
+        4745916
+      ],
+      "name": "Null_deselected",
+      "newDestinationOrder": [
+        4394872,
+        4713904,
+        4714116,
+        4717508,
+        4740828
+      ],
+      "newSourceOrder": [
+        4395044
+      ],
+      "object": 4394872,
+      "oldDestinationOrder": [
+        4713904,
+        4714116,
+        4717508,
+        4740828
+      ],
+      "oldIndex": 0,
+      "oldParent": 4394700,
+      "oldSourceOrder": [
+        4394872,
+        4395044
+      ],
+      "outputSha": "70300d1f35d4ca35418452b44aec2b7f62852c060928346a0861d06cb8c83ff4",
+      "page": 5742860,
+      "pageName": "ChallengeBrowser",
+      "parent": 4394012,
+      "sceneCount": 13,
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 4394872,
+          "old": 4714116,
+          "slot": 3587484
+        },
+        {
+          "new": 4395044,
+          "old": 4394872,
+          "slot": 3587912
+        },
+        {
+          "new": 4714116,
+          "old": 4395044,
+          "slot": 3587924
+        },
+        {
+          "new": 4394012,
+          "old": 4394700,
+          "slot": 4394932
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        4394872
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "height": 2,
+      "index": 1,
+      "kind": "interior",
+      "members": [
+        4394872,
+        4745916
+      ],
+      "name": "Null_deselected",
+      "newDestinationOrder": [
+        4713904,
+        4394872,
+        4714116,
+        4717508,
+        4740828
+      ],
+      "newSourceOrder": [
+        4395044
+      ],
+      "object": 4394872,
+      "oldDestinationOrder": [
+        4713904,
+        4714116,
+        4717508,
+        4740828
+      ],
+      "oldIndex": 0,
+      "oldParent": 4394700,
+      "oldSourceOrder": [
+        4394872,
+        4395044
+      ],
+      "outputSha": "2d1bd96da84b153318d9e2d6587236f6c4d2885fa4af5901bf692754c27a2f8f",
+      "page": 5742860,
+      "pageName": "ChallengeBrowser",
+      "parent": 4394012,
+      "sceneCount": 13,
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 4401064,
+          "old": 4400892,
+          "slot": 3600100
+        },
+        {
+          "new": 5363232,
+          "old": 4401064,
+          "slot": 3600108
+        },
+        {
+          "new": 4400892,
+          "old": 5363232,
+          "slot": 3600272
+        },
+        {
+          "new": 4401064,
+          "old": 4400720,
+          "slot": 4400952
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        4400892
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "height": 3,
+      "index": 0,
+      "kind": "sourceInterior",
+      "members": [
+        4400892,
+        4775384,
+        4775596,
+        4775808,
+        4776020,
+        5361336,
+        5361652,
+        5361968,
+        5362284,
+        5362600,
+        5362916,
+        5370184,
+        5370500,
+        5370816,
+        5371132,
+        5371448,
+        5371764,
+        5372080,
+        5372396,
+        5372712,
+        5373028,
+        5373344,
+        5373660,
+        5373976,
+        5374292,
+        5374608,
+        5374924,
+        5375240,
+        5375556,
+        5375872,
+        5468460
+      ],
+      "name": "Preset_PS3",
+      "newDestinationOrder": [
+        4400892,
+        5363232,
+        5363864,
+        5364496,
+        5365128,
+        5365760,
+        5366392,
+        5366708,
+        5367024,
+        5367340,
+        5367656,
+        5367972,
+        5368288,
+        5376504,
+        5377136,
+        5377768,
+        5378400,
+        5378716,
+        4776232,
+        4759272,
+        4759484,
+        4759696
+      ],
+      "newSourceOrder": [
+        4900440,
+        4401064
+      ],
+      "object": 4400892,
+      "oldDestinationOrder": [
+        5363232,
+        5363864,
+        5364496,
+        5365128,
+        5365760,
+        5366392,
+        5366708,
+        5367024,
+        5367340,
+        5367656,
+        5367972,
+        5368288,
+        5376504,
+        5377136,
+        5377768,
+        5378400,
+        5378716,
+        4776232,
+        4759272,
+        4759484,
+        4759696
+      ],
+      "oldIndex": 1,
+      "oldParent": 4400720,
+      "oldSourceOrder": [
+        4900440,
+        4400892,
+        4401064
+      ],
+      "outputSha": "463b984d0b8767bbf2708e1682a1498b0ed8f12c07269f54befe5723cf876d13",
+      "page": 5744756,
+      "pageName": "ControllerOverlays_Presets",
+      "parent": 4401064,
+      "sceneCount": 1,
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 376100,
+          "old": 424968,
+          "slot": 341428
+        },
+        {
+          "new": 376616,
+          "old": 376100,
+          "slot": 342156
+        },
+        {
+          "new": 424968,
+          "old": 376616,
+          "slot": 342168
+        },
+        {
+          "new": 376616,
+          "old": 375928,
+          "slot": 376160
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        376100,
+        376272,
+        376444
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "height": 4,
+      "index": 0,
+      "kind": "nested",
+      "members": [
+        376100,
+        376272,
+        376444,
+        398068,
+        398280,
+        398492,
+        398704,
+        398916,
+        399128,
+        399340,
+        399552,
+        405336,
+        405532,
+        410748,
+        411064,
+        411380,
+        411696,
+        412012,
+        412328,
+        412644,
+        412960,
+        413276,
+        413592,
+        413908,
+        414224,
+        414540,
+        414856,
+        415172,
+        415488,
+        415804,
+        416120,
+        416436,
+        416752,
+        417068,
+        417384,
+        417700,
+        418964,
+        419280,
+        419596,
+        419912,
+        420228,
+        420544,
+        420860,
+        421176,
+        421492,
+        421808,
+        422124,
+        422440,
+        422756,
+        423072,
+        423388,
+        423704,
+        424020,
+        424336,
+        424652,
+        429392,
+        429708,
+        430024,
+        430340,
+        430656,
+        430972,
+        431288,
+        431604,
+        431920,
+        432236,
+        432552,
+        432868,
+        433184,
+        433500,
+        433816,
+        434132
+      ],
+      "name": "eManual15",
+      "newDestinationOrder": [
+        376100,
+        424968
+      ],
+      "newSourceOrder": [
+        376616,
+        376788,
+        376960,
+        377132,
+        377304,
+        377476,
+        377648,
+        377820,
+        377992,
+        378164,
+        378336,
+        378508,
+        379024,
+        379196,
+        379368,
+        379540,
+        379712,
+        379884,
+        380056,
+        380228
+      ],
+      "object": 376100,
+      "oldDestinationOrder": [
+        424968
+      ],
+      "oldIndex": 0,
+      "oldParent": 375928,
+      "oldSourceOrder": [
+        376100,
+        376616,
+        376788,
+        376960,
+        377132,
+        377304,
+        377476,
+        377648,
+        377820,
+        377992,
+        378164,
+        378336,
+        378508,
+        379024,
+        379196,
+        379368,
+        379540,
+        379712,
+        379884,
+        380056,
+        380228
+      ],
+      "outputSha": "86d991270e0758514e2514e807d1d0d2a91fbcf92a424c73673d18d7598b73ea",
+      "page": 459696,
+      "pageName": "eManualDetails",
+      "parent": 376616,
+      "sceneCount": 2,
+      "sdf": 28655648,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632716,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "head",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3526056,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "68d5a8118367450ab87533b2354f1681349fb46bc5b4b8a86186362cc3c2ffbf",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632928,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3632928,
+          "slot": 3253220
+        },
+        {
+          "new": 3523132,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "height": 2,
+      "index": 1,
+      "kind": "interior",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3632716,
+        3526056,
+        3632928
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "87313b1e54d890276d3a3e255144c9cb6a36ef6856c4af1ec03b823ccf1c9a47",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3778864,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3778864,
+          "slot": 3253224
+        },
+        {
+          "new": 3523304,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "sourceInterior",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3526056,
+        3778864,
+        3779060,
+        3779256,
+        3779452,
+        3779648,
+        3779844,
+        3780040,
+        3780236,
+        3780432,
+        3780628,
+        3780824,
+        3781020,
+        3781216,
+        3781412,
+        3781608,
+        3781804,
+        3782000,
+        3782196,
+        3782392,
+        3782588,
+        3782784,
+        3782980,
+        3783176
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3778864,
+        3779060,
+        3779256,
+        3779452,
+        3779648,
+        3779844,
+        3780040,
+        3780236,
+        3780432,
+        3780628,
+        3780824,
+        3781020,
+        3781216,
+        3781412,
+        3781608,
+        3781804,
+        3782000,
+        3782196,
+        3782392,
+        3782588,
+        3782784,
+        3782980,
+        3783176
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "2df91f6917247f9889d1411fe51496008a8e1b9c12cfd13c373711652265ea68",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523304,
+      "sceneCount": 481,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3526916,
+          "old": 3526572,
+          "slot": 3247216
+        },
+        {
+          "new": 3632716,
+          "old": 3526916,
+          "slot": 3247228
+        },
+        {
+          "new": 3526572,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3526400,
+          "slot": 3526632
+        }
+      ],
+      "depthExcludedTargets": [
+        3525884,
+        3539128
+      ],
+      "descendantTargets": [
+        3526572,
+        3526744
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "height": 3,
+      "index": 0,
+      "kind": "nested",
+      "members": [
+        3526572,
+        3526744,
+        3658792,
+        3659004,
+        3659216,
+        3659428,
+        3659640,
+        3659852,
+        3660064,
+        3820416,
+        3998748,
+        3999064
+      ],
+      "name": "dare_list_pos_6",
+      "newDestinationOrder": [
+        3526572,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3526916,
+        3527088,
+        3527260,
+        3527948,
+        3528636,
+        3821200
+      ],
+      "object": 3526572,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 0,
+      "oldParent": 3526400,
+      "oldSourceOrder": [
+        3526572,
+        3526916,
+        3527088,
+        3527260,
+        3527948,
+        3528636,
+        3821200
+      ],
+      "outputSha": "7e92b7734567c8bb9038bda7a7f53de9e728243119a303f43a4be843d7cb3a16",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632716,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "head",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3526056,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "e3adc72db1496c5412a353733f2e4633a53ff799dec3034d2602a98774a8ed82",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632928,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3632928,
+          "slot": 3253220
+        },
+        {
+          "new": 3523132,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "height": 2,
+      "index": 1,
+      "kind": "interior",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3632716,
+        3526056,
+        3632928
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "252b8eb68f21b7d10acda51ec0a363e7d52c3dcca37f34fc82262d5088e844ab",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 3778864,
+          "old": 3526228,
+          "slot": 3247212
+        },
+        {
+          "new": 3526228,
+          "old": 3526056,
+          "slot": 3250748
+        },
+        {
+          "new": 3526056,
+          "old": 3778864,
+          "slot": 3253224
+        },
+        {
+          "new": 3523304,
+          "old": 3523820,
+          "slot": 3526116
+        }
+      ],
+      "depthExcludedTargets": [],
+      "descendantTargets": [
+        3526056
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "height": 2,
+      "index": 0,
+      "kind": "sourceInterior",
+      "members": [
+        3526056,
+        3658580
+      ],
+      "name": "mission_panel_2_null_move",
+      "newDestinationOrder": [
+        3526056,
+        3778864,
+        3779060,
+        3779256,
+        3779452,
+        3779648,
+        3779844,
+        3780040,
+        3780236,
+        3780432,
+        3780628,
+        3780824,
+        3781020,
+        3781216,
+        3781412,
+        3781608,
+        3781804,
+        3782000,
+        3782196,
+        3782392,
+        3782588,
+        3782784,
+        3782980,
+        3783176
+      ],
+      "newSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526228
+      ],
+      "object": 3526056,
+      "oldDestinationOrder": [
+        3778864,
+        3779060,
+        3779256,
+        3779452,
+        3779648,
+        3779844,
+        3780040,
+        3780236,
+        3780432,
+        3780628,
+        3780824,
+        3781020,
+        3781216,
+        3781412,
+        3781608,
+        3781804,
+        3782000,
+        3782196,
+        3782392,
+        3782588,
+        3782784,
+        3782980,
+        3783176
+      ],
+      "oldIndex": 5,
+      "oldParent": 3523820,
+      "oldSourceOrder": [
+        3523992,
+        3524508,
+        3524680,
+        3524852,
+        3525368,
+        3526056,
+        3526228
+      ],
+      "outputSha": "86ff38f81ef72d23c2fd2a1525f0439fc7c7451059c89371772cea501a544804",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523304,
+      "sceneCount": 481,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 3526916,
+          "old": 3526572,
+          "slot": 3247216
+        },
+        {
+          "new": 3632716,
+          "old": 3526916,
+          "slot": 3247228
+        },
+        {
+          "new": 3526572,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3526400,
+          "slot": 3526632
+        }
+      ],
+      "depthExcludedTargets": [
+        3525884,
+        3539128
+      ],
+      "descendantTargets": [
+        3526572,
+        3526744
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "height": 3,
+      "index": 0,
+      "kind": "nested",
+      "members": [
+        3526572,
+        3526744,
+        3658792,
+        3659004,
+        3659216,
+        3659428,
+        3659640,
+        3659852,
+        3660064,
+        3820416,
+        3998748,
+        3999064
+      ],
+      "name": "dare_list_pos_6",
+      "newDestinationOrder": [
+        3526572,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3526916,
+        3527088,
+        3527260,
+        3527948,
+        3528636,
+        3821200
+      ],
+      "object": 3526572,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 0,
+      "oldParent": 3526400,
+      "oldSourceOrder": [
+        3526572,
+        3526916,
+        3527088,
+        3527260,
+        3527948,
+        3528636,
+        3821200
+      ],
+      "outputSha": "9727781cbeb121047c5bca815f2a0163266b7a1fa95854adae496fd64e072b7b",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "sceneCount": 481,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    }
+  ]
+}

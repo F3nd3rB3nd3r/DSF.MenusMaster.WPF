@@ -1,0 +1,75 @@
+{
+  "format": "DSF-MM-PC-225",
+  "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "originalBytes": 29372416,
+  "steps": [
+    {
+      "step": {
+        "layout": [
+          [
+            "20029472:5720740:5423272",
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "object": 5423272,
+              "name": "Text.MainMenu_StoryMode",
+              "position": [
+                0.46000704169273376,
+                0.4421299397945404
+              ],
+              "scene185": true
+            }
+          ]
+        ],
+        "logic": [
+          [
+            "20029472:5720740:event:6493960:0x18d884",
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "record": "event:6493960:0x18d884",
+              "values": {
+                "1": 646248
+              }
+            }
+          ]
+        ],
+        "navigation": [
+          [
+            "20029472:5720740:6416036",
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "button": 6416036,
+              "destination": 5737804
+            }
+          ]
+        ]
+      },
+      "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "outputSha": "7b440b1f5605f6fef803269cade5f0410f704391404643de18c53fe9a61b1a91",
+      "outputBytes": 29372416
+    },
+    {
+      "step": {
+        "structural": {
+          "pid": {
+            "sdf": 20029472,
+            "page": 5742228
+          },
+          "object": 4880448,
+          "name": "Spr.thumbnail_sprite_large_1",
+          "options": {
+            "op": "clone",
+            "name": "Spr.WPF226_Test",
+            "x": 0.25,
+            "y": 0.3
+          }
+        }
+      },
+      "inputSha": "7b440b1f5605f6fef803269cade5f0410f704391404643de18c53fe9a61b1a91",
+      "outputSha": "90816dd8015e789ab774f8edaf45533d5e571d376fcdc57bc8850c54d48801fd",
+      "outputBytes": 29376512
+    }
+  ]
+}

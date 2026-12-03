@@ -1,0 +1,194 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "pageName": "Master",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 5906464,
+        "page": 4105020,
+        "name": "EVENT_Expand_Map",
+        "donor": 4104,
+        "literal": -3,
+        "comparison": 14,
+        "trueCount": 1
+      }
+    },
+    "action": 4040,
+    "donorName": "EVENT_Display_All",
+    "reference": 4541208,
+    "ifOffset": 4741536,
+    "gotoOffset": 4741556,
+    "trueItems": [
+      1763912
+    ],
+    "falseItems": [
+      1765992,
+      1766184,
+      1766200,
+      1765624
+    ],
+    "outputSha": "faf09126d1ca73ff6ef7db7a69e300b554f51ca6bdd96138269bd6c634ee04ee",
+    "outputBytes": 13258752
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "pageName": "Master",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 5906464,
+        "page": 4105020,
+        "name": "EVENT_Expand_Map_Stop",
+        "donor": 4104,
+        "literal": 7,
+        "comparison": 13,
+        "trueCount": 4
+      }
+    },
+    "action": 3912,
+    "donorName": "EVENT_Display_All",
+    "reference": 4541208,
+    "ifOffset": 4741536,
+    "gotoOffset": 4741556,
+    "trueItems": [
+      1766264,
+      1766280,
+      1766312,
+      1766328
+    ],
+    "falseItems": [
+      1766248
+    ],
+    "outputSha": "dc18a6de53178150c8b6637ec45c108ddd3f9bec62b7d7f8306ba035837266e9",
+    "outputBytes": 13258752
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 8441888,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map",
+        "donor": 3656,
+        "literal": -3,
+        "comparison": 14,
+        "trueCount": 1
+      }
+    },
+    "action": 3720,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "ifOffset": 4741672,
+    "gotoOffset": 4741692,
+    "trueItems": [
+      1762256
+    ],
+    "falseItems": [
+      1764336,
+      1764528,
+      1764544,
+      1763968
+    ],
+    "outputSha": "d02de68457dfd6d734ac154ad6bbcbaf638472c78fb80becd9c797d9062c25ca",
+    "outputBytes": 26038272
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 8441888,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map_Stop",
+        "donor": 3656,
+        "literal": 7,
+        "comparison": 13,
+        "trueCount": 4
+      }
+    },
+    "action": 3784,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "ifOffset": 4741672,
+    "gotoOffset": 4741692,
+    "trueItems": [
+      1764608,
+      1764624,
+      1764656,
+      1764672
+    ],
+    "falseItems": [
+      1764592
+    ],
+    "outputSha": "b2da22d891b44aa90173ce32da3bcf4c9b080962b6697d4524ec07572bcf683f",
+    "outputBytes": 26038272
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 7712800,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map",
+        "donor": 3656,
+        "literal": -3,
+        "comparison": 14,
+        "trueCount": 1
+      }
+    },
+    "action": 3720,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "ifOffset": 4741672,
+    "gotoOffset": 4741692,
+    "trueItems": [
+      1762256
+    ],
+    "falseItems": [
+      1764336,
+      1764528,
+      1764544,
+      1763968
+    ],
+    "outputSha": "9e471ea072e08aeef8c54b1b02c30ea6ef1036b4ac7c88bbf17d1df1d6b3a120",
+    "outputBytes": 16805888
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "branchLocalAction": {
+        "sdf": 7712800,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map_Stop",
+        "donor": 3656,
+        "literal": 7,
+        "comparison": 13,
+        "trueCount": 4
+      }
+    },
+    "action": 3784,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "ifOffset": 4741672,
+    "gotoOffset": 4741692,
+    "trueItems": [
+      1764608,
+      1764624,
+      1764656,
+      1764672
+    ],
+    "falseItems": [
+      1764592
+    ],
+    "outputSha": "e55ab1004f3c1083815f6123d3d83deefdbde9f1eabf5fe79b0f8729775db16e",
+    "outputBytes": 16805888
+  }
+]

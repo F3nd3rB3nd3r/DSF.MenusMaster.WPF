@@ -1,0 +1,64 @@
+{
+  "version": "0.48.0",
+  "baseline": "0.47.6",
+  "independent": {
+    "ordinarySdf173BlocksAudited": 11,
+    "targetRegistrationShapes": 278,
+    "strictDonors": 14,
+    "donorContainingBlocks": 7,
+    "potentialTargetPages": 231,
+    "sceneReferenceOutputs": 10,
+    "channelReferenceOutputs": 7,
+    "distinctReferenceHashes": 17,
+    "scenePackages": 5,
+    "channelPackages": 1,
+    "channelIds": [
+      0,
+      1,
+      34,
+      35,
+      58
+    ],
+    "authenticatedSceneInputPackages": 5,
+    "reconstructionAndReparse": "passed offline Python; not managed execution"
+  },
+  "source": {
+    "baselineFilesRetained": 719,
+    "modifiedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceAnimation.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceAnimationPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/SceneCreationCompiler.cs",
+      "Core/SceneFloatChannelCompiler.cs",
+      "README_WPF_v0.48.0.md",
+      "Tests/SceneCreationTests.cs",
+      "evidence/GUI_Addons_ADD01-86_Research_Handover.md",
+      "evidence/v0.48.0-channel-reference.json",
+      "evidence/v0.48.0-scene-audit.json",
+      "evidence/v0.48.0-scene-reference.json",
+      "evidence/v0.48.0-verification.json"
+    ],
+    "managedAcceptanceGroupsRegistered": 107,
+    "previousGroupsRetained": 105,
+    "nativeRendererChanges": 0,
+    "addedRuntimeScriptDependencies": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (SDK absent)",
+    "managedAcceptance": "not run",
+    "WPF": "not run",
+    "game": "not run"
+  },
+  "limitations": [
+    "Same-SDF donor required for scenes; four ordinary blocks lack strict donor",
+    "Float channels require same-object two-key linear donor in another scene; only FrontEnd workflow independently reconstructed",
+    "No arbitrary key list creation, constant-to-keyed conversion or native button animation binding yet",
+    "ADD research archived as supplied evidence only; no runtime modifications"
+  ]
+}

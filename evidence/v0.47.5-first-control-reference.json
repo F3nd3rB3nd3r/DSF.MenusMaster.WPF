@@ -1,0 +1,548 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "Message_Connecting",
+    "donorPageName": "Changed_Storage_Screen",
+    "donorName": "button2",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 11935776,
+        "page": 871276,
+        "donorPage": 870644,
+        "donor": 41968,
+        "visual": 846408,
+        "visualName": "Text.Message_Connecting_Title",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "a817e44ef01721cae9f5798106423eabe95efaf5568c57d0f8c77408d552b057",
+    "outputBytes": 13258752,
+    "button": 1060180,
+    "events": [
+      1060452,
+      1060476,
+      1060500,
+      1060524,
+      1060548,
+      1060572,
+      1060596,
+      1060620,
+      1060644,
+      1060668,
+      1060692,
+      1060716,
+      1060740,
+      1060764
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "grain_and_scratches",
+    "donorPageName": "FootageEditor",
+    "donorName": "button1",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 11935776,
+        "page": 878544,
+        "donorPage": 879492,
+        "donor": 46868,
+        "visual": 791216,
+        "visualName": "grain_mark_white",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "a3a6c4c6bdc3f40c70b39b2d8b17dae9c2e9990d564821b3d3cd7e75b7d7d1ce",
+    "outputBytes": 13258752,
+    "button": 1060184,
+    "events": [
+      1060456,
+      1060480,
+      1060504,
+      1060528,
+      1060552,
+      1060576,
+      1060600,
+      1060624,
+      1060648,
+      1060672,
+      1060696,
+      1060720,
+      1060744,
+      1060768
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "Message_Connecting",
+    "donorPageName": "warning_overwriteFile",
+    "donorName": "option2",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 11935776,
+        "page": 871276,
+        "donorPage": 876648,
+        "donor": 980672,
+        "visual": 846408,
+        "visualName": "Text.Message_Connecting_Title",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "8b6e4129863f9e0ce4507363456241112c8ba68f18d78a9e41fa1578b91cc86c",
+    "outputBytes": 13258752,
+    "button": 1060180,
+    "events": [
+      1060456,
+      1060480,
+      1060504,
+      1060528,
+      1060552,
+      1060576,
+      1060600,
+      1060624,
+      1060648,
+      1060672,
+      1060696,
+      1060720,
+      1060744,
+      1060768
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "ControllerOverlays_Presets",
+    "donorPageName": "360StartScreen",
+    "donorName": "default",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 20029472,
+        "page": 5744756,
+        "donorPage": 5740964,
+        "donor": 211128,
+        "visual": 5361336,
+        "visualName": "PS3_Slot_4",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "e3973f60a3f0d39eb8d83905afe3a189b66c5032956e28068c9c98537e34a0ac",
+    "outputBytes": 29376512,
+    "button": 6913328,
+    "events": [
+      6913600,
+      6913624,
+      6913648,
+      6913672,
+      6913696,
+      6913720,
+      6913744,
+      6913768,
+      6913792,
+      6913816,
+      6913840,
+      6913864,
+      6913888,
+      6913912
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "ControllerOverlays_Presets",
+    "donorPageName": "Main Menu",
+    "donorName": "button2",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 20029472,
+        "page": 5744756,
+        "donorPage": 5720740,
+        "donor": 210148,
+        "visual": 5361336,
+        "visualName": "PS3_Slot_4",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "1dd75e281295fe4318242f9ca5d28772a61f1923b90fe00d9a533c3266925b60",
+    "outputBytes": 29376512,
+    "button": 6913328,
+    "events": [
+      6913600,
+      6913624,
+      6913648,
+      6913672,
+      6913696,
+      6913720,
+      6913744,
+      6913768,
+      6913792,
+      6913816,
+      6913840,
+      6913864,
+      6913888,
+      6913912
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "ControllerOverlays_Presets",
+    "donorPageName": "PauseMenu_PopUp",
+    "donorName": "button2",
+    "kind": "CbuttonBackPage",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 20029472,
+        "page": 5744756,
+        "donorPage": 5733696,
+        "donor": 6406596,
+        "visual": 5361336,
+        "visualName": "PS3_Slot_4",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "a5922142d361498e9bfa7d37c7ebbfb94005ea52a60bd4b1bb6437637f327ba7",
+    "outputBytes": 29376512,
+    "button": 6913328,
+    "events": [
+      6913604,
+      6913628,
+      6913652,
+      6913676,
+      6913700,
+      6913724,
+      6913748,
+      6913772,
+      6913796,
+      6913820,
+      6913844,
+      6913868,
+      6913892,
+      6913916
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "connecting_game",
+    "donorPageName": "Competitive_Lobby",
+    "donorName": "Text.find_public_match_title",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 14471200,
+        "page": 3883840,
+        "donorPage": 3904064,
+        "donor": 226244,
+        "visual": 3581656,
+        "visualName": "Text.joining_game",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "26afb0b0dcfbb249334de1274719bb572c199f9d4264636db346dc9d2a6fbf44",
+    "outputBytes": 26038272,
+    "button": 4973788,
+    "events": [
+      4974060,
+      4974084,
+      4974108,
+      4974132,
+      4974156,
+      4974180,
+      4974204,
+      4974228,
+      4974252,
+      4974276,
+      4974300,
+      4974324,
+      4974348,
+      4974372
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "ControllerOverlays_Presets",
+    "donorPageName": "Competitive_Lobby",
+    "donorName": "DummyList",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 14471200,
+        "page": 3903432,
+        "donorPage": 3904064,
+        "donor": 227616,
+        "visual": 3025460,
+        "visualName": "HolderMain",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "3e96d40d584be4dc5052fa403d9dbcaf2e6cf37f4ccc666187055d9b3a05a0c4",
+    "outputBytes": 26038272,
+    "button": 4973788,
+    "events": [
+      4974060,
+      4974084,
+      4974108,
+      4974132,
+      4974156,
+      4974180,
+      4974204,
+      4974228,
+      4974252,
+      4974276,
+      4974300,
+      4974324,
+      4974348,
+      4974372
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "connecting_game",
+    "donorPageName": "PC_Invitation_PopUp",
+    "donorName": "Decline",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 14471200,
+        "page": 3883840,
+        "donorPage": 3890476,
+        "donor": 4445076,
+        "visual": 3581656,
+        "visualName": "Text.joining_game",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "0a7265f6307ccbe3f4207b2505f2d6c5f9ee1dc47bf8bf9994e7647bdfdff8d5",
+    "outputBytes": 26038272,
+    "button": 4973788,
+    "events": [
+      4974064,
+      4974088,
+      4974112,
+      4974136,
+      4974160,
+      4974184,
+      4974208,
+      4974232,
+      4974256,
+      4974280,
+      4974304,
+      4974328,
+      4974352,
+      4974376
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "connecting_game",
+    "donorPageName": "vibration",
+    "donorName": "Text.VibrationOn",
+    "kind": "CbuttonBackPage",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 14471200,
+        "page": 3883840,
+        "donorPage": 3888896,
+        "donor": 4450676,
+        "visual": 3581656,
+        "visualName": "Text.joining_game",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "60bae6526935aae891159a3764b3627ba6fb9a0c30b21346ee97cf2ed78ca2e2",
+    "outputBytes": 26038272,
+    "button": 4973788,
+    "events": [
+      4974064,
+      4974088,
+      4974112,
+      4974136,
+      4974160,
+      4974184,
+      4974208,
+      4974232,
+      4974256,
+      4974280,
+      4974304,
+      4974328,
+      4974352,
+      4974376
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "pageName": "DeviceLostPage",
+    "donorPageName": "OnlinePass",
+    "donorName": "button1",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 2949152,
+        "page": 817412,
+        "donorPage": 818992,
+        "donor": 917276,
+        "visual": 768148,
+        "visualName": "Text.TxtTST",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "3d466fbfcb63ff00f44ae46c55583f821d6733acb9aef90ad0bd2f8334fbef6e",
+    "outputBytes": 4186112,
+    "button": 993436,
+    "events": [
+      993712,
+      993736,
+      993760,
+      993784,
+      993808,
+      993832,
+      993856,
+      993880,
+      993904,
+      993928,
+      993952,
+      993976,
+      994000,
+      994024
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "pageName": "DeviceLostPage",
+    "donorPageName": "socialMedia_TwitterOrFacebook",
+    "donorName": "option1",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 2949152,
+        "page": 817412,
+        "donorPage": 812040,
+        "donor": 55228,
+        "visual": 768148,
+        "visualName": "Text.TxtTST",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "16eedace69f2a0eba94f305048a2f4536c7cabb2e4ddda350a959cf2da4afa8f",
+    "outputBytes": 4186112,
+    "button": 993436,
+    "events": [
+      993708,
+      993732,
+      993756,
+      993780,
+      993804,
+      993828,
+      993852,
+      993876,
+      993900,
+      993924,
+      993948,
+      993972,
+      993996,
+      994020
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "pageName": "backgroundPauseMap",
+    "donorPageName": "PauseMenu_Options",
+    "donorName": "button5",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 13742112,
+        "page": 1952316,
+        "donorPage": 1954528,
+        "donor": 105244,
+        "visual": 1809016,
+        "visualName": "Text.ButtonPrompt_EventType",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "8bd57412d071ba4e6adf58c05626c93b02de795fc9d8ecfeb2901b4bbc4f8692",
+    "outputBytes": 16805888,
+    "button": 2450412,
+    "events": [
+      2450684,
+      2450708,
+      2450732,
+      2450756,
+      2450780,
+      2450804,
+      2450828,
+      2450852,
+      2450876,
+      2450900,
+      2450924,
+      2450948,
+      2450972,
+      2450996
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "pageName": "backgroundPauseMap",
+    "donorPageName": "PauseMenu_PopUp",
+    "donorName": "Text.PauseMenu_Popup_Yes",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "firstGeneralControl": {
+        "sdf": 13742112,
+        "page": 1952316,
+        "donorPage": 1956108,
+        "donor": 107792,
+        "visual": 1809016,
+        "visualName": "Text.ButtonPrompt_EventType",
+        "name": "V475_FirstControl"
+      }
+    },
+    "outputSha": "fbdd18ae350ff1cf67e41b8035b77e0e761529d3412374185dc0845baa747fb3",
+    "outputBytes": 16805888,
+    "button": 2450412,
+    "events": [
+      2450684,
+      2450708,
+      2450732,
+      2450756,
+      2450780,
+      2450804,
+      2450828,
+      2450852,
+      2450876,
+      2450900,
+      2450924,
+      2450948,
+      2450972,
+      2450996
+    ]
+  }
+]

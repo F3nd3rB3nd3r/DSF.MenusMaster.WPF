@@ -1,0 +1,511 @@
+{
+  "method": "Independent Python binary repacker; C# not executed",
+  "packages": [
+    {
+      "file": "loc(2).sp",
+      "companion": "global(2).fchunk",
+      "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "companion_sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "cases": [
+        {
+          "name": "end",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 12288,
+              "text": "Küldetésválasztó"
+            }
+          ],
+          "changes": [],
+          "sha256": "7fda470ef6d8e3c3ed39c0910813e0d62860dfe89e670dfaa1d190f76adad85d",
+          "changed_bytes": 30503
+        },
+        {
+          "name": "start",
+          "additions": [
+            {
+              "id": 1,
+              "table_offset": 12288,
+              "text": "New first ID"
+            }
+          ],
+          "changes": [],
+          "sha256": "043bc416487d1e23f0bf7d5a237f6507140c8f4a46cc88effb2b8f21304769d4",
+          "changed_bytes": 31671
+        },
+        {
+          "name": "middle",
+          "additions": [
+            {
+              "id": 170100,
+              "table_offset": 12288,
+              "text": "Új menü"
+            }
+          ],
+          "changes": [],
+          "sha256": "a0d90a0078b56510f25d6416686e1347d35c69026f7de98984426d2768ad68c9",
+          "changed_bytes": 31664
+        },
+        {
+          "name": "multi_and_replace",
+          "additions": [
+            {
+              "id": 250001,
+              "table_offset": 12288,
+              "text": "Custom A"
+            },
+            {
+              "id": 250002,
+              "table_offset": 12288,
+              "text": "Custom B"
+            }
+          ],
+          "changes": [
+            {
+              "id": 170099,
+              "expected": "HOLD %S TO EXPAND THE MINI-MAP",
+              "text": "X"
+            }
+          ],
+          "sha256": "985744b1e95aa0332d6df2fe387ccf2880b1a7cc543d67f83015eaa7de6521f3",
+          "changed_bytes": 31121
+        },
+        {
+          "name": "lookup_alignment",
+          "additions": [
+            {
+              "id": 250100,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250101,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250102,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250103,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250104,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250105,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250106,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250107,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250108,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250109,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250110,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250111,
+              "table_offset": 12288,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "4bd8319e88c079d605af7e04b710b98f985c26938df4f14b31dcb15081b49c0a",
+          "changed_bytes": 30695
+        },
+        {
+          "name": "extra_padding_table",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 159744,
+              "text": "Új"
+            }
+          ],
+          "changes": [],
+          "sha256": "c7eb6db19d2f485da9e003ae77aefa5a6971fa5c1f3cd0dbe88f0e7bc612da0c",
+          "changed_bytes": 129
+        },
+        {
+          "name": "multi_table",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250001,
+              "table_offset": 352256,
+              "text": "B"
+            }
+          ],
+          "changes": [],
+          "sha256": "7b74d923783623c7e38b25dc92ba41827bd3ca8d2201ca4697df893c4594af7f",
+          "changed_bytes": 57802
+        },
+        {
+          "name": "table_01",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 12288,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "424b45219585bd3eab8f8d39764cc185d89d850def1d49734d555c747a28b0d2",
+          "changed_bytes": 30475
+        },
+        {
+          "name": "table_02",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 98304,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "0d32ec2f828eb08e404aa43d579479a92e499875b6f13476cf5d43482834eb8b",
+          "changed_bytes": 571
+        },
+        {
+          "name": "table_03",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 118784,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "bedc2ec1c8ebf57f2f854eeed2ee53d7362a3ae98a754d449456699f6c21da16",
+          "changed_bytes": 176
+        },
+        {
+          "name": "table_04",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 139264,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "1609fef4ff14ea8036dbca90565440e684f696fe5c6dae443b3786c786ad45d6",
+          "changed_bytes": 92
+        },
+        {
+          "name": "table_05",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 159744,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "8a6bfeef77667774c4a0a457ed0893c916716b5eb77d2c8d36584b10c9eaa1af",
+          "changed_bytes": 124
+        },
+        {
+          "name": "table_06",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 180224,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "8583b101008d0c2df70dcfb53844e6fddc7827bafce96dae9f3ef11eadc79dad",
+          "changed_bytes": 1425
+        },
+        {
+          "name": "table_07",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 200704,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "1b8657c3ab886853c5ceef7718939880559ca510e1cb2018441dc82d8154c37e",
+          "changed_bytes": 92
+        },
+        {
+          "name": "table_08",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 225280,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "49790042054cbefa792e331d6a6005fec75317cbe4f55d563b3cd736d3f88348",
+          "changed_bytes": 92
+        },
+        {
+          "name": "table_09",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 249856,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "c899d244558f704ab9b42632c16799c644923fd8ee6ac8907c2f58231b77df34",
+          "changed_bytes": 1520
+        },
+        {
+          "name": "table_10",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 270336,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "0b4557e6e4c2092c287853e9d79ab6a3ed6c8f08e3472e10f605b7df2bc96411",
+          "changed_bytes": 92
+        },
+        {
+          "name": "table_11",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 290816,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "1266760ac6aa9f9a71e0e0a0b989fc33a4df5daed7f73ca3c5079a651479389f",
+          "changed_bytes": 1605
+        },
+        {
+          "name": "table_12",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 311296,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "ede1136f909c5f9c11e148325efddbee7d2ef4fb2d6cd1015dc717d359bf1034",
+          "changed_bytes": 370
+        },
+        {
+          "name": "table_13",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 331776,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "4a1a51eedac5d2e42544bcb0ea5edc7bd063646ff908cf323358c847e07bb3d2",
+          "changed_bytes": 92
+        },
+        {
+          "name": "table_14",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 352256,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "cc36387d6b9d2359370c4e068c3c10ed19a53184563e3b76ffd2dd54d84d415f",
+          "changed_bytes": 27327
+        }
+      ],
+      "negative_cases": 6
+    },
+    {
+      "file": "global(2).fchunk",
+      "companion": "loc(2).sp",
+      "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "companion_sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "cases": [
+        {
+          "name": "end",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 12288,
+              "text": "Küldetésválasztó"
+            }
+          ],
+          "changes": [],
+          "sha256": "03a567694765eeaa803c045f4f54aed5bc870162a344a64660106cf31e52c35f",
+          "changed_bytes": 168
+        },
+        {
+          "name": "start",
+          "additions": [
+            {
+              "id": 1,
+              "table_offset": 12288,
+              "text": "New first ID"
+            }
+          ],
+          "changes": [],
+          "sha256": "71af9b46a27004782745e71fa85c9b9468cdf7c534ef5eee847db2f76856fc12",
+          "changed_bytes": 160038
+        },
+        {
+          "name": "middle",
+          "additions": [
+            {
+              "id": 36194,
+              "table_offset": 12288,
+              "text": "Új menü"
+            }
+          ],
+          "changes": [],
+          "sha256": "17ca17136c9b2fc09edf36a15ea7e48b65b7df31c03d0d02c3437c082f9960d8",
+          "changed_bytes": 159771
+        },
+        {
+          "name": "multi_and_replace",
+          "additions": [
+            {
+              "id": 250001,
+              "table_offset": 12288,
+              "text": "Custom A"
+            },
+            {
+              "id": 250002,
+              "table_offset": 12288,
+              "text": "Custom B"
+            }
+          ],
+          "changes": [
+            {
+              "id": 36190,
+              "expected": "JUMP",
+              "text": "X"
+            }
+          ],
+          "sha256": "2a4629cdaee59a092efabdd47914c477c1b1f20bec88f8c55e5165ad9e15590a",
+          "changed_bytes": 154456
+        },
+        {
+          "name": "lookup_alignment",
+          "additions": [
+            {
+              "id": 250100,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250101,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250102,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250103,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250104,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250105,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250106,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250107,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250108,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250109,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250110,
+              "table_offset": 12288,
+              "text": "A"
+            },
+            {
+              "id": 250111,
+              "table_offset": 12288,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "caf41e0d9d943a318a24f8fcaf0b5ef1da27f48f5fe68f1358267e1652539945",
+          "changed_bytes": 150675
+        },
+        {
+          "name": "table_01",
+          "additions": [
+            {
+              "id": 250000,
+              "table_offset": 12288,
+              "text": "A"
+            }
+          ],
+          "changes": [],
+          "sha256": "80e751f45888790ba59a72309a43d371b68f5bec029a7a5aa126fac196eec2ec",
+          "changed_bytes": 91
+        }
+      ],
+      "negative_cases": 6
+    }
+  ]
+}

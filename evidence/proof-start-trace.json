@@ -1,0 +1,544 @@
+{
+  "scope": {
+    "id": "local:22236",
+    "kind": "local",
+    "name": "start",
+    "offset": 22236,
+    "label": "Page action · start"
+  },
+  "fixture": {
+    "variables": {
+      "enableDevMenu": 0
+    }
+  },
+  "original": {
+    "completed": true,
+    "error": null,
+    "steps": 235,
+    "calls": [
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "statButtonIndex",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "confirmChangeStorageDevice",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "Uplay_on",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "Uniquekey_on",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "savedManufacturerSelected",
+          1
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "currentVehicleMenuState",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "savedVehicleState",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "takearideIndex",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "launchMission",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "launchChallenge",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "savedCategorySelected",
+          1
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "currentItemMenuState",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "savedItemState",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "categoryIndex",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "savedCategorySelected",
+          1
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "itemBrowserIndex",
+          0
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "categorySelected",
+          1
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "prevPageMenuIndexLevel2",
+          1
+        ]
+      },
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "prevPageMenuIndexLevel3",
+          1
+        ]
+      },
+      {
+        "name": "DoAction",
+        "args": [
+          1,
+          "CheckOfflineMode"
+        ]
+      },
+      {
+        "name": "DoAction",
+        "args": [
+          1,
+          "Button_CheckOfflineMode",
+          "",
+          1,
+          "Button list",
+          "button2"
+        ]
+      },
+      {
+        "name": "GetActionParamInteger",
+        "args": [
+          1
+        ]
+      },
+      {
+        "name": "GetActionParamString",
+        "args": [
+          2
+        ]
+      },
+      {
+        "name": "GetActionParamString",
+        "args": [
+          3
+        ]
+      },
+      {
+        "name": "ButtonEnable",
+        "args": [
+          1,
+          0,
+          1,
+          "Button list",
+          "button2",
+          0
+        ]
+      },
+      {
+        "name": "ButtonGetObject",
+        "args": [
+          1,
+          0,
+          1,
+          "Button list",
+          "button2"
+        ]
+      },
+      {
+        "name": "UpdateObjectChannel",
+        "args": [
+          "Text.MainMenu_Multiplayer",
+          59,
+          0.4000000059604645
+        ]
+      },
+      {
+        "name": "UpdateObjectChannel",
+        "args": [
+          "Text.MainMenu_Multiplayer",
+          60,
+          0.4000000059604645
+        ]
+      },
+      {
+        "name": "UpdateObjectChannel",
+        "args": [
+          "Text.MainMenu_Multiplayer",
+          61,
+          0.4000000059604645
+        ]
+      },
+      {
+        "name": "SetObjectVisible",
+        "args": [
+          1,
+          "challenge_new",
+          1,
+          0
+        ]
+      },
+      {
+        "name": "SetObjectVisible",
+        "args": [
+          1,
+          "story_new",
+          1,
+          0
+        ]
+      },
+      {
+        "name": "SetObjectVisible",
+        "args": [
+          1,
+          "Text.dev_menu",
+          0
+        ]
+      },
+      {
+        "name": "ButtonEnable",
+        "args": [
+          1,
+          0,
+          1,
+          "Button list",
+          "Button9",
+          0
+        ]
+      },
+      {
+        "name": "UpdateObjectChannel",
+        "args": [
+          "Text.MainMenu_Media",
+          58,
+          1
+        ]
+      },
+      {
+        "name": "DoAction",
+        "args": [
+          1,
+          "mainMenuUplaySkuCheck"
+        ]
+      },
+      {
+        "name": "DoAction",
+        "args": [
+          1,
+          "PC_Selection1Resore"
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button1_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button2_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button4_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button5_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button7_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button8_deselect",
+          ""
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button225_deselect",
+          ""
+        ]
+      }
+    ],
+    "commands": [
+      1626068,
+      1626084,
+      1626100,
+      1626116,
+      1626132,
+      1626148,
+      1626164,
+      1626180,
+      1626196,
+      1626228,
+      1626244,
+      1626260,
+      1626276,
+      1626292,
+      1626308,
+      1601184,
+      1626212,
+      1626324,
+      1626340,
+      1592344,
+      1626388,
+      1626356,
+      1625940,
+      1613140,
+      1613156,
+      1613188,
+      1613204,
+      1613220,
+      1599424,
+      1613236,
+      1590584,
+      1613268,
+      1613284,
+      1613252,
+      1613300,
+      1626372,
+      1626404,
+      1626420,
+      1626436,
+      1601204,
+      1626452,
+      1626500,
+      1626484,
+      1626532,
+      1626548,
+      1599324,
+      1626516,
+      1626564,
+      1626580,
+      1626596,
+      1626612,
+      1626628,
+      6945444
+    ],
+    "requests": [
+      {
+        "type": "ButtonEnable",
+        "button": 210148,
+        "args": [
+          1,
+          0,
+          1,
+          "Button list",
+          "button2",
+          0
+        ],
+        "nativeEventsNotDispatched": true
+      },
+      {
+        "type": "ButtonEnable",
+        "button": 210540,
+        "args": [
+          1,
+          0,
+          1,
+          "Button list",
+          "Button9",
+          0
+        ],
+        "nativeEventsNotDispatched": true
+      },
+      {
+        "type": "SceneStop",
+        "name": "button1_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button2_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button4_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button5_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button7_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button8_deselect",
+        "args": [
+          ""
+        ]
+      },
+      {
+        "type": "SceneStop",
+        "name": "button225_deselect",
+        "args": [
+          ""
+        ]
+      }
+    ],
+    "committed": false,
+    "effects": {
+      "buttonStates": [
+        {
+          "button": 210148,
+          "name": "button2",
+          "list": "Button list",
+          "enabled": false
+        },
+        {
+          "button": 210540,
+          "name": "button9",
+          "list": "Button list",
+          "enabled": false
+        }
+      ],
+      "visibility": [
+        {
+          "object": 4704576,
+          "name": "challenge_new",
+          "visible": true
+        },
+        {
+          "object": 4706484,
+          "name": "story_new",
+          "visible": true
+        },
+        {
+          "object": 5423588,
+          "name": "Text.dev_menu",
+          "visible": false
+        }
+      ],
+      "texts": [],
+      "resources": [],
+      "channels": [
+        {
+          "object": 5422956,
+          "channels": {
+            "59": 0.4000000059604645,
+            "60": 0.4000000059604645,
+            "61": 0.4000000059604645
+          }
+        },
+        {
+          "object": 5421692,
+          "channels": {
+            "58": 1
+          }
+        }
+      ],
+      "variables": [
+        {
+          "name": "enableDevMenu",
+          "value": 0
+        }
+      ]
+    }
+  },
+  "modified": null,
+  "queuedWrites": 0,
+  "nativeExecuted": false,
+  "description": "Offline model only. Failure stops evaluation; no partial effects are committed. Direct button page links are metadata, not executed by the command evaluator. ButtonEnable models the requested flag only; native selection repair and events are not dispatched."
+}

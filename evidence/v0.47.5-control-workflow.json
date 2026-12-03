@@ -1,0 +1,59 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "pageName": "360StartScreen",
+  "donorName": "default",
+  "steps": [
+    {
+      "createLocalAction": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "name": "V471_Manual",
+        "templatePage": 5741280,
+        "template": 10012,
+        "donorPage": 5743176,
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "generalControl": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "donor": 211128,
+        "visual": 5341112,
+        "visualName": "Text.LegalLine1",
+        "name": "V475_Invoke"
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 6913412,
+        "eventId": 7,
+        "donorPage": 5741280,
+        "donor": "event:6475504:0x188964",
+        "arguments": [
+          1,
+          "V471_Manual"
+        ]
+      }
+    }
+  ],
+  "hashes": [
+    "d20fb81bd330dead11501c5e09a304cfe7f31c93eb681edb04b6b184aba8c38d",
+    "ec603e2755d5b56b1aec09088c55db7920fbab8ab2a3ab529c9178c47a799a25",
+    "4c3837f7c4c61ed76c1e553c33d2c773370cab2f5ff14693f4459a7fa7294f29"
+  ],
+  "outputSha": "4c3837f7c4c61ed76c1e553c33d2c773370cab2f5ff14693f4459a7fa7294f29",
+  "outputBytes": 29376512,
+  "action": 6913124,
+  "button": 6913412,
+  "event": 6913676,
+  "historicalShellMatched": true,
+  "historicalActionMatched": true
+}

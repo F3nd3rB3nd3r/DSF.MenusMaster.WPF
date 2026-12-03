@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "name": "TCB changes interpolation, not key values",
+      "pass": true,
+      "sample": 7.5,
+      "old": 0.18472200632095337,
+      "modified": 0.1814164579001575
+    },
+    {
+      "name": "Curve samples match existing evaluator",
+      "pass": true,
+      "samples": 17
+    },
+    {
+      "name": "TCB binary reparse and bounded byte changes",
+      "pass": true,
+      "sha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+      "changed": 12,
+      "writes": [
+        {
+          "offset": 10689076,
+          "before": 0,
+          "after": 1058642330
+        },
+        {
+          "offset": 10689080,
+          "before": 0,
+          "after": 3197737370
+        },
+        {
+          "offset": 10689084,
+          "before": 0,
+          "after": 1053609165
+        }
+      ]
+    },
+    {
+      "name": "TCB journal replay exact",
+      "pass": true
+    },
+    {
+      "name": "Reject out of range",
+      "pass": true
+    },
+    {
+      "name": "Reject wrong arity",
+      "pass": true
+    },
+    {
+      "name": "Reject nonfinite",
+      "pass": true
+    },
+    {
+      "name": "Reject non-TCB key",
+      "pass": true
+    },
+    {
+      "name": "Original source unchanged",
+      "pass": true
+    }
+  ],
+  "oracle": [
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103048,
+      "id": "4344016:3784156:611204",
+      "index": 1,
+      "key": 2247140,
+      "tcb": [
+        0.6,
+        -0.3,
+        0.4
+      ],
+      "expectedSha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+      "writes": [
+        {
+          "offset": 10689076,
+          "before": 0,
+          "after": 1058642330
+        },
+        {
+          "offset": 10689080,
+          "before": 0,
+          "after": 3197737370
+        },
+        {
+          "offset": 10689084,
+          "before": 0,
+          "after": 1053609165
+        }
+      ]
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

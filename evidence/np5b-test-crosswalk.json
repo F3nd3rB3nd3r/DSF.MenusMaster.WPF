@@ -1,0 +1,467 @@
+{
+  "scope": "Source-level crosswalk, not executed or assertion-for-assertion equivalence. Fixture=direct mapped checks; partial=known uncovered or unverified scope; build=Windows build contract; superseded=development-only helper. NP5B expands direct mapped workflows; not certification of every historical assertion or runtime behavior.",
+  "counts": {
+    "fixture": 46,
+    "partial": 7,
+    "superseded": 2,
+    "build": 2
+  },
+  "rows": [
+    {
+      "legacy": "Tests/action-append-parity-oracle.js",
+      "legacySha256": "a7108647070d3f4b837eedb3acda34bdd7436976a94367f30ad054320cfd4fcd",
+      "classification": "fixture",
+      "native": "Program.cs: Action append compiler",
+      "scope": "Exact source/output SHA and length",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/action-insert-update.js",
+      "legacySha256": "514c48e129a69bd138f4477e38bffa5bb26247727ab37707e002d5e947973b6e",
+      "classification": "fixture",
+      "native": "Program.cs: Action append compiler; ProjectJournalTests.cs; LegacySequenceParityTests.cs: ActionSequence",
+      "scope": "Two-step reference journal, exact intermediate hashes, old local/event call sequences, protected target/donor and standalone guard. The mixed standalone guard is tested with a distinct operation rather than two append requests.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/action-trace-update.js",
+      "legacySha256": "9b7ca057abfae922633f60cb8cdca1c6555d00c19cd7cb0857b9fdfc04267180",
+      "classification": "partial",
+      "native": "ManagedActionTests.cs; ManagedLifecycleTests.cs",
+      "scope": "Trace/effects/host fixtures; exact old worker trace report format not asserted NP5B adds original/post-append action calls and event request comparison; old report format remains partial.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/button-detached.js",
+      "legacySha256": "737306f8daa2cc19f6f382694aa4500bd54f762fb58eeb9906d8985d0b782e0d",
+      "classification": "superseded",
+      "native": "RegisteredButtonTests.cs; RegisteredButtonProofCompiler.cs",
+      "scope": "Intermediate detached graph helper superseded by authenticated registered-button compiler; separate detached diagnostics not exposed",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/button-proof-journal.js",
+      "legacySha256": "ef9a0f8bdda18883f48d0c329ac2375d2322214fa8f9f740a17c49cb8eb7fde4",
+      "classification": "fixture",
+      "native": "RegisteredButtonTests.cs",
+      "scope": "Historical proof journal and generated outputs",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/button-registration.js",
+      "legacySha256": "86db1f2e647ac6e259ec7f1e421a04b60ae94af79041334acb7a07ce1321ca26",
+      "classification": "fixture",
+      "native": "Program.cs: Registered button binary proof; RegisteredButtonTests.cs",
+      "scope": "Exact rebuilt SHA and inventory",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/button-registration-preview.js",
+      "legacySha256": "3dc5748b5cc9a81b8c9bbdbf3ea0b385493316b544d830d817af28e380860d50",
+      "classification": "partial",
+      "native": "RegisteredButtonTests.cs; ManagedSceneTests.cs; LegacyButtonPreviewTests.cs",
+      "scope": "Exact registered clone SHA, frame-75 packet counts, three reference quads with 0.05-pixel tolerance, six non-overlap checks and selection members; existing-output file handling and runtime hit-test behavior still not certified.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/compiler-update.js",
+      "legacySha256": "1dce804ca0274cf4ba8952575c46f02c65387d27cab1aaaf3ffa90dabb2fd24b",
+      "classification": "fixture",
+      "native": "ProjectJournalTests.cs; LegacyBatchParityTests.cs; Program.cs; LegacySequenceParityTests.cs: AnimationAndMixed; ProjectJournalTests.RunStructure",
+      "scope": "Stage225 legacy replay and original position oracle remain; mixed layout/navigation/key transaction exact hash; tampered and untrusted journal checks, invalid destination.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/fixed-parity-oracle.js",
+      "legacySha256": "e2c05b0b1f017f00124ba29b0bc489f1b9eb5d14537d0888e759e2b401b15c5b",
+      "classification": "fixture",
+      "native": "Program.cs: Fixed layout and navigation",
+      "scope": "All fixed fixture source/output hashes and link totals",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/headless.js",
+      "legacySha256": "148107bb071551891d4c6bfc0754bafedf4ddb59b37ad96457b5e3a3ad00ea69",
+      "classification": "partial",
+      "native": "LegacyInventoryParityTests.cs; LegacySplitScreenParityTests.cs; ProjectJournalTests.cs; ManagedSceneTests.cs; ManagedCameraTests.cs; Program.cs",
+      "scope": "Package metadata, compiler and geometry fixtures; no exact old end-to-end worker orchestration test",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/key-structure-update.js",
+      "legacySha256": "2c0c266658e16e0f4d0e530e83534028e39f4c8473ad75de724bbafaed58b7f1",
+      "classification": "fixture",
+      "native": "Program.cs: Animation key insertion/removal; ProjectJournalTests.cs; LegacySequenceParityTests.cs: StructuralKeys",
+      "scope": "Five insert/remove/replay output hash pairs, preserved key catalog, streamed garage rejection and all five historic negative categories.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/keyframe-parity-oracle.js",
+      "legacySha256": "78fa73130fab9278dfcd97d7dabb498074c28d6037d8a639028c49a1336fd9a0",
+      "classification": "fixture",
+      "native": "Program.cs: Animation keys and inventory",
+      "scope": "Curve/key totals and exact edit hashes",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/keyframes-update.js",
+      "legacySha256": "8fb79aaae25f8cec4f43d6ace82e8ce7b913a4356794791ac0cb6de507da6378",
+      "classification": "fixture",
+      "native": "Program.cs: Animation keys and inventory; LegacyBatchParityTests.cs; LegacySequenceParityTests.cs: AnimationAndMixed",
+      "scope": "Historic logo edit, exact mixed transaction, shared curve and invalid frame/value rejection, original/changed/restored preview common-field hashes; per-package inventory maintained by Program.cs.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/layout-structure-extra.js",
+      "legacySha256": "49c220c4608ff710db69afa234dc79a75ce89009f50fb4f3ce31edb598ca74c6",
+      "classification": "fixture",
+      "native": "ProjectJournalTests.cs",
+      "scope": "Archived layout/structure tests",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/logic-parity-oracle.js",
+      "legacySha256": "028c814a8a5c7f282fa1385ae9be48e64d31e3567ebca7bafb5b07478ece1a7c",
+      "classification": "fixture",
+      "native": "Program.cs: Logic compiler",
+      "scope": "Byte-exact literal/comparison/conditional compilation",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/logic-reference-oracle.js",
+      "legacySha256": "759c270ac1ac1e1bc148626fe3758ece642826b863e904635b7fe7c194ad9f01",
+      "classification": "fixture",
+      "native": "Program.cs: Logic reference compiler",
+      "scope": "Byte-exact reference and donor-call compilation",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-action-host-oracle.js",
+      "legacySha256": "9210eec89b8083231867e206299f2b9bb17925dbebaa78e9b95e1efbcabf598f",
+      "classification": "fixture",
+      "native": "ManagedActionTests.cs",
+      "scope": "Reads managed-action-host.json",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-action-oracle.js",
+      "legacySha256": "baf55b3f3b460e2db7820ccef83167d18a97c830d05c05558c745bf29443aa47",
+      "classification": "fixture",
+      "native": "ManagedActionTests.cs",
+      "scope": "Reads managed-action-oracle.json",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-activation-oracle.js",
+      "legacySha256": "3ed62c8cbe35c5baa450e8d7b4bb709b33db404dfc4cecb0cce0ca1425dce7f4",
+      "classification": "fixture",
+      "native": "ManagedSceneTests.cs",
+      "scope": "Activation state hashes, transitions and sampled values",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-browser-oracle.js",
+      "legacySha256": "30ffb29a6d84ee007b9a0e8f526ee083ff0348e727cf25b54c46a36b15af729e",
+      "classification": "fixture",
+      "native": "ManagedBrowserTests.cs",
+      "scope": "Browser metadata/actions and authenticated inputs",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-browser-packets.js",
+      "legacySha256": "458d75f063de3da2cfd0be51932a9ecd387fc2a7dbd4e2b8ab81af3e17a0e8c3",
+      "classification": "fixture",
+      "native": "ManagedBrowserTests.cs",
+      "scope": "Packet fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-camera-clip-oracle.js",
+      "legacySha256": "6e910711f1f08cbe0529d72bb7c7e1e08450740e95523c4e15aa01729fd16fdb",
+      "classification": "fixture",
+      "native": "ManagedCameraTests.cs",
+      "scope": "Reads managed-camera-clip-inputs.json",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-camera-oracle.js",
+      "legacySha256": "de47bc798ac3671d6bf38904384fee0faf1468813edaf992ac510c04bb07d4ea",
+      "classification": "fixture",
+      "native": "ManagedCameraTests.cs",
+      "scope": "Camera profiles and packet identities",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-camera-shader-oracle.js",
+      "legacySha256": "1511a52178f66d1be1a0fb414b042446ab23e89809a9706aa78a6a92513ea134",
+      "classification": "fixture",
+      "native": "ManagedCameraTests.cs",
+      "scope": "Camera shader hashes",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-camera-tracks.js",
+      "legacySha256": "20ce3edff980eae5c41d8aa381a752aa302b0ea29709546eb121466977c5434e",
+      "classification": "fixture",
+      "native": "ManagedCameraTests.cs",
+      "scope": "Reads managed-camera-tracks.json",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-discovery-oracle.js",
+      "legacySha256": "5537699c69510d95a451219b186890ad7b9cb7e41c926aa3924f1a540946a81f",
+      "classification": "fixture",
+      "native": "ManagedDiscoveryTests.cs",
+      "scope": "Seven dependency discovery cases",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-envelope-synthetic.js",
+      "legacySha256": "2f277028c9acab698ec7f64b0606d36b1d15f2a6133498d8220d2b11996781d8",
+      "classification": "fixture",
+      "native": "ManagedSceneTests.cs",
+      "scope": "Synthetic envelope samples",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-inspector-oracle.js",
+      "legacySha256": "d33c7fd707021942269502419d374c7d436a7dc0aa7c2e98d2a13b7b40b3f3ea",
+      "classification": "fixture",
+      "native": "ManagedInspectorTests.cs",
+      "scope": "Inspector fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-lifecycle-oracle.js",
+      "legacySha256": "0dad240962ff700d46287a670dcfde51f7f00cba5dfd6d3ccb2461d874c7a591",
+      "classification": "fixture",
+      "native": "ManagedLifecycleTests.cs",
+      "scope": "Lifecycle fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-lifecycle-requests-oracle.js",
+      "legacySha256": "4a644d0c4323c1bc1a31e3d633e1dfc1e0e89a4a71ed0c96224572afd396ceb5",
+      "classification": "fixture",
+      "native": "ManagedLifecycleRequestTests.cs",
+      "scope": "Lifecycle requests",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-material-oracle.js",
+      "legacySha256": "9cbc6a3be735a41053b2bc489dbf2665f808922f575eb6ed958735aaca35d6d6",
+      "classification": "fixture",
+      "native": "ManagedMaterialTests.cs",
+      "scope": "Material fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-mission-pose-oracle.js",
+      "legacySha256": "148195fc7245175ce0fdf9a6fcfb0dd733912f39506fbc892c5be404210a3e47",
+      "classification": "fixture",
+      "native": "ManagedLifecycleRequestTests.cs",
+      "scope": "Mission pose fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-render-oracle.js",
+      "legacySha256": "9152b2f7dcb475eb53f5e1a6c2075f8d31d5dda68bd0988373f0f4779534ee32",
+      "classification": "fixture",
+      "native": "ManagedRenderTests.cs",
+      "scope": "Both local and dependency-backed stored geometry fixtures",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-render-scene-check.js",
+      "legacySha256": "2216889e81f7fe0477fad39984f44b7aaee5323813e910503d93cf611cd89600",
+      "classification": "partial",
+      "native": "ManagedRenderTests.cs; ManagedSceneTests.cs",
+      "scope": "Old cross-check between JS stored subset and actual worker; both native fixture suites exist but this specific cross-check not directly repeated",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-render-synthetic.js",
+      "legacySha256": "541a4d9dd26caa5c67e90b69fa596ed7cdd8383a307a13c422a8b3ffc69836e0",
+      "classification": "fixture",
+      "native": "ManagedRenderTests.cs",
+      "scope": "Text/color/matrix fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-scene-oracle.js",
+      "legacySha256": "0fa411c1c051129c77cbdbcd42ae2dfdd70697a3d84606073f4d7303b41fcc54",
+      "classification": "fixture",
+      "native": "ManagedSceneTests.cs",
+      "scope": "Schedule and scene metadata/key sample checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-scene-packets.js",
+      "legacySha256": "00a0323ce54d69fc1369fea718d7c9e665e788f36b4d649af91f4c843b70a932",
+      "classification": "fixture",
+      "native": "ManagedSceneTests.cs",
+      "scope": "Exact packet comparison",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-stencil-oracle.js",
+      "legacySha256": "09f314b4be27b1c7b8ce73b81646ea9dc2b76029e86007285715ad93e6b38cfe",
+      "classification": "fixture",
+      "native": "ManagedStencilTests.cs",
+      "scope": "Stencil fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-timing-oracle.js",
+      "legacySha256": "a957c981643d5b30e0b24198a7e05860ff21d8079d2aab208457c9bbaab6d31d",
+      "classification": "fixture",
+      "native": "ManagedTimingTests.cs",
+      "scope": "Timing fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-transform-authoring-oracle.js",
+      "legacySha256": "b71dc3668f02e10dcd998f2477e066f34233315892fd04a901be521ebbf269f5",
+      "classification": "fixture",
+      "native": "ManagedTransformAuthoringTests.cs",
+      "scope": "Transform authoring fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-visual-align-oracle.js",
+      "legacySha256": "1e060f0bfe6315630dbf2989d8e65ab77416fd6e6392bf1235225b7bb967b9b7",
+      "classification": "fixture",
+      "native": "ManagedVisualLayoutTests.cs",
+      "scope": "Alignment fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/managed-visual-layout-oracle.js",
+      "legacySha256": "c2bdafbc545e076c8a50be0359bd55e4ed3eaf748e748e2198656ea7ee8bb1a0",
+      "classification": "fixture",
+      "native": "ManagedVisualLayoutTests.cs",
+      "scope": "Layout fixture checks",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/material-update.js",
+      "legacySha256": "cf745ccb0764485828c04a9f2cdab9edb7c41fd51a2de91814c88659163a7e73",
+      "classification": "partial",
+      "native": "ManagedMaterialTests.cs; ManagedShaderPassTests.cs",
+      "scope": "Material/mesh profile and shader metadata fixtures; historical combined preview not separately repeated",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/native-abi.js",
+      "legacySha256": "94a6736919c2514b7c0c2030d95819fc9e4815572f0ea4d5f4920b854d9dc873",
+      "classification": "build",
+      "native": "ManagedBuildContract.cs; Build.ps1",
+      "scope": "Actual PE export test during Windows build",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/project-journal-oracle.js",
+      "legacySha256": "663ecce3b46ec1b3fe90933a456685224a1609b52e5357f69fbf633b4003a384",
+      "classification": "fixture",
+      "native": "ProjectJournalTests.cs",
+      "scope": "Historical journal fixture replay",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/renderer-update.js",
+      "legacySha256": "cc84a0714158e721b0bdabedf60eaaaf1e1e948d519f43e1cdd29420130d5000",
+      "classification": "partial",
+      "native": "ManagedRenderTests.cs; ManagedSceneTests.cs; ManagedCameraTests.cs",
+      "scope": "Rendering, dependency and scene checks; complete old smoke sequence not repeated",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/resource-inventory.js",
+      "legacySha256": "435fa708403bd9a7ff008ecd468388948f4e95d3b4a048d03ba2aab0ae12c3d3",
+      "classification": "fixture",
+      "native": "LegacyResourceParityTests.cs; LegacyEditedPreviewTests.cs",
+      "scope": "All 622 catalog rows and 7,373 consumers; both UV edit preview cases restored for common draw fields, shader-descriptor/bounds metadata not fully compared.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/resource-update.js",
+      "legacySha256": "ac8cdbd83e03277e642343c022ab7d4b87ab7a5980c819de00eb63f61d284edb",
+      "classification": "fixture",
+      "native": "Program.cs: Sprite UV compiler; LegacyResourceParityTests.cs; LegacySequenceParityTests.cs: ResourceRejections",
+      "scope": "UV journal replay, all historical degenerate/out-of-range/folded UV and unknown resource rejection categories, mixed standalone guard; legacy positive fixtures retained.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/sfx-integration.js",
+      "legacySha256": "bfa786d0c8bc3c64834cf7dba9bd33100422d8f573de144b319022b2a72b3871",
+      "classification": "fixture",
+      "native": "ManagedWorkspaceParityTests.cs; ManagedDiscoveryTests.cs; Program.cs; LegacySequenceParityTests.cs: SfxDependency; ManagedWorkspaceParityTests; ManagedDiscoveryTests",
+      "scope": "Four historic pages checked with/without SFX assets for identical common fallback packet hashes; 2D candidate counts, original shader span authentication and dependency discovery maintained. Exact descriptor payload comparison remains out of scope.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/source-contract.js",
+      "legacySha256": "f76f42766e84397190b9c35a28b14d3d7775e171102b26e15b95332a1b45e21b",
+      "classification": "build",
+      "native": "ManagedBuildContract.cs; Build.ps1",
+      "scope": "Old XAML-specific contract superseded by managed workspace source/publish checks; WPF compile still required",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/sprite-rebind-preview.js",
+      "legacySha256": "4be4c2775e3b67b5ce3fb4e01f730063524e22f5a82856cd2d5ca9f0601da201",
+      "classification": "fixture",
+      "native": "LegacyEditedPreviewTests.cs; Program.cs: Sprite binding compiler",
+      "scope": "All three before/after common draw field and output SHA cases; original shader descriptor and bounds metadata not fully compared.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/sprite-rebind-update.js",
+      "legacySha256": "6495614fea317511e7b9720eb9a5e268ab2f3e3de8964f6d5c7fbbace9c30b4f",
+      "classification": "fixture",
+      "native": "Program.cs: Sprite binding compiler; LegacySequenceParityTests.cs: ResourceRejections",
+      "scope": "Original/current/destination resource identities, all three historic invalid binding inputs, mixed standalone guard, reference journal replay and positive fixtures.",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/sprite-shader-update.js",
+      "legacySha256": "89cbb6594da938ffeee32a5ad9aba693bf20b0cd18b03885bed712117a4ae01d",
+      "classification": "partial",
+      "native": "ManagedCameraTests.cs; ManagedShaderPassTests.cs; ManagedWorkspaceParityTests.cs",
+      "scope": "Shader packet metadata and bytecode; GPU behavior pending",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/sprite-structure-oracle.js",
+      "legacySha256": "e9bec454a1756c752d746d173e34ae9344b63b110b90731c89dfe26f39ac3604",
+      "classification": "fixture",
+      "native": "ProjectJournalTests.cs",
+      "scope": "Structural clone/delete fixture replay",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/tcb-update.js",
+      "legacySha256": "f2ab1c8b1e91616df6661ab68dde4de7eec0ed87cae6b6a42042a20b9364df81",
+      "classification": "fixture",
+      "native": "Program.cs: Animation TCB",
+      "scope": "Exact output SHA",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/text-parity-oracle.js",
+      "legacySha256": "458b6eb6472bcd612f7dc7f6b82224f8f25d00f2d87181ab3be4f12da556e9cb",
+      "classification": "fixture",
+      "native": "Program.cs: Stored text compiler",
+      "scope": "Exact output SHA and length",
+      "managedExecution": "pending"
+    },
+    {
+      "legacy": "Tests/trace-registered-button.js",
+      "legacySha256": "4ca23e3badb6812df2be5c23fb1139149c1a8585650c001a7fa8b131a9622d07",
+      "classification": "superseded",
+      "native": "RegisteredButtonTests.cs; Core/SettingsDonorRecipe.json",
+      "scope": "Instrumentation-only JS module patch to derive frozen donor recipe; not a user-facing runtime operation",
+      "managedExecution": "pending"
+    }
+  ]
+}

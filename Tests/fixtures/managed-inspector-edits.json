@@ -1,0 +1,264 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "numeric",
+    "step": {
+      "logic": [
+        [
+          "20029472:5740964:local:10140:condition",
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "record": "local:10140:condition",
+            "values": {
+              "0": 0
+            }
+          }
+        ]
+      ]
+    },
+    "expectedSha": "abcbe6303ee7dfff72f74bb6b87b0fad7f5a1d0cd74a4bc1207da7843862133b",
+    "record": "local:10140:condition",
+    "index": 0
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "numeric",
+    "step": {
+      "logic": [
+        [
+          "20029472:5740964:global:10844:0x189724",
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "record": "global:10844:0x189724",
+            "values": {
+              "4": 0.25
+            }
+          }
+        ]
+      ]
+    },
+    "expectedSha": "fb01de9e50e5a7fb5e23f544485d6d06c42fb524badd0b078e91077fed874cdd",
+    "record": "global:10844:0x189724",
+    "index": 4
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "comparison",
+    "step": {
+      "logic": [
+        [
+          "20029472:5740964:global:10204:0x1867e8",
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "record": "global:10204:0x1867e8",
+            "values": {
+              "2": 13
+            }
+          }
+        ]
+      ]
+    },
+    "expectedSha": "86f969fa76185e15182d65631c9978f14ab9859922f6f84b55cc038a470fba93",
+    "record": "global:10204:0x1867e8",
+    "index": 2
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5742860,
+    "kind": "conditional",
+    "step": {
+      "navigation": [
+        [
+          "20029472:5742860:call:local:18268:0x194434:1",
+          {
+            "sdf": 20029472,
+            "page": 5742860,
+            "kind": "call",
+            "record": "local:18268:0x194434",
+            "index": 1,
+            "destination": 5740964
+          }
+        ]
+      ]
+    },
+    "expectedSha": "2299d9799d54dabf3071f2badcf4ca0fcd178e7f6e6df215f8f746d1556d9abe",
+    "record": "local:18268:0x194434",
+    "index": 1
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5742860,
+    "kind": "call",
+    "step": {
+      "logic": [
+        [
+          "20029472:5742860:local:9884:0x194484",
+          {
+            "sdf": 20029472,
+            "page": 5742860,
+            "record": "local:9884:0x194484",
+            "donor": "local:9884:0x194464"
+          }
+        ]
+      ]
+    },
+    "expectedSha": "ce0eaedb598f31124cb99e1a762366bb69d3085849683f3633fc9752ac57a8be",
+    "record": "local:9884:0x194484",
+    "donor": "local:9884:0x194464"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "key",
+    "step": {
+      "keyframes": [
+        {
+          "sdf": 20029472,
+          "page": 5740964,
+          "id": "5892960:4699700:299236",
+          "index": 0,
+          "frame": 20,
+          "value": -0.26015999913215637
+        }
+      ]
+    },
+    "expectedSha": "af4e3dcb2f3f2efac622bea7a879c8ecff08ccee0fccccbfe70b970f917374e6",
+    "id": "5892960:4699700:299236",
+    "index": 0
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "insert",
+    "step": {
+      "keyStructure": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "id": "5892960:4699700:299236",
+        "index": 1,
+        "op": "insert",
+        "frame": 25,
+        "value": 0.12300000339746475
+      }
+    },
+    "expectedSha": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+    "id": "5892960:4699700:299236",
+    "index": 1
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "uv",
+    "step": {
+      "spriteUv": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "resource": 5767860,
+        "uv": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.8999999761581421,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421
+        ]
+      }
+    },
+    "expectedSha": "36d8676940c1d016e7d662c909a2582047a0728f16ae04ee64142bc4f47c14b2",
+    "resource": 5767860
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5741280,
+    "kind": "rebind",
+    "step": {
+      "spriteRebind": {
+        "sdf": 20029472,
+        "page": 5741280,
+        "object": 4875744,
+        "name": "Spr.thumbnail_sprite_large_1",
+        "node": 6783484
+      }
+    },
+    "expectedSha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+    "object": 4875744,
+    "node": 6783484
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5740964,
+    "kind": "text",
+    "step": {
+      "structural": {
+        "pid": {
+          "sdf": 20029472,
+          "page": 5740964
+        },
+        "object": 5341112,
+        "name": "Text.LegalLine1",
+        "options": {
+          "op": "text",
+          "text": "WPF STORED TEXT COMPILER PARITY GUI_FrontEnd(10).fchunk"
+        }
+      }
+    },
+    "expectedSha": "209c942d808f3be0b5ba26f1350741fe243078d8ca388bedadc5539a307144ec"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": 5720740,
+    "kind": "append",
+    "step": {
+      "actionInsert": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "target": "local:22556",
+        "donor": "event:6516952:0x18d7b4"
+      }
+    },
+    "expectedSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef"
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 8441888,
+    "page": 4103048,
+    "kind": "tcb",
+    "step": {
+      "keyframes": [
+        {
+          "sdf": 8441888,
+          "page": 4103048,
+          "id": "4344016:3784156:611204",
+          "index": 1,
+          "tcb": [
+            0.6,
+            -0.3,
+            0.4
+          ]
+        }
+      ]
+    },
+    "expectedSha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+    "id": "4344016:3784156:611204",
+    "index": 1
+  }
+]

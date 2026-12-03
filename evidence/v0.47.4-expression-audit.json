@@ -1,0 +1,364 @@
+[
+  {
+    "where": "branch",
+    "shape": [
+      "1:14",
+      0
+    ],
+    "count": 906,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "branch",
+      "shape": [
+        "1:14",
+        0
+      ],
+      "page": "Master",
+      "action": "Action_Change_Page_In",
+      "expression": 1128888
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:13",
+      0
+    ],
+    "count": 22,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "branch",
+      "shape": [
+        "1:13",
+        0
+      ],
+      "page": "Master",
+      "action": "Action_Change_Page_In",
+      "expression": 1129196
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:14",
+      "1:13",
+      15
+    ],
+    "count": 6,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "1:14",
+        "1:13",
+        15
+      ],
+      "page": "Master",
+      "action": "EVENT_Dare_Accept",
+      "expression": 1131268
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:14",
+      0
+    ],
+    "count": 83,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "1:14",
+        0
+      ],
+      "page": "Master",
+      "action": "EVENT_Dare_Active_Update",
+      "expression": 1132080
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:13",
+      0
+    ],
+    "count": 632,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "1:13",
+        0
+      ],
+      "page": "Master",
+      "action": "EVENT_Dare_1_Complete",
+      "expression": 1133396
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:14",
+      "1:14",
+      15
+    ],
+    "count": 12,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "1:14",
+        "1:14",
+        15
+      ],
+      "page": "Master",
+      "action": "EVENT_Zap_Triangle_Show",
+      "expression": 1137120
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "2:13",
+      0
+    ],
+    "count": 188,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "2:13",
+        0
+      ],
+      "page": "Master",
+      "action": "EVENT_ZapFuel_Use",
+      "expression": 1139500
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:14",
+      "1:14",
+      15
+    ],
+    "count": 135,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "branch",
+      "shape": [
+        "1:14",
+        "1:14",
+        15
+      ],
+      "page": "Master",
+      "action": "EVENT_Dare_Prompt",
+      "expression": 1143280
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:13",
+      "1:14",
+      15
+    ],
+    "count": 3,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "action",
+      "shape": [
+        "1:13",
+        "1:14",
+        15
+      ],
+      "page": "Master",
+      "action": "EVENT_MiniMap_Zap",
+      "expression": 1171952
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:14",
+      "1:13",
+      15
+    ],
+    "count": 58,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "where": "branch",
+      "shape": [
+        "1:14",
+        "1:13",
+        15
+      ],
+      "page": "Master",
+      "action": "EVENT_Activity_Preview",
+      "expression": 1228876
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:14",
+      "1:14",
+      16
+    ],
+    "count": 7,
+    "example": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "where": "branch",
+      "shape": [
+        "1:14",
+        "1:14",
+        16
+      ],
+      "page": "FootageEditor_EditCameraMode",
+      "action": "update",
+      "expression": 228592
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:13",
+      "1:13",
+      15
+    ],
+    "count": 5,
+    "example": {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "where": "branch",
+      "shape": [
+        "1:13",
+        "1:13",
+        15
+      ],
+      "page": "ChallengePopup",
+      "action": "setPlayerRow",
+      "expression": 752948
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "2:13",
+      0
+    ],
+    "count": 1,
+    "example": {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "where": "branch",
+      "shape": [
+        "2:13",
+        0
+      ],
+      "page": "ChapterSelect",
+      "action": "chooseChapter",
+      "expression": 84332
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "2:13",
+      "1:14",
+      15
+    ],
+    "count": 18,
+    "example": {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 20705312,
+      "where": "action",
+      "shape": [
+        "2:13",
+        "1:14",
+        15
+      ],
+      "page": "Online",
+      "action": "EVENT_Multi_Leaderboard_Bar_Flash_1",
+      "expression": 1052424
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:13",
+      "2:13",
+      16
+    ],
+    "count": 1,
+    "example": {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 20705312,
+      "where": "action",
+      "shape": [
+        "1:13",
+        "2:13",
+        16
+      ],
+      "page": "Online",
+      "action": "EVENT_Multi_Team_Show",
+      "expression": 1092268
+    }
+  },
+  {
+    "where": "branch",
+    "shape": [
+      "1:13",
+      "1:14",
+      15
+    ],
+    "count": 2,
+    "example": {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "where": "branch",
+      "shape": [
+        "1:13",
+        "1:14",
+        15
+      ],
+      "page": "socialMedia_AccountLogIn",
+      "action": "ClearSoundFX",
+      "expression": 196484
+    }
+  },
+  {
+    "where": "action",
+    "shape": [
+      "1:14",
+      "1:14",
+      16
+    ],
+    "count": 1,
+    "example": {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "where": "action",
+      "shape": [
+        "1:14",
+        "1:14",
+        16
+      ],
+      "page": "ItemBrowser",
+      "action": "updatePanelItems",
+      "expression": 298560
+    }
+  }
+]

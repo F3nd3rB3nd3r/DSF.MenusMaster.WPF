@@ -1,0 +1,106 @@
+{
+  "packages": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "curves": 120,
+      "keys": 246,
+      "test": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "id": "5892960:4699700:299236",
+        "index": 0,
+        "frame": 20,
+        "value": -0.26015999913215637,
+        "absoluteOffset": 21740312,
+        "before": -0.38515999913215637,
+        "sha": "af4e3dcb2f3f2efac622bea7a879c8ecff08ccee0fccccbfe70b970f917374e6"
+      }
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "curves": 1859,
+      "keys": 4612,
+      "test": {
+        "sdf": 8441888,
+        "page": 4103680,
+        "id": "4201440:3775336:323924",
+        "index": 0,
+        "frame": 0,
+        "value": 0.7549999952316284,
+        "absoluteOffset": 10278772,
+        "before": 0.6299999952316284,
+        "sha": "345be771533dd987b8d2cb9b7864eff207a86a94d1ccf9ae312ef9df340f12dd"
+      }
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "curves": 655,
+      "keys": 1844,
+      "test": {
+        "sdf": 7712800,
+        "page": 4103680,
+        "id": "4201440:3775336:323924",
+        "index": 0,
+        "frame": 0,
+        "value": 0.7549999952316284,
+        "absoluteOffset": 9549684,
+        "before": 0.6299999952316284,
+        "sha": "3d4caaad8136867e7bbeb819b5640583d27373f677c0500b3c0d64b1b67f7880"
+      }
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "curves": 684,
+      "keys": 2028,
+      "test": {
+        "sdf": 5906464,
+        "page": 4105652,
+        "id": "4203096:3776992:323924",
+        "index": 0,
+        "frame": 0,
+        "value": 0.7549999952316284,
+        "absoluteOffset": 7742848,
+        "before": 0.6299999952316284,
+        "sha": "423aed784613b353c9a88e26464b3292b3c42037ca6807d2063be183a8c946bc"
+      }
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "curves": 53,
+      "keys": 146,
+      "test": {
+        "sdf": 2658336,
+        "page": 189444,
+        "id": "207496:184388:14452",
+        "index": 0,
+        "frame": 18,
+        "value": 0.23436900973320007,
+        "absoluteOffset": 2757080,
+        "before": 0.10936900228261948,
+        "sha": "3baa8f8b7685b188191b4d3eafd6ad9a1e4e418a24f813d3abccf3e45da7940f"
+      }
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sourceSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "curves": 62,
+      "keys": 124,
+      "test": {
+        "sdf": 2285600,
+        "page": 1741224,
+        "id": "1799948:1495236:122636",
+        "index": 0,
+        "frame": 3,
+        "value": 1.46875,
+        "absoluteOffset": 2929332,
+        "before": 1.34375,
+        "sha": "02a9c9d9ab4bf3e2b520a400cb148d266f7495eff19f50377464941042e1a9e8"
+      }
+    }
+  ]
+}

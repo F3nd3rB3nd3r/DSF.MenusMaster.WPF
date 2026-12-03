@@ -1,0 +1,122 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "pageName": "Master",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 5906464,
+        "page": 4105020,
+        "name": "EVENT_Expand_Map",
+        "donor": 4104,
+        "literal": -3,
+        "comparison": 14
+      }
+    },
+    "action": 4040,
+    "donorName": "EVENT_Display_All",
+    "reference": 4541208,
+    "outputSha": "01bf58efaf91d511f079c74b8695fb0cdcddf002d2da0b846d52416396992368",
+    "outputBytes": 13258752
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "pageName": "chooseSaveSlot",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 11935776,
+        "page": 870328,
+        "name": "chooseClipSlot",
+        "donor": 3364,
+        "literal": 7,
+        "comparison": 13
+      }
+    },
+    "action": 3236,
+    "donorName": "slotSelected",
+    "reference": 976180,
+    "outputSha": "7cfd4ad98e6cb479642d118240c7a2e8572c1e69f45ebc1487e9ab105f9f8fba",
+    "outputBytes": 13258752
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 8441888,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map",
+        "donor": 3656,
+        "literal": -3,
+        "comparison": 14
+      }
+    },
+    "action": 3720,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "outputSha": "d06f4a7a8302ec7e5b61682504a0cbe8d2e8320f6df5033fbb7e9156cc78f6d9",
+    "outputBytes": 26038272
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "pageName": "Online",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 20705312,
+        "page": 3657856,
+        "name": "EVENT_Expand_Map",
+        "donor": 9352,
+        "literal": 7,
+        "comparison": 13
+      }
+    },
+    "action": 17608,
+    "donorName": "EVENT_Multi_Leaderboard_Flash_1",
+    "reference": 4030336,
+    "outputSha": "003abfda039c6ef6acd60adf286a253a23fc201730e3faaf46b51b3bc1558ec4",
+    "outputBytes": 26038272
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "pageName": "Master",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 7712800,
+        "page": 4103048,
+        "name": "EVENT_Expand_Map",
+        "donor": 3656,
+        "literal": -3,
+        "comparison": 14
+      }
+    },
+    "action": 3720,
+    "donorName": "EVENT_Display_All",
+    "reference": 4539552,
+    "outputSha": "cc2d72083e56a57613a47d41d26c1f36bc8e7ba9eadf7b480b8c95e3adab9c6d",
+    "outputBytes": 16805888
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "pageName": "backgroundPauseMap",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "setLocalCondition": {
+        "sdf": 13742112,
+        "page": 1952316,
+        "name": "populateMissionLegend",
+        "donor": 3980,
+        "literal": 7,
+        "comparison": 13
+      }
+    },
+    "action": 6860,
+    "donorName": "showAreas",
+    "reference": 2211500,
+    "outputSha": "1fc4e840b6632f8f480645fd00d2ac283ffda9ed834c9ee7d71b32da5ec4baf0",
+    "outputBytes": 16805888
+  }
+]

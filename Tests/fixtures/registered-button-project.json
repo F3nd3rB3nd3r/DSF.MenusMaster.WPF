@@ -1,0 +1,62 @@
+{
+  "format": "DSF-MM-PC-WPF-PROOF-1",
+  "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "originalBytes": 29372416,
+  "steps": [
+    {
+      "step": {
+        "buttonProof": {}
+      },
+      "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "outputSha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70",
+      "outputBytes": 29409280
+    },
+    {
+      "step": {
+        "layout": [
+          [
+            "20029472:5720740:6915704",
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "object": 6915704,
+              "name": "Text.button225",
+              "position": [
+                0.46000000834465027,
+                0.7799999713897705
+              ],
+              "scene185": true
+            }
+          ]
+        ],
+        "logic": [],
+        "navigation": [
+          [
+            "20029472:5720740:6914160",
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "button": 6914160,
+              "destination": 5737488
+            }
+          ]
+        ],
+        "structural": {
+          "pid": {
+            "sdf": 20029472,
+            "page": 5720740
+          },
+          "object": 6915704,
+          "name": "Text.button225",
+          "options": {
+            "op": "text",
+            "text": "CUSTOM AUDIO OPTIONS"
+          }
+        }
+      },
+      "inputSha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70",
+      "outputSha": "50bb64c45f4ef3767be1cd38bbc816f69838fb0f796d72181bd6d8bbff867c4b",
+      "outputBytes": 29409280
+    }
+  ]
+}

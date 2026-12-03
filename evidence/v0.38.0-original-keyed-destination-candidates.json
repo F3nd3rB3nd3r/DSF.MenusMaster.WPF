@@ -1,0 +1,194 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "PC_testEditBox",
+    "object": "select",
+    "n": 1,
+    "keyed": 1,
+    "keys": 3,
+    "timing": [
+      0.0,
+      20.0
+    ],
+    "targets": [
+      "PopupBackground"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_ActivationFailed",
+    "object": "Msh.Message_Yellowline.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 13,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_ActivationFailed",
+    "object": "Msh.Message_Yellowline.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 14,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_ActivationFailed",
+    "object": "popup_panel_NEW",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_ActivationFailed",
+    "object": "Text.UniqueKey_ActivationFailed_Copy",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_ActivationFailed",
+    "object": "Text.UniqueKey_ActivationFailed_Title",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "Msh.Message_Yellowline.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 13,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "Msh.Message_Yellowline.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 14,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "popup_panel_NEW",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "Text.UniqueKey_UnlockedItem_Success",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "Text.UniqueKey_Success_JustUnlocked",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "UniqueKey_Success",
+    "object": "Text.UniqueKey_Success_Title",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      51.5
+    ],
+    "targets": [
+      "UniqueKey_PleaseWait"
+    ]
+  }
+]

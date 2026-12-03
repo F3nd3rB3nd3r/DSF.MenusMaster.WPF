@@ -1,0 +1,186 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "prefix": [
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "PC_Reset",
+          "op": "blankPage",
+          "name": "V039_First"
+        }
+      },
+      "outputSha": "57663007d036164f3fa62e94cf12e7ec0ab45c63a66d9d258fcc48a50c12957c",
+      "outputBytes": 29376512
+    },
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "PC_Reset",
+          "op": "blankPage",
+          "name": "V039_Second"
+        }
+      },
+      "outputSha": "a7f31262ad9a0a15cc477d2ff377289ab66278a4e02e90568bb52934e811d825",
+      "outputBytes": 29380608
+    },
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "360StartScreen",
+          "op": "copyToPage",
+          "object": "Text.LegalLine1",
+          "destination": "V039_First",
+          "name": "V039_Label"
+        }
+      },
+      "outputSha": "87bea96f965ef2631b0e440661bfb17ba8d9bd4470f0768d95ebe2fb90029fda",
+      "outputBytes": 29380608
+    },
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "360StartScreen",
+          "op": "copyToPage",
+          "object": "Text.LegalLine1",
+          "destination": "V039_First",
+          "name": "V039_Label2"
+        }
+      },
+      "outputSha": "f8202051fd2628a4e58ded5458f574440e486588010fe3078055d3f4f6f13663",
+      "outputBytes": 29380608
+    },
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "360StartScreen",
+          "op": "copyToPage",
+          "object": "Text.LegalLine1",
+          "destination": "V039_Second",
+          "name": "V039_Label3"
+        }
+      },
+      "outputSha": "a06e1820858388906a7241a307216b4f1752d06be258c96c6b05165987b03bfc",
+      "outputBytes": 29384704
+    },
+    {
+      "step": {
+        "named": {
+          "block": 0,
+          "page": "V039_First",
+          "op": "firstNavigationButton",
+          "donorPage": "Main Menu",
+          "donor": "button5",
+          "visual": "V039_Label",
+          "name": "V039_Enter",
+          "destination": "V039_Second"
+        }
+      },
+      "outputSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+      "outputBytes": 29384704
+    }
+  ],
+  "typed": [
+    {
+      "arguments": [
+        1,
+        "V039_Label",
+        0
+      ],
+      "sourceSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+      "outputSha": "355ba24b5a70a817034b4a3d2d82f5c4dd34e3f439bd34929d069489d70b0790",
+      "outputBytes": 29384704,
+      "sdf": 20029472,
+      "page": 6913124,
+      "button": 6922044,
+      "eventId": 1,
+      "event": 6922624,
+      "donor": "event:6477712:0x18b0d4",
+      "function": "SetObjectVisible",
+      "cacheCount": 1,
+      "newItem": 6923012,
+      "newExpression": 6923028,
+      "newRecord": "event:6922624:0x69a304",
+      "header": 6923156,
+      "append": false,
+      "addedPayload": 176,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "donorPage": 5743808,
+      "pageName": "V039_First",
+      "donorPageName": "ChallengeSelect",
+      "originalArguments": [
+        1,
+        "Msh.main_menu_panel.gck",
+        1
+      ]
+    },
+    {
+      "arguments": [
+        1,
+        "V039_Second"
+      ],
+      "sourceSha": "355ba24b5a70a817034b4a3d2d82f5c4dd34e3f439bd34929d069489d70b0790",
+      "outputSha": "b336eac31f6beeb5763fc62d9325b21527b3a16d2507ea2d562ea237946d184f",
+      "outputBytes": 29384704,
+      "sdf": 20029472,
+      "page": 6913124,
+      "button": 6922044,
+      "eventId": 2,
+      "event": 6922600,
+      "donor": "event:6517312:0x193b84",
+      "function": "ChangePage",
+      "cacheCount": 1,
+      "newItem": 6923188,
+      "newExpression": 6923204,
+      "newRecord": "event:6922600:0x69a3b4",
+      "header": 6923316,
+      "append": false,
+      "addedPayload": 160,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "donorPage": 5719160,
+      "pageName": "V039_First",
+      "donorPageName": "Extras",
+      "originalArguments": [
+        1,
+        "Statistics"
+      ]
+    },
+    {
+      "arguments": [
+        1,
+        "V039_Label2",
+        1
+      ],
+      "sourceSha": "b336eac31f6beeb5763fc62d9325b21527b3a16d2507ea2d562ea237946d184f",
+      "outputSha": "65495ab5f3598f9d77a3b76adb7350851b844f0e3dc0be65c1260085f6c03def",
+      "outputBytes": 29384704,
+      "sdf": 20029472,
+      "page": 6913124,
+      "button": 6922044,
+      "eventId": 2,
+      "event": 6922600,
+      "donor": "event:6922624:0x69a304",
+      "function": "SetObjectVisible",
+      "cacheCount": 1,
+      "newItem": 6923348,
+      "newExpression": 6923364,
+      "newRecord": "event:6922600:0x69a454",
+      "header": 6923316,
+      "append": true,
+      "addedPayload": 156,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "donorPage": 6913124,
+      "pageName": "V039_First",
+      "donorPageName": "V039_First",
+      "originalArguments": [
+        1,
+        "V039_Label",
+        0
+      ]
+    }
+  ]
+}

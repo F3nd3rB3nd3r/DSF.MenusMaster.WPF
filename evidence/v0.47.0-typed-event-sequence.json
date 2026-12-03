@@ -1,0 +1,161 @@
+[
+  {
+    "arguments": [
+      1,
+      "start"
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "cddaa1508d9c139c2aa39cff7a0dfac9957542f70ff7ece59c5400eedf3ca9b6",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6475504:0x188964",
+    "function": "DoAction",
+    "cacheCount": 1,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913252,
+    "append": false,
+    "addedPayload": 156,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5741280,
+    "pageName": "360StartScreen",
+    "donorPageName": "AchievementsTrophies",
+    "originalArguments": [
+      1,
+      "populateitems"
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Menu_select"
+    ],
+    "sourceSha": "cddaa1508d9c139c2aa39cff7a0dfac9957542f70ff7ece59c5400eedf3ca9b6",
+    "outputSha": "25124d70a66913a2d62a51dacbde6ddcd0346b73becd8ff8a0a0a5304f67749d",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6511312:0x194d34",
+    "function": "PlaySoundEvent",
+    "cacheCount": 0,
+    "newItem": 6913280,
+    "newExpression": 6913296,
+    "newRecord": "event:6466096:0x697d00",
+    "header": 6913252,
+    "append": true,
+    "addedPayload": 104,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743176,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeBrowser_OLD",
+    "originalArguments": [
+      1,
+      "HUD_CursorAdd_Shuffle_OneShot"
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Main",
+      ""
+    ],
+    "sourceSha": "25124d70a66913a2d62a51dacbde6ddcd0346b73becd8ff8a0a0a5304f67749d",
+    "outputSha": "003538244e6caeb284c0c93b93ec7931105071ca86e46b61a6747beef883f252",
+    "outputBytes": 29376512,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6477712:0x18b0e4",
+    "function": "SceneStop",
+    "cacheCount": 2,
+    "newItem": 6913384,
+    "newExpression": 6913400,
+    "newRecord": "event:6466096:0x697d68",
+    "header": 6913252,
+    "append": true,
+    "addedPayload": 188,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743808,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeSelect",
+    "originalArguments": [
+      1,
+      "back_select",
+      ""
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Msh.yellowBarUnderline",
+      0
+    ],
+    "sourceSha": "003538244e6caeb284c0c93b93ec7931105071ca86e46b61a6747beef883f252",
+    "outputSha": "e276e0487298e233788f2b5d31ff4eb52bd3943bb1ac39de089ba97253fb3a00",
+    "outputBytes": 29376512,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6477712:0x18b0d4",
+    "function": "SetObjectVisible",
+    "cacheCount": 1,
+    "newItem": 6913572,
+    "newExpression": 6913588,
+    "newRecord": "event:6466096:0x697e24",
+    "header": 6913252,
+    "append": true,
+    "addedPayload": 168,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743808,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeSelect",
+    "originalArguments": [
+      1,
+      "Msh.main_menu_panel.gck",
+      1
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "AchievementsTrophies"
+    ],
+    "sourceSha": "e276e0487298e233788f2b5d31ff4eb52bd3943bb1ac39de089ba97253fb3a00",
+    "outputSha": "ee71507778e1ee4a8cc88fb6bb61b1d25ac6664b084cdecaeb6f45c0746848f9",
+    "outputBytes": 29376512,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6517312:0x193b84",
+    "function": "ChangePage",
+    "cacheCount": 1,
+    "newItem": 6913740,
+    "newExpression": 6913756,
+    "newRecord": "event:6466096:0x697ecc",
+    "header": 6913252,
+    "append": true,
+    "addedPayload": 152,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5719160,
+    "pageName": "360StartScreen",
+    "donorPageName": "Extras",
+    "originalArguments": [
+      1,
+      "Statistics"
+    ]
+  }
+]

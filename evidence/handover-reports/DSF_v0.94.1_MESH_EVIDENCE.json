@@ -1,0 +1,104 @@
+{
+  "method": "Independent Python reading of original CHNK/MODL/SBBH/VXDT/IXDT and material records; applies reference edits in memory; does not execute C# or reconstruct output package. Output hashes are historical reference expectations, not new binary outputs.",
+  "cases": [
+    {
+      "case": "combined",
+      "source_sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "model": "00122bffb5902829",
+      "material": "00125a0400f5d228",
+      "material_sha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+      "vertices": 16,
+      "triangles": 20,
+      "bounds": [
+        -212.23992919921875,
+        -30.881834030151367,
+        213.15176391601562,
+        30.64728355407715
+      ],
+      "states": [
+        {
+          "pass_index": 2,
+          "parameter": "rs_cullmode",
+          "old": 0,
+          "new": 2,
+          "maximum": 2,
+          "technique": "6814338e"
+        }
+      ],
+      "expected_output_sha_historical": "b7e25717e4453242d3e0d4369ff22974be541a026bd2a2bc72fcc88a3766ac44",
+      "expected_fork_sha_historical": "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4",
+      "checks": {
+        "source_hash": true,
+        "model_vertex_count": true,
+        "changed_vertices": true,
+        "bounds": true,
+        "winding": true,
+        "material_record_hash": true,
+        "state_raw_layout": true
+      }
+    },
+    {
+      "case": "material-only",
+      "source_sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "model": "00122bffb5902829",
+      "material": "00125a0400f5d228",
+      "material_sha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+      "vertices": 16,
+      "triangles": 20,
+      "bounds": [
+        -212.23992919921875,
+        -30.881834030151367,
+        213.15176391601562,
+        30.64728355407715
+      ],
+      "states": [
+        {
+          "pass_index": 2,
+          "parameter": "rs_cullmode",
+          "old": 0,
+          "new": 1,
+          "maximum": 2,
+          "technique": "6814338e"
+        }
+      ],
+      "expected_output_sha_historical": "45bdd95e0c1f072ad12cf3b3c2ef6a5f004391bf9470731774a1952ba3c917a6",
+      "expected_fork_sha_historical": "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4",
+      "checks": {
+        "source_hash": true,
+        "model_vertex_count": true,
+        "changed_vertices": true,
+        "bounds": true,
+        "winding": true,
+        "material_record_hash": true,
+        "state_raw_layout": true
+      }
+    },
+    {
+      "case": "geometry-only",
+      "source_sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "model": "801f2de3ed34552a",
+      "material": "00125a0400f5d228",
+      "material_sha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+      "vertices": 8,
+      "triangles": 10,
+      "bounds": [
+        -402.700439453125,
+        -58.53886795043945,
+        402.7004089355469,
+        58.538917541503906
+      ],
+      "states": [],
+      "expected_output_sha_historical": "7971d7c679f659789c2fea2ed829bed2c878d88fbe5aa866abb874c05171f370",
+      "expected_fork_sha_historical": "ab1327dabfc8985da841bf2a5822cbef40c38729b3fbf4e59df5ace8de672d42",
+      "checks": {
+        "source_hash": true,
+        "model_vertex_count": true,
+        "changed_vertices": true,
+        "bounds": true,
+        "winding": true,
+        "material_record_hash": true,
+        "state_raw_layout": true
+      }
+    }
+  ]
+}

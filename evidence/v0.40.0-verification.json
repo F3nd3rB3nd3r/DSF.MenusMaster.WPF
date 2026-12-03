@@ -1,0 +1,93 @@
+{
+  "version": "0.40.0",
+  "baseline": "0.39.0",
+  "independentVerification": {
+    "workflows": 8,
+    "operations": 45,
+    "moves": 7,
+    "deletions": 9,
+    "removedObjects": 107,
+    "removedTracks": 138,
+    "removedFloatTracks": 56,
+    "removedHolders": 53,
+    "preservedSharedHolders": 3,
+    "retiredSpans": 3665,
+    "removedText": 84,
+    "historicalPrefixMatches": 27,
+    "distinctHistoricalPrefixMatches": 17,
+    "buttonBoundVisualRejection": "passed independent ownership guard",
+    "referenceFile": "evidence/v0.40.0-hierarchy-edit-reference.json",
+    "workflowsDetail": [
+      {
+        "name": "two-shells-repeated-copy",
+        "operations": 13,
+        "finalSha256": "16992b707dc52d4657718d35336a1e3e529c16d54203fea5f5cca8dd8b74663c"
+      },
+      {
+        "name": "animated-new-page-and-recopy",
+        "operations": 5,
+        "finalSha256": "fafd1252fad3f59c98b4a79d4b4036ba7d44f4ea93355227d224884ba30bf711"
+      },
+      {
+        "name": "large-animated-mixed-hierarchy",
+        "operations": 4,
+        "finalSha256": "f5b638d5f44c42645485e85afea63701e7c2f248eb511caf04696a1c41b67b7a"
+      },
+      {
+        "name": "second-sdf-text-group",
+        "operations": 3,
+        "finalSha256": "ef91aa93a0aa449b720f54a3eb7d85b2afc3cfaa0100aed67e37d7f7aea9eb09"
+      },
+      {
+        "name": "original-shared-holder-deletion",
+        "operations": 1,
+        "finalSha256": "538013ac4e24be192682d8a343739bf0acdb43392a1ed59d6cdaf640889962f6"
+      },
+      {
+        "name": "button-bound-protection",
+        "operations": 6,
+        "finalSha256": "45a433462d11e846affceb624ba357439bb655bc55bc2fe6fee9970b4c7b412d"
+      },
+      {
+        "name": "child-deletion-head-and-only-child",
+        "operations": 8,
+        "finalSha256": "2b79023edf4de60fdd50bb2ffbe404c7a65911f4cbbc01ba385ec928104cd162"
+      },
+      {
+        "name": "keyed-root-reordering",
+        "operations": 5,
+        "finalSha256": "cfc374e47f14d3e2e910f4a15ac9412864d88c0ff2c9911f91f0f04640566a6f"
+      }
+    ]
+  },
+  "sourceAudit": {
+    "baselineFilesRetained": 615,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/PageStructureCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/StructuralHierarchy.cs",
+      "Directory.Build.props",
+      "Editor/ManagedInspectorWindow.cs",
+      "Editor/ManagedWorkspace.cs",
+      "Editor/ManagedWorkspaceViewport.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "nativeFilesUnchanged": true,
+    "scriptingRuntimeSourceFiles": 0,
+    "managedAcceptanceGroups": 89,
+    "nativeAbi": "0x0002000C"
+  },
+  "managedCompilation": "not executed; SDK unavailable",
+  "managedAcceptance": "not executed",
+  "windowsGpuValidation": "not executed",
+  "inGameValidation": "not executed",
+  "limitations": [
+    "bounded same-page single-Main-scene profiles",
+    "local transforms retained; world pose and render order not authored",
+    "last object and externally referenced visuals protected",
+    "retired payload not compacted",
+    "opaque runtime references not fully verified"
+  ]
+}

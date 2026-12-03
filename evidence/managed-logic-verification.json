@@ -1,0 +1,1309 @@
+{
+  "checkpoint": "Managed logic and resource bindings",
+  "executedCases": 85,
+  "newManagedRuntimeParityCases": 32,
+  "csharpExecuted": false,
+  "windowsGpuTested": false,
+  "nativeValidated": false,
+  "sourceContract": {
+    "namedControls": 73,
+    "eventHandlers": 61,
+    "passed": true
+  },
+  "evidence": {
+    "logic-parity-oracle": {
+      "inventory": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "pages": 92,
+          "expressions": 40069,
+          "privateExpressions": 40069,
+          "conditional": 47,
+          "conditionalWritable": 47,
+          "absentKinds": [
+            "byte"
+          ]
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "pages": 74,
+          "expressions": 31832,
+          "privateExpressions": 31832,
+          "conditional": 0,
+          "conditionalWritable": 0,
+          "absentKinds": [
+            "byte",
+            "conditional"
+          ]
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "pages": 41,
+          "expressions": 17643,
+          "privateExpressions": 17643,
+          "conditional": 10,
+          "conditionalWritable": 10,
+          "absentKinds": [
+            "byte"
+          ]
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "pages": 37,
+          "expressions": 7049,
+          "privateExpressions": 7049,
+          "conditional": 12,
+          "conditionalWritable": 12,
+          "absentKinds": [
+            "byte"
+          ]
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "pages": 34,
+          "expressions": 5134,
+          "privateExpressions": 5134,
+          "conditional": 0,
+          "conditionalWritable": 0,
+          "absentKinds": [
+            "byte",
+            "conditional"
+          ]
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "pages": 19,
+          "expressions": 6794,
+          "privateExpressions": 6794,
+          "conditional": 6,
+          "conditionalWritable": 6,
+          "absentKinds": [
+            "byte"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5740964,
+          "pageName": "360StartScreen",
+          "record": "local:10140:condition",
+          "index": 0,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "abcbe6303ee7dfff72f74bb6b87b0fad7f5a1d0cd74a4bc1207da7843862133b",
+          "write": {
+            "relative": 960220,
+            "before": 1,
+            "after": 0,
+            "offset": 20989712,
+            "page": 5740964,
+            "sdf": 20029472,
+            "record": "local:10140:condition"
+          }
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5740964,
+          "pageName": "360StartScreen",
+          "record": "global:10204:0x1867e8",
+          "index": 2,
+          "kind": "comparison",
+          "value": 13,
+          "expectedSha": "86f969fa76185e15182d65631c9978f14ab9859922f6f84b55cc038a470fba93",
+          "write": {
+            "relative": 953360,
+            "before": 14,
+            "after": 13,
+            "offset": 20982852,
+            "page": 5740964,
+            "sdf": 20029472,
+            "record": "global:10204:0x1867e8"
+          }
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5740964,
+          "pageName": "360StartScreen",
+          "record": "global:10844:0x189724",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "fb01de9e50e5a7fb5e23f544485d6d06c42fb524badd0b078e91077fed874cdd",
+          "write": {
+            "relative": 933308,
+            "before": 1065353216,
+            "after": 1048576000,
+            "offset": 20962800,
+            "page": 5740964,
+            "sdf": 20029472,
+            "record": "global:10844:0x189724"
+          }
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5742860,
+          "pageName": "ChallengeBrowser",
+          "record": "local:18268:0x194434",
+          "index": 1,
+          "kind": "conditional",
+          "destination": 5740964,
+          "expectedSha": "2299d9799d54dabf3071f2badcf4ca0fcd178e7f6e6df215f8f746d1556d9abe",
+          "write": {
+            "offset": 21074704,
+            "relative": 1045212,
+            "before": 660220,
+            "after": 3232632,
+            "sdf": 20029472,
+            "page": 5742860,
+            "key": "20029472:5742860:call:local:18268:0x194434:1",
+            "kind": "call",
+            "destination": "360StartScreen"
+          }
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "sdf": 8441888,
+          "page": 4103680,
+          "pageName": "grain_and_scratches",
+          "record": "global:2632:condition",
+          "index": 1,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "bcff5afde332be079ceb2c76e629d2a9a1dc73df1495d3107df515d7c86a025d",
+          "write": {
+            "relative": 1270068,
+            "before": 4,
+            "after": 0,
+            "offset": 9711976,
+            "page": 4103680,
+            "sdf": 8441888,
+            "record": "global:2632:condition"
+          }
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "sdf": 8441888,
+          "page": 4103680,
+          "pageName": "grain_and_scratches",
+          "record": "global:2632:condition",
+          "index": 2,
+          "kind": "comparison",
+          "value": 14,
+          "expectedSha": "25f6fbc22e88b0ac79fe664ccd5f0a1e3e0144528f2ace42c8cce6c39e63804e",
+          "write": {
+            "relative": 1270088,
+            "before": 13,
+            "after": 14,
+            "offset": 9711996,
+            "page": 4103680,
+            "sdf": 8441888,
+            "record": "global:2632:condition"
+          }
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "sdf": 8441888,
+          "page": 4103048,
+          "pageName": "Master",
+          "record": "local:9928:0x1b64c0",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "f992ce1edf2f62588efb63f346aa1c2999efd8b3cbfa908bd698b03796d9975c",
+          "write": {
+            "relative": 1511908,
+            "before": 1050253722,
+            "after": 1048576000,
+            "offset": 9953816,
+            "page": 4103048,
+            "sdf": 8441888,
+            "record": "local:9928:0x1b64c0"
+          }
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "sdf": 7712800,
+          "page": 4103680,
+          "pageName": "grain_and_scratches",
+          "record": "global:2632:condition",
+          "index": 1,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "2629e0da72056ae938fafd1accbef5d27c3891c23f1a58bb812722b9861601ab",
+          "write": {
+            "relative": 1270068,
+            "before": 4,
+            "after": 0,
+            "offset": 8982888,
+            "page": 4103680,
+            "sdf": 7712800,
+            "record": "global:2632:condition"
+          }
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "sdf": 7712800,
+          "page": 4103680,
+          "pageName": "grain_and_scratches",
+          "record": "global:2632:condition",
+          "index": 2,
+          "kind": "comparison",
+          "value": 14,
+          "expectedSha": "ef40e6cb5d1577e1ff166c3123eaa7438a09a4c5474596049cbabd41f2984d14",
+          "write": {
+            "relative": 1270088,
+            "before": 13,
+            "after": 14,
+            "offset": 8982908,
+            "page": 4103680,
+            "sdf": 7712800,
+            "record": "global:2632:condition"
+          }
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "sdf": 7712800,
+          "page": 4103048,
+          "pageName": "Master",
+          "record": "local:9928:0x1b64c0",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "feab1686c0a5f891247d0fd34edbd534e1858ae9d5b91a90ce5f4d5203ecd1b5",
+          "write": {
+            "relative": 1511908,
+            "before": 1050253722,
+            "after": 1048576000,
+            "offset": 9224728,
+            "page": 4103048,
+            "sdf": 7712800,
+            "record": "local:9928:0x1b64c0"
+          }
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "sdf": 13742112,
+          "page": 1954212,
+          "pageName": "PauseMenu",
+          "record": "event:2247560:0xb77c0",
+          "index": 1,
+          "kind": "conditional",
+          "destination": 1952000,
+          "expectedSha": "f23333e264bfa51adf09ae3d286c64d156f2a173759d8b29c3ca6c981226abc7",
+          "write": {
+            "offset": 14122904,
+            "relative": 380772,
+            "before": 274496,
+            "after": 1226368,
+            "sdf": 13742112,
+            "page": 1954212,
+            "key": "13742112:1954212:call:event:2247560:0xb77c0:1",
+            "kind": "call",
+            "destination": "backgroundMain"
+          }
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "sdf": 5906464,
+          "page": 4105652,
+          "pageName": "grain_and_scratches",
+          "record": "global:2888:condition",
+          "index": 1,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "f1d58dd23fd37080775929efacafe9aaa47b815aec5487a4f74cd5e9ac3006dc",
+          "write": {
+            "relative": 1274580,
+            "before": 4,
+            "after": 0,
+            "offset": 7181064,
+            "page": 4105652,
+            "sdf": 5906464,
+            "record": "global:2888:condition"
+          }
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "sdf": 5906464,
+          "page": 4105652,
+          "pageName": "grain_and_scratches",
+          "record": "global:2888:condition",
+          "index": 2,
+          "kind": "comparison",
+          "value": 14,
+          "expectedSha": "e0ca3ac3f12cb48748a3efb341887f1cc0caf293fee96d41811d7ca5bfed6a8a",
+          "write": {
+            "relative": 1274600,
+            "before": 13,
+            "after": 14,
+            "offset": 7181084,
+            "page": 4105652,
+            "sdf": 5906464,
+            "record": "global:2888:condition"
+          }
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "sdf": 5906464,
+          "page": 4105020,
+          "pageName": "Master",
+          "record": "local:9928:0x1b6cb8",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "021364fee12a5a234cb2436de48ea62d459b87db3b5bdfe32b21359dfe7b73aa",
+          "write": {
+            "relative": 1500724,
+            "before": 1050253722,
+            "after": 1048576000,
+            "offset": 7407208,
+            "page": 4105020,
+            "sdf": 5906464,
+            "record": "local:9928:0x1b6cb8"
+          }
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "sdf": 11935776,
+          "page": 879492,
+          "pageName": "FootageEditor",
+          "record": "local:1252:0x56e10",
+          "index": 1,
+          "kind": "conditional",
+          "destination": 870644,
+          "expectedSha": "48ce22e2708d144afbf239b9567e8cbf8d852d5bd90265ad9e133874ad2299d4",
+          "write": {
+            "offset": 12189672,
+            "relative": 253876,
+            "before": 201728,
+            "after": 600752,
+            "sdf": 11935776,
+            "page": 879492,
+            "key": "11935776:879492:call:local:1252:0x56e10:1",
+            "kind": "call",
+            "destination": "Changed_Storage_Screen"
+          }
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "sdf": 2658336,
+          "page": 189444,
+          "pageName": "Error_Message",
+          "record": "local:1056:condition",
+          "index": 0,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "d7be3b2ec188bc0597995f15c3539a571c55ed1c2ef49a6baf8c5f44e6e546cb",
+          "write": {
+            "relative": 80564,
+            "before": 1,
+            "after": 0,
+            "offset": 2738920,
+            "page": 189444,
+            "sdf": 2658336,
+            "record": "local:1056:condition"
+          }
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "sdf": 2658336,
+          "page": 189444,
+          "pageName": "Error_Message",
+          "record": "local:1056:0x151cc",
+          "index": 2,
+          "kind": "comparison",
+          "value": 13,
+          "expectedSha": "b8457d718e71082c10d6f328b07eadb74f521dc61942e68b3cd4c10214eb2613",
+          "write": {
+            "relative": 78024,
+            "before": 14,
+            "after": 13,
+            "offset": 2736380,
+            "page": 189444,
+            "sdf": 2658336,
+            "record": "local:1056:0x151cc"
+          }
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "sdf": 2658336,
+          "page": 189760,
+          "pageName": "Error_Message_With_Selection",
+          "record": "event:214144:0x155d8",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "0d9d488714356ddf297b7c5b8259dc006e8326c217008c9590f8876151d8b4e7",
+          "write": {
+            "relative": 81028,
+            "before": 1065353216,
+            "after": 1048576000,
+            "offset": 2739384,
+            "page": 189760,
+            "sdf": 2658336,
+            "record": "event:214144:0x155d8"
+          }
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "sdf": 2285600,
+          "page": 1737432,
+          "pageName": "afterBuyPopUp",
+          "record": "local:3408:condition",
+          "index": 0,
+          "kind": "integer",
+          "value": 0,
+          "expectedSha": "1f032edea25bce1d4274e3cd2e702decde6a7dcdbffa54d928c0bbc2c3f66be1",
+          "write": {
+            "relative": 372700,
+            "before": 1,
+            "after": 0,
+            "offset": 2658320,
+            "page": 1737432,
+            "sdf": 2285600,
+            "record": "local:3408:condition"
+          }
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "sdf": 2285600,
+          "page": 1737432,
+          "pageName": "afterBuyPopUp",
+          "record": "global:2448:0x8e190",
+          "index": 2,
+          "kind": "comparison",
+          "value": 13,
+          "expectedSha": "5fe8cb6ac0259d6081598bc94f3f18557ad2daa93aa49709d2036df784787b64",
+          "write": {
+            "relative": 387280,
+            "before": 14,
+            "after": 13,
+            "offset": 2672900,
+            "page": 1737432,
+            "sdf": 2285600,
+            "record": "global:2448:0x8e190"
+          }
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "sdf": 2285600,
+          "page": 1737432,
+          "pageName": "afterBuyPopUp",
+          "record": "global:2576:0x90370",
+          "index": 4,
+          "kind": "float",
+          "value": 0.25,
+          "expectedSha": "dff23bf27ca10c59f9fc20c82a0e965bf34265fc9fb59d29fd1c1b4e4f2fca39",
+          "write": {
+            "relative": 370924,
+            "before": 1053609165,
+            "after": 1048576000,
+            "offset": 2656544,
+            "page": 1737432,
+            "sdf": 2285600,
+            "record": "global:2576:0x90370"
+          }
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "sdf": 2285600,
+          "page": 1741224,
+          "pageName": "ItemBrowser",
+          "record": "local:7120:0x96600",
+          "index": 1,
+          "kind": "conditional",
+          "destination": 1737432,
+          "expectedSha": "0494e0acef1fabfad2f4188cfb1370a1178679d4ecb853a020848399a0a80485",
+          "write": {
+            "offset": 2806160,
+            "relative": 520540,
+            "before": 225580,
+            "after": 1087008,
+            "sdf": 2285600,
+            "page": 1741224,
+            "key": "2285600:1741224:call:local:7120:0x96600:1",
+            "kind": "call",
+            "destination": "afterBuyPopUp"
+          }
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "sprite-rebind-update": {
+      "cases": [
+        {
+          "name": "Rebind GUI_FrontEnd(10).fchunk",
+          "pass": true,
+          "page": "AchievementsTrophies",
+          "object": "Spr.thumbnail_sprite_large_1",
+          "choices": 3,
+          "old": "20125aa0acebac2c",
+          "new": "20125aa60eecac2c",
+          "changedBytes": 2
+        },
+        {
+          "name": "Worker compile and journal replay",
+          "pass": true
+        },
+        {
+          "name": "Reject original, incompatible and wrong identity",
+          "pass": true
+        },
+        {
+          "name": "Reject mixed standalone journal",
+          "pass": true
+        },
+        {
+          "name": "Rebind GUI_Online(3).fchunk",
+          "pass": true,
+          "page": "leaderboards_selected",
+          "object": "Spr.loading_icon",
+          "choices": 9,
+          "old": "20127c46e822d72c",
+          "new": "30f22cb4deca102e",
+          "changedBytes": 2
+        },
+        {
+          "name": "Rebind GUI_SinglePlayer(3).fchunk",
+          "pass": true,
+          "page": "PauseMenu",
+          "object": "Cell_Plate_head",
+          "choices": 1,
+          "old": "001221ee012e5b2d",
+          "new": "001221ead52d5b2d",
+          "changedBytes": 2
+        }
+      ],
+      "inventory": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "eligibleObjects": 21
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "eligibleObjects": 10
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "eligibleObjects": 14
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "eligibleObjects": 0
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "eligibleObjects": 0
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "eligibleObjects": 0
+        }
+      ],
+      "oracle": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5741280,
+          "object": 4875744,
+          "name": "Spr.thumbnail_sprite_large_1",
+          "node": 6783484,
+          "sourceNode": 6784444,
+          "sourceTexture": "20125aa0acebac2c",
+          "destinationTexture": "20125aa60eecac2c",
+          "expectedSha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+          "write": {
+            "offset": 24905424,
+            "before": 6784444,
+            "after": 6783484
+          },
+          "changedBytes": 2
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "sdf": 14471200,
+          "page": 3898376,
+          "object": 3498236,
+          "name": "Spr.loading_icon",
+          "node": 4831032,
+          "sourceNode": 4820672,
+          "sourceTexture": "20127c46e822d72c",
+          "destinationTexture": "30f22cb4deca102e",
+          "expectedSha": "2c1bfcab8532783ff6483c683f6f01665a4c54bee58ebd7ace2b6b84f50ace34",
+          "write": {
+            "offset": 17969644,
+            "before": 4820672,
+            "after": 4831032
+          },
+          "changedBytes": 2
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "sdf": 13742112,
+          "page": 1954212,
+          "object": 1754460,
+          "name": "Cell_Plate_head",
+          "node": 2393360,
+          "sourceNode": 2393040,
+          "sourceTexture": "001221ee012e5b2d",
+          "destinationTexture": "001221ead52d5b2d",
+          "expectedSha": "dd3a345735addd9facb59a7b25ef963c2e0b9a8bc387d556cd5d65a53d7d005b",
+          "write": {
+            "offset": 15496780,
+            "before": 2393040,
+            "after": 2393360
+          },
+          "changedBytes": 2
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "logic-reference-oracle": {
+      "cases": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "page": 5720740,
+          "sdf": 20029472,
+          "pageName": "Main Menu",
+          "record": "local:22556:0x18cf64",
+          "kind": "string",
+          "index": 1,
+          "reference": 646248,
+          "choice": "Menu_move",
+          "call": "PlaySoundEvent",
+          "expectedSha": "72a91c9e2984e1e06a3412e8188f664c871f1bf3ada9e02f08c368d15b4d1c0c",
+          "writes": [
+            {
+              "relative": 1310572,
+              "before": 645044,
+              "after": 646248,
+              "offset": 21340064,
+              "page": 5720740,
+              "sdf": 20029472,
+              "record": "local:22556:0x18cf64"
+            }
+          ]
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "page": 5720740,
+          "sdf": 20029472,
+          "pageName": "Main Menu",
+          "record": "local:22236:0x18d0f4",
+          "kind": "cached-action",
+          "index": 1,
+          "reference": 652072,
+          "choice": "mainMenuUplaySkuCheck",
+          "call": "DoAction",
+          "expectedSha": "8cdff5c79c5452d4436b01c678bc44e9962aadc1a5ed75f99bc04b13620f7cda",
+          "writes": [
+            {
+              "relative": 1263804,
+              "before": 649144,
+              "after": 652072,
+              "offset": 21293296,
+              "page": 5720740,
+              "sdf": 20029472,
+              "record": "local:22236:0x18d0f4"
+            }
+          ]
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "page": 5720740,
+          "sdf": 20029472,
+          "pageName": "Main Menu",
+          "record": "local:22236:0x186ea0",
+          "kind": "variable",
+          "index": 0,
+          "reference": 6400836,
+          "choice": "newChallenge",
+          "expectedSha": "4f3219c50ceb51d5eddc9b266f17638a8dc16c35298af869d3d42a0557eb5e44",
+          "writes": [
+            {
+              "relative": 1311036,
+              "before": 6400716,
+              "after": 6400836,
+              "offset": 21340528,
+              "page": 5720740,
+              "sdf": 20029472,
+              "record": "local:22236:0x186ea0"
+            }
+          ]
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "page": 5742860,
+          "sdf": 20029472,
+          "pageName": "ChallengeBrowser",
+          "record": "local:9884:0x194484",
+          "kind": "function",
+          "index": 3,
+          "reference": 1702296,
+          "choice": "SceneStart \u00b7 keep original arguments",
+          "call": "SceneStop",
+          "expectedSha": "974f288d99fa0e2b5d089b89088e5fed64e98aefa84dc0e47d27e742f169ddc4",
+          "writes": [
+            {
+              "relative": 905484,
+              "before": 1702380,
+              "after": 1702296,
+              "offset": 20934976,
+              "page": 5742860,
+              "sdf": 20029472,
+              "record": "local:9884:0x194484"
+            }
+          ]
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "page": 5742860,
+          "sdf": 20029472,
+          "pageName": "ChallengeBrowser",
+          "record": "local:9884:0x194484",
+          "kind": "call",
+          "donor": "local:9884:0x194464",
+          "call": "SceneStop",
+          "expectedSha": "ce0eaedb598f31124cb99e1a762366bb69d3085849683f3633fc9752ac57a8be",
+          "writes": [
+            {
+              "relative": 905452,
+              "before": 660512,
+              "after": 660520,
+              "offset": 20934944,
+              "page": 5742860,
+              "sdf": 20029472,
+              "record": "local:9884:0x194484"
+            },
+            {
+              "relative": 905484,
+              "before": 1702380,
+              "after": 1702296,
+              "offset": 20934976,
+              "page": 5742860,
+              "sdf": 20029472,
+              "record": "local:9884:0x194484"
+            }
+          ]
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "action-append-parity-oracle": {
+      "cases": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5720740,
+          "target": "local:22556",
+          "donor": "event:6516952:0x18d7b4",
+          "expectedSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+          "bytes": 29372416,
+          "report": {
+            "op": "action-append",
+            "sdf": 20029472,
+            "page": 5720740,
+            "target": "local:22556",
+            "donor": "event:6516952:0x18d7b4",
+            "callback": "PlaySoundEvent",
+            "args": [
+              1,
+              "Menu_move"
+            ],
+            "commandsBefore": 2,
+            "commandsAfter": 3,
+            "newItem": 6913124,
+            "newExpr": 6913140,
+            "newClasses": 1,
+            "newRelocations": 6,
+            "privateCaches": 0,
+            "changedWords": [
+              1625656,
+              1498368
+            ],
+            "sourceBytes": 29372416,
+            "outputBytes": 29372416,
+            "nativeValidated": false
+          }
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "sdf": 20029472,
+          "page": 5720740,
+          "target": "event:6492928",
+          "donor": "local:22236:0x18d194",
+          "expectedSha": "18da43de242fcb9a31f54f0494332381f26283c691995eefee2ab14c6609e221",
+          "bytes": 29372416,
+          "report": {
+            "op": "action-append",
+            "sdf": 20029472,
+            "page": 5720740,
+            "target": "event:6492928",
+            "donor": "local:22236:0x18d194",
+            "callback": "SceneStop",
+            "args": [
+              1,
+              "button1_deselect",
+              ""
+            ],
+            "commandsBefore": 1,
+            "commandsAfter": 2,
+            "newItem": 6913124,
+            "newExpr": 6913140,
+            "newClasses": 1,
+            "newRelocations": 11,
+            "privateCaches": 2,
+            "changedWords": [
+              1628136,
+              1493256
+            ],
+            "sourceBytes": 29372416,
+            "outputBytes": 29372416,
+            "nativeValidated": false
+          }
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "logic-rebind-independent": {
+      "cases": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "kind": "integer",
+          "sha": "abcbe6303ee7dfff72f74bb6b87b0fad7f5a1d0cd74a4bc1207da7843862133b",
+          "passed": true
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "kind": "comparison",
+          "sha": "86f969fa76185e15182d65631c9978f14ab9859922f6f84b55cc038a470fba93",
+          "passed": true
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "kind": "float",
+          "sha": "fb01de9e50e5a7fb5e23f544485d6d06c42fb524badd0b078e91077fed874cdd",
+          "passed": true
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "kind": "conditional",
+          "sha": "2299d9799d54dabf3071f2badcf4ca0fcd178e7f6e6df215f8f746d1556d9abe",
+          "passed": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "kind": "integer",
+          "sha": "bcff5afde332be079ceb2c76e629d2a9a1dc73df1495d3107df515d7c86a025d",
+          "passed": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "kind": "comparison",
+          "sha": "25f6fbc22e88b0ac79fe664ccd5f0a1e3e0144528f2ace42c8cce6c39e63804e",
+          "passed": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "kind": "float",
+          "sha": "f992ce1edf2f62588efb63f346aa1c2999efd8b3cbfa908bd698b03796d9975c",
+          "passed": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "kind": "integer",
+          "sha": "2629e0da72056ae938fafd1accbef5d27c3891c23f1a58bb812722b9861601ab",
+          "passed": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "kind": "comparison",
+          "sha": "ef40e6cb5d1577e1ff166c3123eaa7438a09a4c5474596049cbabd41f2984d14",
+          "passed": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "kind": "float",
+          "sha": "feab1686c0a5f891247d0fd34edbd534e1858ae9d5b91a90ce5f4d5203ecd1b5",
+          "passed": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "kind": "conditional",
+          "sha": "f23333e264bfa51adf09ae3d286c64d156f2a173759d8b29c3ca6c981226abc7",
+          "passed": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "kind": "integer",
+          "sha": "f1d58dd23fd37080775929efacafe9aaa47b815aec5487a4f74cd5e9ac3006dc",
+          "passed": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "kind": "comparison",
+          "sha": "e0ca3ac3f12cb48748a3efb341887f1cc0caf293fee96d41811d7ca5bfed6a8a",
+          "passed": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "kind": "float",
+          "sha": "021364fee12a5a234cb2436de48ea62d459b87db3b5bdfe32b21359dfe7b73aa",
+          "passed": true
+        },
+        {
+          "file": "GUI_FilmDirector(2).fchunk",
+          "kind": "conditional",
+          "sha": "48ce22e2708d144afbf239b9567e8cbf8d852d5bd90265ad9e133874ad2299d4",
+          "passed": true
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "kind": "integer",
+          "sha": "d7be3b2ec188bc0597995f15c3539a571c55ed1c2ef49a6baf8c5f44e6e546cb",
+          "passed": true
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "kind": "comparison",
+          "sha": "b8457d718e71082c10d6f328b07eadb74f521dc61942e68b3cd4c10214eb2613",
+          "passed": true
+        },
+        {
+          "file": "GUI_Permanent(3).fchunk",
+          "kind": "float",
+          "sha": "0d9d488714356ddf297b7c5b8259dc006e8326c217008c9590f8876151d8b4e7",
+          "passed": true
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "kind": "integer",
+          "sha": "1f032edea25bce1d4274e3cd2e702decde6a7dcdbffa54d928c0bbc2c3f66be1",
+          "passed": true
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "kind": "comparison",
+          "sha": "5fe8cb6ac0259d6081598bc94f3f18557ad2daa93aa49709d2036df784787b64",
+          "passed": true
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "kind": "float",
+          "sha": "dff23bf27ca10c59f9fc20c82a0e965bf34265fc9fb59d29fd1c1b4e4f2fca39",
+          "passed": true
+        },
+        {
+          "file": "menusmaster(6).sp",
+          "kind": "conditional",
+          "sha": "0494e0acef1fabfad2f4188cfb1370a1178679d4ecb853a020848399a0a80485",
+          "passed": true
+        },
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "kind": "rebind",
+          "sha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+          "passed": true
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "kind": "rebind",
+          "sha": "2c1bfcab8532783ff6483c683f6f01665a4c54bee58ebd7ace2b6b84f50ace34",
+          "passed": true
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "kind": "rebind",
+          "sha": "dd3a345735addd9facb59a7b25ef963c2e0b9a8bc387d556cd5d65a53d7d005b",
+          "passed": true
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "logic-references-independent": {
+      "cases": [
+        {
+          "kind": "string",
+          "sha": "72a91c9e2984e1e06a3412e8188f664c871f1bf3ada9e02f08c368d15b4d1c0c",
+          "passed": true
+        },
+        {
+          "kind": "cached-action",
+          "sha": "8cdff5c79c5452d4436b01c678bc44e9962aadc1a5ed75f99bc04b13620f7cda",
+          "passed": true
+        },
+        {
+          "kind": "variable",
+          "sha": "4f3219c50ceb51d5eddc9b266f17638a8dc16c35298af869d3d42a0557eb5e44",
+          "passed": true
+        },
+        {
+          "kind": "function",
+          "sha": "974f288d99fa0e2b5d089b89088e5fed64e98aefa84dc0e47d27e742f169ddc4",
+          "passed": true
+        },
+        {
+          "kind": "call",
+          "sha": "ce0eaedb598f31124cb99e1a762366bb69d3085849683f3633fc9752ac57a8be",
+          "passed": true
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "action-append-independent": {
+      "cases": [
+        {
+          "callback": "PlaySoundEvent",
+          "sha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+          "privateCaches": 0,
+          "passed": true
+        },
+        {
+          "callback": "SceneStop",
+          "sha": "18da43de242fcb9a31f54f0494332381f26283c691995eefee2ab14c6609e221",
+          "privateCaches": 2,
+          "passed": true
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "compiler-regression-logic": {
+      "cases": [
+        {
+          "name": "Stage 225 existing journal replay",
+          "pass": true,
+          "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+        },
+        {
+          "name": "C# position compiler oracle unchanged",
+          "pass": true,
+          "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+        },
+        {
+          "name": "Tampered journal rejection",
+          "pass": true
+        },
+        {
+          "name": "Untrusted source rejection",
+          "pass": true
+        },
+        {
+          "name": "Invalid destination rejection",
+          "pass": true
+        }
+      ]
+    },
+    "action-insert-regression-logic": {
+      "cases": [
+        {
+          "name": "Main Menu eligible action catalog",
+          "pass": true,
+          "targets": 33,
+          "donors": 40
+        },
+        {
+          "name": "Append sound call to existing local action",
+          "pass": true,
+          "report": {
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+            "inputBytes": 29372416,
+            "outputBytes": 29372416,
+            "layout": 0,
+            "logic": 0,
+            "navigation": 0,
+            "reset": 0,
+            "keyframes": 0,
+            "structural": {
+              "op": "action-append",
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "local:22556",
+              "donor": "event:6516952:0x18d7b4",
+              "callback": "PlaySoundEvent",
+              "args": [
+                1,
+                "Menu_move"
+              ],
+              "commandsBefore": 2,
+              "commandsAfter": 3,
+              "newItem": 6913124,
+              "newExpr": 6913140,
+              "newClasses": 1,
+              "newRelocations": 6,
+              "privateCaches": 0,
+              "changedWords": [
+                1625656,
+                1498368
+              ],
+              "sourceBytes": 29372416,
+              "outputBytes": 29372416,
+              "nativeValidated": false
+            },
+            "offlineButtonProof": false,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Local action trace executes additional sound request",
+          "pass": true,
+          "calls": 3
+        },
+        {
+          "name": "Append scene call with two independent caches to button event",
+          "pass": true,
+          "report": {
+            "inputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+            "outputSha": "3fcf75913d600d814ffad3cd94a827f8525c2a6ba088575f428485c3dbbe637a",
+            "inputBytes": 29372416,
+            "outputBytes": 29372416,
+            "layout": 0,
+            "logic": 0,
+            "navigation": 0,
+            "reset": 0,
+            "keyframes": 0,
+            "structural": {
+              "op": "action-append",
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "event:6492928",
+              "donor": "local:22236:0x18d194",
+              "callback": "SceneStop",
+              "args": [
+                1,
+                "button1_deselect",
+                ""
+              ],
+              "commandsBefore": 1,
+              "commandsAfter": 2,
+              "newItem": 6913216,
+              "newExpr": 6913232,
+              "newClasses": 1,
+              "newRelocations": 11,
+              "privateCaches": 2,
+              "changedWords": [
+                1628136,
+                1493256
+              ],
+              "sourceBytes": 29372416,
+              "outputBytes": 29372416,
+              "nativeValidated": false
+            },
+            "offlineButtonProof": false,
+            "nativeValidated": false
+          }
+        },
+        {
+          "name": "Appended button event trace completes",
+          "pass": true,
+          "calls": 2
+        },
+        {
+          "name": "Action insertion journal replay byte-identical",
+          "pass": true
+        },
+        {
+          "name": "Reject control-flow target",
+          "pass": true
+        },
+        {
+          "name": "Reject arbitrary donor",
+          "pass": true
+        },
+        {
+          "name": "Reject mixed structural operation",
+          "pass": true
+        },
+        {
+          "name": "Original unchanged",
+          "pass": true
+        }
+      ],
+      "csharpExecuted": false,
+      "nativeValidated": false
+    },
+    "sprite-rebind-preview": {
+      "results": [
+        {
+          "file": "GUI_FrontEnd(10).fchunk",
+          "page": "AchievementsTrophies",
+          "object": "Spr.thumbnail_sprite_large_1",
+          "draws": 216,
+          "vertices": 1737,
+          "changedPackets": 11,
+          "changedFields": [
+            "meshShader",
+            "texture"
+          ]
+        },
+        {
+          "file": "GUI_Online(3).fchunk",
+          "page": "leaderboards_selected",
+          "object": "Spr.loading_icon",
+          "draws": 538,
+          "vertices": 6063,
+          "changedPackets": 1,
+          "changedFields": [
+            "texture"
+          ]
+        },
+        {
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "page": "PauseMenu",
+          "object": "Cell_Plate_head",
+          "draws": 125,
+          "vertices": 1833,
+          "changedPackets": 1,
+          "changedFields": [
+            "texture"
+          ]
+        }
+      ],
+      "windowsGpuTested": false
+    }
+  }
+}

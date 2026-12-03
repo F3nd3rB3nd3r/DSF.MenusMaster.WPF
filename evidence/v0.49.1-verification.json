@@ -1,0 +1,64 @@
+{
+  "version": "0.49.1",
+  "baselineVersion": "0.49.0",
+  "baselineSha256": "217fead916b475f15a265dbc3d9ea52321ff1b4058d1bc63658bb6e5372bb711",
+  "scope": "Canvas placement and dependent page authoring",
+  "independentVerification": {
+    "authenticatedSourcePackages": 1,
+    "blankPages": 1,
+    "dependentPlacements": 3,
+    "distinctStageHashes": 15,
+    "nativeControls": 2,
+    "storedIndices": [
+      0,
+      1
+    ],
+    "historicalBlankPageReferenceReproduced": true,
+    "finalSha256": "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56",
+    "reference": "evidence/v0.49.1-canvas-reference.json"
+  },
+  "managedAcceptance": {
+    "registered": 113,
+    "previousRegistered": 112,
+    "newGroup": "Canvas placement and dependent page authoring",
+    "executed": false,
+    "compilation": "not executed (SDK unavailable)"
+  },
+  "WpfExecution": "not executed",
+  "inGameExecution": "not executed",
+  "limitations": [
+    "single-Main-scene cross-page destination",
+    "verified static leaf styles",
+    "end-to-end references use one FrontEnd text style",
+    "no managed hash comparison yet",
+    "group arrangement not simultaneous mouse drag"
+  ],
+  "sourceChanges": {
+    "previousFilesRetained": 748,
+    "modified": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/CrossPageDestination.cs",
+      "Core/FirstNavigationCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/VisualToolboxCompiler.cs",
+      "Core/WorkspaceAuthoring.cs",
+      "Directory.Build.props",
+      "Editor/ManagedWorkspace.cs",
+      "Editor/ManagedWorkspaceViewport.cs",
+      "Editor/WorkspaceArrangeDialog.cs",
+      "Editor/WorkspaceVisualToolboxDialog.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/WorkspaceCanvasPlacement.cs",
+      "README_WPF_v0.49.1.md",
+      "Tests/CanvasPlacementTests.cs",
+      "evidence/v0.49.1-canvas-reference.json",
+      "evidence/v0.49.1-verification.json"
+    ],
+    "nativeRendererModifications": 0,
+    "runtimeScriptingDependenciesAdded": 0
+  }
+}

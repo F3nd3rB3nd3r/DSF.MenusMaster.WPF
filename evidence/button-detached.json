@@ -1,0 +1,66 @@
+{
+  "button": "button5",
+  "newName": "button225",
+  "destination": "PC_Settings_Audio",
+  "events": 16,
+  "commands": 4,
+  "privateWords": 14,
+  "animationDescriptors": 2,
+  "auxiliaryRecords": 1,
+  "proposedArrayCounts": [
+    9,
+    9
+  ],
+  "detachedBytes": 2580,
+  "relocations": 140,
+  "classes": 24,
+  "registrationPlan": [
+    {
+      "slot": 272520,
+      "before": 6984,
+      "after": 6915632,
+      "kind": "pointer"
+    },
+    {
+      "slot": 272536,
+      "before": 8,
+      "after": 9,
+      "kind": "count"
+    },
+    {
+      "slot": 5721020,
+      "before": 3888,
+      "after": 6915668,
+      "kind": "pointer"
+    },
+    {
+      "slot": 5721016,
+      "before": 8,
+      "after": 9,
+      "kind": "count"
+    }
+  ],
+  "unresolved": [
+    {
+      "field": "button+0x0C",
+      "source": 5421692,
+      "reason": "Independent visual hierarchy must be cloned and registered"
+    },
+    {
+      "field": "animation wrapper name",
+      "source": "button5_deselect",
+      "destination": "button225_deselect",
+      "reason": "Corresponding wrapper and scene members not registered"
+    },
+    {
+      "field": "animation wrapper name",
+      "source": "button5_select",
+      "destination": "button225_select",
+      "reason": "Corresponding wrapper and scene members not registered"
+    }
+  ],
+  "registered": false,
+  "nativeValidated": false,
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "negativeCases": 3
+}

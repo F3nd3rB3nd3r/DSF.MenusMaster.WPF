@@ -1,0 +1,362 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "sceneName": "V480_Fade",
+          "object": 3776404,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "id": "4741536:3776404:4741960",
+          "index": 0,
+          "frame": 2,
+          "value": 0.375
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "id": "4741536:3776404:4741960",
+          "index": 3,
+          "frame": 28,
+          "value": 0.625
+        }
+      }
+    ],
+    "hashes": [
+      "7aeae755f68e13154691f2adf751e0b87168d405860e5f31c0ac5ec9f120e9c6",
+      "7df07600d85eedbc7c38a28ec16c9a97d23495871b18d3d17d37072d7b278883",
+      "49d45b4efe90b9f052e88ee425422584a7f19e6b4ac746b16071ae4c2fc1d365",
+      "b672c590ab7b1a3352dfe9310cfd7fe0795a3424abfd9818a6bceccfca16f5f4"
+    ],
+    "holder": 4742024,
+    "track": 4741960
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4699700,
+          "objectName": "Msh.yellowBarUnderline",
+          "channel": 34,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "id": "6913124:4699700:6913544",
+          "index": 0,
+          "frame": 2,
+          "value": 0.375
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "id": "6913124:4699700:6913544",
+          "index": 3,
+          "frame": 28,
+          "value": 0.625
+        }
+      }
+    ],
+    "hashes": [
+      "b41b6f887020393861a2a834299e2f236a05d220865971f5005d51dcc2ad0c96",
+      "0819774a9beef8e825d1cff9d4a58a3e7a49ec2e9ca5fb0f942a517dfe192e39",
+      "eea4ef0df07d2eea27f47478a49bfb717592fa25471d56d61a94376d1a574465",
+      "821598fff55baea951840c0263fa69ae013a799062423cf2de612e3af01cb26b"
+    ],
+    "holder": 6913608,
+    "track": 6913544
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "id": "4741672:3774748:4742096",
+          "index": 0,
+          "frame": 2,
+          "value": 0.375
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "id": "4741672:3774748:4742096",
+          "index": 3,
+          "frame": 28,
+          "value": 0.625
+        }
+      }
+    ],
+    "hashes": [
+      "568197cab7bf73a0ea0cee04008cf2661a3d5eef646383dacb4fc2981f1c6e20",
+      "e139d0e7397d785a4fa2c1b58b1af43e712bf1d3875cdcc2ccadb21e4bc60b1a",
+      "9ca04d952815bdd63e6834634bddedf11dade701f895170f15b481082d9a2b2d",
+      "5a4a2ca044b817d930bfaf5a776618725820d55c44a89d5d2f024def1e960999"
+    ],
+    "holder": 4742160,
+    "track": 4742096
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 2949152,
+          "page": 817096,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 2949152,
+          "page": 817096,
+          "sceneName": "V480_Fade",
+          "object": 737516,
+          "objectName": "Spr.WhiteSquare",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 2949152,
+          "page": 817096,
+          "id": "993232:737516:993648",
+          "index": 0,
+          "frame": 2,
+          "value": 0.375
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 2949152,
+          "page": 817096,
+          "id": "993232:737516:993648",
+          "index": 3,
+          "frame": 28,
+          "value": 0.625
+        }
+      }
+    ],
+    "hashes": [
+      "55bce43837413db61cd1b219d408cfc78b8d22079dad8d9dc116cfce46facfe6",
+      "0446c393f9dcc9a1aa32f319432731f32a45f1e997f1d1b933c5a4e4d76232a6",
+      "092bc887c7d99e9b3479f9c7af4161ef3e6532ce64f27df4dfc5a7ac875402ee",
+      "dfdb3dbe85a157fb59e3017592a5537962cb63f03502205ea2fa4d89a1552dd1"
+    ],
+    "holder": 993712,
+    "track": 993648
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "id": "4741672:3774748:4742096",
+          "index": 0,
+          "frame": 2,
+          "value": 0.375
+        }
+      },
+      {
+        "timedAnimationKeyV482": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "id": "4741672:3774748:4742096",
+          "index": 3,
+          "frame": 28,
+          "value": 0.625
+        }
+      }
+    ],
+    "hashes": [
+      "6e7c653225588ba06a47de23d4b9bc3ed08b5468f04e949afe51fb7ff199dfc0",
+      "682a4404e39ec6f29bcbd823c61b8877e29058b2c40ca246983610d2d21404a0",
+      "11d03801c286bf403d80fadaef41722aa6e3305347e6fef8ea4e204fea5f7f22",
+      "75147a9b4e322bda20c7b0584800e7b45f471719abeb8d038f5cf83db11e7c2d"
+    ],
+    "holder": 4742160,
+    "track": 4742096
+  }
+]

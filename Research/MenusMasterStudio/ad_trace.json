@@ -1,0 +1,768 @@
+{
+  "original": {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "bytes": 29372416,
+    "sdf": "0x131a020",
+    "payload_start": "0x131a034",
+    "main_page": "0x574aa4",
+    "page_count": 86,
+    "object_count": 65,
+    "class_count": 80062,
+    "relocation_count": 347207,
+    "buttons": [
+      {
+        "offset": "0x61e5d0",
+        "name": "button4",
+        "destination": "ChallengeSelect",
+        "destination_metadata": "0x100001",
+        "visual": "0x52b940",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e6a4",
+        "name": "button5",
+        "destination": "PC_Settings",
+        "destination_metadata": "0xc0001",
+        "visual": "0x52ba7c",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e778",
+        "name": "button7",
+        "destination": "Extras",
+        "destination_metadata": "0x70001",
+        "visual": "0x52bcf4",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e84c",
+        "name": "button8",
+        "destination": "PC_QuitPopUp",
+        "destination_metadata": "0xd0001",
+        "visual": "0x530d30",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61eac8",
+        "name": "button1",
+        "destination": "Story_mode",
+        "destination_metadata": "0xb0001",
+        "visual": "0x52c0a8",
+        "button_list": "0x42840"
+      }
+    ]
+  },
+  "control": {
+    "file": "GUI_FrontEnd_ChapterSelect_Control.fchunk",
+    "sha256": "92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41",
+    "bytes": 29372416,
+    "sdf": "0x131a020",
+    "payload_start": "0x131a034",
+    "main_page": "0x574aa4",
+    "page_count": 86,
+    "object_count": 65,
+    "class_count": 80062,
+    "relocation_count": 347207,
+    "buttons": [
+      {
+        "offset": "0x61e5d0",
+        "name": "button4",
+        "destination": "ChapterSelect",
+        "destination_metadata": "0x100001",
+        "visual": "0x52b940",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e6a4",
+        "name": "button5",
+        "destination": "PC_Settings",
+        "destination_metadata": "0xc0001",
+        "visual": "0x52ba7c",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e778",
+        "name": "button7",
+        "destination": "Extras",
+        "destination_metadata": "0x70001",
+        "visual": "0x52bcf4",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e84c",
+        "name": "button8",
+        "destination": "PC_QuitPopUp",
+        "destination_metadata": "0xd0001",
+        "visual": "0x530d30",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61eac8",
+        "name": "button1",
+        "destination": "Story_mode",
+        "destination_metadata": "0xb0001",
+        "visual": "0x52c0a8",
+        "button_list": "0x42840"
+      }
+    ]
+  },
+  "generated": {
+    "file": "GUI_FrontEnd_ChapterSelect_NewButton.fchunk",
+    "sha256": "c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd",
+    "bytes": 29409280,
+    "sdf": "0x131a020",
+    "payload_start": "0x131a034",
+    "main_page": "0x574aa4",
+    "page_count": 86,
+    "object_count": 71,
+    "class_count": 80178,
+    "relocation_count": 347700,
+    "buttons": [
+      {
+        "offset": "0x61e5d0",
+        "name": "button4",
+        "destination": "ChallengeSelect",
+        "destination_metadata": "0x100001",
+        "visual": "0x52b940",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e6a4",
+        "name": "button5",
+        "destination": "PC_Settings",
+        "destination_metadata": "0xc0001",
+        "visual": "0x52ba7c",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e778",
+        "name": "button7",
+        "destination": "Extras",
+        "destination_metadata": "0x70001",
+        "visual": "0x52bcf4",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61e84c",
+        "name": "button8",
+        "destination": "PC_QuitPopUp",
+        "destination_metadata": "0xd0001",
+        "visual": "0x530d30",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x61eac8",
+        "name": "button1",
+        "destination": "Story_mode",
+        "destination_metadata": "0xb0001",
+        "visual": "0x52c0a8",
+        "button_list": "0x42840"
+      },
+      {
+        "offset": "0x698080",
+        "name": "buttonChapterSelect",
+        "destination": "ChapterSelect",
+        "destination_metadata": "0xc0001",
+        "visual": "0x6986a4",
+        "button_list": "0x42840"
+      }
+    ]
+  },
+  "control_changed_bytes": [
+    {
+      "file_offset": "0x19386c8",
+      "before": "E4",
+      "after": "BC"
+    },
+    {
+      "file_offset": "0x19386c9",
+      "before": "E3",
+      "after": "99"
+    }
+  ],
+  "new_objects": [
+    {
+      "object": "0x6986a4",
+      "cls": "CObjectText",
+      "name": "Text.buttonChapterSelect",
+      "parent": "0x432854",
+      "position_matrix": "0x69882c",
+      "position": [
+        0.42800000309944153,
+        0.7429999709129333
+      ],
+      "scale_record": "0x69891c",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": "0x699b58",
+      "resource_name": "MainMenu_Media_buttonChapterSelect",
+      "resource_class": "CResText",
+      "resource_record": "0x699b80",
+      "stored_text": "CHAPTER SELECT"
+    },
+    {
+      "object": "0x698958",
+      "cls": "CObjectEmpty2D",
+      "name": "buttonChapterSelect_null_deselect",
+      "parent": "0x6986a4",
+      "position_matrix": "0x698a3c",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "scale_record": "0x698adc",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": null,
+      "resource_name": null,
+      "resource_class": null,
+      "resource_record": null,
+      "stored_text": null
+    },
+    {
+      "object": "0x698ae8",
+      "cls": "CObjectEmpty2D",
+      "name": "buttonChapterSelect_null_select",
+      "parent": "0x6986a4",
+      "position_matrix": "0x698bcc",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "scale_record": "0x698c6c",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": null,
+      "resource_name": null,
+      "resource_class": null,
+      "resource_record": null,
+      "stored_text": null
+    },
+    {
+      "object": "0x698c78",
+      "cls": "CObjectSprite",
+      "name": "buttonChapterSelect_area",
+      "parent": "0x6986a4",
+      "position_matrix": "0x698d6c",
+      "position": [
+        0.0,
+        0.0
+      ],
+      "scale_record": "0x698e5c",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": "0x67c144",
+      "resource_name": "WhiteSqware",
+      "resource_class": "CResSprite",
+      "resource_record": "0x580ef0",
+      "stored_text": null
+    },
+    {
+      "object": "0x698e98",
+      "cls": "CObjectMesh2D",
+      "name": "buttonChapterSelect_deselect",
+      "parent": "0x698958",
+      "position_matrix": "0x698f9c",
+      "position": [
+        -0.2874999940395355,
+        0.051389001309871674
+      ],
+      "scale_record": "0x69908c",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": "0x68422c",
+      "resource_name": "main_menu_panel.gck",
+      "resource_class": "CResMesh2D",
+      "resource_record": "0x57efe0",
+      "stored_text": null
+    },
+    {
+      "object": "0x6990bc",
+      "cls": "CObjectMesh2D",
+      "name": "buttonChapterSelect_select",
+      "parent": "0x698ae8",
+      "position_matrix": "0x6991c0",
+      "position": [
+        -0.2874999940395355,
+        0.051389001309871674
+      ],
+      "scale_record": "0x6992b0",
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "resource_node": "0x68422c",
+      "resource_name": "main_menu_panel.gck",
+      "resource_class": "CResMesh2D",
+      "resource_record": "0x57efe0",
+      "stored_text": null
+    }
+  ],
+  "new_button": {
+    "offset": "0x698080",
+    "visual": "0x6986a4",
+    "destination": "ChapterSelect",
+    "destination_metadata": "0xc0001",
+    "expected_metadata": "0xe0001",
+    "metadata_matches": false,
+    "button_index": 8,
+    "list_count": 9,
+    "events": [
+      {
+        "offset": "0x6981a0",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 7,
+        "command_chain": null
+      },
+      {
+        "offset": "0x6981b8",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 6,
+        "command_chain": null
+      },
+      {
+        "offset": "0x6981d0",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 10,
+        "command_chain": null
+      },
+      {
+        "offset": "0x6981e8",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 5,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698200",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 8,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698218",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 9,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698230",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 4,
+        "command_chain": "0x697c64"
+      },
+      {
+        "offset": "0x698248",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 13,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698260",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 12,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698278",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 11,
+        "command_chain": null
+      },
+      {
+        "offset": "0x698290",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 3,
+        "command_chain": null
+      },
+      {
+        "offset": "0x6982a8",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 2,
+        "command_chain": "0x697d28"
+      },
+      {
+        "offset": "0x6982c0",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 1,
+        "command_chain": "0x697e18"
+      },
+      {
+        "offset": "0x6982d8",
+        "cls": "CbuttonParamAnimList",
+        "family": 3,
+        "subtype": 1,
+        "command_chain": null
+      },
+      {
+        "offset": "0x6983ec",
+        "cls": "CbuttonParamCommand",
+        "family": 9,
+        "subtype": 0,
+        "command_chain": "0x697f60"
+      },
+      {
+        "offset": "0x698404",
+        "cls": "CbuttonParamAnimList",
+        "family": 3,
+        "subtype": 0,
+        "command_chain": null
+      }
+    ]
+  },
+  "root_visual_scene_members": [
+    {
+      "scene": "Main",
+      "offset": "0x5a66e0",
+      "member": "0x6992e0",
+      "tracks": [
+        {
+          "offset": "0x6992f0",
+          "id": 0,
+          "format": 6,
+          "value_slot": "0x699308",
+          "constant": 0.42800000309944153,
+          "animator": null
+        },
+        {
+          "offset": "0x69930c",
+          "id": 1,
+          "format": 6,
+          "value_slot": "0x699324",
+          "constant": 0.7429999709129333,
+          "animator": null
+        },
+        {
+          "offset": "0x699328",
+          "id": 37,
+          "format": 7,
+          "value_slot": "0x699340",
+          "constant": null,
+          "animator": null
+        },
+        {
+          "offset": "0x699344",
+          "id": 38,
+          "format": 7,
+          "value_slot": "0x69935c",
+          "constant": null,
+          "animator": null
+        },
+        {
+          "offset": "0x699360",
+          "id": 107,
+          "format": 6,
+          "value_slot": "0x699378",
+          "constant": 0.6000000238418579,
+          "animator": null
+        },
+        {
+          "offset": "0x69937c",
+          "id": 108,
+          "format": 6,
+          "value_slot": "0x699394",
+          "constant": 0.6000000238418579,
+          "animator": null
+        },
+        {
+          "offset": "0x699398",
+          "id": 58,
+          "format": 6,
+          "value_slot": "0x6993b0",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x6993b4",
+          "id": 59,
+          "format": 6,
+          "value_slot": "0x6993cc",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x6993d0",
+          "id": 60,
+          "format": 6,
+          "value_slot": "0x6993e8",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x6993ec",
+          "id": 61,
+          "format": 6,
+          "value_slot": "0x699404",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x699408",
+          "id": 57,
+          "format": 5,
+          "value_slot": "0x699420",
+          "constant": 5,
+          "animator": null
+        },
+        {
+          "offset": "0x699424",
+          "id": 4,
+          "format": 6,
+          "value_slot": "0x69943c",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x699440",
+          "id": 5,
+          "format": 6,
+          "value_slot": "0x699458",
+          "constant": 0.5,
+          "animator": null
+        },
+        {
+          "offset": "0x69945c",
+          "id": 25,
+          "format": 6,
+          "value_slot": "0x699474",
+          "constant": 0.10471999645233154,
+          "animator": null
+        }
+      ]
+    },
+    {
+      "scene": "OUT",
+      "offset": "0x5a6220",
+      "member": "0x6994a8",
+      "tracks": [
+        {
+          "offset": "0x6994b8",
+          "id": 57,
+          "format": 5,
+          "value_slot": "0x6994d0",
+          "constant": 5,
+          "animator": null
+        },
+        {
+          "offset": "0x6994d4",
+          "id": 58,
+          "format": 0,
+          "value_slot": null,
+          "constant": null,
+          "animator": "0x6994ec"
+        },
+        {
+          "offset": "0x6995a4",
+          "id": 59,
+          "format": 6,
+          "value_slot": "0x6995bc",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x6995c0",
+          "id": 60,
+          "format": 6,
+          "value_slot": "0x6995d8",
+          "constant": 1.0,
+          "animator": null
+        },
+        {
+          "offset": "0x6995dc",
+          "id": 61,
+          "format": 6,
+          "value_slot": "0x6995f4",
+          "constant": 1.0,
+          "animator": null
+        }
+      ]
+    },
+    {
+      "scene": "in_start",
+      "offset": "0x5a60f0",
+      "member": "0x6995f8",
+      "tracks": [
+        {
+          "offset": "0x699608",
+          "id": 58,
+          "format": 0,
+          "value_slot": null,
+          "constant": null,
+          "animator": "0x699620"
+        }
+      ]
+    }
+  ],
+  "field_addresses": [
+    {
+      "field": "native button record",
+      "payload_offset": "0x698080",
+      "file_offset": "0x19b20b4",
+      "raw4": "2e000000",
+      "is_relocation": false
+    },
+    {
+      "field": "button visual ref",
+      "payload_offset": "0x69808c",
+      "file_offset": "0x19b20c0",
+      "raw4": "a4866900",
+      "is_relocation": true
+    },
+    {
+      "field": "button event list ref",
+      "payload_offset": "0x698090",
+      "file_offset": "0x19b20c4",
+      "raw4": "a0816900",
+      "is_relocation": true
+    },
+    {
+      "field": "button list ref",
+      "payload_offset": "0x698140",
+      "file_offset": "0x19b2174",
+      "raw4": "40280400",
+      "is_relocation": true
+    },
+    {
+      "field": "destination ref",
+      "payload_offset": "0x698144",
+      "file_offset": "0x19b2178",
+      "raw4": "bc993200",
+      "is_relocation": true
+    },
+    {
+      "field": "destination length/metadata",
+      "payload_offset": "0x698148",
+      "file_offset": "0x19b217c",
+      "raw4": "01000c00",
+      "is_relocation": false
+    },
+    {
+      "field": "destination string",
+      "payload_offset": "0x3299bc",
+      "file_offset": "0x16439f0",
+      "raw4": "43686170",
+      "is_relocation": false
+    },
+    {
+      "field": "button array member ref",
+      "payload_offset": "0x69867c",
+      "file_offset": "0x19b26b0",
+      "raw4": "80806900",
+      "is_relocation": true
+    },
+    {
+      "field": "visual object",
+      "payload_offset": "0x6986a4",
+      "file_offset": "0x19b26d8",
+      "raw4": "1d000000",
+      "is_relocation": false
+    },
+    {
+      "field": "visual parent ref",
+      "payload_offset": "0x6986e0",
+      "file_offset": "0x19b2714",
+      "raw4": "54284300",
+      "is_relocation": true
+    },
+    {
+      "field": "position matrix ref",
+      "payload_offset": "0x698720",
+      "file_offset": "0x19b2754",
+      "raw4": "2c886900",
+      "is_relocation": true
+    },
+    {
+      "field": "position X float",
+      "payload_offset": "0x698848",
+      "file_offset": "0x19b287c",
+      "raw4": "d122db3e",
+      "is_relocation": false
+    },
+    {
+      "field": "position Y float",
+      "payload_offset": "0x69884c",
+      "file_offset": "0x19b2880",
+      "raw4": "3f353e3f",
+      "is_relocation": false
+    },
+    {
+      "field": "scale X float",
+      "payload_offset": "0x698920",
+      "file_offset": "0x19b2954",
+      "raw4": "0000803f",
+      "is_relocation": false
+    },
+    {
+      "field": "scale Y float",
+      "payload_offset": "0x698924",
+      "file_offset": "0x19b2958",
+      "raw4": "0000803f",
+      "is_relocation": false
+    },
+    {
+      "field": "rotation float",
+      "payload_offset": "0x69873c",
+      "file_offset": "0x19b2770",
+      "raw4": "7077d63d",
+      "is_relocation": false
+    },
+    {
+      "field": "resource node ref",
+      "payload_offset": "0x698760",
+      "file_offset": "0x19b2794",
+      "raw4": "589b6900",
+      "is_relocation": true
+    },
+    {
+      "field": "resource node",
+      "payload_offset": "0x699b58",
+      "file_offset": "0x19b3b8c",
+      "raw4": "35000000",
+      "is_relocation": false
+    },
+    {
+      "field": "text resource",
+      "payload_offset": "0x699b80",
+      "file_offset": "0x19b3bb4",
+      "raw4": "27000000",
+      "is_relocation": false
+    },
+    {
+      "field": "text buffer ref",
+      "payload_offset": "0x699bb4",
+      "file_offset": "0x19b3be8",
+      "raw4": "dc9b6900",
+      "is_relocation": true
+    },
+    {
+      "field": "text buffer",
+      "payload_offset": "0x699bdc",
+      "file_offset": "0x19b3c10",
+      "raw4": "43484150",
+      "is_relocation": false
+    }
+  ]
+}

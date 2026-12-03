@@ -1,0 +1,1603 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 5906464,
+    "pages": 4,
+    "actions": 242,
+    "manual": 45,
+    "literalTrueManual": 2,
+    "eligibleTemplates": 2,
+    "eligibleContainers": 4,
+    "emptyEligibleContainers": 1,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 4105020,
+        "pageName": "Master",
+        "action": 4040,
+        "name": "EVENT_Expand_Map"
+      },
+      {
+        "page": 4105020,
+        "pageName": "Master",
+        "action": 3912,
+        "name": "EVENT_Expand_Map_Stop"
+      }
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "pages": 33,
+    "actions": 86,
+    "manual": 15,
+    "literalTrueManual": 14,
+    "eligibleTemplates": 14,
+    "eligibleContainers": 33,
+    "emptyEligibleContainers": 6,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 870328,
+        "pageName": "chooseSaveSlot",
+        "action": 3236,
+        "name": "chooseClipSlot"
+      },
+      {
+        "page": 870328,
+        "pageName": "chooseSaveSlot",
+        "action": 3556,
+        "name": "saveSlotDeselect"
+      },
+      {
+        "page": 879492,
+        "pageName": "FootageEditor",
+        "action": 1124,
+        "name": "selectItem"
+      },
+      {
+        "page": 879492,
+        "pageName": "FootageEditor",
+        "action": 1252,
+        "name": "displayControls"
+      },
+      {
+        "page": 877596,
+        "pageName": "FootageEditor_CameraSelect",
+        "action": 2468,
+        "name": "displayButtonIndex"
+      },
+      {
+        "page": 877596,
+        "pageName": "FootageEditor_CameraSelect",
+        "action": 2340,
+        "name": "selectItem"
+      },
+      {
+        "page": 880124,
+        "pageName": "FootageEditor_EditCameraMode",
+        "action": 2596,
+        "name": "displayButtonIndex"
+      },
+      {
+        "page": 880124,
+        "pageName": "FootageEditor_EditCameraMode",
+        "action": 2532,
+        "name": "selectItem"
+      },
+      {
+        "page": 880124,
+        "pageName": "FootageEditor_EditCameraMode",
+        "action": 4900,
+        "name": "displayControls"
+      },
+      {
+        "page": 880440,
+        "pageName": "FootageEditor_PlaybackSpeedSelect",
+        "action": 5220,
+        "name": "displayButtonIndex"
+      },
+      {
+        "page": 880440,
+        "pageName": "FootageEditor_PlaybackSpeedSelect",
+        "action": 5092,
+        "name": "selectItem"
+      },
+      {
+        "page": 878228,
+        "pageName": "FootageEditor_TrimMode",
+        "action": 5284,
+        "name": "displayControls"
+      },
+      {
+        "page": 876332,
+        "pageName": "warning_noAccount",
+        "action": 6692,
+        "name": "multiplayerAction"
+      },
+      {
+        "page": 876332,
+        "pageName": "warning_noAccount",
+        "action": 6436,
+        "name": "newGame"
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "pages": 86,
+    "actions": 317,
+    "manual": 76,
+    "literalTrueManual": 76,
+    "eligibleTemplates": 76,
+    "eligibleContainers": 86,
+    "emptyEligibleContainers": 11,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "action": 10012,
+        "name": "populateitems"
+      },
+      {
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "action": 12316,
+        "name": "changeIndex"
+      },
+      {
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "action": 12380,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 5742228,
+        "pageName": "BonusContent",
+        "action": 12700,
+        "name": "populateitems"
+      },
+      {
+        "page": 5742228,
+        "pageName": "BonusContent",
+        "action": 9372,
+        "name": "changeIndex"
+      },
+      {
+        "page": 5742228,
+        "pageName": "BonusContent",
+        "action": 9436,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 5742228,
+        "pageName": "BonusContent",
+        "action": 9564,
+        "name": "toggleItemOnOff"
+      },
+      {
+        "page": 5742860,
+        "pageName": "ChallengeBrowser",
+        "action": 9820,
+        "name": "showArrows"
+      },
+      {
+        "page": 5742860,
+        "pageName": "ChallengeBrowser",
+        "action": 18204,
+        "name": "vehicleSelect"
+      },
+      {
+        "page": 5743176,
+        "pageName": "ChallengeBrowser_OLD",
+        "action": 19356,
+        "name": "showArrows"
+      },
+      {
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "action": 19420,
+        "name": "checkMode"
+      },
+      {
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "action": 19676,
+        "name": "setPlayerRow"
+      },
+      {
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "action": 7452,
+        "name": "challengeHighlight"
+      },
+      {
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "action": 7516,
+        "name": "challengeUnhighlight"
+      },
+      {
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "action": 7900,
+        "name": "playSelectSound"
+      },
+      {
+        "page": 5743808,
+        "pageName": "ChallengeSelect",
+        "action": 18844,
+        "name": "back"
+      },
+      {
+        "page": 5743808,
+        "pageName": "ChallengeSelect",
+        "action": 18780,
+        "name": "populateChallenges"
+      },
+      {
+        "page": 5743808,
+        "pageName": "ChallengeSelect",
+        "action": 8092,
+        "name": "chooseCategory"
+      },
+      {
+        "page": 5743808,
+        "pageName": "ChallengeSelect",
+        "action": 8284,
+        "name": "goToItemBrowser"
+      },
+      {
+        "page": 5744124,
+        "pageName": "ChallengeSelect_OLD",
+        "action": 9116,
+        "name": "goToChallengeBrowser"
+      },
+      {
+        "page": 5744124,
+        "pageName": "ChallengeSelect_OLD",
+        "action": 9180,
+        "name": "sortCards"
+      },
+      {
+        "page": 5744440,
+        "pageName": "ChapterSelect",
+        "action": 8860,
+        "name": "goToMissionBrowser"
+      },
+      {
+        "page": 5744440,
+        "pageName": "ChapterSelect",
+        "action": 8412,
+        "name": "populateItems"
+      },
+      {
+        "page": 5744440,
+        "pageName": "ChapterSelect",
+        "action": 9308,
+        "name": "chooseChapter"
+      },
+      {
+        "page": 5744440,
+        "pageName": "ChapterSelect",
+        "action": 23068,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 5719160,
+        "pageName": "Extras",
+        "action": 19932,
+        "name": "recordButtonExtras"
+      },
+      {
+        "page": 5719160,
+        "pageName": "Extras",
+        "action": 20380,
+        "name": "CheckOfflineMode"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21404,
+        "name": "LeaderBoardDeselect"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21340,
+        "name": "LeaderBoardSelect"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21276,
+        "name": "checkMode"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21532,
+        "name": "setPlayerRow"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21148,
+        "name": "challengeHighlight"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21788,
+        "name": "challengeUnhighlight"
+      },
+      {
+        "page": 5720108,
+        "pageName": "LeaderBoards",
+        "action": 21852,
+        "name": "playSelectSound"
+      },
+      {
+        "page": 5720740,
+        "pageName": "Main Menu",
+        "action": 22556,
+        "name": "newsDetailsPlaySound"
+      },
+      {
+        "page": 5720740,
+        "pageName": "Main Menu",
+        "action": 22684,
+        "name": "CheckOfflineMode"
+      },
+      {
+        "page": 5721372,
+        "pageName": "MediaSelect",
+        "action": 22940,
+        "name": "showArrows"
+      },
+      {
+        "page": 5721688,
+        "pageName": "MissionBrowser",
+        "action": 20956,
+        "name": "showArrows"
+      },
+      {
+        "page": 5722636,
+        "pageName": "News_Message",
+        "action": 12892,
+        "name": "scrollContent"
+      },
+      {
+        "page": 5723268,
+        "pageName": "PauseMenu_Options",
+        "action": 22812,
+        "name": "changeItem"
+      },
+      {
+        "page": 5723584,
+        "pageName": "PauseMenu_Options_Controls_Presets",
+        "action": 14620,
+        "name": "cycleControls"
+      },
+      {
+        "page": 5723900,
+        "pageName": "PauseMenu_Options_SpokenLanguage",
+        "action": 15196,
+        "name": "chooseLanguage"
+      },
+      {
+        "page": 5723900,
+        "pageName": "PauseMenu_Options_SpokenLanguage",
+        "action": 15260,
+        "name": "populateItems"
+      },
+      {
+        "page": 5723900,
+        "pageName": "PauseMenu_Options_SpokenLanguage",
+        "action": 16796,
+        "name": "recordSelection"
+      },
+      {
+        "page": 5724532,
+        "pageName": "PauseMenu_Options_TextLanguage",
+        "action": 17436,
+        "name": "chooseLanguage"
+      },
+      {
+        "page": 5724532,
+        "pageName": "PauseMenu_Options_TextLanguage",
+        "action": 17500,
+        "name": "populateItems"
+      },
+      {
+        "page": 5724532,
+        "pageName": "PauseMenu_Options_TextLanguage",
+        "action": 17564,
+        "name": "recordSelection"
+      },
+      {
+        "page": 5725164,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 13532,
+        "name": "sliders"
+      },
+      {
+        "page": 5725164,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 13404,
+        "name": "buttonSelect"
+      },
+      {
+        "page": 5725164,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 13276,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 5733696,
+        "pageName": "PauseMenu_PopUp",
+        "action": 16988,
+        "name": "multiplayerAction"
+      },
+      {
+        "page": 5733696,
+        "pageName": "PauseMenu_PopUp",
+        "action": 17884,
+        "name": "newGame"
+      },
+      {
+        "page": 5733696,
+        "pageName": "PauseMenu_PopUp",
+        "action": 17116,
+        "name": "confirmChangeStorageDevice"
+      },
+      {
+        "page": 5735276,
+        "pageName": "PC_Player_Details",
+        "action": 15900,
+        "name": "buttonDeselect_2"
+      },
+      {
+        "page": 5735276,
+        "pageName": "PC_Player_Details",
+        "action": 15836,
+        "name": "buttonSelect_2"
+      },
+      {
+        "page": 5737804,
+        "pageName": "PC_Settings_Audio",
+        "action": 13980,
+        "name": "sliders"
+      },
+      {
+        "page": 5738120,
+        "pageName": "PC_Settings_Keyboard",
+        "action": 23644,
+        "name": "sliders"
+      },
+      {
+        "page": 5739068,
+        "pageName": "PC_Settings_Languages",
+        "action": 23836,
+        "name": "Checkbox_Action"
+      },
+      {
+        "page": 5739384,
+        "pageName": "PC_Settings_Pad",
+        "action": 24668,
+        "name": "Feedback_CheckBox_Action"
+      },
+      {
+        "page": 5740332,
+        "pageName": "PC_Settings_Video",
+        "action": 24860,
+        "name": "Checkbox_Action_Vsinc"
+      },
+      {
+        "page": 5740332,
+        "pageName": "PC_Settings_Video",
+        "action": 25052,
+        "name": "Checkbox_Action_FullScreen"
+      },
+      {
+        "page": 5740332,
+        "pageName": "PC_Settings_Video",
+        "action": 25372,
+        "name": "Checkbox_Action_AntiAliasing"
+      },
+      {
+        "page": 5726744,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 26140,
+        "name": "sliders"
+      },
+      {
+        "page": 5726744,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 26076,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 5726744,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 26396,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 5726744,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 26460,
+        "name": "PC_RefreshWheelAdvance"
+      },
+      {
+        "page": 5727060,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 26844,
+        "name": "feedbackCheckbox_action"
+      },
+      {
+        "page": 5727060,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 26716,
+        "name": "sliders"
+      },
+      {
+        "page": 5727060,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 26524,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 5727060,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 26908,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 5727060,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 26972,
+        "name": "PC_RefreshWheelFeedback"
+      },
+      {
+        "page": 5731168,
+        "pageName": "Statistics",
+        "action": 28252,
+        "name": "populateitems"
+      },
+      {
+        "page": 5731168,
+        "pageName": "Statistics",
+        "action": 28124,
+        "name": "changeIndex"
+      },
+      {
+        "page": 5731168,
+        "pageName": "Statistics",
+        "action": 28060,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 5731168,
+        "pageName": "Statistics",
+        "action": 28572,
+        "name": "moveDeselection"
+      },
+      {
+        "page": 5731484,
+        "pageName": "Story_mode",
+        "action": 28764,
+        "name": "newGame"
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 28655648,
+    "pages": 6,
+    "actions": 27,
+    "manual": 13,
+    "literalTrueManual": 13,
+    "eligibleTemplates": 13,
+    "eligibleContainers": 6,
+    "emptyEligibleContainers": 3,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 1752,
+        "name": "back"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 1688,
+        "name": "goToContent"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 1816,
+        "name": "populateItems"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 1880,
+        "name": "chooseChapter"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 1944,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 2072,
+        "name": "calcSelection"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 2200,
+        "name": "onSelect"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 2392,
+        "name": "onPrev"
+      },
+      {
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "action": 2456,
+        "name": "onNext"
+      },
+      {
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "action": 2776,
+        "name": "scrollContent"
+      },
+      {
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "action": 2904,
+        "name": "Sort_PS3v360"
+      },
+      {
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "action": 600,
+        "name": "ControllerSetup_SinglePlayer"
+      },
+      {
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "action": 536,
+        "name": "ControllerSetup_MultiPlayer"
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 8441888,
+    "pages": 4,
+    "actions": 242,
+    "manual": 45,
+    "literalTrueManual": 2,
+    "eligibleTemplates": 2,
+    "eligibleContainers": 4,
+    "emptyEligibleContainers": 1,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 4103048,
+        "pageName": "Master",
+        "action": 3720,
+        "name": "EVENT_Expand_Map"
+      },
+      {
+        "page": 4103048,
+        "pageName": "Master",
+        "action": 3784,
+        "name": "EVENT_Expand_Map_Stop"
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "pages": 68,
+    "actions": 160,
+    "manual": 39,
+    "literalTrueManual": 39,
+    "eligibleTemplates": 39,
+    "eligibleContainers": 68,
+    "emptyEligibleContainers": 14,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 3903748,
+        "pageName": "controls",
+        "action": 9000,
+        "name": "cycleControls"
+      },
+      {
+        "page": 3903748,
+        "pageName": "controls",
+        "action": 9064,
+        "name": "changeMode"
+      },
+      {
+        "page": 3897744,
+        "pageName": "icon_select",
+        "action": 10024,
+        "name": "PrevIconPage"
+      },
+      {
+        "page": 3897744,
+        "pageName": "icon_select",
+        "action": 9960,
+        "name": "NextIconPage"
+      },
+      {
+        "page": 3897744,
+        "pageName": "icon_select",
+        "action": 10280,
+        "name": "PC_Reselection"
+      },
+      {
+        "page": 3898692,
+        "pageName": "match_options",
+        "action": 10728,
+        "name": "HideDeselectCursor"
+      },
+      {
+        "page": 3899008,
+        "pageName": "options",
+        "action": 10856,
+        "name": "changeMode"
+      },
+      {
+        "page": 3899008,
+        "pageName": "options",
+        "action": 10664,
+        "name": "ButtonSelect"
+      },
+      {
+        "page": 3899008,
+        "pageName": "options",
+        "action": 10600,
+        "name": "ButtonDeselect"
+      },
+      {
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "action": 11496,
+        "name": "PC_ChangeSelection_Ver_F"
+      },
+      {
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "action": 11560,
+        "name": "PC_ChangeSelection_Hor_F"
+      },
+      {
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "action": 11624,
+        "name": "PC_AlignCursor_Ver_F"
+      },
+      {
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "action": 11688,
+        "name": "PC_AlignCursor_Hor_F"
+      },
+      {
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "action": 11752,
+        "name": "PC_RemoveSelection_F"
+      },
+      {
+        "page": 3902484,
+        "pageName": "PC_Friends",
+        "action": 11944,
+        "name": "PC_ChangeSelection_Ver_F"
+      },
+      {
+        "page": 3902484,
+        "pageName": "PC_Friends",
+        "action": 12008,
+        "name": "PC_ChangeSelection_Hor_F"
+      },
+      {
+        "page": 3902484,
+        "pageName": "PC_Friends",
+        "action": 12072,
+        "name": "PC_AlignCursor_Ver_F"
+      },
+      {
+        "page": 3902484,
+        "pageName": "PC_Friends",
+        "action": 12136,
+        "name": "PC_AlignCursor_Hor_F"
+      },
+      {
+        "page": 3902484,
+        "pageName": "PC_Friends",
+        "action": 12200,
+        "name": "PC_RemoveSelection_F"
+      },
+      {
+        "page": 3902800,
+        "pageName": "PC_Friends_Details",
+        "action": 12392,
+        "name": "buttonDeselect_2"
+      },
+      {
+        "page": 3902800,
+        "pageName": "PC_Friends_Details",
+        "action": 12456,
+        "name": "buttonSelect_2"
+      },
+      {
+        "page": 3891740,
+        "pageName": "PC_Player_Details",
+        "action": 9640,
+        "name": "buttonDeselect_2"
+      },
+      {
+        "page": 3891740,
+        "pageName": "PC_Player_Details",
+        "action": 9512,
+        "name": "buttonSelect_2"
+      },
+      {
+        "page": 3893636,
+        "pageName": "PC_Settings_Audio",
+        "action": 12648,
+        "name": "sliders"
+      },
+      {
+        "page": 3893952,
+        "pageName": "PC_Settings_Keyboard",
+        "action": 13032,
+        "name": "sliders"
+      },
+      {
+        "page": 3894900,
+        "pageName": "PC_Settings_Languages",
+        "action": 13224,
+        "name": "Checkbox_Action"
+      },
+      {
+        "page": 3895216,
+        "pageName": "PC_Settings_Pad",
+        "action": 14056,
+        "name": "Feedback_CheckBox_Action"
+      },
+      {
+        "page": 3896164,
+        "pageName": "PC_Settings_Video",
+        "action": 14184,
+        "name": "Checkbox_Action_Vsinc"
+      },
+      {
+        "page": 3896164,
+        "pageName": "PC_Settings_Video",
+        "action": 14376,
+        "name": "Checkbox_Action_FullScreen"
+      },
+      {
+        "page": 3896164,
+        "pageName": "PC_Settings_Video",
+        "action": 14696,
+        "name": "Checkbox_Action_AntiAliasing"
+      },
+      {
+        "page": 3897112,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 15464,
+        "name": "sliders"
+      },
+      {
+        "page": 3897112,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 15400,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 3897112,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 15780,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 3897112,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 15844,
+        "name": "PC_RefreshWheelAdvance"
+      },
+      {
+        "page": 3897428,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 16164,
+        "name": "feedbackCheckbox_action"
+      },
+      {
+        "page": 3897428,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 16100,
+        "name": "sliders"
+      },
+      {
+        "page": 3897428,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 15908,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 3897428,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 16292,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 3897428,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 16356,
+        "name": "PC_RefreshWheelFeedback"
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 20705312,
+    "pages": 2,
+    "actions": 278,
+    "manual": 41,
+    "literalTrueManual": 3,
+    "eligibleTemplates": 3,
+    "eligibleContainers": 2,
+    "emptyEligibleContainers": 1,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 3657856,
+        "pageName": "Online",
+        "action": 17608,
+        "name": "EVENT_Expand_Map"
+      },
+      {
+        "page": 3657856,
+        "pageName": "Online",
+        "action": 17672,
+        "name": "EVENT_Expand_Map_Stop"
+      },
+      {
+        "page": 3657856,
+        "pageName": "Online",
+        "action": 19400,
+        "name": "EVENT_Expand_Contract_Manual_trigger"
+      }
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2658336,
+    "pages": 6,
+    "actions": 17,
+    "manual": 0,
+    "literalTrueManual": 0,
+    "eligibleTemplates": 0,
+    "eligibleContainers": 6,
+    "emptyEligibleContainers": 2,
+    "protectedContainers": 0,
+    "templates": []
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "pages": 28,
+    "actions": 108,
+    "manual": 12,
+    "literalTrueManual": 10,
+    "eligibleTemplates": 10,
+    "eligibleContainers": 28,
+    "emptyEligibleContainers": 5,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 817728,
+        "pageName": "Error_Message",
+        "action": 3220,
+        "name": "HIDE_Xbox"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 4948,
+        "name": "swapLabelColours"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 5076,
+        "name": "PC_PageChangeSelection_Ver"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 4756,
+        "name": "PC_PageChangeSelection_Hor"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 5140,
+        "name": "PC_PageAlignCursor_Ver"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 5204,
+        "name": "PC_PageAlignCursor_Hor"
+      },
+      {
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "action": 7060,
+        "name": "PC_PageRemoveSelection"
+      },
+      {
+        "page": 810776,
+        "pageName": "socialMedia_Options",
+        "action": 6676,
+        "name": "Checkbox_Action_AutoMess"
+      },
+      {
+        "page": 812988,
+        "pageName": "warning_noAccount",
+        "action": 8212,
+        "name": "multiplayerAction"
+      },
+      {
+        "page": 812988,
+        "pageName": "warning_noAccount",
+        "action": 8724,
+        "name": "newGame"
+      }
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 7712800,
+    "pages": 4,
+    "actions": 242,
+    "manual": 45,
+    "literalTrueManual": 2,
+    "eligibleTemplates": 2,
+    "eligibleContainers": 4,
+    "emptyEligibleContainers": 1,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 4103048,
+        "pageName": "Master",
+        "action": 3720,
+        "name": "EVENT_Expand_Map"
+      },
+      {
+        "page": 4103048,
+        "pageName": "Master",
+        "action": 3784,
+        "name": "EVENT_Expand_Map_Stop"
+      }
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "pages": 37,
+    "actions": 141,
+    "manual": 44,
+    "literalTrueManual": 41,
+    "eligibleTemplates": 41,
+    "eligibleContainers": 37,
+    "emptyEligibleContainers": 8,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 1952316,
+        "pageName": "backgroundPauseMap",
+        "action": 6860,
+        "name": "populateMissionLegend"
+      },
+      {
+        "page": 1952316,
+        "pageName": "backgroundPauseMap",
+        "action": 6924,
+        "name": "setEvents"
+      },
+      {
+        "page": 1953896,
+        "pageName": "Map",
+        "action": 8524,
+        "name": "zoomMapIn"
+      },
+      {
+        "page": 1953896,
+        "pageName": "Map",
+        "action": 8588,
+        "name": "showAreas"
+      },
+      {
+        "page": 1953896,
+        "pageName": "Map",
+        "action": 8716,
+        "name": "zoomMapOut"
+      },
+      {
+        "page": 1953896,
+        "pageName": "Map",
+        "action": 8460,
+        "name": "toggleLegendVisible"
+      },
+      {
+        "page": 1954212,
+        "pageName": "PauseMenu",
+        "action": 6028,
+        "name": "recordButton"
+      },
+      {
+        "page": 1954212,
+        "pageName": "PauseMenu",
+        "action": 6092,
+        "name": "buttonInvestigation"
+      },
+      {
+        "page": 1954212,
+        "pageName": "PauseMenu",
+        "action": 6156,
+        "name": "moveHighlight"
+      },
+      {
+        "page": 1954212,
+        "pageName": "PauseMenu",
+        "action": 6220,
+        "name": "playMoveSoundPause"
+      },
+      {
+        "page": 1954844,
+        "pageName": "PauseMenu_Options_Controls_Presets",
+        "action": 9484,
+        "name": "cycleControls"
+      },
+      {
+        "page": 1955792,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 7308,
+        "name": "sliders"
+      },
+      {
+        "page": 1955792,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 7436,
+        "name": "buttonSelect"
+      },
+      {
+        "page": 1955792,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "action": 7244,
+        "name": "buttonDeselect"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 10124,
+        "name": "restartMissionAction"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 9868,
+        "name": "quitMissionAction"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 9804,
+        "name": "multiplayerAction"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 10444,
+        "name": "challengesAction"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 10380,
+        "name": "quitToTitleAction"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 7564,
+        "name": "startFootageEditor"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 7500,
+        "name": "confirmChangeStorageDevice"
+      },
+      {
+        "page": 1956108,
+        "pageName": "PauseMenu_PopUp",
+        "action": 7692,
+        "name": "viewSavedReplay"
+      },
+      {
+        "page": 1957372,
+        "pageName": "PC_Player_Details",
+        "action": 8012,
+        "name": "buttonDeselect_2"
+      },
+      {
+        "page": 1957372,
+        "pageName": "PC_Player_Details",
+        "action": 7948,
+        "name": "buttonSelect_2"
+      },
+      {
+        "page": 1946312,
+        "pageName": "PC_Settings_Audio",
+        "action": 10572,
+        "name": "sliders"
+      },
+      {
+        "page": 1946628,
+        "pageName": "PC_Settings_Keyboard",
+        "action": 10956,
+        "name": "sliders"
+      },
+      {
+        "page": 1947576,
+        "pageName": "PC_Settings_Languages",
+        "action": 11148,
+        "name": "Checkbox_Action"
+      },
+      {
+        "page": 1947892,
+        "pageName": "PC_Settings_Pad",
+        "action": 11788,
+        "name": "Feedback_CheckBox_Action"
+      },
+      {
+        "page": 1948840,
+        "pageName": "PC_Settings_Video",
+        "action": 12044,
+        "name": "Checkbox_Action_Vsinc"
+      },
+      {
+        "page": 1948840,
+        "pageName": "PC_Settings_Video",
+        "action": 11980,
+        "name": "Checkbox_Action_FullScreen"
+      },
+      {
+        "page": 1948840,
+        "pageName": "PC_Settings_Video",
+        "action": 12556,
+        "name": "Checkbox_Action_AntiAliasing"
+      },
+      {
+        "page": 1949788,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 13132,
+        "name": "sliders"
+      },
+      {
+        "page": 1949788,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 13068,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 1949788,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 13388,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 1949788,
+        "pageName": "PC_Settings_Wheel_Advanced",
+        "action": 13452,
+        "name": "PC_RefreshWheelAdvance"
+      },
+      {
+        "page": 1950104,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 13836,
+        "name": "feedbackCheckbox_action"
+      },
+      {
+        "page": 1950104,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 13708,
+        "name": "sliders"
+      },
+      {
+        "page": 1950104,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 13516,
+        "name": "PC_ChangeSelection_Ver"
+      },
+      {
+        "page": 1950104,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 13900,
+        "name": "PC_ChangeSelection_Hor"
+      },
+      {
+        "page": 1950104,
+        "pageName": "PC_Settings_Wheel_ForceFeedback",
+        "action": 13964,
+        "name": "PC_RefreshWheelFeedback"
+      },
+      {
+        "page": 1951368,
+        "pageName": "Replays",
+        "action": 14156,
+        "name": "PC_start"
+      }
+    ]
+  },
+  {
+    "file": "menusmaster(6).sp",
+    "sdf": 2285600,
+    "pages": 19,
+    "actions": 97,
+    "manual": 37,
+    "literalTrueManual": 37,
+    "eligibleTemplates": 37,
+    "eligibleContainers": 19,
+    "emptyEligibleContainers": 5,
+    "protectedContainers": 0,
+    "templates": [
+      {
+        "page": 1737748,
+        "pageName": "afterBuyPopUp_noSelection",
+        "action": 3152,
+        "name": "back"
+      },
+      {
+        "page": 1738380,
+        "pageName": "CategorySelect_Abilities",
+        "action": 1680,
+        "name": "back"
+      },
+      {
+        "page": 1739012,
+        "pageName": "CategorySelect_Challenges",
+        "action": 2256,
+        "name": "back"
+      },
+      {
+        "page": 1739012,
+        "pageName": "CategorySelect_Challenges",
+        "action": 2000,
+        "name": "populateChallenges"
+      },
+      {
+        "page": 1739328,
+        "pageName": "CategorySelect_Vehicles",
+        "action": 7376,
+        "name": "back"
+      },
+      {
+        "page": 1739328,
+        "pageName": "CategorySelect_Vehicles",
+        "action": 7312,
+        "name": "populateVehicles"
+      },
+      {
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "action": 4048,
+        "name": "checkMode"
+      },
+      {
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "action": 3984,
+        "name": "setPlayerRow"
+      },
+      {
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "action": 5264,
+        "name": "challengeHighlight"
+      },
+      {
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "action": 5328,
+        "name": "challengeUnhighlight"
+      },
+      {
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "action": 5712,
+        "name": "playSelectSound"
+      },
+      {
+        "page": 1740276,
+        "pageName": "GarageSelect",
+        "action": 3536,
+        "name": "chooseLocation"
+      },
+      {
+        "page": 1740276,
+        "pageName": "GarageSelect",
+        "action": 3792,
+        "name": "acceptSelection"
+      },
+      {
+        "page": 1740276,
+        "pageName": "GarageSelect",
+        "action": 3728,
+        "name": "deselectLocation"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 5776,
+        "name": "chooseLocation"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 5840,
+        "name": "populateLocations"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 5904,
+        "name": "acceptSelection"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 5968,
+        "name": "setLocationStar"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 6032,
+        "name": "setState"
+      },
+      {
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "action": 6096,
+        "name": "deselectLocation"
+      },
+      {
+        "page": 1740908,
+        "pageName": "InGarage",
+        "action": 6416,
+        "name": "acceptSelection"
+      },
+      {
+        "page": 1740908,
+        "pageName": "InGarage",
+        "action": 6480,
+        "name": "setState"
+      },
+      {
+        "page": 1740908,
+        "pageName": "InGarage",
+        "action": 6544,
+        "name": "deselectLocation"
+      },
+      {
+        "page": 1740908,
+        "pageName": "InGarage",
+        "action": 6608,
+        "name": "highlightButton"
+      },
+      {
+        "page": 1741224,
+        "pageName": "ItemBrowser",
+        "action": 6864,
+        "name": "showArrows"
+      },
+      {
+        "page": 1741224,
+        "pageName": "ItemBrowser",
+        "action": 7184,
+        "name": "vehicleSelect"
+      },
+      {
+        "page": 1741224,
+        "pageName": "ItemBrowser",
+        "action": 7888,
+        "name": "VehicleStatsSet"
+      },
+      {
+        "page": 1741540,
+        "pageName": "JumpToGarage",
+        "action": 8016,
+        "name": "chooseLocation"
+      },
+      {
+        "page": 1741540,
+        "pageName": "JumpToGarage",
+        "action": 8272,
+        "name": "acceptSelection"
+      },
+      {
+        "page": 1741540,
+        "pageName": "JumpToGarage",
+        "action": 8208,
+        "name": "deselectLocation"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4880,
+        "name": "LeaderBoardDeselect"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4816,
+        "name": "LeaderBoardSelect"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4688,
+        "name": "checkMode"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 5008,
+        "name": "setPlayerRow"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4240,
+        "name": "challengeHighlight"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4368,
+        "name": "challengeUnhighlight"
+      },
+      {
+        "page": 1741856,
+        "pageName": "LeaderBoards",
+        "action": 4432,
+        "name": "playSelectSound"
+      }
+    ]
+  }
+]

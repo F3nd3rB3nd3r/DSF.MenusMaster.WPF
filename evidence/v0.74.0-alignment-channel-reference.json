@@ -1,0 +1,312 @@
+{
+  "affectedPages": 12,
+  "affectedScenes": 26,
+  "channel": 119,
+  "classes": {
+    "CObjectText": 92
+  },
+  "keyBehaviors": {
+    "1/1": 12
+  },
+  "packages": [
+    {
+      "counts": {
+        "constant": 36,
+        "eligible": 40,
+        "keyed": 4,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 40,
+        "tracksWithAlignmentChange": 1,
+        "ungated": 40,
+        "varying": 1
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "counts": {},
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "counts": {
+        "constant": 17,
+        "eligible": 21,
+        "keyed": 4,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 21,
+        "tracksWithAlignmentChange": 1,
+        "ungated": 21,
+        "varying": 1
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "counts": {
+        "constant": 8,
+        "eligible": 8,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 8,
+        "tracksWithAlignmentChange": 0,
+        "ungated": 8,
+        "varying": 0
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "counts": {
+        "constant": 19,
+        "eligible": 23,
+        "keyed": 4,
+        "maskConsumerTracks": 0,
+        "maskProducerTracks": 0,
+        "observed": 23,
+        "tracksWithAlignmentChange": 1,
+        "ungated": 23,
+        "varying": 1
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "counts": {},
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "scope": "AD discrete channel candidate; no native setter or pixel parity assertion",
+  "storedComparison": {
+    "constantMatchesStored": 80,
+    "constantTotal": 80,
+    "firstKeyMatchesStored": 12,
+    "keyedTotal": 12,
+    "lastKeyMatchesStored": 9
+  },
+  "totals": {
+    "constant": 80,
+    "eligible": 92,
+    "keyed": 12,
+    "maskConsumerTracks": 0,
+    "maskProducerTracks": 0,
+    "observed": 92,
+    "tracksWithAlignmentChange": 3,
+    "ungated": 92,
+    "varying": 3
+  },
+  "witnessMembershipChecks": 3,
+  "witnessSamples": 18,
+  "witnesses": [
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          1,
+          3
+        ],
+        [
+          70.0,
+          1,
+          3
+        ],
+        [
+          90.0,
+          2,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 3990608,
+          "zone": null
+        }
+      ],
+      "object": 3990608,
+      "objectName": "dare_description",
+      "page": 4105020,
+      "pageName": "Master",
+      "samples": [
+        {
+          "frame": 0.0,
+          "value": 1
+        },
+        {
+          "frame": 35.0,
+          "value": 1
+        },
+        {
+          "frame": 70.0,
+          "value": 1
+        },
+        {
+          "frame": 80.0,
+          "value": 1
+        },
+        {
+          "frame": 90.0,
+          "value": 2
+        },
+        {
+          "frame": 123.5,
+          "value": 2
+        }
+      ],
+      "scene": 4344456,
+      "sceneFirst": 0.0,
+      "sceneLast": 123.5,
+      "sceneName": "dare_accept",
+      "sdf": 5906464,
+      "stored": 1,
+      "track": 534524
+    },
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_Online(3).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          1,
+          3
+        ],
+        [
+          70.0,
+          1,
+          3
+        ],
+        [
+          90.0,
+          2,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4002856,
+          "zone": null
+        }
+      ],
+      "object": 4002856,
+      "objectName": "dare_description",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "frame": 0.0,
+          "value": 1
+        },
+        {
+          "frame": 35.0,
+          "value": 1
+        },
+        {
+          "frame": 70.0,
+          "value": 1
+        },
+        {
+          "frame": 80.0,
+          "value": 1
+        },
+        {
+          "frame": 90.0,
+          "value": 2
+        },
+        {
+          "frame": 123.5,
+          "value": 2
+        }
+      ],
+      "scene": 4342800,
+      "sceneFirst": 0.0,
+      "sceneLast": 123.5,
+      "sceneName": "dare_accept",
+      "sdf": 8441888,
+      "stored": 1,
+      "track": 606404
+    },
+    {
+      "class": "CObjectText",
+      "constant": null,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "flagsAfterActivation": 163841,
+      "keys": [
+        [
+          0.0,
+          1,
+          3
+        ],
+        [
+          70.0,
+          1,
+          3
+        ],
+        [
+          90.0,
+          2,
+          3
+        ]
+      ],
+      "maskRoles": [
+        {
+          "applied": 0,
+          "drawing": 0,
+          "kind": "draw",
+          "offset": 4002856,
+          "zone": null
+        }
+      ],
+      "object": 4002856,
+      "objectName": "dare_description",
+      "page": 4103048,
+      "pageName": "Master",
+      "samples": [
+        {
+          "frame": 0.0,
+          "value": 1
+        },
+        {
+          "frame": 35.0,
+          "value": 1
+        },
+        {
+          "frame": 70.0,
+          "value": 1
+        },
+        {
+          "frame": 80.0,
+          "value": 1
+        },
+        {
+          "frame": 90.0,
+          "value": 2
+        },
+        {
+          "frame": 123.5,
+          "value": 2
+        }
+      ],
+      "scene": 4342800,
+      "sceneFirst": 0.0,
+      "sceneLast": 123.5,
+      "sceneName": "dare_accept",
+      "sdf": 7712800,
+      "stored": 1,
+      "track": 606404
+    }
+  ]
+}

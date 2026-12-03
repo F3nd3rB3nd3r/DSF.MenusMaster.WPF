@@ -1,0 +1,43 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Core/ManagedActionCatalog.cs",
+    "Core/ManagedActionInterpreter.cs",
+    "Editor/ManagedActionWindow.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/ManagedLifecycleRequests.cs",
+    "README_WPF_MANAGED_LIFECYCLE_INTEGRATION_UPDATE.md",
+    "README_WPF_MANAGED_LIFECYCLE_REQUESTS_UPDATE.md",
+    "Tests/ManagedLifecycleRequestTests.cs",
+    "Tests/managed-lifecycle-requests-oracle.js",
+    "Tests/managed-mission-pose-oracle.js",
+    "Tests/verify-managed-lifecycle-integration.py",
+    "Tests/verify-managed-lifecycle-requests.py",
+    "evidence/managed-lifecycle-integration-regression.json",
+    "evidence/managed-lifecycle-integration-source.json",
+    "evidence/managed-lifecycle-integration.json",
+    "evidence/managed-lifecycle-requests-independent.json",
+    "evidence/managed-lifecycle-requests-oracle.json",
+    "evidence/managed-mission-pose-oracle.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

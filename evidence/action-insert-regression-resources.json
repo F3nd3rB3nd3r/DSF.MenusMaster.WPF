@@ -1,0 +1,129 @@
+{
+  "cases": [
+    {
+      "name": "Main Menu eligible action catalog",
+      "pass": true,
+      "targets": 33,
+      "donors": 40
+    },
+    {
+      "name": "Append sound call to existing local action",
+      "pass": true,
+      "report": {
+        "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+        "inputBytes": 29372416,
+        "outputBytes": 29372416,
+        "layout": 0,
+        "logic": 0,
+        "navigation": 0,
+        "reset": 0,
+        "keyframes": 0,
+        "structural": {
+          "op": "action-append",
+          "sdf": 20029472,
+          "page": 5720740,
+          "target": "local:22556",
+          "donor": "event:6516952:0x18d7b4",
+          "callback": "PlaySoundEvent",
+          "args": [
+            1,
+            "Menu_move"
+          ],
+          "commandsBefore": 2,
+          "commandsAfter": 3,
+          "newItem": 6913124,
+          "newExpr": 6913140,
+          "newClasses": 1,
+          "newRelocations": 6,
+          "privateCaches": 0,
+          "changedWords": [
+            1625656,
+            1498368
+          ],
+          "sourceBytes": 29372416,
+          "outputBytes": 29372416,
+          "nativeValidated": false
+        },
+        "offlineButtonProof": false,
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "Local action trace executes additional sound request",
+      "pass": true,
+      "calls": 3
+    },
+    {
+      "name": "Append scene call with two independent caches to button event",
+      "pass": true,
+      "report": {
+        "inputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+        "outputSha": "3fcf75913d600d814ffad3cd94a827f8525c2a6ba088575f428485c3dbbe637a",
+        "inputBytes": 29372416,
+        "outputBytes": 29372416,
+        "layout": 0,
+        "logic": 0,
+        "navigation": 0,
+        "reset": 0,
+        "keyframes": 0,
+        "structural": {
+          "op": "action-append",
+          "sdf": 20029472,
+          "page": 5720740,
+          "target": "event:6492928",
+          "donor": "local:22236:0x18d194",
+          "callback": "SceneStop",
+          "args": [
+            1,
+            "button1_deselect",
+            ""
+          ],
+          "commandsBefore": 1,
+          "commandsAfter": 2,
+          "newItem": 6913216,
+          "newExpr": 6913232,
+          "newClasses": 1,
+          "newRelocations": 11,
+          "privateCaches": 2,
+          "changedWords": [
+            1628136,
+            1493256
+          ],
+          "sourceBytes": 29372416,
+          "outputBytes": 29372416,
+          "nativeValidated": false
+        },
+        "offlineButtonProof": false,
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "Appended button event trace completes",
+      "pass": true,
+      "calls": 2
+    },
+    {
+      "name": "Action insertion journal replay byte-identical",
+      "pass": true
+    },
+    {
+      "name": "Reject control-flow target",
+      "pass": true
+    },
+    {
+      "name": "Reject arbitrary donor",
+      "pass": true
+    },
+    {
+      "name": "Reject mixed structural operation",
+      "pass": true
+    },
+    {
+      "name": "Original unchanged",
+      "pass": true
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

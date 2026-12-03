@@ -1,0 +1,9 @@
+PASS: 11 AD payloads, 6138 descriptors, 494 IDs; 216 July names matched, 13 AD-only; 61515 named and type-matched track occurrences; old generated fixture retains metadata with 22 added tracks; 11 range-hint exceptions preserved.
+AB payloads excluded; group candidates and range semantics not authenticated as runtime behavior. No Windows/game execution.
+{
+  "finite_numeric_static_samples": 13480,
+  "nonfinite_samples": 0,
+  "range_hint_exceptions": 11,
+  "fixture_payloads": 6,
+  "fixture_catalog_comparisons_passed": 6
+}

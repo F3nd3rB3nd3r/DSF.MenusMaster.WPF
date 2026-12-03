@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5740964,
+      "object": 5341112,
+      "name": "Text.LegalLine1",
+      "text": "WPF STORED TEXT COMPILER PARITY GUI_FrontEnd(10).fchunk",
+      "wide": 0,
+      "resource": 5803908,
+      "oldCapacity": 11,
+      "output": "209c942d808f3be0b5ba26f1350741fe243078d8ca388bedadc5539a307144ec",
+      "bytes": 29372416,
+      "users": 2
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103048,
+      "object": 3961144,
+      "name": "focus_objective_info",
+      "text": "WPF STORED TEXT COMPILER PARITY GUI_Online(3).fchunk",
+      "wide": 1,
+      "resource": 4172480,
+      "oldCapacity": 151,
+      "output": "5be49a1969f3153969eff24868a1b5ecc26fb33f66005e9e4f17998b767ba18c",
+      "bytes": 26038272,
+      "users": 2
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103048,
+      "object": 3961144,
+      "name": "focus_objective_info",
+      "text": "WPF STORED TEXT COMPILER PARITY GUI_SinglePlayer(3).fchunk",
+      "wide": 1,
+      "resource": 4172480,
+      "oldCapacity": 151,
+      "output": "ab0502b7d0acba9093981405a924f75a00820f1a78f85b066f6ec56462606e50",
+      "bytes": 16805888,
+      "users": 2
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105020,
+      "object": 3962800,
+      "name": "mission_panel_2_position_chal",
+      "text": "WPF STORED TEXT COMPILER PARITY GUI_FilmDirector(2).fchunk",
+      "wide": 0,
+      "resource": 4188080,
+      "oldCapacity": 30,
+      "output": "6f24c72307ed984d5ac8b9504ce7b1d2924149895d6665711f34887e503a8247",
+      "bytes": 13258752,
+      "users": 1
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2658336,
+      "page": 189444,
+      "object": 182492,
+      "name": "Text.ButtonACross",
+      "text": "WPF STORED TEXT COMPILER PARITY GUI_Permanent(3).fchunk",
+      "wide": 0,
+      "resource": 202104,
+      "oldCapacity": 10,
+      "output": "eb0d077c000bea1a5e89a386de23a07921324b982067aed031e4ae6d79708d7a",
+      "bytes": 4182016,
+      "users": 3
+    }
+  ],
+  "csharpExecuted": false
+}

@@ -1,0 +1,565 @@
+{
+  "checkpoint": "WPF build and stage update",
+  "sourceContract": {
+    "namedControls": 42,
+    "eventHandlers": 44,
+    "passed": true
+  },
+  "xamlXmlParsed": 2,
+  "windowsBuildTested": false,
+  "csharpRuntimeTested": false,
+  "gpuTested": false,
+  "gameTested": false,
+  "completed": {
+    "material-regression-latest": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "Screenshot state mesh tint restoration",
+          "pass": true,
+          "vertices": 1842,
+          "draws": 163,
+          "meshReport": {
+            "tinted": 18,
+            "originalShaderCandidates": 17,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          },
+          "zeroAlphaMeshes": [
+            "button2_deselect",
+            "button3_deselect",
+            "button5_deselect",
+            "button6_deselect",
+            "deselected"
+          ]
+        },
+        {
+          "name": "Original mesh shader packet geometry and tint parity",
+          "pass": true,
+          "materials": [
+            "00125a0400f5d228",
+            "00127c595001d32c"
+          ],
+          "candidates": 17
+        },
+        {
+          "name": "Combined authored Main end pose",
+          "pass": true,
+          "vertices": 1074,
+          "draws": 104,
+          "meshReport": {
+            "tinted": 3,
+            "originalShaderCandidates": 3,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "name": "Explicit Story selection shader candidates",
+          "pass": true,
+          "vertices": 1104,
+          "draws": 105,
+          "meshReport": {
+            "tinted": 4,
+            "originalShaderCandidates": 4,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "name": "Explicit verified retail host initialization slice",
+          "pass": true,
+          "host": {
+            "applied": true,
+            "version": "1.04.1114",
+            "versionResource": 5837116,
+            "hiddenObject": 5423588,
+            "disabledButton": "button9",
+            "variable": "enableDevMenu",
+            "value": 0,
+            "exeSha256": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+            "scope": "Explicit partial retail host fixture; version setter and authored dev visibility/enable expression only. Not full start action or live host state."
+          },
+          "vertices": 918,
+          "draws": 74,
+          "textObjects": 7
+        },
+        {
+          "name": "Host fixture isolation, dev selection guard and raw scene restoration",
+          "pass": true
+        },
+        {
+          "name": "Native retail version getter and host flag call-site authentication",
+          "pass": true,
+          "exeSha": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616"
+        },
+        {
+          "name": "Six original mesh PS branch equations",
+          "pass": true
+        },
+        {
+          "name": "Shader authentication, material, stencil and opacity guards",
+          "pass": true
+        },
+        {
+          "name": "Exact retail SM3 mesh pair authentication",
+          "pass": true
+        },
+        {
+          "name": "Original resource remains byte-identical",
+          "pass": true
+        }
+      ]
+    },
+    "renderer-regression-latest": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "Reproduce screenshot missing-dependency state",
+          "pass": true,
+          "vertices": 1038,
+          "draws": 29,
+          "text": 0,
+          "missing": {
+            "missing localization ID": 10,
+            "CObjectSprite": 4,
+            "missing font atlas": 2
+          },
+          "files": 0,
+          "localizedStrings": 0,
+          "fontAtlases": 0
+        },
+        {
+          "name": "Restore original bitmap font and localization data",
+          "pass": true,
+          "vertices": 1842,
+          "draws": 163,
+          "text": 12,
+          "missing": {
+            "CObjectSprite": 4
+          },
+          "files": 3,
+          "localizedStrings": 6565,
+          "fontAtlases": 3
+        },
+        {
+          "name": "Authored Main end pose",
+          "pass": true,
+          "vertices": 1074,
+          "draws": 104,
+          "text": 8,
+          "missing": {},
+          "files": 3,
+          "localizedStrings": 6565,
+          "fontAtlases": 3
+        },
+        {
+          "name": "Explicit authored selection button1",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button2",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button4",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button5",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button7",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button8",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button9",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Frame clamping and invalid-scene rejection",
+          "pass": true,
+          "scene": "Main",
+          "first": 0,
+          "last": 75
+        },
+        {
+          "name": "Queued layout preview, repeated drag and scene projection",
+          "pass": true,
+          "position": [
+            0.46000704169273376,
+            0.4421299397945404
+          ],
+          "second": [
+            0.4725070595741272,
+            0.45324113965034485
+          ],
+          "sourceUnchanged": true
+        },
+        {
+          "name": "Exact restoration after clearing preview edits",
+          "pass": true
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 0",
+          "pass": true,
+          "vertices": 3006,
+          "draws": 264,
+          "report": {
+            "count": 3,
+            "index": 0,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 158,
+            "visibilityWrites": 6,
+            "frame": 0,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 1",
+          "pass": true,
+          "vertices": 2922,
+          "draws": 244,
+          "report": {
+            "count": 3,
+            "index": 1,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 158,
+            "visibilityWrites": 6,
+            "frame": 14.736842155456543,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 2",
+          "pass": true,
+          "vertices": 2697,
+          "draws": 210,
+          "report": {
+            "count": 3,
+            "index": 2,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 176,
+            "visibilityWrites": 6,
+            "frame": 29.473684310913086,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 0",
+          "pass": true,
+          "vertices": 8286,
+          "draws": 308,
+          "report": {
+            "count": 3,
+            "index": 0,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 2,
+            "actionSteps": 347,
+            "visibilityWrites": 68,
+            "frame": 0,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 1",
+          "pass": true,
+          "vertices": 8274,
+          "draws": 300,
+          "report": {
+            "count": 3,
+            "index": 1,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 1,
+            "actionSteps": 335,
+            "visibilityWrites": 66,
+            "frame": 14.736842155456543,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 2",
+          "pass": true,
+          "vertices": 3015,
+          "draws": 185,
+          "report": {
+            "count": 3,
+            "index": 2,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 4,
+            "actionSteps": 364,
+            "visibilityWrites": 66,
+            "frame": 29.473684310913086,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Dependency search avoids ambiguous language and optional spool auto-selection",
+          "pass": true
+        }
+      ]
+    },
+    "compiler-regression-latest": {
+      "cases": [
+        {
+          "name": "Stage 225 existing journal replay",
+          "pass": true,
+          "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+        },
+        {
+          "name": "C# position compiler oracle unchanged",
+          "pass": true,
+          "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+        },
+        {
+          "name": "Tampered journal rejection",
+          "pass": true
+        },
+        {
+          "name": "Untrusted source rejection",
+          "pass": true
+        },
+        {
+          "name": "Invalid destination rejection",
+          "pass": true
+        }
+      ]
+    },
+    "fixed-oracle-independent": {
+      "cases": [
+        {
+          "kind": "navigation",
+          "file": "GUI_FrontEnd(10).fchunk",
+          "sha": "ff008b2cb9b826f328febb8c468eeaed5aff63ad687c554cab1cad650d34c8a6",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "GUI_FrontEnd(10).fchunk",
+          "sha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea",
+          "passed": true
+        },
+        {
+          "kind": "navigation",
+          "file": "GUI_Online(3).fchunk",
+          "sha": "3f69421160d54a74a119aa9ce2752368556cf3c3518ecba29ab63200e4759162",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "GUI_Online(3).fchunk",
+          "sha": "634c7b61d72f1429899fbcab786c9086f565ac4e863295cdf986068514b2eb3f",
+          "passed": true
+        },
+        {
+          "kind": "navigation",
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "sha": "a794b651adca6b1f6776cd07859ffa34538c46a47b7a4dc897b8d10ec7374e63",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "GUI_SinglePlayer(3).fchunk",
+          "sha": "e59e235f518711d906e8b2aedeb9e7bb763eb099b3e096dc47734034e17798ab",
+          "passed": true
+        },
+        {
+          "kind": "navigation",
+          "file": "GUI_FilmDirector(2).fchunk",
+          "sha": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "GUI_FilmDirector(2).fchunk",
+          "sha": "b81bda716cf3a76e6f9275dc72bd91fa6c6779c7b7822e521d4e673ea3a482eb",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "GUI_Permanent(3).fchunk",
+          "sha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54",
+          "passed": true
+        },
+        {
+          "kind": "navigation",
+          "file": "menusmaster(6).sp",
+          "sha": "0b0ba801470fb43f304b70dbb41a6229122e43539c25b05227238b2d8cf25b1b",
+          "passed": true
+        },
+        {
+          "kind": "scale",
+          "file": "menusmaster(6).sp",
+          "sha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5",
+          "passed": true
+        }
+      ],
+      "csharpExecuted": false
+    },
+    "button-detached": {
+      "button": "button5",
+      "newName": "button225",
+      "destination": "PC_Settings_Audio",
+      "events": 16,
+      "commands": 4,
+      "privateWords": 14,
+      "animationDescriptors": 2,
+      "auxiliaryRecords": 1,
+      "proposedArrayCounts": [
+        9,
+        9
+      ],
+      "detachedBytes": 2580,
+      "relocations": 140,
+      "classes": 24,
+      "registrationPlan": [
+        {
+          "slot": 272520,
+          "before": 6984,
+          "after": 6915632,
+          "kind": "pointer"
+        },
+        {
+          "slot": 272536,
+          "before": 8,
+          "after": 9,
+          "kind": "count"
+        },
+        {
+          "slot": 5721020,
+          "before": 3888,
+          "after": 6915668,
+          "kind": "pointer"
+        },
+        {
+          "slot": 5721016,
+          "before": 8,
+          "after": 9,
+          "kind": "count"
+        }
+      ],
+      "unresolved": [
+        {
+          "field": "button+0x0C",
+          "source": 5421692,
+          "reason": "Independent visual hierarchy must be cloned and registered"
+        },
+        {
+          "field": "animation wrapper name",
+          "source": "button5_deselect",
+          "destination": "button225_deselect",
+          "reason": "Corresponding wrapper and scene members not registered"
+        },
+        {
+          "field": "animation wrapper name",
+          "source": "button5_select",
+          "destination": "button225_select",
+          "reason": "Corresponding wrapper and scene members not registered"
+        }
+      ],
+      "registered": false,
+      "nativeValidated": false,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "negativeCases": 3
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Core/HdrPassLab.cs",
+    "Editor/HdrPassLabWindow.cs",
+    "README.md",
+    "Tests/ManagedHdrLabTests.cs"
+  ],
+  "added": [
+    "Core/HdrTargetFormat.cs",
+    "README_WPF_MANAGED_HDR_EXTENDED_UPDATE.md",
+    "Tests/verify-hdr-extended.py",
+    "Tests/verify-hdr-target-formats.py",
+    "evidence/managed-hdr-extended-material-regression.json",
+    "evidence/managed-hdr-extended-oracle.json",
+    "evidence/managed-hdr-extended-sfx-regression.json",
+    "evidence/managed-hdr-format-oracle.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

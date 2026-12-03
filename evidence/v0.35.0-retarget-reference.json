@@ -1,0 +1,80 @@
+{
+  "inventory": {
+    "navigationButtons": 146,
+    "safeLengthProfile": 146,
+    "exactStoredLength": 146
+  },
+  "exceptions": [],
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5741280,
+      "button": 6412644,
+      "name": "button2",
+      "destination": 5740964,
+      "destinationName": "360StartScreen",
+      "legacySha": "ff008b2cb9b826f328febb8c468eeaed5aff63ad687c554cab1cad650d34c8a6",
+      "correctedSha": "b88a25b04e7cec3244ee089765d6d3e9765e4261f581ad422c3679b1026544ba",
+      "oldPacked": 65537,
+      "newPacked": 983041,
+      "changedLength": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "button": 4451500,
+      "name": "Text.PC_Friends",
+      "destination": 3904380,
+      "destinationName": "backgroundMain",
+      "legacySha": "3f69421160d54a74a119aa9ce2752368556cf3c3518ecba29ab63200e4759162",
+      "correctedSha": "de2b641814d10a3cd55ab6fece46c4658f1ab33b03d87dcfe47efc740457ae8f",
+      "oldPacked": 720897,
+      "newPacked": 983041,
+      "changedLength": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954212,
+      "button": 2220572,
+      "name": "Map",
+      "destination": 1952000,
+      "destinationName": "backgroundMain",
+      "legacySha": "a794b651adca6b1f6776cd07859ffa34538c46a47b7a4dc897b8d10ec7374e63",
+      "correctedSha": "cf0cff8806b1c239e593474cec39140744557f49d09cc11cfc375d205777134d",
+      "oldPacked": 262145,
+      "newPacked": 983041,
+      "changedLength": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 879492,
+      "button": 980872,
+      "name": "button3",
+      "destination": 870644,
+      "destinationName": "Changed_Storage_Screen",
+      "legacySha": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449",
+      "correctedSha": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449",
+      "oldPacked": 1507329,
+      "newPacked": 1507329,
+      "changedLength": false
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1738380,
+      "button": 1909116,
+      "name": "item5Field_Garage",
+      "destination": 1737432,
+      "destinationName": "afterBuyPopUp",
+      "legacySha": "0b0ba801470fb43f304b70dbb41a6229122e43539c25b05227238b2d8cf25b1b",
+      "correctedSha": "b2f1d05ca85578805afbf2b800386878454f28ed24a31aef234611f41d6d9f57",
+      "oldPacked": 65537,
+      "newPacked": 917505,
+      "changedLength": true
+    }
+  ]
+}

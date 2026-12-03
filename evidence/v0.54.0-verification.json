@@ -1,0 +1,100 @@
+{
+  "version": "0.54.0",
+  "baseline": "0.53.0",
+  "originalResourcesAuthenticated": 13,
+  "independentCases": 2,
+  "independentStageHashes": 4,
+  "repeatedEvidenceIdentical": true,
+  "oldFilesRetained": 801,
+  "managedAcceptanceGroups": 121,
+  "managedCompilation": "not executed: SDK unavailable",
+  "managedAcceptance": "not executed",
+  "gameCompatibility": "not tested",
+  "rendererChanges": 0,
+  "referenceCases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "step": {
+        "meshResourceForkV540": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "object": 4758424,
+          "name": "Msh.yellowBarUnderline",
+          "resourceName": "V540_Underline"
+        }
+      },
+      "stageHashes": [
+        "5a3156992353524f1b867b12daf30e826cd56248bc94981a5e319d22b5d591f9",
+        "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4"
+      ],
+      "outputSha": "037950f35475afabe01a5d38a6afa2bd0326076b79f47e1fcc982d06299b0eb4",
+      "outputBytes": 30212096,
+      "newSdf": 20852768,
+      "resourceNode": 6913124,
+      "resource": 6913164,
+      "newModel": "00122bff3f8fdb95",
+      "newMaterial": "00125a04bf5f1a77",
+      "newSubmodel": "a01f2d4be5bdc9d9",
+      "newVertices": "30f2576d9606a802",
+      "newIndices": "30f2576e1a5b5883",
+      "sourceMaterial": "00125a0400f5d228",
+      "modelCount": 164,
+      "uidCount": 260,
+      "vertexPoolBytes": 581856,
+      "indexPoolBytes": 234528,
+      "vertexCount": 24244,
+      "indexCount": 117264,
+      "drawIndices": 60,
+      "oldModel": "00122bffb5902829"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "step": {
+        "meshResourceForkV540": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "object": 4707332,
+          "name": "selected",
+          "resourceName": "V540_Selection"
+        }
+      },
+      "stageHashes": [
+        "1f54e94292c296b56b3a073b7989b47d62072d863b94b9da66d9a8634ae343f2",
+        "ab1327dabfc8985da841bf2a5822cbef40c38729b3fbf4e59df5ace8de672d42"
+      ],
+      "outputSha": "ab1327dabfc8985da841bf2a5822cbef40c38729b3fbf4e59df5ace8de672d42",
+      "outputBytes": 30212096,
+      "newSdf": 20852768,
+      "resourceNode": 6913124,
+      "resource": 6913164,
+      "newModel": "801f2de3f7957f20",
+      "newMaterial": "00125a04247d51ee",
+      "newSubmodel": "00121b082db189cc",
+      "newVertices": "30f2576dd9111a64",
+      "newIndices": "30f2576e53d95f1e",
+      "sourceMaterial": "00125a0400f5d228",
+      "modelCount": 164,
+      "uidCount": 260,
+      "vertexPoolBytes": 581856,
+      "indexPoolBytes": 234528,
+      "vertexCount": 24244,
+      "indexCount": 117264,
+      "drawIndices": 30,
+      "oldModel": "801f2de3ed34552a"
+    }
+  ],
+  "changedFiles": [
+    "Core/AtomicJournalCompiler.cs",
+    "Core/MeshResourceForkCompiler.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Directory.Build.props",
+    "Editor/ManagedInspectorWindow.cs",
+    "README.md",
+    "README_WPF_v0.54.0.md",
+    "Tests/MeshResourceForkTests.cs",
+    "Tests/Program.cs",
+    "evidence/v0.54.0-mesh-fork-reference.json"
+  ]
+}

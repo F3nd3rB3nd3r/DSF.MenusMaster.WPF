@@ -1,0 +1,124 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 20029472,
+  "page": 6913124,
+  "pageName": "V500_ResourcePage",
+  "blankSha": "1a4aaab3a6264a4f66b586eaf580ed918907142ce4c052991169c9eb96728d2b",
+  "placements": [
+    {
+      "kind": "sprite",
+      "sourceChildren": 0,
+      "sourceFollowingWord": 0,
+      "sourcePage": "BonusContent",
+      "sourceObject": "Spr.thumbnail_sprite_large_4",
+      "sourcePageOffset": 5742228,
+      "sourceObjectOffset": 4868688,
+      "name": "V500_sprite",
+      "x": 0.25,
+      "y": 0.25,
+      "object": 6915348,
+      "resource": 6916064,
+      "hashes": [
+        "9ebc59ccde93744ca5bbb476729877a8655b64b313918290e58ea64a15596ef4",
+        "eef71731773cf33cb342d0ea284b6181c766d184113438c5ade1f5ccc5e762c1",
+        "e23e101b48a78c58f83f3d201dec1532d9dadb9363495377b54739095013176b"
+      ],
+      "outputSha": "e23e101b48a78c58f83f3d201dec1532d9dadb9363495377b54739095013176b"
+    },
+    {
+      "kind": "mesh",
+      "sourceChildren": 0,
+      "sourceFollowingWord": 0,
+      "sourcePage": "AchievementsTrophies",
+      "sourceObject": "scrollArrowTop",
+      "sourcePageOffset": 5741280,
+      "sourceObjectOffset": 4700124,
+      "name": "V500_mesh",
+      "x": 0.5,
+      "y": 0.5,
+      "object": 6930156,
+      "resource": null,
+      "hashes": [
+        "3a4f19bec21ce802cfa2c73fac1b9839801bd092832a0b51fd919e858903624a",
+        "ff39ce7a553f5ff3cf47a987fb785057f3c4177a3fddf9bc144378be35133f72"
+      ],
+      "outputSha": "ff39ce7a553f5ff3cf47a987fb785057f3c4177a3fddf9bc144378be35133f72"
+    },
+    {
+      "kind": "container",
+      "sourceChildren": 11,
+      "sourceFollowingWord": 22,
+      "sourcePage": "AchievementsTrophies",
+      "sourceObject": "PS3_TrophyHolder",
+      "sourcePageOffset": 5741280,
+      "sourceObjectOffset": 4393668,
+      "name": "V500_container",
+      "x": 0.75,
+      "y": 0.75,
+      "object": 6930956,
+      "resource": null,
+      "hashes": [
+        "5d48d10ccb2f2bc9a82b201c869d67b84c5a73d605e24f5c0b6f3fce04f4ea28",
+        "be4830ac7df8b2b4813ab6923d8d350f48192f09ba12bb831b649922ea8e3477"
+      ],
+      "outputSha": "be4830ac7df8b2b4813ab6923d8d350f48192f09ba12bb831b649922ea8e3477"
+    }
+  ],
+  "appearance": [
+    {
+      "resourceName": "V500_AlternateImage",
+      "sourcePage": "360StartScreen",
+      "sourceObject": "logo",
+      "sourcePageOffset": 5740964,
+      "sourceObjectOffset": 4872020,
+      "oldTexture": "10125adf0cd2e829",
+      "texture": "00122b08838e2829",
+      "uv": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "oldConsumers": 1,
+      "oldResource": 6916064,
+      "newResource": 6931552,
+      "newNode": 6931512,
+      "forkSha": "64a9e5677c968ad4d20ed7a3a43ab52c6993ff6b45d79c4dc55323b492bce09b",
+      "outputSha": "134150d36fbcd451d61c4ccbd5e77cb79cbc8670b409fb2ee04e8f5e5fcc7ef8",
+      "object": 6915348,
+      "name": "V500_sprite"
+    },
+    {
+      "resourceName": "V500_AtlasCrop",
+      "sourcePage": "V500_ResourcePage",
+      "sourceObject": "V500_sprite",
+      "sourcePageOffset": 6913124,
+      "sourceObjectOffset": 6915348,
+      "oldTexture": "00122b08838e2829",
+      "texture": "00122b08838e2829",
+      "uv": [
+        0.125,
+        0.125,
+        0.875,
+        0.125,
+        0.125,
+        0.875,
+        0.875,
+        0.875
+      ],
+      "oldConsumers": 1,
+      "oldResource": 6931552,
+      "newResource": 6945696,
+      "newNode": 6945656,
+      "forkSha": "236e0ca2a426ef0d1530847e60bd02ab95acb7030ee7cee1762b18b44adb34c6",
+      "outputSha": "4e9a86aca82fdbc31422784e70219fc0ed7908035d06639baf83499fb4fa4725",
+      "object": 6915348,
+      "name": "V500_sprite"
+    }
+  ]
+}

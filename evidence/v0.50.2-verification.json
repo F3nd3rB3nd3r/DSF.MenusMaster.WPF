@@ -1,0 +1,63 @@
+{
+  "version": "0.50.2",
+  "baselineVersion": "0.50.1",
+  "baselineSha256": "2de7d58e5d800d557630bf4c0a4efa8632589230d1861a0ce6cfce18c8700124",
+  "scope": "Animation-preserving populated-page duplication",
+  "independentVerification": {
+    "authenticatedResourceFiles": 13,
+    "historicalStageHashesReproduced": 32,
+    "sourcePackagesUsedForNewReferences": 1,
+    "duplicatedPageRoots": 4,
+    "duplicatedPageControls": 3,
+    "mainRegistrationOrdersVerified": 9,
+    "secondaryScenes": 4,
+    "privateTracks": 4,
+    "keyRecords": 8,
+    "nativeAnimationBindings": 4,
+    "sourceProfileAudit": true,
+    "exactSourceEventDonors": true,
+    "sourceSecondaryDataPreservedExceptGlobalHolderTail": true,
+    "distinctNewStageHashes": 20,
+    "independentRunsSameFinalDigest": true,
+    "reference": "evidence/v0.50.2-animated-page-reference.json",
+    "duplicateSha256": "ae812aa5f399c26ef8ecc5f348ed39f04867319904ecad2672de47b0c2ef5f34"
+  },
+  "managedAcceptance": {
+    "registered": 117,
+    "previousRegistered": 116,
+    "executed": false,
+    "compilation": "not executed (SDK unavailable)"
+  },
+  "WpfExecution": "not executed",
+  "inGameExecution": "not executed",
+  "limitations": [
+    "whole-page duplication only, static Main, same ordinary SDF 173, compatible scene wrappers and empty shell",
+    "native primary-bound controls and supported single literal sound only; no local action transfer",
+    "source animator registry must be in scene/member/track order; shared holders protected",
+    "four two-key linear position curves independently reconstructed; broader curve types implemented by structural copier but not independently exercised",
+    "resources intentionally shared; no cross-SDF transfer or external resource import",
+    "managed and game execution outstanding"
+  ],
+  "sourceChanges": {
+    "baselineFilesRetained": 769,
+    "modified": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ButtonAnimationCompiler.cs",
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/NativeSubtreeTransferCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "new": [
+      "Core/AnimatedPageTransferCompiler.cs",
+      "README_WPF_v0.50.2.md",
+      "Tests/AnimatedPageTransferTests.cs",
+      "evidence/v0.50.2-animated-page-reference.json",
+      "evidence/v0.50.2-verification.json"
+    ]
+  }
+}

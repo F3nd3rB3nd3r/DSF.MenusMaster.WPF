@@ -1,0 +1,61 @@
+{
+  "file": "GUI_FilmDirector(2).fchunk",
+  "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+  "steps": [
+    {
+      "createLocalAction": {
+        "sdf": 11935776,
+        "page": 878544,
+        "name": "V471_FilmDirector",
+        "templatePage": 870328,
+        "template": 3236,
+        "donorPage": 870644,
+        "donor": "event:990300:0x55860",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "createMenuInteger": {
+        "sdf": 11935776,
+        "page": 878544,
+        "name": "V473_GeneratedState",
+        "initial": 0
+      }
+    },
+    {
+      "appendIntegerAssignment": {
+        "sdf": 11935776,
+        "page": 878544,
+        "name": "V471_FilmDirector",
+        "variable": "V473_GeneratedState",
+        "value": 1
+      }
+    },
+    {
+      "setNamedIntegerCondition": {
+        "sdf": 11935776,
+        "page": 878544,
+        "name": "V471_FilmDirector",
+        "variable": "V473_GeneratedState",
+        "literal": 0,
+        "comparison": 14
+      }
+    }
+  ],
+  "hashes": [
+    "c9bca005120a00641ad024bb4b2b2a3458b38fc2b67b012a60b4c1837b611de5",
+    "5c15f45c8e699d504fbb5974d48770fc1904bc16d802ffba77fff4971a7c003c",
+    "cbcac6a2ed1e0293e77bb96a8d19dd1c30440a71606665c9a3e7ee23b374aead",
+    "74937145bd988e3a91db70c1cfa90c598799c4709926b1e62f6de5f79e17c187"
+  ],
+  "action": 1059976,
+  "assignmentItem": 1062488,
+  "variableOffset": 1060624,
+  "outputSha": "74937145bd988e3a91db70c1cfa90c598799c4709926b1e62f6de5f79e17c187",
+  "outputBytes": 13262848,
+  "historicalShellMatched": true,
+  "historicalActionMatched": true
+}

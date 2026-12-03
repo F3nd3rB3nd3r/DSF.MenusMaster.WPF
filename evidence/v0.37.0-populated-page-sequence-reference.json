@@ -1,0 +1,824 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "two-shells-repeated-copy",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V037_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V037_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Second"
+          }
+        },
+        "sourceSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Third"
+          }
+        },
+        "sourceSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Third",
+        "newPage": 6917516,
+        "pageCount": 89,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "MissionPopup",
+            "op": "copyToPage",
+            "object": "Msh.PopupPanelBGBorderWide",
+            "destination": "V037_First",
+            "name": "V037_Panel"
+          }
+        },
+        "sourceSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "page": 5722004,
+        "pageName": "MissionPopup",
+        "object": 4710512,
+        "objectName": "Msh.PopupPanelBGBorderWide",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Panel",
+        "newObject": 6919716,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 2,
+        "classes": {
+          "CObjectMesh2D": 2
+        },
+        "constantTracks": 19,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 53,
+        "outputSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "outputBytes": 29384704,
+        "addedPayload": 2040,
+        "addedRelocations": 125,
+        "addedClasses": 26,
+        "changedOriginalWords": 18
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "ChallengePopup",
+            "op": "copyToPage",
+            "object": "headerHolder",
+            "destination": "V037_First",
+            "name": "V037_Header"
+          }
+        },
+        "sourceSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "object": 4399516,
+        "objectName": "headerHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Header",
+        "newObject": 6921756,
+        "previousObjects": 2,
+        "textObjects": 3,
+        "members": 5,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 3,
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 48,
+        "sceneMemberships": 5,
+        "renderMemberships": 10,
+        "affectedRenderMemberships": 14,
+        "privateAllocations": 119,
+        "outputSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "outputBytes": 29392896,
+        "addedPayload": 5432,
+        "addedRelocations": 294,
+        "addedClasses": 63,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "AchievementsTrophies",
+            "op": "copyToPage",
+            "object": "360_GSHolder",
+            "destination": "V037_First",
+            "name": "V037_Score"
+          }
+        },
+        "sourceSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "object": 4393840,
+        "objectName": "360_GSHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Score",
+        "newObject": 6927188,
+        "previousObjects": 7,
+        "textObjects": 6,
+        "members": 7,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 6
+        },
+        "constantTracks": 6,
+        "sceneMemberships": 7,
+        "renderMemberships": 14,
+        "affectedRenderMemberships": 28,
+        "privateAllocations": 165,
+        "outputSha": "8693d5d09082631d4fc6469e56bf2efc843b50485335a2fa5bbf80a836b03a1a",
+        "outputBytes": 29396992,
+        "addedPayload": 5832,
+        "addedRelocations": 292,
+        "addedClasses": 92,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "copyToPage",
+            "object": "V037_Panel",
+            "destination": "V037_Second",
+            "name": "V037_SecondPanel"
+          }
+        },
+        "sourceSha": "8693d5d09082631d4fc6469e56bf2efc843b50485335a2fa5bbf80a836b03a1a",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "object": 6919716,
+        "objectName": "V037_Panel",
+        "destination": 6915316,
+        "destinationName": "V037_Second",
+        "name": "V037_SecondPanel",
+        "newObject": 6933020,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 2,
+        "classes": {
+          "CObjectMesh2D": 2
+        },
+        "constantTracks": 19,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 53,
+        "outputSha": "475663010cbbd3ee6fe23af4a126ff25b45e69e777c1f3d42c7f4bec1ab934ad",
+        "outputBytes": 29401088,
+        "addedPayload": 2052,
+        "addedRelocations": 125,
+        "addedClasses": 26,
+        "changedOriginalWords": 18
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "copyToPage",
+            "object": "V037_Score",
+            "destination": "V037_Second",
+            "name": "V037_SecondScore"
+          }
+        },
+        "sourceSha": "475663010cbbd3ee6fe23af4a126ff25b45e69e777c1f3d42c7f4bec1ab934ad",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "object": 6927188,
+        "objectName": "V037_Score",
+        "destination": 6915316,
+        "destinationName": "V037_Second",
+        "name": "V037_SecondScore",
+        "newObject": 6935072,
+        "previousObjects": 2,
+        "textObjects": 6,
+        "members": 7,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 6
+        },
+        "constantTracks": 6,
+        "sceneMemberships": 7,
+        "renderMemberships": 14,
+        "affectedRenderMemberships": 18,
+        "privateAllocations": 165,
+        "outputSha": "ef3069da37aa7bda619c2a10c141710ce48eabd0a69c7785915eb08da6d6bbbd",
+        "outputBytes": 29409280,
+        "addedPayload": 5732,
+        "addedRelocations": 292,
+        "addedClasses": 92,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "copyToPage",
+            "object": "V037_Header",
+            "destination": "V037_Third",
+            "name": "V037_ThirdHeader"
+          }
+        },
+        "sourceSha": "ef3069da37aa7bda619c2a10c141710ce48eabd0a69c7785915eb08da6d6bbbd",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "object": 6921756,
+        "objectName": "V037_Header",
+        "destination": 6917516,
+        "destinationName": "V037_Third",
+        "name": "V037_ThirdHeader",
+        "newObject": 6940804,
+        "previousObjects": 0,
+        "textObjects": 3,
+        "members": 5,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 3,
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 48,
+        "sceneMemberships": 5,
+        "renderMemberships": 10,
+        "affectedRenderMemberships": 10,
+        "privateAllocations": 119,
+        "outputSha": "4cee6c466bb49f6b042c532245b2dec6de587f767fe3b5503d12a48bc0f8dcd4",
+        "outputBytes": 29413376,
+        "addedPayload": 5408,
+        "addedRelocations": 299,
+        "addedClasses": 63,
+        "changedOriginalWords": 20
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "block": 1,
+    "name": "populated-overlay",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PC_BlockedList",
+            "op": "copyToPage",
+            "object": "Text.gamertag",
+            "destination": "PauseMenu_Options_Controls_Presets_overlay",
+            "name": "V037_Tag"
+          }
+        },
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "page": 3901852,
+        "pageName": "PC_BlockedList",
+        "object": 3642644,
+        "objectName": "Text.gamertag",
+        "destination": 3901220,
+        "destinationName": "PauseMenu_Options_Controls_Presets_overlay",
+        "name": "V037_Tag",
+        "newObject": 4973584,
+        "previousObjects": 52,
+        "textObjects": 3,
+        "members": 3,
+        "classes": {
+          "CObjectText": 3
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 3,
+        "renderMemberships": 6,
+        "affectedRenderMemberships": 110,
+        "privateAllocations": 74,
+        "outputSha": "56873acfa154915b3e99e85754b9714de94b58e9dd02eb0c9fa040ec7be9d510",
+        "outputBytes": 26042368,
+        "addedPayload": 3880,
+        "addedRelocations": 124,
+        "addedClasses": 42,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PC_Friends_Details",
+            "op": "copyToPage",
+            "object": "Text.PC_Level",
+            "destination": "PauseMenu_Options_Controls_Presets_overlay",
+            "name": "V037_Level"
+          }
+        },
+        "sourceSha": "56873acfa154915b3e99e85754b9714de94b58e9dd02eb0c9fa040ec7be9d510",
+        "page": 3902800,
+        "pageName": "PC_Friends_Details",
+        "object": 3749136,
+        "objectName": "Text.PC_Level",
+        "destination": 3901220,
+        "destinationName": "PauseMenu_Options_Controls_Presets_overlay",
+        "name": "V037_Level",
+        "newObject": 4977464,
+        "previousObjects": 55,
+        "textObjects": 2,
+        "members": 2,
+        "classes": {
+          "CObjectText": 2
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 114,
+        "privateAllocations": 49,
+        "outputSha": "7d5da2d37149636a8147e45fd063859f4abb259708bee558c2f4e0bd867ec93d",
+        "outputBytes": 26046464,
+        "addedPayload": 3140,
+        "addedRelocations": 82,
+        "addedClasses": 28,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "Competitive_Lobby",
+            "op": "copyToPage",
+            "object": "Esc_background",
+            "destination": "PauseMenu_Options_Controls_Presets_overlay",
+            "name": "V037_Back"
+          }
+        },
+        "sourceSha": "7d5da2d37149636a8147e45fd063859f4abb259708bee558c2f4e0bd867ec93d",
+        "page": 3904064,
+        "pageName": "Competitive_Lobby",
+        "object": 3258020,
+        "objectName": "Esc_background",
+        "destination": 3901220,
+        "destinationName": "PauseMenu_Options_Controls_Presets_overlay",
+        "name": "V037_Back",
+        "newObject": 4980604,
+        "previousObjects": 57,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 116,
+        "privateAllocations": 26,
+        "outputSha": "47f51aa5cee60ee597d1f379cf3b441ca4e6ce4dacee9ff816306d5da6e4c59d",
+        "outputBytes": 26046464,
+        "addedPayload": 2060,
+        "addedRelocations": 40,
+        "addedClasses": 13,
+        "changedOriginalWords": 18
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 28655648,
+    "block": 1,
+    "name": "second-sdf-text-group",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "eManualDetails",
+            "op": "copyToPage",
+            "object": "Titles",
+            "destination": "ForegroundMain",
+            "name": "V037_Titles"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "object": 380744,
+        "objectName": "Titles",
+        "destination": 459380,
+        "destinationName": "ForegroundMain",
+        "name": "V037_Titles",
+        "newObject": 585348,
+        "previousObjects": 4,
+        "textObjects": 21,
+        "members": 22,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 21
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 22,
+        "renderMemberships": 44,
+        "affectedRenderMemberships": 52,
+        "privateAllocations": 548,
+        "outputSha": "61b594bf8f61efdc2053cc7271b47b4e2b6031188087fff9a4ab6cd4722a2274",
+        "outputBytes": 29396992,
+        "addedPayload": 18204,
+        "addedRelocations": 918,
+        "addedClasses": 304,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ChapterSelect",
+            "op": "copyToPage",
+            "object": "Text.ChapterBrowser_Title",
+            "destination": "ForegroundMain",
+            "name": "V037_Title"
+          }
+        },
+        "sourceSha": "61b594bf8f61efdc2053cc7271b47b4e2b6031188087fff9a4ab6cd4722a2274",
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "object": 427812,
+        "objectName": "Text.ChapterBrowser_Title",
+        "destination": 459380,
+        "destinationName": "ForegroundMain",
+        "name": "V037_Title",
+        "newObject": 603552,
+        "previousObjects": 26,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 7,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 54,
+        "privateAllocations": 24,
+        "outputSha": "c1b57d6870fc8db4c2ba2bd0fdc756ea279d87b8164f84477aca456bb7cd9599",
+        "outputBytes": 29396992,
+        "addedPayload": 1808,
+        "addedRelocations": 54,
+        "addedClasses": 14,
+        "changedOriginalWords": 20
+      }
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "block": 1,
+    "name": "empty-then-text-and-mesh",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "socialMedia_SendUpdate",
+            "op": "copyToPage",
+            "object": "Text./140",
+            "destination": "PC_Reset",
+            "name": "V037_Count"
+          }
+        },
+        "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "page": 811408,
+        "pageName": "socialMedia_SendUpdate",
+        "object": 784264,
+        "objectName": "Text./140",
+        "destination": 813620,
+        "destinationName": "PC_Reset",
+        "name": "V037_Count",
+        "newObject": 993232,
+        "previousObjects": 0,
+        "textObjects": 4,
+        "members": 9,
+        "classes": {
+          "CObjectText": 4,
+          "CObjectSprite": 5
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 5,
+        "renderMemberships": 18,
+        "affectedRenderMemberships": 18,
+        "privateAllocations": 239,
+        "outputSha": "111eda4b3142c3b89764d24a003180e90e692427d60f6b591467714d03c18d97",
+        "outputBytes": 4190208,
+        "addedPayload": 6852,
+        "addedRelocations": 378,
+        "addedClasses": 126,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "socialMedia_AccountLogIn",
+            "op": "copyToPage",
+            "object": "Text.ButtonXSquare",
+            "destination": "PC_Reset",
+            "name": "V037_ButtonText"
+          }
+        },
+        "sourceSha": "111eda4b3142c3b89764d24a003180e90e692427d60f6b591467714d03c18d97",
+        "page": 814568,
+        "pageName": "socialMedia_AccountLogIn",
+        "object": 754876,
+        "objectName": "Text.ButtonXSquare",
+        "destination": 813620,
+        "destinationName": "PC_Reset",
+        "name": "V037_ButtonText",
+        "newObject": 1000084,
+        "previousObjects": 9,
+        "textObjects": 2,
+        "members": 7,
+        "classes": {
+          "CObjectText": 2,
+          "CObjectSprite": 5
+        },
+        "constantTracks": 14,
+        "sceneMemberships": 6,
+        "renderMemberships": 14,
+        "affectedRenderMemberships": 32,
+        "privateAllocations": 189,
+        "outputSha": "e5f4b21e95eb2db88a4ff78ffd35005dac46113d68d0f2ae54f39159115ec13d",
+        "outputBytes": 4198400,
+        "addedPayload": 5976,
+        "addedRelocations": 323,
+        "addedClasses": 98,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "socialMedia_AutomaticUpdates",
+            "op": "copyToPage",
+            "object": "Msh.yellow_underline_left",
+            "destination": "PC_Reset",
+            "name": "V037_Line"
+          }
+        },
+        "sourceSha": "e5f4b21e95eb2db88a4ff78ffd35005dac46113d68d0f2ae54f39159115ec13d",
+        "page": 814884,
+        "pageName": "socialMedia_AutomaticUpdates",
+        "object": 709404,
+        "objectName": "Msh.yellow_underline_left",
+        "destination": 813620,
+        "destinationName": "PC_Reset",
+        "name": "V037_Line",
+        "newObject": 1006060,
+        "previousObjects": 16,
+        "textObjects": 0,
+        "members": 2,
+        "classes": {
+          "CObjectMesh2D": 2
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 36,
+        "privateAllocations": 53,
+        "outputSha": "9d7ddce02ada1441eb78719494a3ca63909ef2a419b97fed63389fa5233c0140",
+        "outputBytes": 4202496,
+        "addedPayload": 1800,
+        "addedRelocations": 82,
+        "addedClasses": 26,
+        "changedOriginalWords": 18
+      }
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "block": 1,
+    "name": "original-populated-legend",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "backgroundPauseMap",
+            "op": "copyToPage",
+            "object": "legendHolderMissions",
+            "destination": "WillpowerDisplay",
+            "name": "V037_Legend"
+          }
+        },
+        "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "page": 1952316,
+        "pageName": "backgroundPauseMap",
+        "object": 1547004,
+        "objectName": "legendHolderMissions",
+        "destination": 1951684,
+        "destinationName": "WillpowerDisplay",
+        "name": "V037_Legend",
+        "newObject": 2450208,
+        "previousObjects": 3,
+        "textObjects": 7,
+        "members": 14,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 7,
+          "CObjectMesh2D": 1,
+          "CObjectSprite": 5
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 14,
+        "renderMemberships": 28,
+        "affectedRenderMemberships": 34,
+        "privateAllocations": 354,
+        "outputSha": "04c98e8b0dde326446999a1e15a3f078dae12036b8e19c882cfde07e22a2057d",
+        "outputBytes": 16818176,
+        "addedPayload": 10696,
+        "addedRelocations": 576,
+        "addedClasses": 184,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "Map",
+            "op": "copyToPage",
+            "object": "Spr.PauseMap_Feather_right",
+            "destination": "WillpowerDisplay",
+            "name": "V037_Feather"
+          }
+        },
+        "sourceSha": "04c98e8b0dde326446999a1e15a3f078dae12036b8e19c882cfde07e22a2057d",
+        "page": 1953896,
+        "pageName": "Map",
+        "object": 1758576,
+        "objectName": "Spr.PauseMap_Feather_right",
+        "destination": 1951684,
+        "destinationName": "WillpowerDisplay",
+        "name": "V037_Feather",
+        "newObject": 2460904,
+        "previousObjects": 17,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectSprite": 1
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 36,
+        "privateAllocations": 27,
+        "outputSha": "e264f0589cd09c44e505520a068afd74618b5f367528895ed74c5d0dc4ca2915",
+        "outputBytes": 16818176,
+        "addedPayload": 1100,
+        "addedRelocations": 41,
+        "addedClasses": 14,
+        "changedOriginalWords": 18
+      }
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "block": 1,
+    "name": "original-populated-film",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "FootageEditor",
+            "op": "copyToPage",
+            "object": "Text.WidgetButtonTitle",
+            "destination": "ReplayMovieViewer",
+            "name": "V037_WidgetTitle"
+          }
+        },
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "page": 879492,
+        "pageName": "FootageEditor",
+        "object": 807856,
+        "objectName": "Text.WidgetButtonTitle",
+        "destination": 874120,
+        "destinationName": "ReplayMovieViewer",
+        "name": "V037_WidgetTitle",
+        "newObject": 1059976,
+        "previousObjects": 5,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 7,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 12,
+        "privateAllocations": 24,
+        "outputSha": "a1df07bd4e100e5d521eae270419f8db3f993099cd607dacc6a2284f6247c856",
+        "outputBytes": 13258752,
+        "addedPayload": 1216,
+        "addedRelocations": 54,
+        "addedClasses": 14,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "chooseSaveSlot",
+            "op": "copyToPage",
+            "object": "Text.Media_Label_Empty",
+            "destination": "ReplayMovieViewer",
+            "name": "V037_Empty"
+          }
+        },
+        "sourceSha": "a1df07bd4e100e5d521eae270419f8db3f993099cd607dacc6a2284f6247c856",
+        "page": 870328,
+        "pageName": "chooseSaveSlot",
+        "object": 823340,
+        "objectName": "Text.Media_Label_Empty",
+        "destination": 874120,
+        "destinationName": "ReplayMovieViewer",
+        "name": "V037_Empty",
+        "newObject": 1061192,
+        "previousObjects": 6,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 14,
+        "privateAllocations": 18,
+        "outputSha": "9309558abdf8d936fedda328ab41c8f9125f4299a3111d2bc004a26ec7da40be",
+        "outputBytes": 13262848,
+        "addedPayload": 840,
+        "addedRelocations": 34,
+        "addedClasses": 12,
+        "changedOriginalWords": 20
+      }
+    ]
+  }
+]

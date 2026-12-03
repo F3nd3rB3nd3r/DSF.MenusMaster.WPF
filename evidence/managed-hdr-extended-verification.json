@@ -1,0 +1,68 @@
+{
+  "scope": "Independent CPU fixture verification, not managed or GPU execution",
+  "baseline": 493,
+  "files": 503,
+  "missingPreviousFiles": [],
+  "modifiedPreviousFiles": [
+    "Core/HdrPassLab.cs",
+    "Editor/HdrPassLabWindow.cs",
+    "README.md",
+    "Tests/ManagedHdrLabTests.cs"
+  ],
+  "newFiles": [
+    "Core/HdrTargetFormat.cs",
+    "README_WPF_MANAGED_HDR_EXTENDED_UPDATE.md",
+    "Tests/verify-hdr-extended.py",
+    "Tests/verify-hdr-target-formats.py",
+    "evidence/managed-hdr-extended-material-regression.json",
+    "evidence/managed-hdr-extended-oracle.json",
+    "evidence/managed-hdr-extended-sfx-regression.json",
+    "evidence/managed-hdr-extended-source.json",
+    "evidence/managed-hdr-extended-verification.json",
+    "evidence/managed-hdr-format-oracle.json"
+  ],
+  "steps": 31,
+  "supportedSteps": 31,
+  "distinctPairs": 13,
+  "newCases": 84,
+  "priorSamplesReplayed": 324,
+  "newTextureReads": 743,
+  "explicitLodReads": 623,
+  "vertexTextureReads": 48,
+  "instructionsExecuted": 7866,
+  "loopIterations": 353,
+  "conditionalComparisons": 447,
+  "breaksTaken": 56,
+  "closedFormPixelChecks": 60,
+  "vertexLuminanceFactorChecks": 48,
+  "softwareFormatCases": 80,
+  "convertedReductionStages": 16,
+  "convertedReductionPixels": 43690,
+  "targetFormats": {
+    "21": 2,
+    "23": 1,
+    "113": 18,
+    "114": 10
+  },
+  "repeatOracleByteIdentical": true,
+  "materialRegressions": 11,
+  "sfxRegressions": 9,
+  "staticChecks": 11,
+  "sourceContract": {
+    "namedControls": 73,
+    "eventHandlers": 62
+  },
+  "nativeAbi": "0x00020003",
+  "nativeSourceUnchanged": true,
+  "managedCompiled": false,
+  "managedTestsExecuted": false,
+  "nativeCompiled": false,
+  "gpuExecuted": false,
+  "inGameTested": false,
+  "fullHistoricalSuiteRerun": false,
+  "oracleSha256": {
+    "evidence/managed-hdr-pass-oracle.json": "7134c9897166a8967828e9116be2541c5c758122748e6b1b5bef169eb58a4f7a",
+    "evidence/managed-hdr-extended-oracle.json": "b455fe0d1ab705c45744d08c6d29d2b9b121d418997b7efb30f4858f73a23fa8",
+    "evidence/managed-hdr-format-oracle.json": "7ca0017413aaf64325532a49998715b4ac19ddc0bac622765c00dc6864c9ae6a"
+  }
+}

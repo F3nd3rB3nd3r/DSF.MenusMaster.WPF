@@ -1,0 +1,61 @@
+{
+  "version": "0.51.0",
+  "baseline": "0.50.9",
+  "scope": "same-SDF whole-page local action and command dependency transfer",
+  "originalResourcesAuthenticated": 13,
+  "historicalStageHashesReproduced": 15,
+  "newSetupHashes": 10,
+  "duplicateStageHashes": 7,
+  "independentFinalSha256": "87461bb0b838a5f94ab54b4250b2c4116db9a11b0f42a93fc0db4c915e0973a9",
+  "proof": {
+    "actions": [
+      7002496,
+      7003016
+    ],
+    "sourceActions": [
+      6985060,
+      6985352
+    ],
+    "spans": 47,
+    "privateStrings": 6,
+    "eventCount": 2,
+    "commandKinds": [
+      "If",
+      "PlaySoundEvent",
+      "DoAction",
+      "PlaySoundEvent",
+      "SetObjectVisible",
+      "Assign",
+      "ChangePage",
+      "DoAction"
+    ],
+    "remappedPageStrings": 1
+  },
+  "managedCompilation": "not executed (SDK unavailable)",
+  "managedAcceptance": "not executed",
+  "nativeGameValidation": "not executed",
+  "combinedAnimatedLogicFixture": "not independently exercised",
+  "aggregateGroups": 118,
+  "previousFilesRetained": 786,
+  "changedFiles": [
+    "Core/AnimatedPageTransferCompiler.cs",
+    "Core/AtomicJournalCompiler.cs",
+    "Core/LocalActionCompiler.cs",
+    "Core/NativeSubtreeTransferCompiler.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Directory.Build.props",
+    "Editor/ManagedAuthoringDialog.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "newFiles": [
+    "Core/PageLogicTransferCompiler.cs",
+    "README_WPF_v0.51.0.md",
+    "Tests/PageLogicTransferTests.cs",
+    "evidence/v0.51.0-page-logic-reference.json",
+    "evidence/v0.51.0-verification.json"
+  ],
+  "nativeRendererChanges": 0,
+  "newRuntimeDependencies": 0
+}

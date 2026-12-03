@@ -1,0 +1,245 @@
+{
+  "method": "Independent Python CHNK repacker and UTF-16 decoder, not managed execution",
+  "packages": [
+    {
+      "file": "loc(2).sp",
+      "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "bytes": 446464,
+      "tables": [
+        {
+          "offset": 12288,
+          "entries": 468,
+          "growth_bytes": 886,
+          "extra_padding": 0
+        },
+        {
+          "offset": 98304,
+          "entries": 18,
+          "growth_bytes": 2814,
+          "extra_padding": 0
+        },
+        {
+          "offset": 118784,
+          "entries": 2,
+          "growth_bytes": 3752,
+          "extra_padding": 0
+        },
+        {
+          "offset": 139264,
+          "entries": 33,
+          "growth_bytes": 2138,
+          "extra_padding": 0
+        },
+        {
+          "offset": 159744,
+          "entries": 67,
+          "growth_bytes": 288,
+          "extra_padding": 16
+        },
+        {
+          "offset": 180224,
+          "entries": 60,
+          "growth_bytes": 668,
+          "extra_padding": 0
+        },
+        {
+          "offset": 200704,
+          "entries": 97,
+          "growth_bytes": 2858,
+          "extra_padding": 0
+        },
+        {
+          "offset": 225280,
+          "entries": 75,
+          "growth_bytes": 3894,
+          "extra_padding": 0
+        },
+        {
+          "offset": 249856,
+          "entries": 64,
+          "growth_bytes": 420,
+          "extra_padding": 0
+        },
+        {
+          "offset": 270336,
+          "entries": 69,
+          "growth_bytes": 260,
+          "extra_padding": 0
+        },
+        {
+          "offset": 290816,
+          "entries": 78,
+          "growth_bytes": 138,
+          "extra_padding": 0
+        },
+        {
+          "offset": 311296,
+          "entries": 12,
+          "growth_bytes": 3258,
+          "extra_padding": 0
+        },
+        {
+          "offset": 331776,
+          "entries": 3,
+          "growth_bytes": 3732,
+          "extra_padding": 0
+        },
+        {
+          "offset": 352256,
+          "entries": 982,
+          "growth_bytes": 3606,
+          "extra_padding": 0
+        }
+      ],
+      "cases": [
+        {
+          "name": "noop",
+          "changes": [],
+          "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+          "changed_bytes": 0
+        },
+        {
+          "name": "same",
+          "changes": [
+            {
+              "id": 236686,
+              "expected": "EXIT",
+              "text": "EXIT"
+            }
+          ],
+          "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+          "changed_bytes": 0
+        },
+        {
+          "name": "unicode_growth",
+          "changes": [
+            {
+              "id": 236686,
+              "expected": "EXIT",
+              "text": "Küldetésválasztó — Árvíztűrő tükörfúrógép"
+            }
+          ],
+          "sha256": "7ba6846323ae1914602ebd21562c27620391081bbd7b1cf1393a53d6bbe4aab4",
+          "changed_bytes": 5880
+        },
+        {
+          "name": "shorter",
+          "changes": [
+            {
+              "id": 236686,
+              "expected": "EXIT",
+              "text": "X"
+            }
+          ],
+          "sha256": "084ed08dfd1277999d62addffaa7c6102f40c7289a5081b2c0a71481f211dc4b",
+          "changed_bytes": 5773
+        },
+        {
+          "name": "multi",
+          "changes": [
+            {
+              "id": 236686,
+              "expected": "EXIT",
+              "text": "Küldetésválasztó"
+            },
+            {
+              "id": 99736,
+              "expected": "PRESS %S TO CANCEL CHALLENGE",
+              "text": "Új menü"
+            }
+          ],
+          "sha256": "fb9e96ecf23326a1b6fd9933f22946a97a669627d81349f12a79dd57a25ebf8b",
+          "changed_bytes": 34063
+        },
+        {
+          "name": "extra_padding_table",
+          "changes": [
+            {
+              "id": 182565,
+              "expected": "SPEED THROUGH AT 100mph",
+              "text": "Új szöveg"
+            }
+          ],
+          "sha256": "a3d27564ac37f74ac61aeeaedae7ab583b8257e6af0ebf983b8a298faec09c40",
+          "changed_bytes": 1594
+        }
+      ],
+      "oversize_rejected": true
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "bytes": 380928,
+      "tables": [
+        {
+          "offset": 12288,
+          "entries": 4537,
+          "growth_bytes": 1236,
+          "extra_padding": 0
+        }
+      ],
+      "cases": [
+        {
+          "name": "noop",
+          "changes": [],
+          "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+          "changed_bytes": 0
+        },
+        {
+          "name": "same",
+          "changes": [
+            {
+              "id": 36191,
+              "expected": "SMASH",
+              "text": "SMASH"
+            }
+          ],
+          "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+          "changed_bytes": 0
+        },
+        {
+          "name": "unicode_growth",
+          "changes": [
+            {
+              "id": 36191,
+              "expected": "SMASH",
+              "text": "Küldetésválasztó — Árvíztűrő tükörfúrógép"
+            }
+          ],
+          "sha256": "a59cb68761e647fe0ddf497aaeca254823d1a5b826f8c960b4f481786316fa50",
+          "changed_bytes": 155992
+        },
+        {
+          "name": "shorter",
+          "changes": [
+            {
+              "id": 36191,
+              "expected": "SMASH",
+              "text": "X"
+            }
+          ],
+          "sha256": "1cbf4da591578bf6d7a5d704bbe51f3aaff09715433311640ff2816a681165bf",
+          "changed_bytes": 154096
+        },
+        {
+          "name": "multi",
+          "changes": [
+            {
+              "id": 36191,
+              "expected": "SMASH",
+              "text": "Küldetésválasztó"
+            },
+            {
+              "id": 36192,
+              "expected": "CONTROL",
+              "text": "Új menü"
+            }
+          ],
+          "sha256": "28844e4b123b4c3e4aa75e58b415f34a58bd0492c7cf4b4fa1d7bb3984269245",
+          "changed_bytes": 155670
+        }
+      ],
+      "oversize_rejected": true
+    }
+  ]
+}

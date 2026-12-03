@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5720740,
+      "target": "local:22556",
+      "donor": "event:6516952:0x18d7b4",
+      "expectedSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+      "bytes": 29372416,
+      "report": {
+        "op": "action-append",
+        "sdf": 20029472,
+        "page": 5720740,
+        "target": "local:22556",
+        "donor": "event:6516952:0x18d7b4",
+        "callback": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_move"
+        ],
+        "commandsBefore": 2,
+        "commandsAfter": 3,
+        "newItem": 6913124,
+        "newExpr": 6913140,
+        "newClasses": 1,
+        "newRelocations": 6,
+        "privateCaches": 0,
+        "changedWords": [
+          1625656,
+          1498368
+        ],
+        "sourceBytes": 29372416,
+        "outputBytes": 29372416,
+        "nativeValidated": false
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5720740,
+      "target": "event:6492928",
+      "donor": "local:22236:0x18d194",
+      "expectedSha": "18da43de242fcb9a31f54f0494332381f26283c691995eefee2ab14c6609e221",
+      "bytes": 29372416,
+      "report": {
+        "op": "action-append",
+        "sdf": 20029472,
+        "page": 5720740,
+        "target": "event:6492928",
+        "donor": "local:22236:0x18d194",
+        "callback": "SceneStop",
+        "args": [
+          1,
+          "button1_deselect",
+          ""
+        ],
+        "commandsBefore": 1,
+        "commandsAfter": 2,
+        "newItem": 6913124,
+        "newExpr": 6913140,
+        "newClasses": 1,
+        "newRelocations": 11,
+        "privateCaches": 2,
+        "changedWords": [
+          1628136,
+          1493256
+        ],
+        "sourceBytes": 29372416,
+        "outputBytes": 29372416,
+        "nativeValidated": false
+      }
+    }
+  ],
+  "csharpExecuted": false
+}

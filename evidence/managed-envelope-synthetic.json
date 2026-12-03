@@ -1,0 +1,4018 @@
+{
+  "cases": [
+    {
+      "name": "shape 0, behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 0
+        },
+        {
+          "frame": -8,
+          "value": 0
+        },
+        {
+          "frame": -1,
+          "value": 0
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 0
+        },
+        {
+          "frame": 23,
+          "value": 0
+        },
+        {
+          "frame": 41,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.731928654769231
+        },
+        {
+          "frame": -8,
+          "value": 3.177693656615385
+        },
+        {
+          "frame": -1,
+          "value": 0.692220192307692
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 23,
+          "value": 2.3202936538461536
+        },
+        {
+          "frame": 41,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.731928654769231
+        },
+        {
+          "frame": -8,
+          "value": 0.692220192307692
+        },
+        {
+          "frame": -1,
+          "value": 3.177693656615385
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 9.73192865476923
+        },
+        {
+          "frame": -8,
+          "value": 6.177693656615385
+        },
+        {
+          "frame": -1,
+          "value": 3.6922201923076923
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.8406691175384615
+        },
+        {
+          "frame": 23,
+          "value": -0.6797063461538464
+        },
+        {
+          "frame": 41,
+          "value": -8
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": -12.5134208
+        },
+        {
+          "frame": -8,
+          "value": -5.142464
+        },
+        {
+          "frame": -1,
+          "value": -0.8427392
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2.220848
+        },
+        {
+          "frame": 23,
+          "value": -9.067136
+        },
+        {
+          "frame": 41,
+          "value": -24.968192
+        }
+      ]
+    },
+    {
+      "name": "shape 0, behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 0,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": null
+        },
+        {
+          "frame": -8,
+          "value": null
+        },
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.1593308824615385
+        },
+        {
+          "frame": 4.5,
+          "value": 2.830827076923077
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0074643076923078
+        },
+        {
+          "frame": 14.75,
+          "value": -1.7781262722355768
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": null
+        },
+        {
+          "frame": 23,
+          "value": null
+        },
+        {
+          "frame": 41,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 0
+        },
+        {
+          "frame": -8,
+          "value": 0
+        },
+        {
+          "frame": -1,
+          "value": 0
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 0
+        },
+        {
+          "frame": 23,
+          "value": 0
+        },
+        {
+          "frame": 41,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.6691938461538465
+        },
+        {
+          "frame": -8,
+          "value": 2.9060430769230776
+        },
+        {
+          "frame": -1,
+          "value": -0.1437049278846154
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 23,
+          "value": 2.0532001201923076
+        },
+        {
+          "frame": 41,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.6691938461538465
+        },
+        {
+          "frame": -8,
+          "value": -0.1437049278846154
+        },
+        {
+          "frame": -1,
+          "value": 2.9060430769230776
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 9.669193846153846
+        },
+        {
+          "frame": -8,
+          "value": 5.906043076923078
+        },
+        {
+          "frame": -1,
+          "value": 2.8562950721153846
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.9910676923076924
+        },
+        {
+          "frame": 23,
+          "value": -0.9467998798076924
+        },
+        {
+          "frame": 41,
+          "value": -8
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 2.2319999999999998
+        },
+        {
+          "frame": -8,
+          "value": 1.56
+        },
+        {
+          "frame": -1,
+          "value": 1.168
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.995625
+        },
+        {
+          "frame": 23,
+          "value": -1.86
+        },
+        {
+          "frame": 41,
+          "value": -1.545
+        }
+      ]
+    },
+    {
+      "name": "shape 1, behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 1,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": null
+        },
+        {
+          "frame": -8,
+          "value": null
+        },
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0089323076923076
+        },
+        {
+          "frame": 4.5,
+          "value": 2.4553846153846153
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 3.0213221153846157
+        },
+        {
+          "frame": 14.75,
+          "value": -1.9871267934945913
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": null
+        },
+        {
+          "frame": 23,
+          "value": null
+        },
+        {
+          "frame": 41,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 0
+        },
+        {
+          "frame": -8,
+          "value": 0
+        },
+        {
+          "frame": -1,
+          "value": 0
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 0
+        },
+        {
+          "frame": 23,
+          "value": 0
+        },
+        {
+          "frame": 41,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.4000000000000004
+        },
+        {
+          "frame": -8,
+          "value": 2.8
+        },
+        {
+          "frame": -1,
+          "value": 0.25
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 1.15
+        },
+        {
+          "frame": 23,
+          "value": 1.75
+        },
+        {
+          "frame": 41,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.4000000000000004
+        },
+        {
+          "frame": -8,
+          "value": 0.25
+        },
+        {
+          "frame": -1,
+          "value": 2.8
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.8125
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 9.4
+        },
+        {
+          "frame": -8,
+          "value": 5.8
+        },
+        {
+          "frame": -1,
+          "value": 3.25
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.85
+        },
+        {
+          "frame": 23,
+          "value": -1.25
+        },
+        {
+          "frame": 41,
+          "value": -8
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": -12.2
+        },
+        {
+          "frame": -8,
+          "value": -5
+        },
+        {
+          "frame": -1,
+          "value": -0.8
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2.1875
+        },
+        {
+          "frame": 23,
+          "value": -8
+        },
+        {
+          "frame": 41,
+          "value": -21.5
+        }
+      ]
+    },
+    {
+      "name": "shape 2, behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": null
+        },
+        {
+          "frame": -8,
+          "value": null
+        },
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.15
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.5
+        },
+        {
+          "frame": 14.75,
+          "value": -1.8125
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": null
+        },
+        {
+          "frame": 23,
+          "value": null
+        },
+        {
+          "frame": 41,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 0
+        },
+        {
+          "frame": -8,
+          "value": 0
+        },
+        {
+          "frame": -1,
+          "value": 0
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 0
+        },
+        {
+          "frame": 23,
+          "value": 0
+        },
+        {
+          "frame": 41,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 4
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 1
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 4
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 4
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 7
+        },
+        {
+          "frame": -8,
+          "value": 4
+        },
+        {
+          "frame": -1,
+          "value": 7
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": 1
+        },
+        {
+          "frame": 41,
+          "value": -8
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 3, behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.2,
+              -0.4,
+              0.1,
+              0.3
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 3,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              0.13999999999999999,
+              -0.27999999999999997,
+              0.06999999999999999,
+              0.21
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": null
+        },
+        {
+          "frame": -8,
+          "value": null
+        },
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1
+        },
+        {
+          "frame": 4.5,
+          "value": 1
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 4
+        },
+        {
+          "frame": 14.75,
+          "value": 4
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": null
+        },
+        {
+          "frame": 23,
+          "value": null
+        },
+        {
+          "frame": 41,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 0
+        },
+        {
+          "frame": -8,
+          "value": 0
+        },
+        {
+          "frame": -1,
+          "value": 0
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 0
+        },
+        {
+          "frame": 23,
+          "value": 0
+        },
+        {
+          "frame": 41,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 1
+        },
+        {
+          "frame": -8,
+          "value": 1
+        },
+        {
+          "frame": -1,
+          "value": 1
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2
+        },
+        {
+          "frame": 23,
+          "value": -2
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.7159951026760605
+        },
+        {
+          "frame": -8,
+          "value": 3.0060137624599155
+        },
+        {
+          "frame": -1,
+          "value": 0.24805970050036763
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 23,
+          "value": 1.8853282755613323
+        },
+        {
+          "frame": 41,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 3.7159951026760605
+        },
+        {
+          "frame": -8,
+          "value": 0.24805970050036763
+        },
+        {
+          "frame": -1,
+          "value": 3.0060137624599155
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 23,
+          "value": 4
+        },
+        {
+          "frame": 41,
+          "value": -2
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 9.715995102676061
+        },
+        {
+          "frame": -8,
+          "value": 6.006013762459915
+        },
+        {
+          "frame": -1,
+          "value": 3.2480597005003675
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -1.9981282140264738
+        },
+        {
+          "frame": 23,
+          "value": -1.1146717244386677
+        },
+        {
+          "frame": 41,
+          "value": -8
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": 7.769230769230769
+        },
+        {
+          "frame": -8,
+          "value": 4.076923076923077
+        },
+        {
+          "frame": -1,
+          "value": 1.9230769230769231
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": -2.0625
+        },
+        {
+          "frame": 23,
+          "value": -4
+        },
+        {
+          "frame": 41,
+          "value": -8.5
+        }
+      ]
+    },
+    {
+      "name": "shape 4, behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 1,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 7,
+            "value": 4,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -1.2,
+              0.3,
+              1.3,
+              -0.4
+            ],
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 15,
+            "value": -2,
+            "shape": 4,
+            "class": "CKeyFloat",
+            "shape_parameters": [
+              -0.84,
+              0.21,
+              0.9099999999999999,
+              -0.27999999999999997
+            ],
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -20,
+          "value": null
+        },
+        {
+          "frame": -8,
+          "value": null
+        },
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": 1
+        },
+        {
+          "frame": 2.25,
+          "value": 1.0018717859735262
+        },
+        {
+          "frame": 4.5,
+          "value": 2.5981056385715826
+        },
+        {
+          "frame": 7,
+          "value": 4
+        },
+        {
+          "frame": 9,
+          "value": 2.678125925109343
+        },
+        {
+          "frame": 14.75,
+          "value": -1.881433413708637
+        },
+        {
+          "frame": 15,
+          "value": -2
+        },
+        {
+          "frame": 15.25,
+          "value": null
+        },
+        {
+          "frame": 23,
+          "value": null
+        },
+        {
+          "frame": 41,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 0",
+      "track": {
+        "kind": "animation",
+        "pre": 0,
+        "post": 0,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 3
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 2",
+      "track": {
+        "kind": "animation",
+        "pre": 2,
+        "post": 2,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 3
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 3",
+      "track": {
+        "kind": "animation",
+        "pre": 3,
+        "post": 3,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 3
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 4",
+      "track": {
+        "kind": "animation",
+        "pre": 4,
+        "post": 4,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 3
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": 3
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 5",
+      "track": {
+        "kind": "animation",
+        "pre": 5,
+        "post": 5,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "integer behavior 6",
+      "track": {
+        "kind": "animation",
+        "pre": 6,
+        "post": 6,
+        "keys": [
+          {
+            "frame": 0,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          },
+          {
+            "frame": 1,
+            "value": 3,
+            "shape": 3,
+            "class": "CKeyInteger",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 0,
+          "value": 3
+        },
+        {
+          "frame": 0.5,
+          "value": 3
+        },
+        {
+          "frame": 1,
+          "value": 3
+        },
+        {
+          "frame": 2,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "static 0",
+      "track": {
+        "kind": "static",
+        "value": 0.125
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 0.125
+        },
+        {
+          "frame": 0,
+          "value": 0.125
+        },
+        {
+          "frame": 2,
+          "value": 0.125
+        },
+        {
+          "frame": 3,
+          "value": 0.125
+        }
+      ]
+    },
+    {
+      "name": "animation 0",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": []
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": null
+        },
+        {
+          "frame": 0,
+          "value": null
+        },
+        {
+          "frame": 2,
+          "value": null
+        },
+        {
+          "frame": 3,
+          "value": null
+        }
+      ]
+    },
+    {
+      "name": "animation 1",
+      "track": {
+        "kind": "animation",
+        "pre": 1,
+        "post": 1,
+        "keys": [
+          {
+            "frame": 2,
+            "value": 5,
+            "shape": 2,
+            "class": "CKeyFloat",
+            "dynamic_pointer": null
+          }
+        ]
+      },
+      "samples": [
+        {
+          "frame": -1,
+          "value": 5
+        },
+        {
+          "frame": 0,
+          "value": 5
+        },
+        {
+          "frame": 2,
+          "value": 5
+        },
+        {
+          "frame": 3,
+          "value": 5
+        }
+      ]
+    }
+  ]
+}

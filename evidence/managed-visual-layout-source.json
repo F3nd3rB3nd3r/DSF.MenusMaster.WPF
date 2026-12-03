@@ -1,0 +1,48 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Build-ManagedOnly.ps1",
+    "Core/LayoutInteraction.cs",
+    "Core/ManagedInspector.cs",
+    "Editor/D3DViewport.cs",
+    "Editor/ManagedPreview.cs",
+    "Editor/ManagedVisualMove.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/ManagedBuildContract.cs",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/FramebufferComparison.cs",
+    "Editor/ManagedFramebufferWindow.cs",
+    "README_WPF_MANAGED_VISUAL_LAYOUT_UPDATE.md",
+    "Tests/ManagedVisualLayoutTests.cs",
+    "Tests/managed-visual-align-oracle.js",
+    "Tests/managed-visual-layout-oracle.js",
+    "Tests/verify-framebuffer-comparison.py",
+    "Tests/verify-managed-visual-align.py",
+    "Tests/verify-managed-visual-layout.py",
+    "evidence/framebuffer-comparison-oracle.json",
+    "evidence/managed-visual-align-independent.json",
+    "evidence/managed-visual-align-oracle.json",
+    "evidence/managed-visual-layout-independent.json",
+    "evidence/managed-visual-layout-oracle.json",
+    "evidence/managed-visual-layout-source.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

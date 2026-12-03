@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "kind": "navigation",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "ff008b2cb9b826f328febb8c468eeaed5aff63ad687c554cab1cad650d34c8a6",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea",
+      "passed": true
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_Online(3).fchunk",
+      "sha": "3f69421160d54a74a119aa9ce2752368556cf3c3518ecba29ab63200e4759162",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_Online(3).fchunk",
+      "sha": "634c7b61d72f1429899fbcab786c9086f565ac4e863295cdf986068514b2eb3f",
+      "passed": true
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "a794b651adca6b1f6776cd07859ffa34538c46a47b7a4dc897b8d10ec7374e63",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "e59e235f518711d906e8b2aedeb9e7bb763eb099b3e096dc47734034e17798ab",
+      "passed": true
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "b81bda716cf3a76e6f9275dc72bd91fa6c6779c7b7822e521d4e673ea3a482eb",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54",
+      "passed": true
+    },
+    {
+      "kind": "navigation",
+      "file": "menusmaster(6).sp",
+      "sha": "0b0ba801470fb43f304b70dbb41a6229122e43539c25b05227238b2d8cf25b1b",
+      "passed": true
+    },
+    {
+      "kind": "scale",
+      "file": "menusmaster(6).sp",
+      "sha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5",
+      "passed": true
+    }
+  ],
+  "csharpExecuted": false
+}

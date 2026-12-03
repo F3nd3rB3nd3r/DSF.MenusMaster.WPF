@@ -1,0 +1,55 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 20029472,
+  "page": 5720740,
+  "pageName": "Main Menu",
+  "steps": [
+    {
+      "createMenuInteger": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "name": "V474_State",
+        "initial": 0
+      }
+    },
+    {
+      "createMenuInteger": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "name": "V474_Expected",
+        "initial": 1
+      }
+    }
+  ],
+  "hashes": [
+    "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+    "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4"
+  ],
+  "retargetedValueSlots": [
+    1655,
+    1655
+  ],
+  "retargetedMetadataSlots": [
+    2,
+    2
+  ],
+  "initialAlias": 6386558,
+  "finalAlias": 6930490,
+  "metadataRelativeAlias": 6906,
+  "aliasName": "PC_current_list_type",
+  "historicalRegistrationHashes": [
+    "9edd941edce9e9dc73bac4aebe17718adf26e3ecf499d9a4fcfc6d3e3df197b7",
+    "bd3d27f30c839e6966575bc8b957c3e013d02cd95f0bab2f7ea4505b8f1e04ca",
+    "17adef21fa56c88051d0b22de202ed387712fa044011eb155d8dbc8a90e644be",
+    "9699f115cf4971fa733c8abeacba688a6f07a7f0effc37bee69a1afda824d10e",
+    "3dbd6e3cbb814bdb60d42195eecba25168b0fa4ca23e3e0201361f1a6e1668e6",
+    "ffb82b12fd57cef7405cb3229538295bba03b06211f7ac685abfb67b19c210f4",
+    "f26cde73a70817ab741335b5696a057724741658f07b196b80751ab6dcd350c4",
+    "a88c70df8106ece2c77540cb7887ccc7e73c6fc973793f8735d4a50ffee199b4",
+    "51deaf51cbabcc209e5e9fd1236f373b726104b1a0f349e92b096596e9125ab3",
+    "b6503e05f886ed20388dcde1eabfdb129e6e471004e34447e7e4d063c52005db"
+  ],
+  "outputSha": "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+  "outputBytes": 29392896
+}

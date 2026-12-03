@@ -1,0 +1,33 @@
+{
+  "version": "0.89.0-ui.1",
+  "base": "0.88.2-ui.1",
+  "upstream": "0.76.4",
+  "checks": {
+    "actual_baseline_archive_sha256_matches_record": true,
+    "actual_baseline_file_manifest_matches_record": true,
+    "upstream_total_files": 930,
+    "non_editor_upstream_files_matched": 904,
+    "editor_modified": 11,
+    "editor_added": 10,
+    "editor_removed": 0,
+    "original_add_command_inventory_equal": true,
+    "original_add_command_count": 59,
+    "native_import_inventory_equal": true,
+    "required_native_symbols_in_cpp": 32,
+    "static_dependency_contract_mirror_pass": true,
+    "xml_well_formed_files": 4,
+    "compact_template_named_parts_and_trigger_targets_present": true,
+    "cumulative_git_patch_applied_and_all_editor_hashes_match": true,
+    "full_zip_integrity_and_exact_hashes": true,
+    "incremental_zip_exact_reconstruction": true,
+    "cumulative_editor_overlay_integrity_and_exact_hashes": true,
+    "incremental_file_count": 10,
+    "full_file_count": 967
+  },
+  "limitations": [
+    "No .NET SDK/WPF Windows execution available; XAML XML checks do not validate WPF compilation or template behavior.",
+    "No newer main branch supplied; no actual integration conflict detection.",
+    "No managed parity execution, PE ABI test, cold/warm framebuffer equivalence or stock game runtime verification in this turn.",
+    "Static command-name preservation is not proof every command executes correctly."
+  ]
+}

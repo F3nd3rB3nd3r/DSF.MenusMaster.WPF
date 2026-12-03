@@ -1,0 +1,230 @@
+{
+  "scope": "Archived compiled-base and masked packet reference cross-check; not executed C# or GPU output. Layer chains from frozen inventory and scene schedules.",
+  "modes": [
+    [
+      1,
+      2,
+      2,
+      1,
+      1,
+      5,
+      6,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      2,
+      1,
+      5,
+      6,
+      1
+    ],
+    [
+      1,
+      5,
+      6,
+      1,
+      1,
+      5,
+      6,
+      1
+    ],
+    [
+      1,
+      6,
+      5,
+      1,
+      1,
+      5,
+      6,
+      1
+    ],
+    [
+      0,
+      5,
+      6,
+      1,
+      0,
+      5,
+      6,
+      1
+    ],
+    [
+      1,
+      9,
+      1,
+      1,
+      1,
+      5,
+      6,
+      1
+    ]
+  ],
+  "referenceProfiles": 96,
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 11935776,
+      "page": 877912,
+      "name": "Error_Message",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 11935776,
+      "page": 871276,
+      "name": "Message_Connecting",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 11935776,
+      "page": 875068,
+      "name": "SocialMedia_Profanity",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 28655648,
+      "page": 459696,
+      "name": "eManualDetails",
+      "missing": [],
+      "eligible": 17340
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5741280,
+      "name": "AchievementsTrophies",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5725164,
+      "name": "PauseMenu_Options_Volumes_Popup",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "page": 3893636,
+      "name": "PC_Settings_Audio",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "page": 3897112,
+      "name": "PC_Settings_Wheel_Advanced",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "page": 3888580,
+      "name": "vehicle_select",
+      "missing": [
+        {
+          "page": 3886684,
+          "object": 3440976
+        },
+        {
+          "page": 3886684,
+          "object": 3440764
+        },
+        {
+          "page": 3886684,
+          "object": 3440552
+        }
+      ],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2949152,
+      "page": 814568,
+      "name": "socialMedia_AccountLogIn",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1955792,
+      "name": "PauseMenu_Options_Volumes_Popup",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1946312,
+      "name": "PC_Settings_Audio",
+      "missing": [],
+      "eligible": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1949788,
+      "name": "PC_Settings_Wheel_Advanced",
+      "missing": [],
+      "eligible": 0
+    }
+  ],
+  "layerChains": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "layeredPages": 27,
+      "sharedWriterBitsPages": 0
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "layeredPages": 41,
+      "sharedWriterBitsPages": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "layeredPages": 20,
+      "sharedWriterBitsPages": 0
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "layeredPages": 25,
+      "sharedWriterBitsPages": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "layeredPages": 29,
+      "sharedWriterBitsPages": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "layeredPages": 12,
+      "sharedWriterBitsPages": 0
+    }
+  ]
+}

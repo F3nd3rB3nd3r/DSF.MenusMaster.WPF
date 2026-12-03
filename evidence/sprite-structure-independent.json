@@ -1,0 +1,151 @@
+{
+  "historicalTransactions": [
+    {
+      "sha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+      "bytes": 29376512,
+      "fixedWrites": 4,
+      "newObject": 6913124
+    },
+    {
+      "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+      "bytes": 29376512,
+      "fixedWrites": 4,
+      "newObject": null
+    }
+  ],
+  "delete": {
+    "sha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+    "bytes": 29376512,
+    "relocationDelta": -40,
+    "classDelta": -13
+  },
+  "csharpExecuted": false,
+  "nativeValidated": false,
+  "journal": {
+    "format": "DSF-MM-PC-225",
+    "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "originalBytes": 29372416,
+    "steps": [
+      {
+        "step": {
+          "layout": [
+            [
+              "20029472:5720740:5423272",
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "object": 5423272,
+                "name": "Text.MainMenu_StoryMode",
+                "position": [
+                  0.4600070118904114,
+                  0.3976849913597107
+                ],
+                "scene185": true
+              }
+            ]
+          ],
+          "logic": [
+            [
+              "20029472:5720740:event:6493960:0x18d884",
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "record": "event:6493960:0x18d884",
+                "values": {
+                  "1": 646248
+                }
+              }
+            ]
+          ],
+          "navigation": [
+            [
+              "20029472:5720740:6416036",
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "button": 6416036,
+                "destination": 5737804
+              }
+            ]
+          ],
+          "structural": {
+            "pid": {
+              "sdf": 20029472,
+              "page": 5742228
+            },
+            "object": 4880448,
+            "name": "Spr.thumbnail_sprite_large_1",
+            "options": {
+              "op": "clone",
+              "name": "Spr.Stage225_Combined",
+              "x": 0.25,
+              "y": 0.3
+            }
+          }
+        },
+        "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "layout": [
+            [
+              "20029472:5742228:6913124",
+              {
+                "sdf": 20029472,
+                "page": 5742228,
+                "object": 6913124,
+                "name": "Spr.Stage225_Combined",
+                "position": [
+                  0.4000000059604645,
+                  0.44999998807907104
+                ],
+                "scene185": true
+              }
+            ]
+          ],
+          "logic": [],
+          "navigation": [],
+          "structural": null
+        },
+        "inputSha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+        "outputSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "layout": [],
+          "logic": [],
+          "navigation": [],
+          "structural": {
+            "pid": {
+              "sdf": 20029472,
+              "page": 5742228
+            },
+            "object": 6913124,
+            "name": "Spr.Stage225_Combined",
+            "options": {
+              "op": "delete"
+            }
+          }
+        },
+        "inputSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+        "outputSha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+        "outputBytes": 29376512
+      }
+    ]
+  },
+  "extraCases": [
+    {
+      "name": "Private static position and scale scene propagation",
+      "sha": "b2ee73354d03243c72a866d6de63741acdb8bd5612b2c0bcc78a73145eb97a35",
+      "bytes": 29372416
+    },
+    {
+      "name": "Sprite clone with compatible alternate resource",
+      "sha": "2abab6c9cc71879f1dbee95734a78b014634d9b01b04c90c982fa2fdafab078e",
+      "bytes": 29376512
+    }
+  ]
+}

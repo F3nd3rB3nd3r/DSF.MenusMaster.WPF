@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "kind": "string",
+      "sha": "72a91c9e2984e1e06a3412e8188f664c871f1bf3ada9e02f08c368d15b4d1c0c",
+      "passed": true
+    },
+    {
+      "kind": "cached-action",
+      "sha": "8cdff5c79c5452d4436b01c678bc44e9962aadc1a5ed75f99bc04b13620f7cda",
+      "passed": true
+    },
+    {
+      "kind": "variable",
+      "sha": "4f3219c50ceb51d5eddc9b266f17638a8dc16c35298af869d3d42a0557eb5e44",
+      "passed": true
+    },
+    {
+      "kind": "function",
+      "sha": "974f288d99fa0e2b5d089b89088e5fed64e98aefa84dc0e47d27e742f169ddc4",
+      "passed": true
+    },
+    {
+      "kind": "call",
+      "sha": "ce0eaedb598f31124cb99e1a762366bb69d3085849683f3633fc9752ac57a8be",
+      "passed": true
+    }
+  ],
+  "csharpExecuted": false
+}

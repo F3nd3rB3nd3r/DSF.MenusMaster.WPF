@@ -1,0 +1,20 @@
+{
+  "sourceSha": "9d483c148b0cbc4832570de44f2c666670b49c111cb9fbb766d88a761044c7cf",
+  "outputSha": "e38d6b65ad4c2b9eed0e38f787db249eff3426bf207ab54d36813d74b55ca610",
+  "sdf": 20029472,
+  "page": 6913124,
+  "object": 6917516,
+  "scene": 6914288,
+  "track": 6918072,
+  "id": "6914288:6917516:6918072",
+  "index": 0,
+  "frame": 10.0,
+  "oldValue": -1.3339719772338867,
+  "value": 0.25,
+  "key": 6918192,
+  "sourceKey": 1710136,
+  "secondGenerationKey": 6921256,
+  "sourceValue": -1.3339719772338867,
+  "secondGenerationValue": -1.3339719772338867,
+  "timingMismatchRejected": true
+}

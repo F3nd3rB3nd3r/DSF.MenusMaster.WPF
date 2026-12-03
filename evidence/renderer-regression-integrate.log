@@ -1,0 +1,21 @@
+PASS Reproduce screenshot missing-dependency state {"vertices":1038,"draws":29,"text":0,"missing":{"missing localization ID":10,"CObjectSprite":4,"missing font atlas":2},"files":0,"localizedStrings":0,"fontAtlases":0}
+PASS Restore original bitmap font and localization data {"vertices":1842,"draws":163,"text":12,"missing":{"CObjectSprite":4},"files":3,"localizedStrings":6565,"fontAtlases":3}
+PASS Authored Main end pose {"vertices":1074,"draws":104,"text":8,"missing":{},"files":3,"localizedStrings":6565,"fontAtlases":3}
+PASS Explicit authored selection button1 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button2 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button4 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button5 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button7 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button8 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Explicit authored selection button9 {"vertices":1104,"conflicts":0,"skipped":{}}
+PASS Frame clamping and invalid-scene rejection {"scene":"Main","first":0,"last":75}
+PASS Queued layout preview, repeated drag and scene projection {"position":[0.46000704169273376,0.4421299397945404],"second":[0.4725070595741272,0.45324113965034485],"sourceUnchanged":true}
+PASS Exact restoration after clearing preview edits {}
+PASS Coordinated ChallengeBrowser fixture index 0 {"vertices":3006,"draws":264,"report":{"count":3,"index":0,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":27,"omittedPanelFormats":[],"selectedItemState":4,"actionSteps":158,"visibilityWrites":6,"frame":0,"internalTitles":3,"scope":"explicit offline fixture; preview only"}}
+PASS Coordinated ChallengeBrowser fixture index 1 {"vertices":2922,"draws":244,"report":{"count":3,"index":1,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":27,"omittedPanelFormats":[],"selectedItemState":4,"actionSteps":158,"visibilityWrites":6,"frame":14.736842155456543,"internalTitles":3,"scope":"explicit offline fixture; preview only"}}
+PASS Coordinated ChallengeBrowser fixture index 2 {"vertices":2697,"draws":210,"report":{"count":3,"index":2,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":27,"omittedPanelFormats":[],"selectedItemState":4,"actionSteps":176,"visibilityWrites":6,"frame":29.473684310913086,"internalTitles":3,"scope":"explicit offline fixture; preview only"}}
+PASS Coordinated ItemBrowser fixture index 0 {"vertices":8286,"draws":308,"report":{"count":3,"index":0,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":24,"omittedPanelFormats":["Spr3D.browserPanelBG%d_UL"],"selectedItemState":2,"actionSteps":347,"visibilityWrites":68,"frame":0,"internalTitles":0,"scope":"explicit offline fixture; preview only"}}
+PASS Coordinated ItemBrowser fixture index 1 {"vertices":8274,"draws":300,"report":{"count":3,"index":1,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":24,"omittedPanelFormats":["Spr3D.browserPanelBG%d_UL"],"selectedItemState":1,"actionSteps":335,"visibilityWrites":66,"frame":14.736842155456543,"internalTitles":0,"scope":"explicit offline fixture; preview only"}}
+PASS Coordinated ItemBrowser fixture index 2 {"vertices":3015,"draws":185,"report":{"count":3,"index":2,"art":2,"substituted":0,"missingPlaceholder":[3],"windowStart":0,"windowCount":3,"textResources":6,"panels":24,"omittedPanelFormats":["Spr3D.browserPanelBG%d_UL"],"selectedItemState":4,"actionSteps":364,"visibilityWrites":66,"frame":29.473684310913086,"internalTitles":0,"scope":"explicit offline fixture; preview only"}}
+PASS Dependency search avoids ambiguous language and optional spool auto-selection {}
+PASS 20 renderer update cases

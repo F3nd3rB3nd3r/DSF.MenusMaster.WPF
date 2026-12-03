@@ -1,0 +1,509 @@
+{
+  "scope": "Reference and independent Python verification, plus static source checks; not C# or GPU execution",
+  "baseline": "DSF_MenusMaster_WPF_Managed_Lifecycle_Integration_Update.zip",
+  "scale": {
+    "referenceCases": 12,
+    "independentCases": 12,
+    "scenePropagationCases": 6,
+    "baseWrites": 24,
+    "sceneWrites": 12,
+    "cases": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "object": "grain_circle_white",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "6ed41a7ebb5a9721fbd7e6aadb125bfc4cb9515229123578a140d45f6c8258c5"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "object": "2d_TV_Cam",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "6afed81781b24ff1acc6950eb587b5d808805f4bf5be4cc938bd2e6f67be198d"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "object": "Msh.yellowBarUnderline",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "object": "scrollArrowTop",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "5ca20c88d5543d2a6a83f2dd0013ea00fe035d0ed278fe0de70064c18d359daa"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "object": "grain_circle_white",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "9c8017e3102f721a24bbbda79670c7c91d20f2ce284956e3152a5adc03508dac"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "object": "2d_TV_Cam",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "cc96ec8a989cab156ff7ecdc29074516cce4e1832412efe47f3d53dd437a5a20"
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "object": "selected",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54"
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "object": "saving_ring_icon",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "0a259d08905a780e6f3ce0d8ca04e148d580b4bc81abd9fa7fe040e920ed9a3b"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "object": "grain_circle_white",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "722315590ca68f940db27024d8e211c80c091a5c82dda313237742dab3e6a78a"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "object": "2d_TV_Cam",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "415bf7b27d9c264b7ddcf86ecfa639d1f97cd8f635780295dcb7b85fa011d772"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "object": "selected",
+        "propagate": false,
+        "writes": 2,
+        "outputSha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "object": "Msh.challengePopupHighlight6",
+        "propagate": true,
+        "writes": 4,
+        "outputSha": "19a889e5a7fdf96a7930a61daa4dfe57fd799872fd154c86d5944572a4855c13"
+      }
+    ]
+  },
+  "alignment": {
+    "referenceCases": 16,
+    "independentCases": 16,
+    "directions": [
+      "Bottom",
+      "Center X",
+      "Center Y",
+      "Left",
+      "Right",
+      "Top"
+    ],
+    "maxResidualPixels": 7.042616863373041e-05,
+    "cases": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "object": "grain_mark_white",
+        "alignment": "Left",
+        "residual": 4.9591064453125e-05,
+        "outputSha": "60933e9e13b350e03eaa2074a3ae6f3b157d7921b4fa5147fe9a6291a35a03f0"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "object": "grain_stripe",
+        "alignment": "Center X",
+        "residual": 7.042616863373041e-05,
+        "outputSha": "02437002952945f597069cbdd28d3d6bc62cd8f63f494984d15c533e8c824bca"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "object": "2d_resource_bar_shade",
+        "alignment": "Right",
+        "residual": 0.0,
+        "outputSha": "3087f71e6d69c83bf4877991618dfb1650d8609b637ca4916d363cc7f691ce6d"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "object": "Msh.yellowBarUnderline",
+        "alignment": "Top",
+        "residual": 1.2516975402832031e-06,
+        "outputSha": "faec15334d009aaa3a56ead5afd37b8c1ebec2442c642bc36ab721dec193233e"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "object": "Msh.main_menu_panel_Rewards.gck",
+        "alignment": "Center Y",
+        "residual": 0.0,
+        "outputSha": "6b893d13524febe73cdb19fc7b1f91decc63f35934c99ab8ce9f89be9f0d1d5d"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "object": "Spr.ps3Trophy1",
+        "alignment": "Bottom",
+        "residual": 4.2265593947377056e-05,
+        "outputSha": "e079928bae023b23b18cd8f9da927dc7671d8a8fd9ba27dee1019399852716b9"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "object": "grain_mark_white",
+        "alignment": "Left",
+        "residual": 4.9591064453125e-05,
+        "outputSha": "5084989b90f92ab471ec128b86659957603be89d37b3baadfdabde416dccedef"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "object": "grain_stripe",
+        "alignment": "Center X",
+        "residual": 7.042616863373041e-05,
+        "outputSha": "76a6f1987eb3dac3fbaed7e97f77ba4e13f3546474bb9a7afb4ff8f4ca4ab89b"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "object": "focus_highlight_background",
+        "alignment": "Right",
+        "residual": 0,
+        "outputSha": "18b3c5e4aaaa2b2961b96660c4cba6241a9cb0fb70d6142b5d8019fa5f8d9a3a"
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "object": "selected",
+        "alignment": "Top",
+        "residual": 2.4139881134033203e-05,
+        "outputSha": "41baf00d0a41651a6d60f33f231ee803a6d0fa3370c766536b35ba80b302d3f5"
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "object": "2d_uplay_icon_U.gck",
+        "alignment": "Center Y",
+        "residual": 0.0,
+        "outputSha": "cfdd6cf0d02feb3c6183c89aaab735bfdf01aa3e0cfb4d408e202c722fd00838"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "object": "grain_mark_white",
+        "alignment": "Bottom",
+        "residual": 1.52587890625e-05,
+        "outputSha": "3ff74db7b8b688d1bba3f6ebc353a96175c4a23538c188f000486417e3c6a096"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "object": "grain_stripe",
+        "alignment": "Left",
+        "residual": 2.09808349609375e-05,
+        "outputSha": "17e1eaeeb223e4ad01a42037f23f3528d2120ebe59fecc015ee236c05068e5d9"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "object": "focus_highlight_background",
+        "alignment": "Center X",
+        "residual": 0.0,
+        "outputSha": "ce013a2b56de7d0fccd533b676f3acecace1acb36f3eb8eca0ab587379cca89b"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "object": "selected",
+        "alignment": "Right",
+        "residual": 0.0,
+        "outputSha": "1e3ef309a473418948dbf26fc468c2ba4eb21546c0ae824ecf190227f043d3bb"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "object": "Msh.main_menu_panel.gck",
+        "alignment": "Top",
+        "residual": 3.814697265625e-06,
+        "outputSha": "36cad5e7e27c9c4ad805c35aafe9bbe22f290df094fe7d9ee3db8706a3e11df0"
+      }
+    ]
+  },
+  "dragRegression": {
+    "passed": 16,
+    "cases": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_mark_white",
+        "kind": "child",
+        "outputSha": "6d422b43f4f048062416916ee9b0170f47a352cfae1d0a718f7fa85c2eb20cc6",
+        "passed": true
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_stripe",
+        "kind": "rotated-child",
+        "outputSha": "0c8fe5ffd2033d5628347425c3bd8cd5424c9c0c1b3b9d611fbfab3faf066595",
+        "passed": true
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "page": "Master",
+        "object": "2d_resource_bar_shade",
+        "kind": "root",
+        "outputSha": "c908aceb277ec30a9a58543a07dd8f0cfc700e49fcaab096fc1b0602663b63f2",
+        "passed": true
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "page": "360StartScreen",
+        "object": "Msh.yellowBarUnderline",
+        "kind": "root",
+        "outputSha": "010fa88a89dc2f30f2b0e74a163aa18239a8c452b1592b8bf5088a5917bd895b",
+        "passed": true
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "page": "AchievementsTrophies",
+        "object": "Msh.main_menu_panel_Rewards.gck",
+        "kind": "child",
+        "outputSha": "4da4c674c3fcc21a30da73398eb6e1d517f8841e9d8bdf558d6d1f2b07ef810f",
+        "passed": true
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "page": "AchievementsTrophies",
+        "object": "Spr.ps3Trophy1",
+        "kind": "rotated-child",
+        "outputSha": "fa0ef46b5927082e10a2ea99a8b5438cc12dbc7fb70050bcaddf9d618bba714a",
+        "passed": true
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_mark_white",
+        "kind": "child",
+        "outputSha": "b33d210f748b421efef33cf26eef50ac1976fb60292f2d65460328ef6799ec30",
+        "passed": true
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_stripe",
+        "kind": "rotated-child",
+        "outputSha": "4aba14791b5e3bc3918bbea9e45838165a6f0ec5a561fee2cab72dc71aa392bc",
+        "passed": true
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "page": "Master",
+        "object": "focus_highlight_background",
+        "kind": "root",
+        "outputSha": "696b7adf6b7146ce9d5c457cf4b79df8f35c43edb4df7c315c454c9eec7e7783",
+        "passed": true
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "page": "Error_Message",
+        "object": "selected",
+        "kind": "root",
+        "outputSha": "af5776f42ce9052bcb10f99a8e58b28fa9db5a428fe7e7b65b948f3a24ea7091",
+        "passed": true
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "page": "loading",
+        "object": "2d_uplay_icon_U.gck",
+        "kind": "child",
+        "outputSha": "2a0ecb04e24aa6e0eca5049bef0eba69ef4a03661e3b8cc80e9e3ba1f17c1d87",
+        "passed": true
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_mark_white",
+        "kind": "child",
+        "outputSha": "7a2bab789fa03442c6e673cd990ce08abfa84aabb4ad1883326327a08f4f78ad",
+        "passed": true
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "page": "grain_and_scratches",
+        "object": "grain_stripe",
+        "kind": "rotated-child",
+        "outputSha": "3a23fcc57b129acee4c6f8753322da7866ce7b2846658a1559d0e9efda2c51b8",
+        "passed": true
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "page": "Master",
+        "object": "focus_highlight_background",
+        "kind": "root",
+        "outputSha": "f8f39e7d75d93ab34ac92a0c5282c758f0ee07e427feb453e37ba70713c641a6",
+        "passed": true
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "page": "afterBuyPopUp",
+        "object": "selected",
+        "kind": "root",
+        "outputSha": "761597d86e26f6fecf00028a90a1be579af94800017b117720eb6e82acba624a",
+        "passed": true
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "page": "CategorySelect_Abilities",
+        "object": "Msh.main_menu_panel.gck",
+        "kind": "child",
+        "outputSha": "f7ad308f5aece02f3df24d7c56103cb452f8e35784b4a84e32d97e51f43a9feb",
+        "passed": true
+      }
+    ]
+  },
+  "framebufferSynthetic": {
+    "passed": 6,
+    "cases": [
+      {
+        "name": "identical",
+        "expected": {
+          "changedPixels": 0,
+          "maxChannelDelta": 0,
+          "meanAbsoluteChannelDelta": 0.0,
+          "left": null,
+          "top": null,
+          "right": null,
+          "bottom": null,
+          "baselineRgbSha256": "1866a670b7392317935f81c7b39cb3d1b9e008e1b0f1bd6a4c491868c46f8764",
+          "candidateRgbSha256": "1866a670b7392317935f81c7b39cb3d1b9e008e1b0f1bd6a4c491868c46f8764"
+        }
+      },
+      {
+        "name": "X only",
+        "expected": {
+          "changedPixels": 0,
+          "maxChannelDelta": 0,
+          "meanAbsoluteChannelDelta": 0.0,
+          "left": null,
+          "top": null,
+          "right": null,
+          "bottom": null,
+          "baselineRgbSha256": "5958ef9ccea3e2c98f53d6c2458b4ca0e7de47f21beafcacde984fad9076d94c",
+          "candidateRgbSha256": "5958ef9ccea3e2c98f53d6c2458b4ca0e7de47f21beafcacde984fad9076d94c"
+        }
+      },
+      {
+        "name": "single pixel",
+        "expected": {
+          "changedPixels": 1,
+          "maxChannelDelta": 110,
+          "meanAbsoluteChannelDelta": 4.111111111111111,
+          "left": 1,
+          "top": 1,
+          "right": 1,
+          "bottom": 1,
+          "baselineRgbSha256": "785eeebc1892080d02b0f519f6aad67315826eea774a60acba7f442ba0997d03",
+          "candidateRgbSha256": "faa77b8060ee94a11a4088997b07f91a087e8b3ccaf146d1e09b298c65d22c48"
+        }
+      },
+      {
+        "name": "opposite corners",
+        "expected": {
+          "changedPixels": 2,
+          "maxChannelDelta": 224,
+          "meanAbsoluteChannelDelta": 7.638888888888889,
+          "left": 0,
+          "top": 0,
+          "right": 3,
+          "bottom": 2,
+          "baselineRgbSha256": "6bfd2b3872e37bfe1878e27ac29c38cda56be23915535b821b425cee7d492816",
+          "candidateRgbSha256": "e00f47a13c582ad40fe86675ea9ced6fe6f4e3d64a0ca488f0141f2056de2d6f"
+        }
+      },
+      {
+        "name": "full frame",
+        "expected": {
+          "changedPixels": 9,
+          "maxChannelDelta": 252,
+          "meanAbsoluteChannelDelta": 148.44444444444446,
+          "left": 0,
+          "top": 0,
+          "right": 2,
+          "bottom": 2,
+          "baselineRgbSha256": "6c0b07b018029c4f59ab84766699350413b4221847eed474aaed16d1641c0b48",
+          "candidateRgbSha256": "ea49aa9f6f6cf2d53d454e628ba5a339cc000230c4651655d0237711d747f50b"
+        }
+      },
+      {
+        "name": "sparse RGB and X",
+        "expected": {
+          "changedPixels": 15,
+          "maxChannelDelta": 211,
+          "meanAbsoluteChannelDelta": 12.885714285714286,
+          "left": 0,
+          "top": 0,
+          "right": 6,
+          "bottom": 4,
+          "baselineRgbSha256": "2167334d5875655bc94a75de1708ca2adfba5efc0f3bb9ae7b403b377e312974",
+          "candidateRgbSha256": "87f1a84e56339600de43563ae6fb35c52f2a9260c34e3e92b08a875cf993cff7"
+        }
+      }
+    ]
+  },
+  "sourceChecks": {
+    "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+    "checks": [
+      "managed build excludes legacy C# files",
+      "managed build excludes legacy XAML",
+      "reference files conditional on full build",
+      "App startup is explicit",
+      "managed startup instantiates managed workspace only",
+      "managed runtime code contains no worker process calls",
+      "managed build requires no node command",
+      "managed publish uses distinct clean output and metadata audit",
+      "lexical delimiters balanced in changed/new C# sources (not compilation)",
+      "ChapterSelect clone output hash",
+      "ChapterSelect redirect control output hash"
+    ],
+    "passed": 11,
+    "changed": [
+      "Build-ManagedOnly.ps1",
+      "Core/LayoutInteraction.cs",
+      "Core/ManagedInspector.cs",
+      "Editor/D3DViewport.cs",
+      "Editor/ManagedPreview.cs",
+      "Editor/ManagedVisualMove.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/ManagedBuildContract.cs",
+      "Tests/Program.cs"
+    ],
+    "added": [
+      "Core/FramebufferComparison.cs",
+      "Editor/ManagedFramebufferWindow.cs",
+      "README_WPF_MANAGED_VISUAL_LAYOUT_UPDATE.md",
+      "Tests/ManagedVisualLayoutTests.cs",
+      "Tests/managed-visual-align-oracle.js",
+      "Tests/managed-visual-layout-oracle.js",
+      "Tests/verify-framebuffer-comparison.py",
+      "Tests/verify-managed-visual-align.py",
+      "Tests/verify-managed-visual-layout.py",
+      "evidence/framebuffer-comparison-oracle.json",
+      "evidence/managed-visual-align-independent.json",
+      "evidence/managed-visual-align-oracle.json",
+      "evidence/managed-visual-layout-independent.json",
+      "evidence/managed-visual-layout-oracle.json",
+      "evidence/managed-visual-layout-source.json"
+    ],
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false
+  },
+  "xamlSourceContract": {
+    "namedControls": 73,
+    "eventHandlers": 62,
+    "passed": true
+  },
+  "nativeSourceContract": {
+    "requiredExports": 21,
+    "passed": true
+  },
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false,
+  "gpuExecuted": false,
+  "fullHistoricalRendererSuiteRerun": false,
+  "nativeShaderOrBlendCodeChanged": false,
+  "chapterSelectFixturesUnchanged": true
+}

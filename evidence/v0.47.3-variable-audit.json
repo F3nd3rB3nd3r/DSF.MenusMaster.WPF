@@ -1,0 +1,174 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 5906464,
+    "count": 740,
+    "types": {
+      "0": 729,
+      "1": 3,
+      "2": 8
+    },
+    "observedLocalAssignments": 299,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "count": 91,
+    "types": {
+      "0": 69,
+      "1": 15,
+      "2": 7
+    },
+    "observedLocalAssignments": 13,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "count": 372,
+    "types": {
+      "0": 338,
+      "1": 24,
+      "2": 10
+    },
+    "observedLocalAssignments": 84,
+    "metadataInteriorRefs": [
+      {
+        "relative": 6906,
+        "slots": [
+          593140
+        ]
+      }
+    ],
+    "strictTable": false
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 28655648,
+    "count": 54,
+    "types": {
+      "0": 49,
+      "1": 5
+    },
+    "observedLocalAssignments": 8,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 8441888,
+    "count": 740,
+    "types": {
+      "0": 729,
+      "1": 3,
+      "2": 8
+    },
+    "observedLocalAssignments": 299,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "count": 286,
+    "types": {
+      "0": 253,
+      "1": 32,
+      "2": 1
+    },
+    "observedLocalAssignments": 21,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 20705312,
+    "count": 709,
+    "types": {
+      "0": 694,
+      "1": 10,
+      "2": 5
+    },
+    "observedLocalAssignments": 380,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2658336,
+    "count": 28,
+    "types": {
+      "0": 24,
+      "1": 1,
+      "2": 3
+    },
+    "observedLocalAssignments": 2,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "count": 64,
+    "types": {
+      "0": 52,
+      "1": 9,
+      "2": 3
+    },
+    "observedLocalAssignments": 19,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 7712800,
+    "count": 740,
+    "types": {
+      "0": 729,
+      "1": 3,
+      "2": 8
+    },
+    "observedLocalAssignments": 299,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "count": 238,
+    "types": {
+      "0": 210,
+      "1": 28
+    },
+    "observedLocalAssignments": 46,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": true
+  },
+  {
+    "file": "menusmaster(6).sp",
+    "sdf": 2285600,
+    "count": 103,
+    "types": {
+      "0": 96,
+      "2": 3,
+      "1": 4
+    },
+    "observedLocalAssignments": 56,
+    "metadataInteriorRefs": [],
+    "strictTable": true,
+    "repackSupported": false
+  }
+]

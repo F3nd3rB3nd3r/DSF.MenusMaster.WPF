@@ -1,0 +1,102 @@
+{
+  "version": "0.37.0",
+  "baseline": "0.36.0",
+  "nativeAbi": "0x0002000C",
+  "originalAudit": {
+    "pages": 297,
+    "sdfBlocks": 12,
+    "eligibleDestinations": 33,
+    "emptyDestinations": 11,
+    "populatedDestinations": 22,
+    "eligibleTextBearingSourceRoots": 760,
+    "widerAllRootScan": "incomplete: execution limit"
+  },
+  "independentReferenceReconstruction": {
+    "sequencesPassed": 6,
+    "operations": 21,
+    "blankPages": 3,
+    "copyOperations": 18,
+    "copiesIntoPopulatedDestinations": 14,
+    "copiesFromGeneratedPages": 3,
+    "copiedObjects": 92,
+    "copiedClasses": {
+      "CObjectMesh2D": 10,
+      "CObjectEmpty2D": 6,
+      "CObjectText": 60,
+      "CObjectSprite": 16
+    },
+    "constantTracks": 174,
+    "sceneMemberships": 87,
+    "renderMemberships": 184,
+    "privateAllocations": 2299,
+    "maxFinalDestinationObjects": 58,
+    "sequences": [
+      {
+        "name": "two-shells-repeated-copy",
+        "operations": 9,
+        "finalSha256": "4cee6c466bb49f6b042c532245b2dec6de587f767fe3b5503d12a48bc0f8dcd4"
+      },
+      {
+        "name": "populated-overlay",
+        "operations": 3,
+        "finalSha256": "47f51aa5cee60ee597d1f379cf3b441ca4e6ce4dacee9ff816306d5da6e4c59d"
+      },
+      {
+        "name": "second-sdf-text-group",
+        "operations": 2,
+        "finalSha256": "c1b57d6870fc8db4c2ba2bd0fdc756ea279d87b8164f84477aca456bb7cd9599"
+      },
+      {
+        "name": "empty-then-text-and-mesh",
+        "operations": 3,
+        "finalSha256": "9d7ddce02ada1441eb78719494a3ca63909ef2a419b97fed63389fa5233c0140"
+      },
+      {
+        "name": "original-populated-legend",
+        "operations": 2,
+        "finalSha256": "e264f0589cd09c44e505520a068afd74618b5f367528895ed74c5d0dc4ca2915"
+      },
+      {
+        "name": "original-populated-film",
+        "operations": 2,
+        "finalSha256": "9309558abdf8d936fedda328ab41c8f9125f4299a3111d2bc004a26ec7da40be"
+      }
+    ]
+  },
+  "previousIndependentReferenceHashes": {
+    "blankPagesMatched": 11,
+    "crossPageCopiesMatched": 6,
+    "combinedSequences": "not rerun"
+  },
+  "sourceAudit": {
+    "baselineFilesRetained": 591,
+    "changedBaselineFiles": [
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/GroupDuplicationCompiler.cs",
+      "Core/PageStructureCompiler.cs",
+      "Core/SpriteStructureCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/PageStructureTests.cs",
+      "Tests/Program.cs"
+    ],
+    "nativeFilesUnchanged": 6,
+    "scriptingRuntimeSourceFiles": [],
+    "managedAcceptanceGroups": 86
+  },
+  "execution": {
+    "csharpBuild": "not executed; SDK unavailable",
+    "managedAcceptance": "not executed",
+    "windowsGpu": "not executed",
+    "inGame": "not executed"
+  },
+  "restrictions": [
+    "same SDF/menu only",
+    "bounded destination Main scene without keyed animator registry or buttons",
+    "supported constant tracks only",
+    "no object moves/deletion",
+    "shared registered resources unless separately forked"
+  ]
+}

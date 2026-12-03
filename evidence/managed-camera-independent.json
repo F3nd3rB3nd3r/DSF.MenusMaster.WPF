@@ -1,0 +1,51 @@
+{
+  "scope": "independent source binary field, zone list and stored world matrix reconstruction",
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "list_entries": 1355,
+      "projections": 6,
+      "objects": 1366,
+      "sprites": 1040,
+      "text": 188,
+      "world_records": 1366,
+      "pages": 6
+    },
+    {
+      "file": "GUI_Online(3).fchunk"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "list_entries": 608,
+      "projections": 2,
+      "objects": 610,
+      "sprites": 448,
+      "text": 80,
+      "world_records": 610,
+      "pages": 2
+    }
+  ],
+  "csharpExecuted": false,
+  "gpuExecuted": false,
+  "totals": {
+    "list_entries": 1963,
+    "projections": 8,
+    "objects": 1976,
+    "sprites": 1488,
+    "text": 268,
+    "world_records": 1976,
+    "pages": 8
+  },
+  "reference_cases": 16,
+  "reference_packets": 8416,
+  "reference_vertices": 50820
+}

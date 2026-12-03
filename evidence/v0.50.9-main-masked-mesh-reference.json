@@ -1,0 +1,78 @@
+{
+  "scope": "Independent raw original SDF mesh binding, material and stencil effect authentication; archived stored and frame 37.5 packet identities. Frame 0 exact split is a managed acceptance expectation inferred from these and the reported 18 total; managed execution not performed.",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 20029472,
+  "page": 5720740,
+  "scene": 5924576,
+  "frame": 0,
+  "object": 4758636,
+  "mesh": "a01f2d258fe4c22a",
+  "material": "00125a0400f5d228",
+  "vertices": 84,
+  "applied": 1,
+  "technique": 1746154382,
+  "effect": "3d53b8e264000000",
+  "passOffset": 19143456,
+  "materialOffset": 19141632,
+  "materialSha": "6a04f066b252f7b092655952cbfbf879a31e3f3c9d460e63f424dfd83aeefd2b",
+  "effectSha": "55335a1ad43ad5db26ca72ebd04198d5c9d034608cbcddc7c4edc64dac106d80",
+  "stencilParameters": {
+    "rs_cullmode": [
+      11,
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "rs_stencilfunc": [
+      11,
+      [
+        0,
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "packetReferences": [
+    {
+      "frame": null,
+      "scene": null,
+      "object": 4758636,
+      "page": 5720740,
+      "texture": null,
+      "mode": 2,
+      "drawing": 0,
+      "applied": 1,
+      "original2dCandidate": false,
+      "vertices": 84,
+      "hashes": [
+        "7350676f569d274a02c3ef67f78b7f2045567157c2863d2d9e4b362cb69ad28a",
+        "f2e5594d414ce19e9efe278ea30731373f310251efc85f16ad9ec568320b3217"
+      ]
+    },
+    {
+      "frame": 37.5,
+      "scene": 5924576,
+      "object": 4758636,
+      "page": 5720740,
+      "texture": null,
+      "mode": 2,
+      "drawing": 0,
+      "applied": 1,
+      "original2dCandidate": false,
+      "vertices": 84,
+      "hashes": [
+        "7350676f569d274a02c3ef67f78b7f2045567157c2863d2d9e4b362cb69ad28a",
+        "f2e5594d414ce19e9efe278ea30731373f310251efc85f16ad9ec568320b3217"
+      ]
+    }
+  ],
+  "expectedOrdinary": 17,
+  "expectedMasked": 1,
+  "expectedDraws": 163,
+  "expectedVertices": 1842,
+  "managedExecuted": false
+}

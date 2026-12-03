@@ -1,0 +1,126 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V039_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V039_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_First",
+        "name": "V039_Label"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_First",
+        "name": "V039_Label2"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_Second",
+        "name": "V039_Label3"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_First",
+        "op": "firstNavigationButton",
+        "donorPage": "Main Menu",
+        "donor": "button5",
+        "visual": "V039_Label",
+        "name": "V039_Enter",
+        "destination": "V039_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_First",
+        "op": "seedPageSoundEvent",
+        "button": "V039_Enter",
+        "eventId": 2,
+        "donorPage": "Main Menu",
+        "donor": "event:6478384:0x18d964"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_First",
+        "op": "navigationButton",
+        "donor": "V039_Enter",
+        "visual": "V039_Label2",
+        "name": "V039_Back",
+        "destination": "Main Menu"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_Second",
+        "op": "firstNavigationButton",
+        "donorPage": "V039_First",
+        "donor": "V039_Enter",
+        "visual": "V039_Label3",
+        "name": "V039_Return",
+        "destination": "V039_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_First",
+        "name": "V039_Label4"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_First",
+        "op": "navigationButton",
+        "donor": "V039_Enter",
+        "visual": "V039_Label4",
+        "name": "V039_ThirdLink",
+        "destination": "V039_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "retargetNavigation",
+        "button": "button5",
+        "destination": "V039_First"
+      }
+    }
+  ]
+}

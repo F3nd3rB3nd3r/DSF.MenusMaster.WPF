@@ -1,0 +1,65 @@
+{
+  "scope": "independent binary resource/localization/command/PE anchor audit; reference execution not independent VM parity",
+  "csharpExecuted": false,
+  "nativeRuntimeExecuted": false,
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "driverSha": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+  "totals": {
+    "package_hashes": 5,
+    "localization_records": 6565,
+    "resource_values": 10,
+    "localized_ids": 9,
+    "reference_cases": 59,
+    "completed_cases": 50,
+    "stopped_cases": 9,
+    "command_identities": 4326,
+    "getter_command_occurrences": 249,
+    "channel_targets": 5,
+    "chapter_label_alpha_pairs": 230,
+    "chapter_windows": 46,
+    "native_strings": 5,
+    "native_call_anchors": 5,
+    "native_return_anchor": 1
+  },
+  "chapterPopulation": {
+    "labels": [
+      "CHAPTER 2",
+      "CHAPTER 3",
+      "CHAPTER 4",
+      "CHAPTER 5",
+      "CHAPTER 6"
+    ],
+    "channels": [
+      {
+        "object": 5468144,
+        "channels": {
+          "58": 1
+        }
+      },
+      {
+        "object": 5468776,
+        "channels": {
+          "58": 1
+        }
+      },
+      {
+        "object": 5469092,
+        "channels": {
+          "58": 0.4000000059604645
+        }
+      },
+      {
+        "object": 5469408,
+        "channels": {
+          "58": 0.4000000059604645
+        }
+      },
+      {
+        "object": 5469724,
+        "channels": {
+          "58": 0.4000000059604645
+        }
+      }
+    ]
+  }
+}

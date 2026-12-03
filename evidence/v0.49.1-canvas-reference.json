@@ -1,0 +1,65 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 20029472,
+  "donor": "PC_Reset",
+  "pageName": "V491_CanvasPage",
+  "page": 6913124,
+  "blankSha": "ca2b6d61ceda7c37f2c324727942dce102eed9a55c6565b5768588634433fb01",
+  "placements": [
+    {
+      "kind": "back",
+      "name": "V491_Return",
+      "text": "RETURN",
+      "x": 0.25,
+      "y": 0.75,
+      "object": 6915336,
+      "resource": 6916460,
+      "hashes": [
+        "139a13b3373f89e933fea7077344e04e263dbf9a58ebc06b3d296c4b1facde6a",
+        "e5b8acc12956bb274681d201521d6fcd6d4ad55873d08ca1258802b52d8ec4a1",
+        "09d3c3a3a7172d9c8656c58111f68c34ac4e0a92c5bc260ffd89516accb24c0c",
+        "988ba2ec30cb8ae89e0cfac37d981489e5d3bc6285032f7de8bbd0dc58fcc093",
+        "3ed0b3033a3d13211e9f307f874040f674fc796763c2b785c3fb9a6ab288bdbd"
+      ],
+      "button": 6938256,
+      "index": 0,
+      "outputSha": "3ed0b3033a3d13211e9f307f874040f674fc796763c2b785c3fb9a6ab288bdbd"
+    },
+    {
+      "kind": "text",
+      "name": "V491_Title",
+      "text": "CUSTOM",
+      "x": 0.25,
+      "y": 0.12222222238779068,
+      "object": 6938876,
+      "resource": 6940028,
+      "hashes": [
+        "ec401a4cbab781f7432fb3dacd8046ee7eee8a5f4ca50ee6a69d96e54eeac02c",
+        "29f1c1aabfd959916359f66b7d9f077c75ea9b0a89fcff21938de4bf39ceeac4",
+        "bbf6e986336252b2d32f72895a9fe020e1abe84a168e95c80c19ed8e1abc8b19",
+        "108487414db24812bfe3250d986ad4d01b8f377ddbb4f346f28533f1acb51c16"
+      ],
+      "outputSha": "108487414db24812bfe3250d986ad4d01b8f377ddbb4f346f28533f1acb51c16"
+    },
+    {
+      "kind": "button",
+      "name": "V491_Confirm",
+      "text": "CONFIRM",
+      "x": 0.25,
+      "y": 0.5,
+      "object": 6961632,
+      "resource": 6962816,
+      "hashes": [
+        "b96af4451f7a2886c1b9f6796ecef0148c5ddb34d9afdaa6cb6484035ad75ea8",
+        "77f1697b0f4dc4c07904e3037d988aafe00cd410f0a2903156ebe7ea093e1865",
+        "00ddd521d7f4998ffbd33c9411f68a0e110ef90146861bab6dcf578cf13b8fca",
+        "dcdfb5cad43672db4434e4847bb1fb062727d150fb9f59d5315b6370b5ece9e0",
+        "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56"
+      ],
+      "button": 6984440,
+      "index": 1,
+      "outputSha": "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56"
+    }
+  ]
+}

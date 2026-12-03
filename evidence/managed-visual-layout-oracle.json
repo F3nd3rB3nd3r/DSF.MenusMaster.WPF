@@ -1,0 +1,551 @@
+{
+  "scope": "Reference authored uniform scale; no C# execution",
+  "scales": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105652,
+      "pageName": "grain_and_scratches",
+      "object": 3776208,
+      "name": "grain_circle_white",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1.5,
+        1.5
+      ],
+      "expected": [
+        1.875,
+        1.875
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 10399692,
+          "before": 1069547520,
+          "after": 1072693248
+        },
+        {
+          "offset": 10399696,
+          "before": 1069547520,
+          "after": 1072693248
+        }
+      ],
+      "outputSha": "6ed41a7ebb5a9721fbd7e6aadb125bfc4cb9515229123578a140d45f6c8258c5"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105020,
+      "pageName": "Master",
+      "object": 3669988,
+      "name": "2d_TV_Cam",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "tracks": [
+        {
+          "track": 595820,
+          "channel": 34,
+          "data": 617680,
+          "value": 1,
+          "kind": "static"
+        },
+        {
+          "track": 595844,
+          "channel": 35,
+          "data": 617684,
+          "value": 1,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 6524164,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 6524168,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 10409208,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 10409212,
+          "before": 1065353216,
+          "after": 1061997773
+        }
+      ],
+      "outputSha": "6afed81781b24ff1acc6950eb587b5d808805f4bf5be4cc938bd2e6f67be198d"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5740964,
+      "pageName": "360StartScreen",
+      "object": 4699700,
+      "name": "Msh.yellowBarUnderline",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1.0499999523162842,
+        1.0499999523162842
+      ],
+      "expected": [
+        1.3125,
+        1.3125
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 26280900,
+          "before": 1065772646,
+          "after": 1067974656
+        },
+        {
+          "offset": 26280904,
+          "before": 1065772646,
+          "after": 1067974656
+        }
+      ],
+      "outputSha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "object": 4700124,
+      "name": "scrollArrowTop",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        0.699999988079071,
+        0.699999988079071
+      ],
+      "expected": [
+        0.5600000023841858,
+        0.5600000023841858
+      ],
+      "tracks": [
+        {
+          "track": 321148,
+          "channel": 34,
+          "data": 458884,
+          "value": 0.699999988079071,
+          "kind": "static"
+        },
+        {
+          "track": 321172,
+          "channel": 35,
+          "data": 458888,
+          "value": 0.699999988079071,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 20488376,
+          "before": 1060320051,
+          "after": 1057971241
+        },
+        {
+          "offset": 20488380,
+          "before": 1060320051,
+          "after": 1057971241
+        },
+        {
+          "offset": 26283132,
+          "before": 1060320051,
+          "after": 1057971241
+        },
+        {
+          "offset": 26283136,
+          "before": 1060320051,
+          "after": 1057971241
+        }
+      ],
+      "outputSha": "5ca20c88d5543d2a6a83f2dd0013ea00fe035d0ed278fe0de70064c18d359daa"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1.5,
+        1.5
+      ],
+      "expected": [
+        1.875,
+        1.875
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 12933328,
+          "before": 1069547520,
+          "after": 1072693248
+        },
+        {
+          "offset": 12933332,
+          "before": 1069547520,
+          "after": 1072693248
+        }
+      ],
+      "outputSha": "9c8017e3102f721a24bbbda79670c7c91d20f2ce284956e3152a5adc03508dac"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103048,
+      "pageName": "Master",
+      "object": 3668332,
+      "name": "2d_TV_Cam",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "tracks": [
+        {
+          "track": 593708,
+          "channel": 34,
+          "data": 618668,
+          "value": 1,
+          "kind": "static"
+        },
+        {
+          "track": 593732,
+          "channel": 35,
+          "data": 618672,
+          "value": 1,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 9060576,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 9060580,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 12942796,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 12942800,
+          "before": 1065353216,
+          "after": 1061997773
+        }
+      ],
+      "outputSha": "cc96ec8a989cab156ff7ecdc29074516cce4e1832412efe47f3d53dd437a5a20"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2658336,
+      "page": 189444,
+      "pageName": "Error_Message",
+      "object": 174544,
+      "name": "selected",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        1.25,
+        1.25
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 2870384,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 2870388,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ],
+      "outputSha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2949152,
+      "page": 818360,
+      "pageName": "loading",
+      "object": 738888,
+      "name": "saving_ring_icon",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "tracks": [
+        {
+          "track": 80940,
+          "channel": 35,
+          "data": 94192,
+          "value": 1,
+          "kind": "static"
+        },
+        {
+          "track": 81612,
+          "channel": 34,
+          "data": 94244,
+          "value": 1,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 3043364,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 3043416,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 3855272,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 3855276,
+          "before": 1065353216,
+          "after": 1061997773
+        }
+      ],
+      "outputSha": "0a259d08905a780e6f3ce0d8ca04e148d580b4bc81abd9fa7fe040e920ed9a3b"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1.5,
+        1.5
+      ],
+      "expected": [
+        1.875,
+        1.875
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 12204240,
+          "before": 1069547520,
+          "after": 1072693248
+        },
+        {
+          "offset": 12204244,
+          "before": 1069547520,
+          "after": 1072693248
+        }
+      ],
+      "outputSha": "722315590ca68f940db27024d8e211c80c091a5c82dda313237742dab3e6a78a"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103048,
+      "pageName": "Master",
+      "object": 3668332,
+      "name": "2d_TV_Cam",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        0.800000011920929,
+        0.800000011920929
+      ],
+      "tracks": [
+        {
+          "track": 593708,
+          "channel": 34,
+          "data": 618668,
+          "value": 1,
+          "kind": "static"
+        },
+        {
+          "track": 593732,
+          "channel": 35,
+          "data": 618672,
+          "value": 1,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 8331488,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 8331492,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 12213708,
+          "before": 1065353216,
+          "after": 1061997773
+        },
+        {
+          "offset": 12213712,
+          "before": 1065353216,
+          "after": 1061997773
+        }
+      ],
+      "outputSha": "415bf7b27d9c264b7ddcf86ecfa639d1f97cd8f635780295dcb7b85fa011d772"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "sdf": 2285600,
+      "page": 1737432,
+      "pageName": "afterBuyPopUp",
+      "object": 1458984,
+      "name": "selected",
+      "ratio": 1.25,
+      "propagate": false,
+      "base": [
+        1,
+        1
+      ],
+      "expected": [
+        1.25,
+        1.25
+      ],
+      "tracks": [],
+      "writes": [
+        {
+          "offset": 4154496,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 4154500,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ],
+      "outputSha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "sdf": 2285600,
+      "page": 1739644,
+      "pageName": "ChallengePopup",
+      "object": 1464284,
+      "name": "Msh.challengePopupHighlight6",
+      "ratio": 0.8,
+      "propagate": true,
+      "base": [
+        1.25,
+        1.25
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "tracks": [
+        {
+          "track": 103124,
+          "channel": 34,
+          "data": 134124,
+          "value": 1.25,
+          "kind": "static"
+        },
+        {
+          "track": 103148,
+          "channel": 35,
+          "data": 134128,
+          "value": 1.25,
+          "kind": "static"
+        }
+      ],
+      "writes": [
+        {
+          "offset": 2419744,
+          "before": 1067450368,
+          "after": 1065353216
+        },
+        {
+          "offset": 2419748,
+          "before": 1067450368,
+          "after": 1065353216
+        },
+        {
+          "offset": 4149132,
+          "before": 1067450368,
+          "after": 1065353216
+        },
+        {
+          "offset": 4149136,
+          "before": 1067450368,
+          "after": 1065353216
+        }
+      ],
+      "outputSha": "19a889e5a7fdf96a7930a61daa4dfe57fd799872fd154c86d5944572a4855c13"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_mark_white",
+      "kind": "child",
+      "outputSha": "6d422b43f4f048062416916ee9b0170f47a352cfae1d0a718f7fa85c2eb20cc6",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_stripe",
+      "kind": "rotated-child",
+      "outputSha": "0c8fe5ffd2033d5628347425c3bd8cd5424c9c0c1b3b9d611fbfab3faf066595",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "Master",
+      "object": "2d_resource_bar_shade",
+      "kind": "root",
+      "outputSha": "c908aceb277ec30a9a58543a07dd8f0cfc700e49fcaab096fc1b0602663b63f2",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "360StartScreen",
+      "object": "Msh.yellowBarUnderline",
+      "kind": "root",
+      "outputSha": "010fa88a89dc2f30f2b0e74a163aa18239a8c452b1592b8bf5088a5917bd895b",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "AchievementsTrophies",
+      "object": "Msh.main_menu_panel_Rewards.gck",
+      "kind": "child",
+      "outputSha": "4da4c674c3fcc21a30da73398eb6e1d517f8841e9d8bdf558d6d1f2b07ef810f",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "AchievementsTrophies",
+      "object": "Spr.ps3Trophy1",
+      "kind": "rotated-child",
+      "outputSha": "fa0ef46b5927082e10a2ea99a8b5438cc12dbc7fb70050bcaddf9d618bba714a",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_mark_white",
+      "kind": "child",
+      "outputSha": "b33d210f748b421efef33cf26eef50ac1976fb60292f2d65460328ef6799ec30",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_stripe",
+      "kind": "rotated-child",
+      "outputSha": "4aba14791b5e3bc3918bbea9e45838165a6f0ec5a561fee2cab72dc71aa392bc",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "Master",
+      "object": "focus_highlight_background",
+      "kind": "root",
+      "outputSha": "696b7adf6b7146ce9d5c457cf4b79df8f35c43edb4df7c315c454c9eec7e7783",
+      "passed": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "page": "Error_Message",
+      "object": "selected",
+      "kind": "root",
+      "outputSha": "af5776f42ce9052bcb10f99a8e58b28fa9db5a428fe7e7b65b948f3a24ea7091",
+      "passed": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "page": "loading",
+      "object": "2d_uplay_icon_U.gck",
+      "kind": "child",
+      "outputSha": "2a0ecb04e24aa6e0eca5049bef0eba69ef4a03661e3b8cc80e9e3ba1f17c1d87",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_mark_white",
+      "kind": "child",
+      "outputSha": "7a2bab789fa03442c6e673cd990ce08abfa84aabb4ad1883326327a08f4f78ad",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "grain_and_scratches",
+      "object": "grain_stripe",
+      "kind": "rotated-child",
+      "outputSha": "3a23fcc57b129acee4c6f8753322da7866ce7b2846658a1559d0e9efda2c51b8",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "Master",
+      "object": "focus_highlight_background",
+      "kind": "root",
+      "outputSha": "f8f39e7d75d93ab34ac92a0c5282c758f0ee07e427feb453e37ba70713c641a6",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "page": "afterBuyPopUp",
+      "object": "selected",
+      "kind": "root",
+      "outputSha": "761597d86e26f6fecf00028a90a1be579af94800017b117720eb6e82acba624a",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "page": "CategorySelect_Abilities",
+      "object": "Msh.main_menu_panel.gck",
+      "kind": "child",
+      "outputSha": "f7ad308f5aece02f3df24d7c56103cb452f8e35784b4a84e32d97e51f43a9feb",
+      "passed": true
+    }
+  ],
+  "csharpExecuted": false
+}

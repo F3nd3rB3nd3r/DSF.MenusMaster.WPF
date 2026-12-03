@@ -1,0 +1,29 @@
+{
+  "controls": 0,
+  "destinationFile": "GUI_SinglePlayer(3).fchunk",
+  "destinationPage": 1956740,
+  "destinationSdf": 13742112,
+  "destinationSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+  "members": 3,
+  "root": 3524444,
+  "rootName": "null_MP2_icon",
+  "scenes": [
+    {
+      "constants": 0,
+      "externalMembers": 4,
+      "integerTracks": 0,
+      "keyed": 6,
+      "name": "mission_panel_2_points",
+      "offset": 4263592,
+      "outsideConstantMainProfile": 6,
+      "selectedMembers": 3,
+      "sharedHolderTracks": 6,
+      "stringTracks": 0
+    }
+  ],
+  "sourceFile": "GUI_FilmDirector(2).fchunk",
+  "sourceName": "Master",
+  "sourcePage": 4105020,
+  "sourceSdf": 5906464,
+  "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+}

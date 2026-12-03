@@ -1,0 +1,130 @@
+{
+  "version": "0.32.0",
+  "baselineSha256": "2fa203f3ccef23359f2aa429183eb696ce6838fab12bb45bddcc3d224da37a48",
+  "status": "bounded source implementation; managed execution pending",
+  "independent": {
+    "eligibility": {
+      "nestedCandidates": 66,
+      "childCandidates": 61,
+      "geometryPass": 62,
+      "pass": 62,
+      "childPass": 58,
+      "rootCandidates": 5,
+      "rootPass": 4
+    },
+    "rejections": {
+      "reset ids": 2,
+      "render memberships": 2
+    },
+    "firstGenerationReconstructions": 8,
+    "secondGenerationReconstructions": 4,
+    "previousReferenceHashesMatched": 6,
+    "previousRegressionTiming": "before singleton key bound expansion; no copy algorithm change from that expansion",
+    "cloneOnlyMutationChecks": 7,
+    "objects": 140,
+    "constantTracks": 10,
+    "floatTracks": 896,
+    "keyframes": 3914,
+    "singletonTracks": 4,
+    "sceneFreeMembers": 5,
+    "maxRebuiltDepth": 3,
+    "sourceHashesVerified": true,
+    "references": [
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "null_multi_glowblast",
+        "depth": 2,
+        "sha256": "382d1bdc06d3cdbeeadde88a1a997028a41040bb9b72ec938d45646e180bf702",
+        "secondGenerationSha256": "7df1acc28066c01d97ab3f428f96e6769457f78caf90c6134d8ac3cde983a308"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "null_ability_tutorial_flare",
+        "depth": 2,
+        "sha256": "29304eae5e116228f012123a8637bf4fa4e3f542852f452d3ecda1e9beba3037",
+        "secondGenerationSha256": "d780ac4123e397c88bb734c11eb378d1eb8f51affa869bf15a6ca701816e8465"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "null_leaderboard_glowblast_05 (2)",
+        "depth": 2,
+        "sha256": "f2a35f19750df144d8676517d8bb281a83cd6bce36af5e5fe1fee4beb1b37633",
+        "secondGenerationSha256": "ea3f923a48b7392eb31d36a6e213df7e1c9dbe086453677e1b6e889a7e1e364e"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "King_Null",
+        "depth": 1,
+        "sha256": "4afde3bea46d5adc92e4cb8b7c7b1f3987f31542f27e3726c582c15f3061310d",
+        "secondGenerationSha256": null
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "prompt_primary_multi_Blue",
+        "depth": 1,
+        "sha256": "44641ba371e65717665df57291e07293193022ccc000bf7baaeefd4f4c79b863",
+        "secondGenerationSha256": null
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "null_ability_tutorial_flare",
+        "depth": 2,
+        "sha256": "3a0a680e0331fb8b5ba80ee550a67341f0b7b73818a1ef1d1c9bde565772a4c1",
+        "secondGenerationSha256": null
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "null_ability_tutorial_shake",
+        "depth": 3,
+        "sha256": "ed1310fe5f0cab675d4839bef2d56025275fdcbf33c65b39fcdc8b42f2542143",
+        "secondGenerationSha256": "3da68709cae2d54c549e6b7e5b1d4f185b37fbec4456c1d743470952043185bf"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "null_ability_tutorial_shake",
+        "depth": 3,
+        "sha256": "9c102bb49d0454324e8454a0dca23a3ef0fe3b127d2e88d7a7b27af6b9090c96",
+        "secondGenerationSha256": null
+      }
+    ]
+  },
+  "source": {
+    "baselineFilesRetained": 552,
+    "changedFiles": [
+      "Core/GroupAnimationDuplication.cs",
+      "Core/GroupDuplicationCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedInspectorWindow.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "addedFiles": [
+      "README_WPF_v0.32.0.md",
+      "Tests/SubtreeDuplicationTests.cs",
+      "evidence/v0.32.0-regression-hashes.json",
+      "evidence/v0.32.0-subtree-eligibility.json",
+      "evidence/v0.32.0-subtree-reference.json",
+      "evidence/v0.32.0-verification.json"
+    ],
+    "repositoryFiles": 558,
+    "staticDependencyContractEquivalentAudit": "passed",
+    "nativeRendererUnchanged": true,
+    "nativeAbi": "0x0002000C",
+    "managedAcceptanceGroups": 81
+  },
+  "execution": {
+    "dotnetSdkAvailable": false,
+    "managedBuild": "not executed",
+    "managedAcceptance": "not executed",
+    "windowsGpu": "not executed",
+    "retailGame": "not executed"
+  },
+  "limitations": [
+    "Only SDF 173; selected nonempty CObjectEmpty2D; descendants Empty2D/sprite only",
+    "Bounds 128 members, 32 children per node, relative depth 8, 1 MiB append",
+    "Unsupported reset/render/logic and other class profiles reject",
+    "Shared sprite resources; no cross-page authoring",
+    "Planner coverage is independent preliminary eligibility, not managed or in-game validation"
+  ]
+}

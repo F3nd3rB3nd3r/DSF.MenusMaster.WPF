@@ -1,0 +1,508 @@
+{
+  "schema": 1,
+  "resourcesAuthenticated": 13,
+  "syntheticPacketRoles": {
+    "kept": [
+      1,
+      2,
+      6,
+      1,
+      4,
+      5
+    ],
+    "suppressed": [
+      3,
+      7
+    ],
+    "writtenBits": 192
+  },
+  "scope": "Raw SDF 173 D-list and zone occurrence reconstruction; strict schedule independently reproduced, opt-in recovered schedule removes unmatched consumers and repeats only distinct mask producer roles. No native mask lifetime, draw visibility or pixel correctness assertion.",
+  "oracleSha": "d3ba71cc747d3c32492ad1fde3c5c13d79bd233ecc628945c2d67bcd6e3f3c77",
+  "pagesAudited": 297,
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105020,
+      "name": "Master",
+      "strictEvents": 2116,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3825404,
+          "applied": 16,
+          "name": "dare_bar_fill_preview",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3711752,
+          "applied": 2,
+          "name": "2d_rewards_bar_back",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2114,
+      "maskWrites": 71,
+      "maskReads": 122,
+      "cameraEvents": 1,
+      "eventHash": "25fa4b4754bae6d3e4bd71b1cdff7723974c10b42ba14d6b825e38be73ceaa3b",
+      "rawSpriteBlendRoles": [
+        {
+          "mode": 0,
+          "role": "mask-test",
+          "events": 2
+        },
+        {
+          "mode": 0,
+          "role": "ordinary",
+          "events": 594
+        },
+        {
+          "mode": 2,
+          "role": "mask-test",
+          "events": 36
+        },
+        {
+          "mode": 2,
+          "role": "mask-write",
+          "events": 71
+        },
+        {
+          "mode": 2,
+          "role": "ordinary",
+          "events": 235
+        }
+      ]
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105336,
+      "name": "PIP",
+      "strictEvents": 4,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3962604,
+          "applied": 1,
+          "name": "PIP_Right",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3962408,
+          "applied": 1,
+          "name": "PIP_Left",
+          "class": "CObjectSprite"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2,
+      "maskWrites": 0,
+      "maskReads": 0,
+      "cameraEvents": 0,
+      "eventHash": "b6325418ec050524bcd8c52f3e4a5009f8eb66473c0a3e8deafd77db411d7a07",
+      "rawSpriteBlendRoles": []
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5735592,
+      "name": "PC_Profiles",
+      "strictEvents": 64,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 4730440,
+          "applied": 1,
+          "name": "2DMsh.transition_options",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 63,
+      "maskWrites": 0,
+      "maskReads": 0,
+      "cameraEvents": 0,
+      "eventHash": "f1fab935ea6b3822def16dcb0be319c30506f1becb9e12fe8ebcb6ab9ad6255c",
+      "rawSpriteBlendRoles": [
+        {
+          "mode": 0,
+          "role": "ordinary",
+          "events": 6
+        },
+        {
+          "mode": 2,
+          "role": "ordinary",
+          "events": 11
+        }
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103048,
+      "name": "Master",
+      "strictEvents": 2116,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3823748,
+          "applied": 16,
+          "name": "dare_bar_fill_preview",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3710096,
+          "applied": 2,
+          "name": "2d_rewards_bar_back",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2114,
+      "maskWrites": 71,
+      "maskReads": 122,
+      "cameraEvents": 1,
+      "eventHash": "b619c14a7d1a71954979ecdd127e7ced4fde5b7b830937cd1c0fd2deadf97615",
+      "rawSpriteBlendRoles": [
+        {
+          "mode": 0,
+          "role": "mask-test",
+          "events": 2
+        },
+        {
+          "mode": 0,
+          "role": "ordinary",
+          "events": 594
+        },
+        {
+          "mode": 2,
+          "role": "mask-test",
+          "events": 36
+        },
+        {
+          "mode": 2,
+          "role": "mask-write",
+          "events": 71
+        },
+        {
+          "mode": 2,
+          "role": "ordinary",
+          "events": 235
+        }
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103364,
+      "name": "PIP",
+      "strictEvents": 4,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3960948,
+          "applied": 1,
+          "name": "PIP_Right",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3960752,
+          "applied": 1,
+          "name": "PIP_Left",
+          "class": "CObjectSprite"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2,
+      "maskWrites": 0,
+      "maskReads": 0,
+      "cameraEvents": 0,
+      "eventHash": "eee42698a9c639031e259cee47898268d8516d9c0de9f4361b6971dbf9d6b987",
+      "rawSpriteBlendRoles": []
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 20705312,
+      "page": 3657856,
+      "name": "Online",
+      "strictEvents": 2149,
+      "strictRejected": [
+        3337576,
+        3337772,
+        3337968,
+        3338164,
+        3338360
+      ],
+      "suppressed": [],
+      "repeated": [
+        {
+          "object": 3337576,
+          "firstBit": 128,
+          "firstZone": 3653312,
+          "nextBit": 64,
+          "nextZone": 3655300,
+          "name": "Spr.masking_square_countdown_1",
+          "textureUid": "00123ca70b935226",
+          "framebufferMode": 2,
+          "uv": [
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5273439884185791,
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5820310115814209
+          ],
+          "native": [
+            28.000244140625,
+            27.999755859375
+          ]
+        },
+        {
+          "object": 3337772,
+          "firstBit": 128,
+          "firstZone": 3653312,
+          "nextBit": 64,
+          "nextZone": 3655300,
+          "name": "Spr.masking_square_countdown_2",
+          "textureUid": "00123ca70b935226",
+          "framebufferMode": 2,
+          "uv": [
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5273439884185791,
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5820310115814209
+          ],
+          "native": [
+            28.000244140625,
+            27.999755859375
+          ]
+        },
+        {
+          "object": 3337968,
+          "firstBit": 128,
+          "firstZone": 3653312,
+          "nextBit": 64,
+          "nextZone": 3655300,
+          "name": "Spr.masking_square_countdown_3",
+          "textureUid": "00123ca70b935226",
+          "framebufferMode": 2,
+          "uv": [
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5273439884185791,
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5820310115814209
+          ],
+          "native": [
+            28.000244140625,
+            27.999755859375
+          ]
+        },
+        {
+          "object": 3338164,
+          "firstBit": 128,
+          "firstZone": 3653312,
+          "nextBit": 64,
+          "nextZone": 3655300,
+          "name": "Spr.masking_square_countdown_4",
+          "textureUid": "00123ca70b935226",
+          "framebufferMode": 2,
+          "uv": [
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5273439884185791,
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5820310115814209
+          ],
+          "native": [
+            28.000244140625,
+            27.999755859375
+          ]
+        },
+        {
+          "object": 3338360,
+          "firstBit": 128,
+          "firstZone": 3653312,
+          "nextBit": 64,
+          "nextZone": 3655300,
+          "name": "Spr.masking_square_countdown_5",
+          "textureUid": "00123ca70b935226",
+          "framebufferMode": 2,
+          "uv": [
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5273439884185791,
+            0.546875,
+            0.5820310115814209,
+            0.5742189884185791,
+            0.5820310115814209
+          ],
+          "native": [
+            28.000244140625,
+            27.999755859375
+          ]
+        }
+      ],
+      "retainedEvents": 2154,
+      "maskWrites": 103,
+      "maskReads": 92,
+      "cameraEvents": 1,
+      "eventHash": "5e12f24e53c197470187660da896004c254b0fe8fb311d2ca2e75e8130100b7a",
+      "rawSpriteBlendRoles": [
+        {
+          "mode": 0,
+          "role": "ordinary",
+          "events": 660
+        },
+        {
+          "mode": 2,
+          "role": "mask-test",
+          "events": 1
+        },
+        {
+          "mode": 2,
+          "role": "mask-write",
+          "events": 103
+        },
+        {
+          "mode": 2,
+          "role": "ordinary",
+          "events": 282
+        }
+      ]
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2949152,
+      "page": 814252,
+      "name": "sendingFile",
+      "strictEvents": 11,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 704952,
+          "applied": 2,
+          "name": "Msh.sendingFileBarFill",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 10,
+      "maskWrites": 0,
+      "maskReads": 0,
+      "cameraEvents": 0,
+      "eventHash": "56ce3d928007e97a551508e69aeed450b4b7ab903371772f6f7734f30f490aa8",
+      "rawSpriteBlendRoles": []
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103048,
+      "name": "Master",
+      "strictEvents": 2116,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3823748,
+          "applied": 16,
+          "name": "dare_bar_fill_preview",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3710096,
+          "applied": 2,
+          "name": "2d_rewards_bar_back",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2114,
+      "maskWrites": 71,
+      "maskReads": 122,
+      "cameraEvents": 1,
+      "eventHash": "b619c14a7d1a71954979ecdd127e7ced4fde5b7b830937cd1c0fd2deadf97615",
+      "rawSpriteBlendRoles": [
+        {
+          "mode": 0,
+          "role": "mask-test",
+          "events": 2
+        },
+        {
+          "mode": 0,
+          "role": "ordinary",
+          "events": 594
+        },
+        {
+          "mode": 2,
+          "role": "mask-test",
+          "events": 36
+        },
+        {
+          "mode": 2,
+          "role": "mask-write",
+          "events": 71
+        },
+        {
+          "mode": 2,
+          "role": "ordinary",
+          "events": 235
+        }
+      ]
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103364,
+      "name": "PIP",
+      "strictEvents": 4,
+      "strictRejected": [],
+      "suppressed": [
+        {
+          "offset": 3960948,
+          "applied": 1,
+          "name": "PIP_Right",
+          "class": "CObjectSprite"
+        },
+        {
+          "offset": 3960752,
+          "applied": 1,
+          "name": "PIP_Left",
+          "class": "CObjectSprite"
+        }
+      ],
+      "repeated": [],
+      "retainedEvents": 2,
+      "maskWrites": 0,
+      "maskReads": 0,
+      "cameraEvents": 0,
+      "eventHash": "eee42698a9c639031e259cee47898268d8516d9c0de9f4361b6971dbf9d6b987",
+      "rawSpriteBlendRoles": []
+    }
+  ],
+  "managedExecuted": false,
+  "gpuExecuted": false
+}

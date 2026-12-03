@@ -1,0 +1,1547 @@
+{
+  "schema": "v0.67.0-channel-audit",
+  "scope": "Six AD menu packages plus AB inventory. Read-only numeric and string payload evidence; not native rendering coverage.",
+  "rawTracks": 63094,
+  "historicalNumeric": 52520,
+  "textScale": 2994,
+  "remaining": 7580,
+  "counts": {
+    "floatConstant": 2060,
+    "intKeys": 327,
+    "floatKeys": 3096,
+    "stringKeys": 178,
+    "intConstant": 212,
+    "stringConstant": 1707
+  },
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "counts": {
+        "floatConstant": 367,
+        "intKeys": 57,
+        "floatKeys": 601,
+        "stringKeys": 79,
+        "intConstant": 59,
+        "stringConstant": 356
+      },
+      "trackSha256": "d2f8550d109408475cb7645e60bd45f02d8969002d6dd4ee4e4fb41e4595b015"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "counts": {
+        "stringConstant": 747,
+        "floatConstant": 774,
+        "floatKeys": 780,
+        "stringKeys": 2,
+        "intConstant": 38,
+        "intKeys": 16
+      },
+      "trackSha256": "f1fc2099bdf015c72b69d0af29dd10d72d7f422a7808236df0b9b228621a7f74"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "counts": {
+        "floatConstant": 416,
+        "intKeys": 147,
+        "floatKeys": 733,
+        "stringKeys": 50,
+        "intConstant": 47,
+        "stringConstant": 145
+      },
+      "trackSha256": "4f0c0a34c5046db668d5af4d6f83493ba5e61342f1aa178fab5afcd780fe30c1"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "counts": {
+        "stringConstant": 147,
+        "floatConstant": 41,
+        "intKeys": 31,
+        "floatKeys": 16,
+        "intConstant": 22
+      },
+      "trackSha256": "9ccadad02aa9285b73ab3eff6c942d543a4334c7fc47d4e590a70cad9a59d6fc"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "counts": {
+        "floatConstant": 322,
+        "intKeys": 72,
+        "floatKeys": 578,
+        "stringKeys": 47,
+        "intConstant": 46,
+        "stringConstant": 212
+      },
+      "trackSha256": "74ded46cf6beca8ce0ef3bc6e2f568b816b8e343f225c9cf74cfbca0265039a6"
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sha": "8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7",
+      "counts": {},
+      "trackSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "counts": {
+        "intKeys": 4,
+        "floatKeys": 388,
+        "stringConstant": 100,
+        "floatConstant": 140
+      },
+      "trackSha256": "3791c2314d1419adbf3aa3766d09b6f2f29ce88aa83c4db169ae89f0c1565367"
+    }
+  ],
+  "dimensionCounts": {
+    "noStoredConstraint": 549,
+    "storedConstraint": 2223,
+    "boundedEndpointCandidate": 2014,
+    "outsideEndpointProfileOrScaleOverlap": 209,
+    "texturelessLeafZeroNativeCandidate": 50
+  },
+  "signatures": [
+    {
+      "ownerClass": "CObject3D",
+      "channel": 14,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObject3D",
+      "channel": 14,
+      "type": 6,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObject3D",
+      "channel": 15,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObject3D",
+      "channel": 15,
+      "type": 6,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObject3D",
+      "channel": 16,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObject3D",
+      "channel": 16,
+      "type": 6,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 14,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 14,
+      "type": 6,
+      "animator": "constant",
+      "count": 7
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 15,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 15,
+      "type": 6,
+      "animator": "constant",
+      "count": 7
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 16,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 16,
+      "type": 6,
+      "animator": "constant",
+      "count": 7
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 23,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 11
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 23,
+      "type": 6,
+      "animator": "constant",
+      "count": 9
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 24,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 11
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 24,
+      "type": 6,
+      "animator": "constant",
+      "count": 9
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 25,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 11
+    },
+    {
+      "ownerClass": "CObjectCamera",
+      "channel": 25,
+      "type": 6,
+      "animator": "constant",
+      "count": 9
+    },
+    {
+      "ownerClass": "CObjectCursor",
+      "channel": 62,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectEmpty2D",
+      "channel": 29,
+      "type": 5,
+      "animator": "constant",
+      "count": 9
+    },
+    {
+      "ownerClass": "CObjectEmpty2D",
+      "channel": 62,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectEmpty2D",
+      "channel": 62,
+      "type": 5,
+      "animator": "constant",
+      "count": 15
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 14,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 84
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 14,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 15,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 84
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 15,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 16,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 84
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 16,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 23,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 23,
+      "type": 6,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 24,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 25,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 34,
+      "type": 6,
+      "animator": "constant",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 35,
+      "type": 6,
+      "animator": "constant",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 36,
+      "type": 6,
+      "animator": "constant",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 57,
+      "type": 5,
+      "animator": "constant",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 58,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 59,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 46
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 59,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 60,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 46
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 60,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 61,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 46
+    },
+    {
+      "ownerClass": "CObjectEmpty3D",
+      "channel": 61,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 2,
+      "type": 6,
+      "animator": "constant",
+      "count": 27
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 3,
+      "type": 6,
+      "animator": "constant",
+      "count": 27
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 6,
+      "type": 5,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 7,
+      "type": 5,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 8,
+      "type": 5,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 9,
+      "type": 5,
+      "animator": "constant",
+      "count": 8
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 10,
+      "type": 5,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 37,
+      "type": 0,
+      "animator": "CChannelAnimatorString",
+      "count": 136
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 37,
+      "type": 7,
+      "animator": "constant",
+      "count": 254
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 62,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 149
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 62,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 2,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 1076
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 2,
+      "type": 6,
+      "animator": "constant",
+      "count": 522
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 3,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 750
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 3,
+      "type": 6,
+      "animator": "constant",
+      "count": 424
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 6,
+      "type": 5,
+      "animator": "constant",
+      "count": 13
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 7,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 8,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 9,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 10,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 11,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 12,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 13,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 29,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 6
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 29,
+      "type": 5,
+      "animator": "constant",
+      "count": 7
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 33,
+      "type": 6,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 37,
+      "type": 0,
+      "animator": "CChannelAnimatorString",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 37,
+      "type": 7,
+      "animator": "constant",
+      "count": 255
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 45,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 62,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 129
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 62,
+      "type": 5,
+      "animator": "constant",
+      "count": 7
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 140,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 141,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 142,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 143,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 144,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 145,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 146,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 147,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 148,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 149,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 150,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 151,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 152,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 153,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 154,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 155,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 156,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 157,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 158,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 159,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 160,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 161,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 162,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 163,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 164,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 165,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 166,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 167,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 168,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 169,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 170,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 171,
+      "type": 6,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 172,
+      "type": 5,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 173,
+      "type": 7,
+      "animator": "constant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 14,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 82
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 14,
+      "type": 6,
+      "animator": "constant",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 15,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 82
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 15,
+      "type": 6,
+      "animator": "constant",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 16,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 42
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 16,
+      "type": 6,
+      "animator": "constant",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 17,
+      "type": 6,
+      "animator": "constant",
+      "count": 8
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 18,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 2
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 18,
+      "type": 6,
+      "animator": "constant",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 19,
+      "type": 6,
+      "animator": "constant",
+      "count": 2
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 23,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 2
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 34,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 96
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 34,
+      "type": 6,
+      "animator": "constant",
+      "count": 39
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 35,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 96
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 35,
+      "type": 6,
+      "animator": "constant",
+      "count": 39
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 36,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 96
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 36,
+      "type": 6,
+      "animator": "constant",
+      "count": 39
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 37,
+      "type": 7,
+      "animator": "constant",
+      "count": 16
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 58,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 156
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 59,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 60,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 61,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 10
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 2,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 4
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 2,
+      "type": 6,
+      "animator": "constant",
+      "count": 44
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 3,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 4
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 3,
+      "type": 6,
+      "animator": "constant",
+      "count": 44
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 29,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 33,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 4
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 33,
+      "type": 6,
+      "animator": "constant",
+      "count": 25
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 37,
+      "type": 0,
+      "animator": "CChannelAnimatorString",
+      "count": 24
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 37,
+      "type": 7,
+      "animator": "constant",
+      "count": 550
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 38,
+      "type": 0,
+      "animator": "CChannelAnimatorString",
+      "count": 15
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 38,
+      "type": 7,
+      "animator": "constant",
+      "count": 547
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 62,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 22
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 118,
+      "type": 5,
+      "animator": "constant",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 119,
+      "type": 0,
+      "animator": "CChannelAnimatorInt",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 119,
+      "type": 5,
+      "animator": "constant",
+      "count": 80
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 120,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 2
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 120,
+      "type": 6,
+      "animator": "constant",
+      "count": 32
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 121,
+      "type": 5,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 123,
+      "type": 5,
+      "animator": "constant",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 14,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 15,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 16,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 23,
+      "type": 6,
+      "animator": "constant",
+      "count": 4
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 25,
+      "type": 6,
+      "animator": "constant",
+      "count": 2
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 37,
+      "type": 7,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 38,
+      "type": 7,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 107,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 108,
+      "type": 6,
+      "animator": "constant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 0,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 21
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 0,
+      "type": 6,
+      "animator": "constant",
+      "count": 43
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 1,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 21
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 1,
+      "type": 6,
+      "animator": "constant",
+      "count": 43
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 2,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 2,
+      "type": 6,
+      "animator": "constant",
+      "count": 43
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 3,
+      "type": 0,
+      "animator": "CChannelAnimatorSingleValue",
+      "count": 12
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 3,
+      "type": 6,
+      "animator": "constant",
+      "count": 43
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 4,
+      "type": 6,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 5,
+      "type": 6,
+      "animator": "constant",
+      "count": 5
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 90,
+      "type": 5,
+      "animator": "constant",
+      "count": 22
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 91,
+      "type": 7,
+      "animator": "constant",
+      "count": 4
+    }
+  ],
+  "stringSignatures": [
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 37,
+      "kind": "stringConstant",
+      "count": 254
+    },
+    {
+      "ownerClass": "CObjectMesh2D",
+      "channel": 37,
+      "kind": "stringKeys",
+      "count": 136
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 37,
+      "kind": "stringConstant",
+      "count": 255
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 37,
+      "kind": "stringKeys",
+      "count": 3
+    },
+    {
+      "ownerClass": "CObjectSprite",
+      "channel": 173,
+      "kind": "stringConstant",
+      "count": 1
+    },
+    {
+      "ownerClass": "CObjectSprite3D",
+      "channel": 37,
+      "kind": "stringConstant",
+      "count": 16
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 37,
+      "kind": "stringConstant",
+      "count": 550
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 37,
+      "kind": "stringKeys",
+      "count": 24
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 38,
+      "kind": "stringConstant",
+      "count": 547
+    },
+    {
+      "ownerClass": "CObjectText",
+      "channel": 38,
+      "kind": "stringKeys",
+      "count": 15
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 37,
+      "kind": "stringConstant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectText3D",
+      "channel": 38,
+      "kind": "stringConstant",
+      "count": 40
+    },
+    {
+      "ownerClass": "CObjectZone3D",
+      "channel": 91,
+      "kind": "stringConstant",
+      "count": 4
+    }
+  ],
+  "examples": {
+    "floatConstant": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4349320,
+      "object": 4009252,
+      "track": 611780,
+      "channel": 2,
+      "ownerClass": "CObjectText",
+      "constant": 0.07968699932098389,
+      "text": null,
+      "keys": [],
+      "stringKeys": []
+    },
+    "intKeys": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4349016,
+      "object": 3537172,
+      "track": 611492,
+      "channel": 62,
+      "ownerClass": "CObjectEmpty2D",
+      "constant": null,
+      "text": null,
+      "keys": [
+        [
+          20.0,
+          0,
+          3,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          20.5,
+          3,
+          3,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "stringKeys": []
+    },
+    "floatKeys": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4348408,
+      "object": 3822660,
+      "track": 547628,
+      "channel": 2,
+      "ownerClass": "CObjectSprite",
+      "constant": null,
+      "text": null,
+      "keys": [
+        [
+          0.0,
+          0.0,
+          2,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          0.12968799471855164,
+          0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "stringKeys": []
+    },
+    "stringKeys": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4348408,
+      "object": 3665960,
+      "track": 613052,
+      "channel": 37,
+      "ownerClass": "CObjectMesh2D",
+      "constant": null,
+      "text": null,
+      "keys": [],
+      "stringKeys": [
+        [
+          0.0,
+          2,
+          "dare_panel_hint"
+        ]
+      ]
+    },
+    "intConstant": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4344760,
+      "object": 3990608,
+      "track": 606524,
+      "channel": 119,
+      "ownerClass": "CObjectText",
+      "constant": 1,
+      "text": null,
+      "keys": [],
+      "stringKeys": []
+    },
+    "dimension": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4338376,
+      "object": 3952608,
+      "track": 563036,
+      "channel": 2,
+      "stored": [
+        0.1015629991889,
+        0.04166699945926666
+      ],
+      "keys": [
+        [
+          12.0,
+          0.1015629991889,
+          2,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          22.0,
+          0.2734380066394806,
+          2,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "objectName": "Spr.masking_square (2)",
+      "sceneName": "dare_prompt",
+      "nativeSize": [
+        0.0,
+        0.0
+      ]
+    },
+    "stringConstant": {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105020,
+      "scene": 4329560,
+      "object": 3795808,
+      "track": 582716,
+      "channel": 37,
+      "ownerClass": "CObjectSprite",
+      "constant": null,
+      "text": "mission_icons_tick",
+      "keys": [],
+      "stringKeys": []
+    }
+  }
+}

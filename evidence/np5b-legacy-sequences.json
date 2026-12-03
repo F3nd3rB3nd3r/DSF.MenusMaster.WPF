@@ -1,0 +1,305 @@
+{
+  "format": "DSF-MM-NP5B-1",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "file": "GUI_FrontEnd(10).fchunk",
+  "dependencies": [
+    {
+      "file": "Fonts.fchunk",
+      "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2"
+    },
+    {
+      "file": "loc(2).sp",
+      "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b"
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8"
+    }
+  ],
+  "keyframe": {
+    "sdf": 20029472,
+    "page": 5720740,
+    "id": "5923056:4869080:324172",
+    "sharedId": "5924576:4706484:379924",
+    "index": 0,
+    "frame": 1,
+    "value": -0.5,
+    "duplicateFrame": 10,
+    "scene": 5923056,
+    "journal": {
+      "format": "DSF-MM-PC-225",
+      "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "originalBytes": 29372416,
+      "steps": [
+        {
+          "step": {
+            "layout": [],
+            "logic": [],
+            "navigation": [],
+            "structural": null,
+            "keyframes": [
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "id": "5923056:4869080:324172",
+                "index": 0,
+                "frame": 1,
+                "value": -0.5
+              }
+            ]
+          },
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "ff96743590ed22deed0e2e7a42000c61c21fa50b8103ef48e9d7d6214fca5645",
+          "outputBytes": 29372416
+        }
+      ]
+    },
+    "before": {
+      "draws": 163,
+      "vertices": 1842,
+      "identitySha": "7ba429a8992c7384c5f5c0409fadb8a234d8dfcc0f484f1fb735a409cd85bc33",
+      "positionSha": "2e6961733fc42c137fecdab3f7c92f0b9cbd1d43377313b40e8b9ff8de46c2c9",
+      "uvColorSha": "06c7bd32b95323c4e1b1097e3a51d08c6fb5aeafa66e5bf912c54290d5004c13"
+    },
+    "after": {
+      "draws": 163,
+      "vertices": 1842,
+      "identitySha": "7ba429a8992c7384c5f5c0409fadb8a234d8dfcc0f484f1fb735a409cd85bc33",
+      "positionSha": "7733fcf9a60d6730338325f9921f457794dfadb4e6deab74cdc06357a971e374",
+      "uvColorSha": "06c7bd32b95323c4e1b1097e3a51d08c6fb5aeafa66e5bf912c54290d5004c13"
+    }
+  },
+  "mixed": {
+    "format": "DSF-MM-PC-225",
+    "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "originalBytes": 29372416,
+    "steps": [
+      {
+        "step": {
+          "layout": [
+            [
+              "20029472:5720740:5423272",
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "object": 5423272,
+                "name": "Text.MainMenu_StoryMode",
+                "position": [
+                  0.4600070118904114,
+                  0.3976849913597107
+                ],
+                "scene185": true
+              }
+            ]
+          ],
+          "logic": [],
+          "navigation": [
+            [
+              "20029472:5720740:6416036",
+              {
+                "sdf": 20029472,
+                "page": 5720740,
+                "button": 6416036,
+                "destination": 5737804
+              }
+            ]
+          ],
+          "structural": null,
+          "keyframes": [
+            {
+              "sdf": 20029472,
+              "page": 5720740,
+              "id": "5923056:4869080:324172",
+              "index": 0,
+              "frame": 1,
+              "value": -0.5
+            }
+          ]
+        },
+        "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "77e965447a2be36650edda48562caba20996118837acbea838eabbf16c75f5f0",
+        "outputBytes": 29372416
+      }
+    ]
+  },
+  "action": {
+    "journal": {
+      "format": "DSF-MM-PC-225",
+      "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "originalBytes": 29372416,
+      "steps": [
+        {
+          "step": {
+            "layout": [],
+            "logic": [],
+            "navigation": [],
+            "structural": null,
+            "actionInsert": {
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "local:22556",
+              "donor": "event:6516952:0x18d7b4"
+            }
+          },
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+          "outputBytes": 29372416
+        },
+        {
+          "step": {
+            "layout": [],
+            "logic": [],
+            "navigation": [],
+            "structural": null,
+            "actionInsert": {
+              "sdf": 20029472,
+              "page": 5720740,
+              "target": "event:6492928",
+              "donor": "local:22236:0x18d194"
+            }
+          },
+          "inputSha": "192b4077cee53b413042fec38bff730afb0cf11cc9b953209466b547d9cd19ef",
+          "outputSha": "3fcf75913d600d814ffad3cd94a827f8525c2a6ba088575f428485c3dbbe637a",
+          "outputBytes": 29372416
+        }
+      ]
+    },
+    "local": "local:22556",
+    "event": "event:6492928",
+    "before": [
+      {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_select"
+        ]
+      },
+      {
+        "name": "GetCurrentButtonIndex",
+        "args": [
+          "Button list",
+          1,
+          0
+        ]
+      }
+    ],
+    "after": [
+      {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_select"
+        ]
+      },
+      {
+        "name": "GetCurrentButtonIndex",
+        "args": [
+          "Button list",
+          1,
+          0
+        ]
+      },
+      {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_move"
+        ]
+      }
+    ],
+    "eventCalls": [
+      {
+        "name": "SetVariableValue",
+        "args": [
+          "Multiplayer_on",
+          1
+        ]
+      },
+      {
+        "name": "SceneStop",
+        "args": [
+          1,
+          "button1_deselect",
+          ""
+        ]
+      }
+    ],
+    "eventRequests": [
+      {
+        "type": "SceneStop",
+        "name": "button1_deselect",
+        "args": [
+          ""
+        ]
+      }
+    ]
+  },
+  "garage": {
+    "file": "menusmaster(6).sp",
+    "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+    "sdf": 2285600,
+    "page": 1741224,
+    "id": "1799948:1495236:122636",
+    "index": 1,
+    "frame": 9,
+    "value": 0.123
+  },
+  "sfx": {
+    "dependencies": [
+      {
+        "file": "SfxMisc(5).fchunk",
+        "sha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111"
+      },
+      {
+        "file": "SfxSprite(5).fchunk",
+        "sha": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651"
+      }
+    ],
+    "pages": [
+      {
+        "name": "Main Menu",
+        "sdf": 20029472,
+        "page": 5720740,
+        "draws": 163,
+        "vertices": 1842,
+        "identitySha": "7ba429a8992c7384c5f5c0409fadb8a234d8dfcc0f484f1fb735a409cd85bc33",
+        "positionSha": "28ca5830793e472657e57525fdc559637ee46c96330323e6bd7170f7edb01e42",
+        "uvColorSha": "f5dc5bc166c8b26fa4fdfe7fe3d5a6a8391618391460211e249ee8b51cb15a2f",
+        "candidates": 138
+      },
+      {
+        "name": "ChallengeBrowser",
+        "sdf": 20029472,
+        "page": 5742860,
+        "draws": 891,
+        "vertices": 6789,
+        "identitySha": "2725c30662012e5870e289f072db5a0d6f1253b8fcfde44ee4e1496d8406734a",
+        "positionSha": "635d7de2f2a018e3b0b51cf86aadb28ae30fb08df8b272984fdb9234f899d8ea",
+        "uvColorSha": "4cad48e3ea5e25e9985c0a6775e8ec867f0ad257a92fabcd40006dede249407e",
+        "candidates": 161
+      },
+      {
+        "name": "MediaSelect",
+        "sdf": 20029472,
+        "page": 5721372,
+        "draws": 212,
+        "vertices": 2385,
+        "identitySha": "5f52225024470b03e97501d54f771382ceaa8bea7a15e2212c0f464c4e9e85bd",
+        "positionSha": "6b9cd63fc99f28d32146e630a88c658bb221029945953c7717bf22cf91146c0d",
+        "uvColorSha": "bb7ec7e48e627cc25fededfb6b828d7f4d233dd44d7b821b21bbafeae014f04d",
+        "candidates": 58
+      },
+      {
+        "name": "PC_Settings",
+        "sdf": 20029472,
+        "page": 5737488,
+        "draws": 115,
+        "vertices": 1944,
+        "identitySha": "fa6158ef2c6dc1bcdf7b8b33c74f2e6f23ee87b21282e60998820d7d9192edce",
+        "positionSha": "adbb5da1eaa5cda54852249abe577f97ada8f1e29a3efd53f256e543f8c044ca",
+        "uvColorSha": "b8daeff94fdda2090faf993d2b3bf5cdca5727f403b3eeb0396e3467d086e6f2",
+        "candidates": 88
+      }
+    ]
+  }
+}

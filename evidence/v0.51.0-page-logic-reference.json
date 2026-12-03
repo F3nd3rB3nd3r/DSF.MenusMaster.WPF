@@ -1,0 +1,262 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sdf": 20029472,
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sourcePage": "V491_CanvasPage",
+  "sourceOffset": 6913124,
+  "sourcePageSha": "6e7a2b737bc3a0c9f1417c2e916a1fc730f941867ad93b7c848cfc45dae72042",
+  "steps": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V491_CanvasPage"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V491_CanvasPage",
+        "op": "placeVisualV491",
+        "kind": "back",
+        "sourcePage": "BonusContent",
+        "sourceObject": "Text.BonusContent_Title",
+        "name": "V491_Return",
+        "x": 0.25,
+        "y": 0.75,
+        "text": "RETURN"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V491_CanvasPage",
+        "op": "placeVisualV491",
+        "kind": "text",
+        "sourcePage": "BonusContent",
+        "sourceObject": "Text.BonusContent_Title",
+        "name": "V491_Title",
+        "x": 0.25,
+        "y": 0.12222222238779068,
+        "text": "CUSTOM"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V491_CanvasPage",
+        "op": "placeVisualV491",
+        "kind": "button",
+        "sourcePage": "BonusContent",
+        "sourceObject": "Text.BonusContent_Title",
+        "name": "V491_Confirm",
+        "x": 0.25,
+        "y": 0.5,
+        "text": "CONFIRM"
+      }
+    },
+    {
+      "createLocalAction": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Dispatch",
+        "templatePage": 5741280,
+        "template": 10012,
+        "donorPage": 5743176,
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "createLocalAction": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Leaf",
+        "templatePage": 5741280,
+        "template": 10012,
+        "donorPage": 5743176,
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "appendTypedLocalAction": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Dispatch",
+        "donorPage": 5741280,
+        "donor": "event:6475504:0x188964",
+        "arguments": [
+          1,
+          "V510_Leaf"
+        ]
+      }
+    },
+    {
+      "appendTypedLocalAction": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Leaf",
+        "donorPage": 5743808,
+        "donor": "event:6477712:0x18b0d4",
+        "arguments": [
+          1,
+          "V491_Title",
+          0
+        ]
+      }
+    },
+    {
+      "createMenuInteger": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_State",
+        "initial": 0
+      }
+    },
+    {
+      "appendIntegerAssignment": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Leaf",
+        "variable": "V510_State",
+        "value": 1
+      }
+    },
+    {
+      "setNamedIntegerCondition": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Leaf",
+        "variable": "V510_State",
+        "literal": 0,
+        "comparison": 14
+      }
+    },
+    {
+      "branchNamedInteger": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "name": "V510_Dispatch",
+        "variable": "V510_State",
+        "literal": 1,
+        "comparison": 14,
+        "trueCount": 1
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6984440,
+        "eventId": 2,
+        "donorPage": 5741280,
+        "donor": "event:6475504:0x188964",
+        "arguments": [
+          1,
+          "V510_Dispatch"
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6984440,
+        "eventId": 7,
+        "donorPage": 5719160,
+        "donor": "event:6517312:0x193b84",
+        "arguments": [
+          1,
+          "V491_CanvasPage"
+        ]
+      }
+    }
+  ],
+  "setupHashes": [
+    "ca2b6d61ceda7c37f2c324727942dce102eed9a55c6565b5768588634433fb01",
+    "3ed0b3033a3d13211e9f307f874040f674fc796763c2b785c3fb9a6ab288bdbd",
+    "108487414db24812bfe3250d986ad4d01b8f377ddbb4f346f28533f1acb51c16",
+    "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56",
+    "2fa020ee95601c5fda0b7fa65d5c92533f80779741fef180bc44ce098566cb15",
+    "1cef9a4d5091f62b2a3e13b4fecd106043578e4f85d7ccf1cf24febb60f8ed4f",
+    "4ae416a63bf32309b6d06411a9c36f4f3b1a1169c93cc424ecde31446ae0735d",
+    "f8d361c175990f45ce82bd0a168f9289b54b51553e9ad7fa527b140615cc18cd",
+    "0847b3ebee48816c37d01c6da2dac69dffdc93c83825e5aaef3572ea6a49c49f",
+    "f4c92c3a7b0a9750514db5a7f2743db67cd01369c4b9ee6e5d31a8c429adcf03",
+    "7fe00bb4f028d2595f7c67b7c84dd60cc7889a976b3882e224d9de52a3ee180a",
+    "ea05f68d8f47028b812092d7c2ab5c038cbe3c560b56ac0e530c106fa4382c57",
+    "9a1d5d23243027fd1e23ff9b9c3f47ebe0cbfce0c14bd04c703e8e61beae58f5",
+    "6e7a2b737bc3a0c9f1417c2e916a1fc730f941867ad93b7c848cfc45dae72042"
+  ],
+  "historicalHashes": [
+    "ca2b6d61ceda7c37f2c324727942dce102eed9a55c6565b5768588634433fb01",
+    "139a13b3373f89e933fea7077344e04e263dbf9a58ebc06b3d296c4b1facde6a",
+    "e5b8acc12956bb274681d201521d6fcd6d4ad55873d08ca1258802b52d8ec4a1",
+    "09d3c3a3a7172d9c8656c58111f68c34ac4e0a92c5bc260ffd89516accb24c0c",
+    "988ba2ec30cb8ae89e0cfac37d981489e5d3bc6285032f7de8bbd0dc58fcc093",
+    "3ed0b3033a3d13211e9f307f874040f674fc796763c2b785c3fb9a6ab288bdbd",
+    "ec401a4cbab781f7432fb3dacd8046ee7eee8a5f4ca50ee6a69d96e54eeac02c",
+    "29f1c1aabfd959916359f66b7d9f077c75ea9b0a89fcff21938de4bf39ceeac4",
+    "bbf6e986336252b2d32f72895a9fe020e1abe84a168e95c80c19ed8e1abc8b19",
+    "108487414db24812bfe3250d986ad4d01b8f377ddbb4f346f28533f1acb51c16",
+    "b96af4451f7a2886c1b9f6796ecef0148c5ddb34d9afdaa6cb6484035ad75ea8",
+    "77f1697b0f4dc4c07904e3037d988aafe00cd410f0a2903156ebe7ea093e1865",
+    "00ddd521d7f4998ffbd33c9411f68a0e110ef90146861bab6dcf578cf13b8fca",
+    "dcdfb5cad43672db4434e4847bb1fb062727d150fb9f59d5315b6370b5ece9e0",
+    "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56"
+  ],
+  "pageName": "V510_LogicDuplicate",
+  "page": 6995480,
+  "stages": [
+    "3ae408ae8f683ab887fd2a3051bf8a169de4a1e08e86bc2bc188646777d6549d",
+    "c28414ad1265cf5ee9c6749a16ae66df9c390847d3e58cade69cd1242c94fa59",
+    "4d3da3ad619dec935ddee24aaa499840b3f58269075acccbf32b78194a67c1d3",
+    "ec53c493ede2203840a6489b8dac49151aae03391c197ccb2360b536d6cea153",
+    "141eddab2347ef11e114c1901248d859e4434ca51a31aefaf611847e013ed409",
+    "e1f19f426f583882f986072c20219e5163a18f95a073229431d6e29619b48f83",
+    "87461bb0b838a5f94ab54b4250b2c4116db9a11b0f42a93fc0db4c915e0973a9"
+  ],
+  "duplicateStep": {
+    "named": {
+      "block": 0,
+      "page": "V491_CanvasPage",
+      "op": "duplicatePageV510",
+      "shell": "PC_Reset",
+      "name": "V510_LogicDuplicate"
+    }
+  },
+  "duplicateSha": "87461bb0b838a5f94ab54b4250b2c4116db9a11b0f42a93fc0db4c915e0973a9",
+  "variable": 6987424,
+  "proof": {
+    "actions": [
+      7002496,
+      7003016
+    ],
+    "sourceActions": [
+      6985060,
+      6985352
+    ],
+    "spans": 47,
+    "privateStrings": 6,
+    "eventCount": 2,
+    "commandKinds": [
+      "If",
+      "PlaySoundEvent",
+      "DoAction",
+      "PlaySoundEvent",
+      "SetObjectVisible",
+      "Assign",
+      "ChangePage",
+      "DoAction"
+    ],
+    "remappedPageStrings": 1
+  }
+}

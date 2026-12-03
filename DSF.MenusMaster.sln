@@ -1,0 +1,62 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSF.MenusMaster.Core", "Core\DSF.MenusMaster.Core.csproj", "{D16F98A1-339F-4832-8E0C-D35C97263E70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSF.MenusMaster.Editor", "Editor\DSF.MenusMaster.Editor.csproj", "{6B956FE7-F3A3-4AF3-9A96-566FD7C2334B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DSF.MenusMaster.Parity", "Tests\DSF.MenusMaster.Parity.csproj", "{4914C5A3-B6DD-4F47-B4CE-C7F8F46B9A63}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Development", "Development", "{878DB5FF-A7F7-5751-A75C-B20688D3B9E5}"
+	ProjectSection(SolutionItems) = preProject
+		.vsconfig = .vsconfig
+		AGENTS.md = AGENTS.md
+		Build.ps1 = Build.ps1
+		Directory.Build.props = Directory.Build.props
+		PROJECT_HANDOVER.md = PROJECT_HANDOVER.md
+		README.md = README.md
+		Resolve-ValidationResources.ps1 = Resolve-ValidationResources.ps1
+		ROADMAP.md = ROADMAP.md
+		docs\releases\v0.99.0.md = docs\releases\v0.99.0.md
+		Validate-Managed.ps1 = Validate-Managed.ps1
+		VISUAL_STUDIO.md = VISUAL_STUDIO.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Native renderer (CMake)", "Native renderer (CMake)", "{2AA05A1A-33A9-5E0C-9CC8-3921983E0918}"
+	ProjectSection(SolutionItems) = preProject
+		Native\CMakeLists.txt = Native\CMakeLists.txt
+		Native\gui_mesh_state.h = Native\gui_mesh_state.h
+		Native\gui_sprite_blend.h = Native\gui_sprite_blend.h
+		Native\hdr_chain.h = Native\hdr_chain.h
+		Native\hdr_fixture.h = Native\hdr_fixture.h
+		Native\renderer.cpp = Native\renderer.cpp
+		Native\VisualStudioRenderer.targets = Native\VisualStudioRenderer.targets
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D16F98A1-339F-4832-8E0C-D35C97263E70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D16F98A1-339F-4832-8E0C-D35C97263E70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D16F98A1-339F-4832-8E0C-D35C97263E70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D16F98A1-339F-4832-8E0C-D35C97263E70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B956FE7-F3A3-4AF3-9A96-566FD7C2334B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B956FE7-F3A3-4AF3-9A96-566FD7C2334B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B956FE7-F3A3-4AF3-9A96-566FD7C2334B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B956FE7-F3A3-4AF3-9A96-566FD7C2334B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4914C5A3-B6DD-4F47-B4CE-C7F8F46B9A63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4914C5A3-B6DD-4F47-B4CE-C7F8F46B9A63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4914C5A3-B6DD-4F47-B4CE-C7F8F46B9A63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4914C5A3-B6DD-4F47-B4CE-C7F8F46B9A63}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CB04687D-DE4A-4779-A475-CE2D2FC2BE8E}
+	EndGlobalSection
+EndGlobal

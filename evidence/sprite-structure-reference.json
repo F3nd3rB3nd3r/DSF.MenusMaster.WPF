@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "sha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+  "report": {
+    "op": "delete",
+    "source": "Spr.Stage225_Combined",
+    "name": null,
+    "page": "BonusContent",
+    "sourceSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+    "sourceBytes": 29376512,
+    "outputBytes": 29376512,
+    "newOffset": null,
+    "uid": null,
+    "classes": -13,
+    "relocations": -40,
+    "payloadGrowth": 896,
+    "changedOriginalWords": 16,
+    "retiredRelocations": 78,
+    "pages": 92,
+    "resource": null,
+    "nativeValidated": false
+  },
+  "csharpExecuted": false
+}

@@ -1,0 +1,14 @@
+{
+  "method": "independent binary-model checks, not managed or WPF execution",
+  "original_ids": 6565,
+  "after_insertion_ids": 6566,
+  "new_id": 250000,
+  "new_text": "Küldetésválasztó",
+  "inserted_loc_sha256": "7fda470ef6d8e3c3ed39c0910813e0d62860dfe89e670dfaa1d190f76adad85d",
+  "replacement_id": 236686,
+  "replacement_text": "KILÉPÉS",
+  "replacement_conflicts_when_both_variants_loaded": true,
+  "replacement_resolves_after_old_variant_removed": true,
+  "original_loc_sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+  "original_global_sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8"
+}

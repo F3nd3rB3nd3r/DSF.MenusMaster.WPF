@@ -1,0 +1,142 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "sdf": 11935776,
+    "page": 870644,
+    "pageName": "Changed_Storage_Screen",
+    "function": "GoBackPage",
+    "donor": "event:990636:0x56240",
+    "arguments": [
+      1,
+      1,
+      0
+    ],
+    "button": 41968,
+    "event": 990540,
+    "eventId": 7,
+    "newRecord": "event:990540:0x102c88",
+    "outputSha": "1b3d3ff334c7013dbabef05573b43cf44b0db656104b6e4c68404698776c4b87",
+    "outputBytes": 13258752,
+    "addedPayload": 128,
+    "addedRelocations": 7,
+    "addedClasses": 1
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "sdf": 11935776,
+    "page": 870328,
+    "pageName": "chooseSaveSlot",
+    "function": "GoBackPage",
+    "donor": "event:994572:0x55fc0",
+    "arguments": [
+      1,
+      1,
+      1
+    ],
+    "button": 42360,
+    "event": 993156,
+    "eventId": 7,
+    "newRecord": "event:993156:0x102c88",
+    "outputSha": "ac193110c11b79b5cccb2c3b4bb3d68a7f2a0159af7478aea40ef7d04ff86650",
+    "outputBytes": 13258752,
+    "addedPayload": 128,
+    "addedRelocations": 7,
+    "addedClasses": 1
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "sdf": 11935776,
+    "page": 870644,
+    "pageName": "Changed_Storage_Screen",
+    "function": "PlayMenuScene",
+    "donor": "event:990252:0x558b0",
+    "arguments": [
+      1,
+      "CursorFade"
+    ],
+    "button": 41968,
+    "event": 990540,
+    "eventId": 7,
+    "newRecord": "event:990540:0x102c88",
+    "outputSha": "783c8e9dda8abe12be333c409b8e330ec9d485ee7886c0277ea9d78f0b6edd6c",
+    "outputBytes": 13258752,
+    "addedPayload": 148,
+    "addedRelocations": 10,
+    "addedClasses": 1
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "sdf": 20029472,
+    "page": 5739068,
+    "pageName": "PC_Settings_Languages",
+    "function": "PlayMenuScene",
+    "donor": "event:6523120:0x19a1a4",
+    "arguments": [
+      1,
+      "deselect_animation",
+      ""
+    ],
+    "button": 6593792,
+    "event": 6498784,
+    "eventId": 7,
+    "newRecord": "event:6498784:0x697c64",
+    "outputSha": "285445682d244b791906d594706f93f41f50958e6a6bff99d05cf15564179108",
+    "outputBytes": 29372416,
+    "addedPayload": 200,
+    "addedRelocations": 13,
+    "addedClasses": 1
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "sdf": 11935776,
+    "page": 870644,
+    "pageName": "Changed_Storage_Screen",
+    "function": "ButtonSelect",
+    "donor": "event:990444:0x55850",
+    "arguments": [
+      1,
+      0,
+      1,
+      "Button list",
+      "button2"
+    ],
+    "button": 41968,
+    "event": 990540,
+    "eventId": 7,
+    "newRecord": "event:990540:0x102c88",
+    "outputSha": "3f39f6b736b75a8d913db4014f90296e944a912a1775917d9e79e8197c399990",
+    "outputBytes": 13258752,
+    "addedPayload": 196,
+    "addedRelocations": 11,
+    "addedClasses": 1
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "sdf": 20029472,
+    "page": 5742860,
+    "pageName": "ChallengeBrowser",
+    "function": "SetCurButtonList",
+    "donor": "event:6508528:0x18ea34",
+    "arguments": [
+      1,
+      0,
+      0,
+      "blist"
+    ],
+    "button": 211912,
+    "event": 6508768,
+    "eventId": 7,
+    "newRecord": "event:6508768:0x697c64",
+    "outputSha": "42217155f7a363b4b752f4eb44e2883bc07412f67f3a76631462bdb625b2735a",
+    "outputBytes": 29372416,
+    "addedPayload": 180,
+    "addedRelocations": 10,
+    "addedClasses": 1
+  }
+]

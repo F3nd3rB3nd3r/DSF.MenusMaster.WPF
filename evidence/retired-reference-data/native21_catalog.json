@@ -1,0 +1,895 @@
+{
+  "exe_sha256": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+  "gui_sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "anchors": {
+    "007173EB": "c706f87ee200",
+    "00E27F5C": "60887100",
+    "00E27F70": "c0627100",
+    "007162E5": "8b4520",
+    "007162E8": "83f802",
+    "00716300": "803900",
+    "00716306": "83c11c",
+    "00716326": "f701ffffff00",
+    "0071642B": "85c0",
+    "00716453": "d80d2c3bde00",
+    "0071646D": "db473c",
+    "00716472": "da7740",
+    "00716475": "dec9",
+    "00716484": "7455",
+    "00716497": "d9fe",
+    "0071649B": "dcc0",
+    "007164A1": "d84c2414",
+    "00716562": "b910000000",
+    "0071656B": "f3a5",
+    "0071656D": "c6454b00",
+    "007142C6": "f30f104030",
+    "007142EF": "0f57e3",
+    "00714340": "0f57e3",
+    "00714380": "f30f11642408",
+    "00408F90": "f30f59c8",
+    "00409044": "f30f580424",
+    "00409049": "f30f58442410",
+    "00409085": "f30f58c5",
+    "00BA7699": "f30f59c1",
+    "00BA769D": "f30f5cd1",
+    "00BA76A1": "f30f5ec2",
+    "00BA76A5": "f30f5eca",
+    "00BA76D5": "f30f5944245c",
+    "00BA77B5": "f30f5e44245c",
+    "0040B115": "d8050864dd00",
+    "0040B11B": "d9e1",
+    "0040B132": "f30f2cc1",
+    "0040B14E": "f30f59c0",
+    "0040B165": "f30f59c8",
+    "0071643E": "e87ddeffff",
+    "00716445": "e8e6a53d00",
+    "0071644E": "e8bd4ccfff",
+    "00716468": "e8e3a53d00",
+    "0071647B": "e830a63d00",
+    "00716486": "e845a63d00",
+    "007164A9": "e8e2a53d00",
+    "007164B4": "e8b7a53d00",
+    "007164D4": "e8c7134900",
+    "007164ED": "e89ea53d00",
+    "007164F8": "e873a53d00",
+    "00716509": "e832114900",
+    "0071652D": "e8ae11d2ff",
+    "00716553": "e87840cfff",
+    "0071655A": "e87140cfff",
+    "0071657E": "e8ddf0ffff",
+    "00437713": "e8a8feffff",
+    "00437724": "e84718fdff",
+    "00437786": "e8a5dcfdff",
+    "00BA765E": "e8ad3a86ff",
+    "00BA767A": "e8913a86ff",
+    "00BA770B": "e890b0a1ff",
+    "0071439A": "e81157e0ff",
+    "00AF0A3A": "d9809c000000",
+    "00AF0A5A": "d980a0000000",
+    "00AF0A7A": "d980a4000000",
+    "00AF0A9A": "d980a8000000",
+    "00AF0ABA": "8b80ac000000",
+    "00AF0ADA": "d98098000000"
+  },
+  "constants": {
+    "00DD6408": 1.5707963705062866,
+    "00DD6410": -1.0,
+    "00DD6414": 1.0,
+    "00EC8638": 0.5,
+    "00DE3B2C": 1.7999999523162842,
+    "00DD6558": 3.1415927410125732,
+    "00DD655C": 0.0416666679084301,
+    "00DD6560": 0.0013888889225199819,
+    "00DD6564": 2.4801587642286904e-05,
+    "00DD6568": 2.755731998149713e-07,
+    "00DD656C": 2.0876755879584152e-09,
+    "00DD6570": 1.147074536050896e-11,
+    "00DD6574": 6.2831854820251465,
+    "00DD6578": 0.15915493667125702
+  },
+  "renderer_vtable": "00E27EF8",
+  "blend_slot": 100,
+  "sprite3d_slot": 120,
+  "cameras": [
+    {
+      "page": "CategorySelect_Background",
+      "zone": "3dZone_Garage",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3605896,
+        "projection": 0
+      },
+      "matrix_offset": 2284612,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "ChallengeBrowser",
+      "zone": "3dZone_Garage",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606076,
+        "projection": 0
+      },
+      "matrix_offset": 2408236,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "ChallengeBrowser_OLD",
+      "zone": "3dZone",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606256,
+        "projection": 0
+      },
+      "matrix_offset": 2550832,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "ChallengeSelect_OLD",
+      "zone": "3dZone",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606436,
+        "projection": 0
+      },
+      "matrix_offset": 2759048,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "ChapterSelect",
+      "zone": "3dZone",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606616,
+        "projection": 0
+      },
+      "matrix_offset": 2967876,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "MediaSelect",
+      "zone": "3dZone",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606796,
+        "projection": 0
+      },
+      "matrix_offset": 2997116,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "page": "MissionBrowser",
+      "zone": "3dZone",
+      "sdf_offset": 20029472,
+      "camera": {
+        "distance": 20.0,
+        "fovY": 0.785398006439209,
+        "aspect": 1.0,
+        "near": 1.0,
+        "far": 2000.0,
+        "offset": 3606976,
+        "projection": 0
+      },
+      "matrix_offset": 3037644,
+      "authored_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "parented_zones": [
+    {
+      "page": "PauseMenu_Options_Volumes_Popup",
+      "page_offset": 5725164,
+      "sdf_offset": 20029472,
+      "name": "3dZoneSpeech",
+      "offset": 5710828,
+      "mode": 7,
+      "constraint": [
+        1.0,
+        1.0
+      ],
+      "native_size": [
+        0.0,
+        0.0
+      ],
+      "area_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "camera": null,
+      "parent_object": 4881036,
+      "profiles": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "has_pivot": true,
+      "has_constraint": true,
+      "scale": {
+        "offset": 6264508,
+        "value": [
+          1.0,
+          1.0
+        ]
+      },
+      "rendered_size": {
+        "offset": 6178440,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      "rotation": [
+        0.0,
+        0.0
+      ],
+      "matrices": {
+        "pivot": {
+          "offset": 1927068,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "local": {
+          "offset": 1927228,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "composition": {
+          "offset": 1928468,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "world": {
+          "offset": 1927148,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "worldPivot": {
+          "offset": 1927108,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "parent": {
+          "offset": 1927028,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        }
+      }
+    },
+    {
+      "page": "PauseMenu_Options_Volumes_Popup",
+      "page_offset": 5725164,
+      "sdf_offset": 20029472,
+      "name": "3dZoneMusic",
+      "offset": 5711112,
+      "mode": 4,
+      "constraint": [
+        1.0,
+        1.0
+      ],
+      "native_size": [
+        0.0,
+        0.0
+      ],
+      "area_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "camera": null,
+      "parent_object": 4881036,
+      "profiles": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "has_pivot": true,
+      "has_constraint": true,
+      "scale": {
+        "offset": 6264520,
+        "value": [
+          1.0,
+          1.0
+        ]
+      },
+      "rendered_size": {
+        "offset": 6178488,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      "rotation": [
+        0.0,
+        0.0
+      ],
+      "matrices": {
+        "pivot": {
+          "offset": 1927388,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "local": {
+          "offset": 1927348,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "composition": {
+          "offset": 1927188,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "world": {
+          "offset": 1927468,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "worldPivot": {
+          "offset": 1911948,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "parent": {
+          "offset": 1925668,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        }
+      }
+    },
+    {
+      "page": "PauseMenu_Options_Volumes_Popup",
+      "page_offset": 5725164,
+      "sdf_offset": 20029472,
+      "name": "3dZoneGame",
+      "offset": 5711396,
+      "mode": 5,
+      "constraint": [
+        1.0,
+        1.0
+      ],
+      "native_size": [
+        0.0,
+        0.0
+      ],
+      "area_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "camera": null,
+      "parent_object": 4881036,
+      "profiles": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "has_pivot": true,
+      "has_constraint": true,
+      "scale": {
+        "offset": 6264532,
+        "value": [
+          1.0,
+          1.0
+        ]
+      },
+      "rendered_size": {
+        "offset": 6178536,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      "rotation": [
+        0.0,
+        0.0
+      ],
+      "matrices": {
+        "pivot": {
+          "offset": 1923588,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "local": {
+          "offset": 1927708,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "composition": {
+          "offset": 1925108,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "world": {
+          "offset": 1927628,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "worldPivot": {
+          "offset": 1925348,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "parent": {
+          "offset": 1927508,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        }
+      }
+    },
+    {
+      "page": "PauseMenu_Options_Volumes_Popup",
+      "page_offset": 5725164,
+      "sdf_offset": 20029472,
+      "name": "3dZoneEngine",
+      "offset": 5711680,
+      "mode": 6,
+      "constraint": [
+        1.0,
+        1.0
+      ],
+      "native_size": [
+        0.0,
+        0.0
+      ],
+      "area_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "offsets": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "camera": null,
+      "parent_object": 4881036,
+      "profiles": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "has_pivot": true,
+      "has_constraint": true,
+      "scale": {
+        "offset": 6259168,
+        "value": [
+          1.0,
+          1.0
+        ]
+      },
+      "rendered_size": {
+        "offset": 6167568,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      "rotation": [
+        0.0,
+        0.0
+      ],
+      "matrices": {
+        "pivot": {
+          "offset": 1924228,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "local": {
+          "offset": 1927948,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "composition": {
+          "offset": 1926828,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "world": {
+          "offset": 1927668,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "worldPivot": {
+          "offset": 1928028,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        },
+        "parent": {
+          "offset": 1927868,
+          "value": [
+            1.0,
+            0.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          "flags": 7
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "camera +70 matrices are authored identity, not prepared runtime transforms",
+    "2D page matrix setter caller unresolved",
+    "per-object renderer blend mode producer unresolved",
+    "stencil write mask and effective precedence unresolved"
+  ]
+}

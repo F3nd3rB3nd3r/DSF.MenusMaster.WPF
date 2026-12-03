@@ -1,0 +1,84 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "nativeControlV476": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "kind": "page",
+          "visual": 5422008,
+          "visualName": "Text.MainMenu_Uplay",
+          "name": "V476_page",
+          "destination": 5740964,
+          "list": -1
+        }
+      },
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V482_GeneratedFeedback",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "sceneName": "V482_GeneratedFeedback",
+          "object": 5422008,
+          "objectName": "Text.MainMenu_Uplay",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0,
+              "value": 0.25
+            },
+            {
+              "frame": 15,
+              "value": 0.75
+            },
+            {
+              "frame": 30,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "button": 6913124,
+          "buttonName": "V476_page",
+          "action": 0,
+          "sceneName": "V482_GeneratedFeedback"
+        }
+      },
+      {
+        "bindButtonAnimationV482": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "button": 6913124,
+          "buttonName": "V476_page",
+          "action": 1,
+          "sceneName": "V482_GeneratedFeedback"
+        }
+      }
+    ],
+    "hashes": [
+      "cd1b574988e46a4975badfa02703cc708e2b7fb82e154b0d5fe2b5650f99af97",
+      "e4c605d965c3de90992a013a9ae4b75a681b7e7ad9190bbd00e81c2d63979b84",
+      "40c586b90a9051364218fca837fa06d0ac62c686fc7a7cf5f5a2a428baa85b9a",
+      "4c823dffdad805c42aea3a5fe594426547c28bbe765b8fddd40cc7b08bab55d7",
+      "68a68df728fa3a14db9cfae6044684951100d56dd428b34621563f79945cdc52"
+    ],
+    "button": 6913124,
+    "scene": 6914156,
+    "track": 6914668
+  }
+]

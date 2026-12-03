@@ -1,0 +1,56 @@
+{
+  "version": "0.47.1",
+  "scope": "PC retail SDF 173 manual local actions",
+  "independent": {
+    "newWorkflows": 6,
+    "newReferenceOutputs": 11,
+    "operations": {
+      "createLocalAction": 7,
+      "appendTypedLocalAction": 2,
+      "typedButtonEvent": 2
+    },
+    "packagesWithNewReconstructions": 5,
+    "historicalSetupHashesMatched": 6,
+    "historicalActionAppendHashesMatched": 2,
+    "finalFrontEndOutputFilesHashChecked": 2,
+    "auditedSdfBlocks": 12,
+    "auditedPages": 297,
+    "localActionContainersMatchingProfile": 297,
+    "emptyCompatibleContainers": 58,
+    "localActions": 1957,
+    "manualActions": 412,
+    "eligibleManualTemplates": 239,
+    "menusmasterNewReconstruction": "not established; bounded search stopped without a passing case"
+  },
+  "static": {
+    "baselineFilesPreserved": 660,
+    "changedBaselineFiles": [
+      "Core/ActionAppendCompiler.cs",
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceLogic.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceLogicPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "nativeFilesChanged": 0,
+    "nativeAbi": "0x0002000C",
+    "jsonFilesParsed": 343,
+    "managedAcceptanceGroupsRegistered": 96,
+    "previousGroupsPreserved": 95,
+    "runtimeJsPyHtmlFiles": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (SDK unavailable)",
+    "managedAcceptance": "not run",
+    "Wpf": "not run (Windows unavailable)",
+    "game": "not run"
+  },
+  "limitations": [
+    "Only verified same-menu literal-true Manual profile and typed literal commands",
+    "No arbitrary conditions or global action creation",
+    "Direct self invocation rejected in source; indirect cycles not verified",
+    "All reference outputs offline; no C# execution"
+  ]
+}

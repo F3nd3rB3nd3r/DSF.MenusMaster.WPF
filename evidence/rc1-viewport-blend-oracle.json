@@ -1,0 +1,96 @@
+{
+  "scope": "Frozen translation from prior independent compiled-base oracle; no C# or GPU execution",
+  "sources": [
+    {
+      "file": "SfxSprite(5).fchunk",
+      "packageSha": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651",
+      "materialSha": "de0c9333a88831c5515b6fd1353e1494f1cdff8bae6a6ec9dbfe47068e7a436d"
+    },
+    {
+      "file": "SfxMisc(5).fchunk",
+      "packageSha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+      "materialSha": "96460e2f55fd91f8dfebd7e03036a02cc9d8165681a26e83e8b60fb466db0786"
+    }
+  ],
+  "normalUnmaskedOracleCases": 24,
+  "modes": [
+    {
+      "mode": 0,
+      "states": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "mode": 1,
+      "states": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "mode": 2,
+      "states": [
+        1,
+        5,
+        6,
+        1,
+        1,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "mode": 3,
+      "states": [
+        1,
+        6,
+        5,
+        1,
+        1,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "mode": 4,
+      "states": [
+        0,
+        5,
+        6,
+        1,
+        0,
+        5,
+        6,
+        1
+      ]
+    },
+    {
+      "mode": 5,
+      "states": [
+        1,
+        9,
+        1,
+        1,
+        1,
+        5,
+        6,
+        1
+      ]
+    }
+  ]
+}

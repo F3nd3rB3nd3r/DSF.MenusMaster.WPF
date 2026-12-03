@@ -1,0 +1,64 @@
+{
+  "scope": "Independent resource decoding, localization, command/target ownership and native entry bytes; not an independent interpreter or C# execution",
+  "stats": {
+    "dependency_hashes": 3,
+    "localization_records": 6565,
+    "text_resources": 10,
+    "cases": 26,
+    "trace_commands": 2055,
+    "completed": 17,
+    "completed_entries": 30,
+    "lifecycle_requests": 15,
+    "getter_call_anchors": 4,
+    "native_entries": 5
+  },
+  "nativeExeSha256": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+  "nativeEntries": [
+    {
+      "name": "ChangePage",
+      "registry": 16572448,
+      "address": 11519984,
+      "min": 2,
+      "max": 6,
+      "entry": "558bec81eca80000",
+      "addressHex": "0x00AFC7F0"
+    },
+    {
+      "name": "GetTextResource",
+      "registry": 16574208,
+      "address": 11611120,
+      "min": 2,
+      "max": 2,
+      "entry": "558bec81ec9c0000",
+      "addressHex": "0x00B12BF0"
+    },
+    {
+      "name": "ButtonSelect",
+      "registry": 16574896,
+      "address": 11649536,
+      "min": 5,
+      "max": 9,
+      "entry": "558bec81eccc0000",
+      "addressHex": "0x00B1C200"
+    },
+    {
+      "name": "ButtonSetAnimationIndex",
+      "registry": 16575008,
+      "address": 11662064,
+      "min": 6,
+      "max": 9,
+      "entry": "558bec81ecc40000",
+      "addressHex": "0x00B1F2F0"
+    },
+    {
+      "name": "ButtonSetCarouselRange",
+      "registry": 16575024,
+      "address": 11660336,
+      "min": 7,
+      "max": 7,
+      "entry": "558bec81ecb40000",
+      "addressHex": "0x00B1EC30"
+    }
+  ],
+  "csharpExecuted": false
+}

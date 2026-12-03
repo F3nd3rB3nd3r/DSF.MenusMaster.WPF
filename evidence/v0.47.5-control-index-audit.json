@@ -1,0 +1,104 @@
+{
+  "counts": {
+    "CbuttonSlider all": 123,
+    "CbuttonSlider match": 84,
+    "CButton all": 870,
+    "CButton match": 870,
+    "CbuttonBackPage all": 106,
+    "CbuttonBackPage match": 106,
+    "CbuttonPage all": 145,
+    "CbuttonPage match": 145,
+    "CbuttonTxtInput all": 8,
+    "CbuttonTxtInput match": 8
+  },
+  "blocks": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "payload": 4741536,
+      "controls": 25,
+      "matchingIndex": 12,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "payload": 1059976,
+      "controls": 59,
+      "matchingIndex": 59,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "payload": 6913124,
+      "controls": 388,
+      "matchingIndex": 388,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "payload": 585348,
+      "controls": 12,
+      "matchingIndex": 12,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "payload": 4741672,
+      "controls": 25,
+      "matchingIndex": 12,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "payload": 4973584,
+      "controls": 414,
+      "matchingIndex": 414,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 20705312,
+      "payload": 4179220,
+      "controls": 28,
+      "matchingIndex": 28,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "payload": 239836,
+      "controls": 6,
+      "matchingIndex": 6,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "payload": 993232,
+      "controls": 45,
+      "matchingIndex": 45,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "payload": 4741672,
+      "controls": 25,
+      "matchingIndex": 12,
+      "nearGrowthAnomalies": []
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "payload": 2450208,
+      "controls": 225,
+      "matchingIndex": 225,
+      "nearGrowthAnomalies": []
+    }
+  ]
+}

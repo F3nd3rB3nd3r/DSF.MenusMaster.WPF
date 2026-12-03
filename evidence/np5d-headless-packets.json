@@ -1,0 +1,274 @@
+{
+  "scope": "Archived headless counts with first legacy inventory page identity frozen explicitly",
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "pageOffset": 4105020,
+      "version": 173,
+      "page": "Master",
+      "vertices": 167151,
+      "draws": 4456,
+      "textures": 16,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "unresolved mask schedule": 2,
+        "CObjectZone3D": 28,
+        "masked object omitted": 126,
+        "unsupported 3D camera profile": 1,
+        "CObjectText": 4,
+        "CObjectMesh2D": 2,
+        "missing text/font metrics": 1,
+        "CObjectSprite": 9
+      }
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "pageOffset": 4103048,
+      "version": 173,
+      "page": "Master",
+      "vertices": 167151,
+      "draws": 4456,
+      "textures": 16,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "unresolved mask schedule": 2,
+        "CObjectZone3D": 28,
+        "masked object omitted": 126,
+        "unsupported 3D camera profile": 1,
+        "CObjectText": 4,
+        "CObjectMesh2D": 2,
+        "missing text/font metrics": 1,
+        "CObjectSprite": 9
+      }
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "pageOffset": 189444,
+      "version": 173,
+      "page": "Error_Message",
+      "vertices": 705,
+      "draws": 78,
+      "textures": 2,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 1
+      }
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "pageOffset": 4103048,
+      "version": 173,
+      "page": "Master",
+      "vertices": 167151,
+      "draws": 4456,
+      "textures": 16,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "unresolved mask schedule": 2,
+        "CObjectZone3D": 28,
+        "masked object omitted": 126,
+        "unsupported 3D camera profile": 1,
+        "CObjectText": 4,
+        "CObjectMesh2D": 2,
+        "missing text/font metrics": 1,
+        "CObjectSprite": 9
+      }
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "pageOffset": 1737432,
+      "version": 173,
+      "page": "afterBuyPopUp",
+      "vertices": 2598,
+      "draws": 82,
+      "textures": 2,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 1
+      }
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sdf": 6836256,
+      "pageOffset": 3750592,
+      "version": 171,
+      "page": "Master",
+      "vertices": 124698,
+      "draws": 4776,
+      "textures": 12,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 36,
+        "CObjectZone3D": 30,
+        "masked object omitted": 127,
+        "missing text/font metrics": 20,
+        "unsupported 3D camera profile": 1,
+        "CObjectText": 27,
+        "CObjectMesh2D": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5720740,
+      "version": 173,
+      "page": "Main Menu",
+      "vertices": 1842,
+      "draws": 163,
+      "textures": 5,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 1,
+      "skipped": {
+        "CObjectSprite": 4,
+        "missing text/font metrics": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5742544,
+      "version": 173,
+      "page": "CategorySelect_Background",
+      "vertices": 3768,
+      "draws": 628,
+      "textures": 3,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5742860,
+      "version": 173,
+      "page": "ChallengeBrowser",
+      "vertices": 6789,
+      "draws": 891,
+      "textures": 4,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 6,
+        "missing text/font metrics": 5,
+        "CObjectMesh2D": 49
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5744440,
+      "version": 173,
+      "page": "ChapterSelect",
+      "vertices": 2454,
+      "draws": 320,
+      "textures": 6,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectMesh2D": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5721372,
+      "version": 173,
+      "page": "MediaSelect",
+      "vertices": 2385,
+      "draws": 212,
+      "textures": 2,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "missing text/font metrics": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5721688,
+      "version": 173,
+      "page": "MissionBrowser",
+      "vertices": 774,
+      "draws": 110,
+      "textures": 6,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectSprite": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5744124,
+      "version": 173,
+      "page": "ChallengeSelect_OLD",
+      "vertices": 8262,
+      "draws": 1294,
+      "textures": 5,
+      "cameraGroups": 1,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "CObjectMesh2D": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5743176,
+      "version": 173,
+      "page": "ChallengeBrowser_OLD",
+      "vertices": 480,
+      "draws": 64,
+      "textures": 1,
+      "cameraGroups": 0,
+      "maskProducers": 0,
+      "maskConsumers": 0,
+      "skipped": {
+        "unsupported 3D camera profile": 1,
+        "CObjectSprite": 1
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "pageOffset": 5737804,
+      "version": 173,
+      "page": "PC_Settings_Audio",
+      "vertices": 2190,
+      "draws": 104,
+      "textures": 4,
+      "cameraGroups": 0,
+      "maskProducers": 4,
+      "maskConsumers": 4,
+      "skipped": {}
+    }
+  ]
+}

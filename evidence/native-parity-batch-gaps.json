@@ -1,0 +1,327 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "source": "Retired reference compiler executed on authenticated source; NP2 expanded acceptance fixtures",
+  "cases": [
+    {
+      "kind": "two-logic-atoms-one-expression",
+      "page": "ChallengeBrowser",
+      "step": {
+        "layout": [],
+        "logic": [
+          [
+            "20029472:5742860:local:9884:0x194454",
+            {
+              "sdf": 20029472,
+              "page": 5742860,
+              "record": "local:9884:0x194454",
+              "values": {
+                "0": 2,
+                "3": 1
+              }
+            }
+          ]
+        ],
+        "navigation": [],
+        "structural": null
+      },
+      "outputSha": "d6c63b486a6d828667cc8007f4b454e3a95f21d0118dff4a3df339d727242536",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "relative": 959548,
+          "before": 1,
+          "after": 2,
+          "offset": 20989040,
+          "page": 5742860,
+          "sdf": 20029472,
+          "record": "local:9884:0x194454"
+        },
+        {
+          "relative": 959596,
+          "before": 0,
+          "after": 1,
+          "offset": 20989088,
+          "page": 5742860,
+          "sdf": 20029472,
+          "record": "local:9884:0x194454"
+        }
+      ]
+    },
+    {
+      "kind": "two-keyframes-one-curve",
+      "page": "360StartScreen",
+      "step": {
+        "layout": [],
+        "logic": [],
+        "navigation": [],
+        "structural": null,
+        "keyframes": [
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "id": "5892960:4699700:299236",
+            "index": 0,
+            "value": -0.26015999913215637
+          },
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "id": "5892960:4699700:299236",
+            "index": 1,
+            "value": 0.2898399829864502
+          }
+        ]
+      },
+      "outputSha": "6a88336ecf26e52d6ab2a4005a1dc23e284da7aff671fbcf89a508b68925f1ed",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "offset": 21740312,
+          "before": 3200594865,
+          "after": 3196400561
+        },
+        {
+          "offset": 21740400,
+          "before": 1042861009,
+          "after": 1049912808
+        }
+      ]
+    },
+    {
+      "kind": "coordinated-frame-move",
+      "page": "360StartScreen",
+      "step": {
+        "keyframes": [
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "id": "5892960:4699700:299236",
+            "index": 0,
+            "frame": 33.33333206176758
+          },
+          {
+            "sdf": 20029472,
+            "page": 5740964,
+            "id": "5892960:4699700:299236",
+            "index": 1,
+            "frame": 36.66666793823242
+          }
+        ]
+      },
+      "outputSha": "98089666a8b8b0d8007894a08faaea498775dcd8e7733b6c3f46d4e33a010a86",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "offset": 21740300,
+          "before": 1101004800,
+          "after": 1107645781
+        },
+        {
+          "offset": 21740388,
+          "before": 1106247680,
+          "after": 1108519595
+        }
+      ]
+    },
+    {
+      "kind": "combined-value-and-tcb",
+      "page": "cursorPulse",
+      "step": {
+        "keyframes": [
+          {
+            "sdf": 20029472,
+            "page": 5718528,
+            "id": "5936736:4901028:380308",
+            "index": 0,
+            "value": -0.009375005960464478,
+            "tcb": [
+              0.25,
+              -0.25,
+              0.5
+            ]
+          },
+          {
+            "sdf": 20029472,
+            "page": 5718528,
+            "id": "5936736:4901028:380308",
+            "index": 1,
+            "value": -0.009375005960464478
+          }
+        ]
+      },
+      "outputSha": "594e0f381753407ee80822a5c04883d5cb719df0118db4c2856a46736a0d83b3",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "offset": 21741104,
+          "before": 3188300186,
+          "after": 3155794336
+        },
+        {
+          "offset": 21741544,
+          "before": 3188300186,
+          "after": 3155794336
+        },
+        {
+          "offset": 21741548,
+          "before": 0,
+          "after": 1048576000
+        },
+        {
+          "offset": 21741552,
+          "before": 0,
+          "after": 3196059648
+        },
+        {
+          "offset": 21741556,
+          "before": 0,
+          "after": 1056964608
+        }
+      ]
+    },
+    {
+      "kind": "numeric-and-string-reference",
+      "page": "360StartScreen",
+      "step": {
+        "logic": [
+          [
+            "20029472:5740964:local:10076:0x1888c4",
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "record": "local:10076:0x1888c4",
+              "values": {
+                "0": 2,
+                "1": 646248
+              }
+            }
+          ]
+        ]
+      },
+      "outputSha": "22e5dfe2536df0c4ebc534733fe0edd4ea8e6bda78421fa9ef6a87922bfe6cae",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "relative": 884828,
+          "before": 1,
+          "after": 2,
+          "offset": 20914320,
+          "page": 5740964,
+          "sdf": 20029472,
+          "record": "local:10076:0x1888c4"
+        },
+        {
+          "relative": 884844,
+          "before": 645044,
+          "after": 646248,
+          "offset": 20914336,
+          "page": 5740964,
+          "sdf": 20029472,
+          "record": "local:10076:0x1888c4"
+        }
+      ]
+    },
+    {
+      "kind": "numeric-and-comparison",
+      "page": "360StartScreen",
+      "step": {
+        "logic": [
+          [
+            "20029472:5740964:global:10204:0x1867e8",
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "record": "global:10204:0x1867e8",
+              "values": {
+                "1": 2,
+                "2": 9
+              }
+            }
+          ]
+        ]
+      },
+      "outputSha": "55f057a94493ac1405c796c8300481107c411d5a2ddcae39e1d52ad85d38ea0c",
+      "outputBytes": 29372416,
+      "writes": [
+        {
+          "relative": 953340,
+          "before": 1,
+          "after": 2,
+          "offset": 20982832,
+          "page": 5740964,
+          "sdf": 20029472,
+          "record": "global:10204:0x1867e8"
+        },
+        {
+          "relative": 953360,
+          "before": 14,
+          "after": 9,
+          "offset": 20982852,
+          "page": 5740964,
+          "sdf": 20029472,
+          "record": "global:10204:0x1867e8"
+        }
+      ]
+    }
+  ],
+  "referenceJournal": {
+    "format": "DSF-MM-PC-225",
+    "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "originalBytes": 29372416,
+    "steps": [
+      {
+        "step": {
+          "layout": [],
+          "logic": [
+            [
+              "20029472:5742860:local:9884:0x194454",
+              {
+                "sdf": 20029472,
+                "page": 5742860,
+                "record": "local:9884:0x194454",
+                "values": {
+                  "0": 2,
+                  "3": 1
+                }
+              }
+            ]
+          ],
+          "navigation": [],
+          "structural": null
+        },
+        "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "d6c63b486a6d828667cc8007f4b454e3a95f21d0118dff4a3df339d727242536",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "layout": [],
+          "logic": [],
+          "navigation": [],
+          "structural": null,
+          "keyframes": [
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "id": "5892960:4699700:299236",
+              "index": 0,
+              "value": -0.26015999913215637
+            },
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "id": "5892960:4699700:299236",
+              "index": 1,
+              "value": 0.2898399829864502
+            }
+          ]
+        },
+        "inputSha": "d6c63b486a6d828667cc8007f4b454e3a95f21d0118dff4a3df339d727242536",
+        "outputSha": "2235a3ab07d81f22cde70c7d084ca439cad099d659cdc740677f52a8513bd285",
+        "outputBytes": 29372416
+      }
+    ]
+  },
+  "referenceJournalSha": "2235a3ab07d81f22cde70c7d084ca439cad099d659cdc740677f52a8513bd285"
+}

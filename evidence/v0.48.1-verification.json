@@ -1,0 +1,52 @@
+{
+  "version": "0.48.1",
+  "baseline": "0.48.0",
+  "baselineSha256": "c1c7870f4bf5b1f517f19f0efeae793bd3bcaecd012574cd31ce7b5c3fa42828",
+  "independent": {
+    "authenticatedInputPackages": 5,
+    "historicalSceneSetupHashesMatched": 5,
+    "crossPageFourKeyCreations": 10,
+    "max128KeyPartialRangeCreation": 1,
+    "constantToKeyedConversions": 5,
+    "strictOriginalDonorAndTargetAudits": 16,
+    "distinctNewReferenceHashes": 16,
+    "authoredKeyRecords": 183,
+    "reconstructionAndReparse": "passed independent Python; not managed execution"
+  },
+  "source": {
+    "baselineFilesRetained": 728,
+    "modifiedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceAnimation.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceAnimationPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/GeneralFloatChannelCompiler.cs",
+      "README_WPF_v0.48.1.md",
+      "Tests/GeneralFloatChannelTests.cs",
+      "evidence/v0.48.1-conversion-reference.json",
+      "evidence/v0.48.1-general-channel-reference.json",
+      "evidence/v0.48.1-verification.json"
+    ],
+    "managedAcceptanceGroupsRegistered": 109,
+    "previousGroupsRetained": 107,
+    "nativeRendererChanges": 0,
+    "addedRuntimeScriptDependencies": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (dotnet SDK unavailable)",
+    "managedAcceptance": "not run",
+    "WPF": "not run",
+    "game": "not run"
+  },
+  "limitations": [
+    "Same-SDF class/channel template still required; ordinary SDF 173 non-Main scenes only",
+    "Reference targets are original objects, not a fully generated object workflow",
+    "Linear initial keys only; existing endpoint editing does not recompute holder timing",
+    "Button animation bindings and continuous preview not implemented"
+  ]
+}

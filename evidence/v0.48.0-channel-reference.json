@@ -1,0 +1,121 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4699700,
+          "objectName": "Msh.yellowBarUnderline",
+          "channel": 0,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4699700,
+          "objectName": "Msh.yellowBarUnderline",
+          "channel": 1,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 0,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 1,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 34,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 35,
+          "firstValue": 0.25,
+          "lastValue": 0.75
+        }
+      },
+      {
+        "createFloatChannelV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 58,
+          "firstValue": 0.0,
+          "lastValue": 1.0
+        }
+      }
+    ],
+    "hashes": [
+      "b41b6f887020393861a2a834299e2f236a05d220865971f5005d51dcc2ad0c96",
+      "4a96b995dde0bd4c52f30428ea438816ca5752c964e3edbd8d9c81edf1ccb7d4",
+      "479fcf84a3594478f4bd3989c8f70e0f9ebd308f11ff1b0a4acce67fb916f416",
+      "39a4a3f5d6b052279f83e3549b7578bcb18925d48241cc4b43f5f536a2c037b0",
+      "91b721a02fc4c68510bbf3082b16b9ed2241fa445fad20481a006c3aa4b18f27",
+      "291e973ccc9b2ae1d4eaf8f26708f73e5268f61ce7cbd7e5a38a3a486c90c430",
+      "c9e8216caed6f1f9831e56e2aa0dcf63d6cab812065b9be2ee073280bb1386b0",
+      "00e771f1c380432f5e02b7e93b8b2fe9a21da8dae5d2ffd37e4f27b0047a6cfc"
+    ],
+    "tracks": [
+      6913544,
+      6913752,
+      6913976,
+      6914184,
+      6914392,
+      6914600,
+      6914808
+    ],
+    "scene": 6913124
+  }
+]

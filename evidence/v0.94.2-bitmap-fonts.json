@@ -1,0 +1,91 @@
+{
+  "method": "Read-only byte inspection of the original Fonts.fchunk and independent DXT5 block and glyph coverage checks on compiled test outputs.",
+  "source": {
+    "file": "Fonts.fchunk",
+    "bytes": 1679360,
+    "sha256": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2"
+  },
+  "glyphRecord": {
+    "headerBytes": 32,
+    "atlasRecordBytes": 16,
+    "recordBytes": 20,
+    "fields": [
+      "u16 BMP code point",
+      "u16 x",
+      "u16 y",
+      "u16 width",
+      "u16 height",
+      "s16 bearing X",
+      "s16 bearing Y",
+      "s16 advance",
+      "u16 opaque field",
+      "u16 atlas index"
+    ],
+    "ordering": "Strictly ascending code point. Pair-record count is zero for all three originals."
+  },
+  "installedLanguageCoverage": {
+    "scope": "Managed coverage comparison for each label under each stock font before and after a synthetic U+2190 insertion. The font resource was authenticated. The installed language pairs were read through the existing discovery and decoder.",
+    "labelsPerPair": 6565,
+    "newlyMissing": 0,
+    "newlyCovered": 0,
+    "pairs": ["Czech", "Danish", "Dutch", "English", "French", "German", "Italian", "Norwegian", "Polish", "Russian", "Spanish", "Swedish"]
+  },
+  "fonts": [
+    {
+      "name": "Agency FB 30pt",
+      "hash": "671481df",
+      "glyphs": 819,
+      "atlasUid": "0012ad05adad442e",
+      "atlasDimensions": [1024, 1024],
+      "format": "DXT5",
+      "mipLevels": 1,
+      "pckgOffset": "0x1000",
+      "pckgBytes": "0x107800",
+      "dxTcOffset": "0x2870",
+      "nonrOffset": "0x104000",
+      "nonrBytes": "0x4060",
+      "fntdOffset": "0x104020",
+      "fntdBytes": "0x402c",
+      "transparentBlocksBeforeGlyphExclusion": 19834,
+      "blocks": 65536,
+      "atlasUidOccurrences": {
+        "UIDC": "0x2860",
+        "MDID": "0x102910",
+        "FNTD": "0x104040",
+        "otherAuthenticatedAdResources": 0
+      },
+      "pckgTrailingBytes": "0x7a0",
+      "pckgTrailingLabel": "Non-renderer data",
+      "pckgTrailingFillByte": "0x3e",
+      "authoring": "Supported with grayscale and alpha input, whole-block allocation, and fixed outer extents."
+    },
+    {
+      "name": "Digital numbers",
+      "hash": "0a406ed7",
+      "glyphs": 10,
+      "atlasUid": "00124ab50ac53429",
+      "atlasDimensions": [512, 64],
+      "format": "DXT5",
+      "mipLevels": 10,
+      "pckgOffset": "0x109000",
+      "dxTcOffset": "0x10a870",
+      "fntdOffset": "0x116020",
+      "fntdBytes": "0xf8",
+      "authoring": "Inspection. Writing this profile would require preserving its mip chain."
+    },
+    {
+      "name": "Vehicles font",
+      "hash": "6ffb8415",
+      "glyphs": 186,
+      "atlasUid": "a01221cc4b1eeb2c",
+      "atlasDimensions": [1024, 500],
+      "format": "DXT5",
+      "mipLevels": 1,
+      "pckgOffset": "0x117000",
+      "dxTcOffset": "0x118870",
+      "fntdOffset": "0x197020",
+      "fntdBytes": "0xeb8",
+      "authoring": "Inspection. Authored raster and metric conventions are scoped to Agency FB."
+    }
+  ]
+}

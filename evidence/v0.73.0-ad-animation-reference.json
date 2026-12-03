@@ -1,0 +1,225 @@
+{
+  "eligibleTracks": {
+    "IntConstant": 883,
+    "IntKey": 80,
+    "StringConstant": 1707,
+    "StringKey": 121
+  },
+  "eligibleValues": {
+    "IntConstant": 883,
+    "IntKey": 147,
+    "StringConstant": 1707,
+    "StringKey": 1162
+  },
+  "packages": [
+    {
+      "eligibleTracks": {
+        "IntConstant": 200,
+        "IntKey": 15,
+        "StringConstant": 356,
+        "StringKey": 40
+      },
+      "eligibleValues": {
+        "IntConstant": 200,
+        "IntKey": 28,
+        "StringConstant": 356,
+        "StringKey": 387
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "tracks": {
+        "IntConstant": 200,
+        "IntKey": 83,
+        "StringConstant": 356,
+        "StringKey": 79
+      }
+    },
+    {
+      "eligibleTracks": {
+        "IntConstant": 189,
+        "IntKey": 6,
+        "StringConstant": 747,
+        "StringKey": 1
+      },
+      "eligibleValues": {
+        "IntConstant": 189,
+        "IntKey": 12,
+        "StringConstant": 747,
+        "StringKey": 1
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "tracks": {
+        "IntConstant": 189,
+        "IntKey": 30,
+        "StringConstant": 747,
+        "StringKey": 2
+      }
+    },
+    {
+      "eligibleTracks": {
+        "IntConstant": 208,
+        "IntKey": 32,
+        "StringConstant": 145,
+        "StringKey": 40
+      },
+      "eligibleValues": {
+        "IntConstant": 208,
+        "IntKey": 56,
+        "StringConstant": 145,
+        "StringKey": 387
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "tracks": {
+        "IntConstant": 208,
+        "IntKey": 212,
+        "StringConstant": 145,
+        "StringKey": 50
+      }
+    },
+    {
+      "eligibleTracks": {
+        "IntConstant": 50,
+        "IntKey": 9,
+        "StringConstant": 147
+      },
+      "eligibleValues": {
+        "IntConstant": 50,
+        "IntKey": 17,
+        "StringConstant": 147
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "tracks": {
+        "IntConstant": 50,
+        "IntKey": 44,
+        "StringConstant": 147
+      }
+    },
+    {
+      "eligibleTracks": {
+        "IntConstant": 193,
+        "IntKey": 14,
+        "StringConstant": 212,
+        "StringKey": 40
+      },
+      "eligibleValues": {
+        "IntConstant": 193,
+        "IntKey": 25,
+        "StringConstant": 212,
+        "StringKey": 387
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "tracks": {
+        "IntConstant": 193,
+        "IntKey": 96,
+        "StringConstant": 212,
+        "StringKey": 47
+      }
+    },
+    {
+      "eligibleTracks": {
+        "IntConstant": 43,
+        "IntKey": 4,
+        "StringConstant": 100
+      },
+      "eligibleValues": {
+        "IntConstant": 43,
+        "IntKey": 9,
+        "StringConstant": 100
+      },
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "tracks": {
+        "IntConstant": 43,
+        "IntKey": 16,
+        "StringConstant": 100
+      }
+    }
+  ],
+  "rejections": {
+    "IntKey: behavior": 7,
+    "IntKey: ownership": 394,
+    "StringKey: key shape": 22,
+    "StringKey: ownership": 35
+  },
+  "scope": "AD only; track screening, value slots, exact same-size witnesses; no runtime validation",
+  "tracks": {
+    "IntConstant": 883,
+    "IntKey": 481,
+    "StringConstant": 1707,
+    "StringKey": 178
+  },
+  "witnesses": [
+    {
+      "absoluteValueOffset": 8316628,
+      "expected": "0",
+      "extent": 4,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "IntKey",
+      "object": 3537172,
+      "outputBytes": 13258752,
+      "outputSha": "e475d244bd32622ef8d5317114b688e39610ef6e25331ec5961be945f49152ef",
+      "page": 4105020,
+      "scene": 4349016,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "track": 611492,
+      "value": "1"
+    },
+    {
+      "absoluteValueOffset": 8345928,
+      "expected": "dare_panel_hint",
+      "extent": 16,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "StringKey",
+      "object": 3665960,
+      "outputBytes": 13258752,
+      "outputSha": "e7a855b93cf7db506ffe9fc9427054aad875797f00af6a5fd06090a2eff79693",
+      "page": 4105020,
+      "scene": 4348408,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "track": 613052,
+      "value": "Xare_panel_hint"
+    },
+    {
+      "absoluteValueOffset": 6527984,
+      "expected": "3",
+      "extent": 4,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": -1,
+      "kind": "IntConstant",
+      "object": 3665960,
+      "outputBytes": 13258752,
+      "outputSha": "bee6a13451883c41ce642a65efda46f7c4aca929732b22a0b88c0f5a6f113613",
+      "page": 4105020,
+      "scene": 4348408,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "track": 613076,
+      "value": "4"
+    },
+    {
+      "absoluteValueOffset": 6531784,
+      "expected": "mission_icons_tick",
+      "extent": 19,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": -1,
+      "kind": "StringConstant",
+      "object": 3795808,
+      "outputBytes": 13258752,
+      "outputSha": "54305bb8d9ce1291edabc0db3173e61bba8aeb8211a86b827e353163788e8caa",
+      "page": 4105020,
+      "scene": 4329560,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "track": 582716,
+      "value": "Xission_icons_tick"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": "0.45.0",
+  "baseline": "0.44.0",
+  "baselineFiles": 646,
+  "baselinePreserved": 646,
+  "modifiedBaselineFiles": [
+    "Directory.Build.props",
+    "README.md",
+    "Tests/NativeAcceptanceRun.cs",
+    "Tests/Program.cs"
+  ],
+  "newFiles": [
+    "README_WPF_v0.45.0.md",
+    "Tests/AcceptanceRunnerTests.cs",
+    "Validate-Managed.ps1",
+    "evidence/v0.45.0-coverage-audit.json",
+    "evidence/v0.45.0-verification.json"
+  ],
+  "managedAcceptanceGroups": 94,
+  "originalResourcesMatched": 13,
+  "nativeRendererChanged": false,
+  "coreCompilersChanged": false,
+  "wpfSourceChanged": false,
+  "nativeAbi": "0x0002000C",
+  "checks": {
+    "staticSourceDependencyAudit": "passed",
+    "projectExplicitReferencesPresent": 9,
+    "projectXmlParsed": 4,
+    "jsonFilesParsed": 332,
+    "jsonParseFailures": [],
+    "priorGroupOrderPreserved": 93,
+    "newGroupCount": 94
+  },
+  "managedCompilation": "not executed \u2014 SDK unavailable",
+  "managedAcceptance": "not executed",
+  "powershellValidationWrapper": "not executed \u2014 PowerShell unavailable",
+  "wpf": "not executed",
+  "gpu": "not executed",
+  "inGame": "not executed",
+  "scope": "Fresh original resource digests, frozen inventory aggregation, static source/project/archive checks. No new binary reconstruction, managed execution or runtime validation.",
+  "repositoryFiles": 651
+}

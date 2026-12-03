@@ -1,0 +1,319 @@
+{
+  "cases": [
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "destinationFile": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "destinationSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sourceSdf": 14471200,
+      "sourcePage": 3897744,
+      "object": 3483144,
+      "name": "Spr.locked_player_icon_1",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V551_1",
+      "finalSdf": 20033568,
+      "outputSha": "a00fd238e3a6febe4a1322fbb9b10097960d6e008f803ae182b7e492d3131da8",
+      "outputBytes": 29392896,
+      "spriteNode": 6913320,
+      "imageNode": 6913124,
+      "textureUid": "80f26d258c69592d",
+      "textureSha": "d75d0fcc0662dc5824c8446d986df85e0776ce6d02ab37a0ef74ba3b33c078b5",
+      "textureBytes": 4224,
+      "resourceNames": [
+        "locked_icon",
+        "locked_player_icon"
+      ],
+      "registrationSha": "2155b26f12975024d60eb61f83d30675fa4ebe4fd64a14951b505b29dde27acf",
+      "rendererSha": "23fabbca41fe7489264681f242b895380854a017b4237b3979c5628727ff8c3d",
+      "newObject": 6928304,
+      "uid": 4464,
+      "resource": [
+        6913320,
+        "80f26d258c69592d",
+        "locked_player_icon"
+      ],
+      "sourceSdfAfter": 14471200,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 572,
+      "sourcePreserved": true
+    },
+    {
+      "sourceFile": "GUI_SinglePlayer(3).fchunk",
+      "destinationFile": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "destinationSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sourceSdf": 13742112,
+      "sourcePage": 1953580,
+      "object": 1758380,
+      "name": "Spr.Background_Challenger",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V551_2",
+      "finalSdf": 20291616,
+      "outputSha": "8d36a54245b86c846c943a099be911e20f9dfe5baa60b68390c1bd45b576f926",
+      "outputBytes": 29650944,
+      "spriteNode": 6913324,
+      "imageNode": 6913124,
+      "textureUid": "60125f1a53b1762d",
+      "textureSha": "ecc2a8c0a810d0041df809a6b5ce44bce39cc4a27c185004414cc9b9ea3d8790",
+      "textureBytes": 262272,
+      "resourceNames": [
+        "Background_Challenger",
+        "Img.Background_Challenger"
+      ],
+      "registrationSha": "71257447440486059eb25e7c475fcaf768526bd02bf84bc10be0d458d9a55fd9",
+      "rendererSha": "ea5b84672efb259a6724650a1de9249484fc50bb6f0c9224b436f3954b9fbd31",
+      "newObject": 6928316,
+      "uid": 4464,
+      "resource": [
+        6913324,
+        "60125f1a53b1762d",
+        "Img.Background_Challenger"
+      ],
+      "sourceSdfAfter": 13742112,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 684,
+      "sourcePreserved": true
+    },
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "destinationFile": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "destinationSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sourceSdf": 20705312,
+      "sourcePage": 3657856,
+      "object": 3457332,
+      "name": "reminder_star",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V551_3",
+      "finalSdf": 20291616,
+      "outputSha": "882041d6c2e5f647e76b37bc5ead619071db26819ed2d728fba3a15ec436f24c",
+      "outputBytes": 29650944,
+      "spriteNode": 6913300,
+      "imageNode": 6913124,
+      "textureUid": "001260b0e012fb29",
+      "textureSha": "5a41d9e9c16e40557a94544f07d746dfe54a4793cf08f82dab858d7f35bc58a7",
+      "textureBytes": 262272,
+      "resourceNames": [
+        "car_park",
+        "multi_star"
+      ],
+      "registrationSha": "28a1dcca4a763cff4ae86216b6952257651e6f7953b62f26c0f413f3aa198c7f",
+      "rendererSha": "e8eecd0fd5644dee427988113f62988aeb842fe27acc09e4fbce8e371914b5d6",
+      "newObject": 6928276,
+      "uid": 4464,
+      "resource": [
+        6913300,
+        "001260b0e012fb29",
+        "multi_star"
+      ],
+      "sourceSdfAfter": 20705312,
+      "classes": [
+        [
+          "CObjectSprite",
+          23,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          36,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          35,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          35,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          35,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          20,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          21,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          21,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 656,
+      "sourcePreserved": true
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": "0.35.0",
+  "baseline": "0.34.0",
+  "target": "Driver: San Francisco retail PC SDF 173",
+  "nativeAbi": "0x0002000C",
+  "independentBinaryVerification": {
+    "sequencesPassed": 5,
+    "operations": 28,
+    "sequences": [
+      {
+        "name": "navigation-events-retarget",
+        "file": "GUI_FrontEnd(10).fchunk",
+        "operations": 5,
+        "finalSha": "1fa54c1748dd665247a6bbbac1e69124686f7d9601223c31bc7db01a13fc57e0",
+        "finalBytes": 29376512,
+        "passed": true
+      },
+      {
+        "name": "clone-fork-text-navigation-retarget",
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "operations": 6,
+        "finalSha": "3e07bbcd76d32ac34d1354f58b3e2fd398db3fa4d99f39f3c29fdd135610b43b",
+        "finalBytes": 16822272,
+        "passed": true
+      },
+      {
+        "name": "cross-block-relocation",
+        "file": "GUI_FilmDirector(2).fchunk",
+        "operations": 2,
+        "finalSha": "85ed833bb79db9b50f4426008c2e9a7fd8ff774c048f2686b75105ca661c6882",
+        "finalBytes": 13373440,
+        "passed": true
+      },
+      {
+        "name": "thirteen-operation-transaction",
+        "file": "GUI_FrontEnd(10).fchunk",
+        "operations": 13,
+        "finalSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "finalBytes": 29372416,
+        "passed": true
+      },
+      {
+        "name": "legacy-raw-fixed-sequence",
+        "file": "GUI_FrontEnd(10).fchunk",
+        "operations": 2,
+        "finalSha": "2235a3ab07d81f22cde70c7d084ca439cad099d659cdc740677f52a8513bd285",
+        "finalBytes": 29372416,
+        "passed": true
+      }
+    ],
+    "historicalNavigationReferenceHashesMatched": 5,
+    "correctedNavigationReferencesPassed": 5,
+    "changedPackedLengthCases": 4,
+    "originalNavigationInventory": {
+      "navigationButtons": 146,
+      "safeLengthProfile": 146,
+      "exactStoredLength": 146
+    },
+    "legacyFixedSequenceHashesMatched": 2,
+    "previousNavigationEventHashesMatched": 4,
+    "crossBlock": {
+      "originalSdf": 11935776,
+      "relocatedSdf": 12050464,
+      "delta": 114688
+    },
+    "mixedCloneTextAndMatrixIsolation": true,
+    "originalExactUniqueNameReferencesChecked": 64
+  },
+  "sourceAudit": {
+    "baselineFiles": 575,
+    "baselineFilesRetained": 575,
+    "changedFiles": [
+      "Core/DirectNavigationCompiler.cs",
+      "Core/ManagedJournalAuthoring.cs",
+      "Core/ManagedPendingEdits.cs",
+      "Core/ManagedWorkspaceSelection.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "README_WPF_v0.35.0.md",
+      "Tests/AtomicTransactionTests.cs",
+      "Tests/fixtures/v0.35.0-mainmenu-atomic-sequence.json",
+      "evidence/v0.35.0-atomic-reference.json",
+      "evidence/v0.35.0-retarget-reference.json",
+      "evidence/v0.35.0-verification.json"
+    ],
+    "scriptRuntimeDependencyAudit": "passed static mirror of source contract",
+    "nativeRendererUnchanged": true,
+    "managedAcceptanceGroups": 84,
+    "managedAcceptanceGroupAdded": "Atomic structural sequences and safe retargeting",
+    "exampleFixtureMatchesReference": true
+  },
+  "limits": {
+    "outerJournalTransactions": 12,
+    "atomicSequenceSteps": 16,
+    "aggregateJournalStepUnits": 64
+  },
+  "managedVerification": {
+    "dotnetAvailable": false,
+    "csharpCompilation": "not executed",
+    "acceptanceExecution": "not executed",
+    "rollbackAndDraftAcceptance": "implemented, not executed",
+    "wpf": "not executed",
+    "gpu": "not executed",
+    "inGame": "not executed"
+  },
+  "limitations": [
+    "Named resolution supports bounded operations only; callback donor record IDs retain existing literal profile.",
+    "Raw steps must use current intermediate identities.",
+    "Page inventory changes and cross-page transfer remain unsupported.",
+    "Historical navigation rows are replayed byte-for-byte; new retargetNavigation corrects metadata.",
+    "Atomic sequence compiles and reparses sequentially; no one-pass allocator.",
+    "No claim of managed or game runtime correctness."
+  ]
+}

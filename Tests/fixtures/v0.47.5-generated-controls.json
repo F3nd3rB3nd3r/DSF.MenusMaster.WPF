@@ -1,0 +1,84 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V475_Page"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V475_Page",
+        "name": "V475_Label"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V475_Page",
+        "name": "V475_Label2"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V475_Page",
+        "op": "firstGeneralControl",
+        "donorPage": "360StartScreen",
+        "donor": "default",
+        "visual": "V475_Label",
+        "name": "V475_Enter"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V475_Page",
+        "op": "generalControl",
+        "donor": "V475_Enter",
+        "visual": "V475_Label2",
+        "name": "V475_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V475_Page",
+        "op": "createLocalAction",
+        "name": "V475_Action",
+        "templatePage": "AchievementsTrophies",
+        "template": "populateitems",
+        "donorPage": "ChallengeBrowser_OLD",
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V475_Page",
+        "op": "typedButtonEvent",
+        "button": "V475_Enter",
+        "eventId": 1,
+        "donorPage": "AchievementsTrophies",
+        "donor": "event:6475504:0x188964",
+        "arguments": [
+          1,
+          "V475_Action"
+        ]
+      }
+    }
+  ]
+}

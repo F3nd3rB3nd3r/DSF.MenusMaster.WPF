@@ -1,0 +1,520 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "Changed_Storage_Screen",
+    "donorName": "button2",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 11935776,
+        "page": 870644,
+        "donor": 41968,
+        "visual": 812912,
+        "visualName": "Text.NoStorageScreen_Copy",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "091473a71e7cc8c34d94a4c2e2ccb108a9f147e29d8654c13b1066740c1e75af",
+    "outputBytes": 13258752,
+    "button": 1059976,
+    "events": [
+      1060244,
+      1060268,
+      1060292,
+      1060316,
+      1060340,
+      1060364,
+      1060388,
+      1060412,
+      1060436,
+      1060460,
+      1060484,
+      1060508,
+      1060532,
+      1060556
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "FootageEditor",
+    "donorName": "button1",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 11935776,
+        "page": 879492,
+        "donor": 46868,
+        "visual": 777104,
+        "visualName": "Spr.Icon_01",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "ee260137468ad212ba99dfc2fa7c42e983fae0ee8d085b673256edc4baf4626c",
+    "outputBytes": 13258752,
+    "button": 1059976,
+    "events": [
+      1060244,
+      1060268,
+      1060292,
+      1060316,
+      1060340,
+      1060364,
+      1060388,
+      1060412,
+      1060436,
+      1060460,
+      1060484,
+      1060508,
+      1060532,
+      1060556
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "warning_overwriteFile",
+    "donorName": "option2",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 11935776,
+        "page": 876648,
+        "donor": 980672,
+        "visual": 859364,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "033c87f86c7db651c2a5bcd19676bfd49949bb153af422abe7078956f753d04d",
+    "outputBytes": 13258752,
+    "button": 1059976,
+    "events": [
+      1060248,
+      1060272,
+      1060296,
+      1060320,
+      1060344,
+      1060368,
+      1060392,
+      1060416,
+      1060440,
+      1060464,
+      1060488,
+      1060512,
+      1060536,
+      1060560
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "360StartScreen",
+    "donorName": "default",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "donor": 211128,
+        "visual": 5341112,
+        "visualName": "Text.LegalLine1",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "279710ab9e696a1c882168fa76493c01362389ff37b9e4cb44bfa68e3b184684",
+    "outputBytes": 29376512,
+    "button": 6913124,
+    "events": [
+      6913392,
+      6913416,
+      6913440,
+      6913464,
+      6913488,
+      6913512,
+      6913536,
+      6913560,
+      6913584,
+      6913608,
+      6913632,
+      6913656,
+      6913680,
+      6913704
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "Main Menu",
+    "donorName": "button2",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "donor": 210148,
+        "visual": 5422008,
+        "visualName": "Text.MainMenu_Uplay",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "fa0790bbd11d069bf25e56356e7b95b22123bd077c5f7343085ae0f8f21c76ab",
+    "outputBytes": 29376512,
+    "button": 6913124,
+    "events": [
+      6913392,
+      6913416,
+      6913440,
+      6913464,
+      6913488,
+      6913512,
+      6913536,
+      6913560,
+      6913584,
+      6913608,
+      6913632,
+      6913656,
+      6913680,
+      6913704
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "PauseMenu_PopUp",
+    "donorName": "button2",
+    "kind": "CbuttonBackPage",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 20029472,
+        "page": 5733696,
+        "donor": 6406596,
+        "visual": 5398624,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "7b2707b2886b4add6bf293e057d0dfd341f1b4a554d3a330b8ed8277b7f346d8",
+    "outputBytes": 29376512,
+    "button": 6913124,
+    "events": [
+      6913396,
+      6913420,
+      6913444,
+      6913468,
+      6913492,
+      6913516,
+      6913540,
+      6913564,
+      6913588,
+      6913612,
+      6913636,
+      6913660,
+      6913684,
+      6913708
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "Competitive_Lobby",
+    "donorName": "Text.find_public_match_title",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 14471200,
+        "page": 3904064,
+        "donor": 226244,
+        "visual": 3569964,
+        "visualName": "Text.Lobby",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "8e5ffcb3880e363dfbdbd18358117b49ba2e469c17322eb89e9c9acfe9f899d2",
+    "outputBytes": 26038272,
+    "button": 4973584,
+    "events": [
+      4973852,
+      4973876,
+      4973900,
+      4973924,
+      4973948,
+      4973972,
+      4973996,
+      4974020,
+      4974044,
+      4974068,
+      4974092,
+      4974116,
+      4974140,
+      4974164
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "Competitive_Lobby",
+    "donorName": "DummyList",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 14471200,
+        "page": 3904064,
+        "donor": 227616,
+        "visual": 3024772,
+        "visualName": "deselect_null",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "2dd03ff7197d8cdc4a51b0ff625e291bd87d6f01a20c8fab8428997d84fc235b",
+    "outputBytes": 26038272,
+    "button": 4973584,
+    "events": [
+      4973852,
+      4973876,
+      4973900,
+      4973924,
+      4973948,
+      4973972,
+      4973996,
+      4974020,
+      4974044,
+      4974068,
+      4974092,
+      4974116,
+      4974140,
+      4974164
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "leaderboards_selected",
+    "donorName": "Hor_2",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 14471200,
+        "page": 3898376,
+        "donor": 4443876,
+        "visual": 3661288,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "af360cc381e9a2b7a098ad1d87f145f51dba7f05c3e20150b7d4ae664c47253c",
+    "outputBytes": 26038272,
+    "button": 4973584,
+    "events": [
+      4973856,
+      4973880,
+      4973904,
+      4973928,
+      4973952,
+      4973976,
+      4974000,
+      4974024,
+      4974048,
+      4974072,
+      4974096,
+      4974120,
+      4974144,
+      4974168
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "vibration",
+    "donorName": "Text.VibrationOn",
+    "kind": "CbuttonBackPage",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 14471200,
+        "page": 3888896,
+        "donor": 4450676,
+        "visual": 3872692,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "e5468452b7dce315a6235f5ef72c3ec10c96c7f12f30a81f937ce71b2b1856c1",
+    "outputBytes": 26038272,
+    "button": 4973584,
+    "events": [
+      4973856,
+      4973880,
+      4973904,
+      4973928,
+      4973952,
+      4973976,
+      4974000,
+      4974024,
+      4974048,
+      4974072,
+      4974096,
+      4974120,
+      4974144,
+      4974168
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "pageName": "OnlinePass",
+    "donorName": "button1",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 2949152,
+        "page": 818992,
+        "donor": 917276,
+        "visual": 750452,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "bde153bf9dc49fe0522f8b823e4795ea94c3f6370c4e56db00e829efdd1207a4",
+    "outputBytes": 4186112,
+    "button": 993232,
+    "events": [
+      993504,
+      993528,
+      993552,
+      993576,
+      993600,
+      993624,
+      993648,
+      993672,
+      993696,
+      993720,
+      993744,
+      993768,
+      993792,
+      993816
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "pageName": "socialMedia_TwitterOrFacebook",
+    "donorName": "option1",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 2949152,
+        "page": 812040,
+        "donor": 55228,
+        "visual": 807964,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "399eaf55ab0e49f94c612ade8a0f3ceafaded0352f314432437a13d47b6b3d4e",
+    "outputBytes": 4186112,
+    "button": 993232,
+    "events": [
+      993500,
+      993524,
+      993548,
+      993572,
+      993596,
+      993620,
+      993644,
+      993668,
+      993692,
+      993716,
+      993740,
+      993764,
+      993788,
+      993812
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "pageName": "PauseMenu_Options",
+    "donorName": "button5",
+    "kind": "CButton",
+    "auxiliary": false,
+    "step": {
+      "generalControl": {
+        "sdf": 13742112,
+        "page": 1954528,
+        "donor": 105244,
+        "visual": 1838720,
+        "visualName": "Text.PauseScreen_Options_Musicvol",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "0d35d6a1e9ebd2e5b89aa1853f73004cec6b82bbe13d5d0463af1b68920f07b9",
+    "outputBytes": 16805888,
+    "button": 2450208,
+    "events": [
+      2450476,
+      2450500,
+      2450524,
+      2450548,
+      2450572,
+      2450596,
+      2450620,
+      2450644,
+      2450668,
+      2450692,
+      2450716,
+      2450740,
+      2450764,
+      2450788
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "pageName": "PauseMenu_PopUp",
+    "donorName": "Text.PauseMenu_Popup_Yes",
+    "kind": "CButton",
+    "auxiliary": true,
+    "step": {
+      "generalControl": {
+        "sdf": 13742112,
+        "page": 1956108,
+        "donor": 107792,
+        "visual": 1861156,
+        "visualName": "Text.ButtonACross",
+        "name": "V475_Control"
+      }
+    },
+    "outputSha": "ed823a04d6cdddb43eb6c4a2bc6e907c7548162300ed3ff6278db6d9d75e2f2c",
+    "outputBytes": 16805888,
+    "button": 2450208,
+    "events": [
+      2450476,
+      2450500,
+      2450524,
+      2450548,
+      2450572,
+      2450596,
+      2450620,
+      2450644,
+      2450668,
+      2450692,
+      2450716,
+      2450740,
+      2450764,
+      2450788
+    ]
+  }
+]

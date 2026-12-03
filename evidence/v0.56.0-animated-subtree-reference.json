@@ -1,0 +1,135 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sdf": 20029472,
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sourcePage": "V492_AnimatedPage",
+  "sourceOffset": 6913124,
+  "sourcePageSha": "1a8b8d2d22d4646e22cec4756b83e247a52f1167b57eb2942ece19b551971995",
+  "historicalHashes": [
+    "66a19b7b654ca13abac0748289d8c7ac386e6399103731df2958d033b572c055",
+    "30a3893786b40532776daaab7a4b17f4249d4cecad9aa0563a1de8f104d56bb1",
+    "81f0a7e57007b7c9dc2ba97c89e9de6c1a166b9be92409b6ac6f4c70791396a0",
+    "493a58276f024a30e617abf9ffbd7330943877c5a36855f1ae2a810e21e5c4da",
+    "6a37324be46def6c1430267dc861f5567159184b3f20fb2ffe74098bc4ce22fa",
+    "18825a0404836e320b5760fa998a265e00668f59b4d2fd63699f88800ea8ce14",
+    "11710a46e3255276f7f69f6b9a31cd06295e671e9939c1d33a939722b15e368c",
+    "938684ae1f43a3b07d42469fd86d1784383f469d8c0fb3b29e66a02dad5711cd",
+    "d960e09b7fcdc2fed1bfb77594be8d818ef80e94c9acef66a9f9aa43f07092cc",
+    "008072d06fb0c2f308652dc3f2b0eb74a21fd9284cc03ce0b2ad600fe1b75146",
+    "a3485981410f48c191bfcdbda9a60200e3746872f5c4cbc55deee3722a007a2a",
+    "6c6d84d79015873a068be28cc5bd9e8b359db04212bce1a16d3145b5d2ecbeee",
+    "4a2a78372ea4d27305d5c717d94a8aec8fa237baebf8fbb463353b07ad2aec89",
+    "d9279960fae5c37c0880ccfcee6f944a98cb8adee19b27014e56a76c823b95df",
+    "510a1144aca788a7fdf2dfbf074ff8d6912242fd4089f9cc628ba12e042d2125",
+    "73826a6dba953034ea64795dfe25c56949392c8c4adc4a7e0027493dffd16a8b",
+    "3ce43f253235f37fa19564e4195ed10293f3d7b946a63342d03fdb87a5115032",
+    "cc39c06d877d0daaa656690a702e2c3c9537d028c4f724a3c83001db7e8a7a14",
+    "53fac99adba4c0b5d90839b30bcedc7d8821c4d12df419966738df1bb4659efb",
+    "56d98f7ec2c79e402821244ac0fbd8c50b4007801d2ef1473b3a82054a4a2267",
+    "b380fbb43f8f0cd29744faf27b949193a74f64c6cef6c8e1c8337836417101aa",
+    "b06f2527a6ea51d06cdae3147541066bd8207c783e4351cf3ff04eb15d5eaa8b",
+    "46208666afbf63d261974a072a9f025232a4614f997a72cb9619356a4d398400",
+    "b071ccd0ebb1ea2ce0c171fcdb1dae0535a75e87f9a46030722b1dd284b03bfd",
+    "cd08b6c8d3ebf96bae3c1d96abce0df48ce7015a602e59ff22a9538f76731135",
+    "f234256f305d280aa5418e45162b4d8b66ff1155089ac8ed7d68a7fc486dfe86",
+    "1a8b8d2d22d4646e22cec4756b83e247a52f1167b57eb2942ece19b551971995"
+  ],
+  "destinationName": "V560_Destination",
+  "destinationPage": 6988744,
+  "blankSha": "38e7b293b3860d40f4855859be1f93a2e9b3850723976a5c2a5975e63f5bc063",
+  "fixtures": [
+    {
+      "sourceName": "V492_Open",
+      "sourceObject": 6915348,
+      "newName": "V560_Open",
+      "newObject": 6990968,
+      "button": 6992256,
+      "scenes": [
+        {
+          "name": "V492_Open_Select",
+          "source": 6938912,
+          "target": 6992904,
+          "tracks": 1,
+          "keys": 2
+        },
+        {
+          "name": "V492_Open_Deselect",
+          "source": 6939816,
+          "target": 6993544,
+          "tracks": 1,
+          "keys": 2
+        }
+      ],
+      "bindings": [
+        {
+          "button": 6992256,
+          "action": 1,
+          "scene": "V492_Open_Deselect"
+        },
+        {
+          "button": 6992256,
+          "action": 0,
+          "scene": "V492_Open_Select"
+        }
+      ],
+      "outputSha": "fc27a3279bb145623ec5e3f45f1812f7e344dd6204848c84223501cd83c2409f",
+      "stages": [
+        "a2b85911fb0d9eeba7ddd19762e8d138ca1a2a7b58011a02771a7c82b19518a2",
+        "ac8d7b7f37f364d87c4a5b212a20fa21ce10dee4eaebea2c1269172b28a23340",
+        "3d51eabb7a3e6384c895ac0d3a9ce411d751e5fe16d5f7ff6b2359900e20ed19",
+        "057f260d29f394c761cd7e870d0ec01a2383e627315940128f90ca0682640af9",
+        "a4603a2eb67a396cd0aa5792187eadceb5eee1c29a0b315635d78c3c62ac249b",
+        "cd4a87d548a6e58295d54007e033327a232a73ed23c39838feec02d2d802ef46",
+        "4f9d6d9c49dd922350ceb9f52c75b91754881a1e15a77c3f20f2ddd03c95cf2a",
+        "fc27a3279bb145623ec5e3f45f1812f7e344dd6204848c84223501cd83c2409f"
+      ]
+    },
+    {
+      "sourceName": "V492_Return",
+      "sourceObject": 6963480,
+      "newName": "V560_Return",
+      "newObject": 6994716,
+      "button": 6995828,
+      "scenes": [
+        {
+          "name": "V492_Return_Select",
+          "source": 6986904,
+          "target": 6996448,
+          "tracks": 1,
+          "keys": 2
+        },
+        {
+          "name": "V492_Return_Deselect",
+          "source": 6987816,
+          "target": 6997096,
+          "tracks": 1,
+          "keys": 2
+        }
+      ],
+      "bindings": [
+        {
+          "button": 6995828,
+          "action": 1,
+          "scene": "V492_Return_Deselect"
+        },
+        {
+          "button": 6995828,
+          "action": 0,
+          "scene": "V492_Return_Select"
+        }
+      ],
+      "outputSha": "a2c577af8a1e74ed539eb31eedaca2f5ea005097ae09db5e3ad32363d0661cc6",
+      "stages": [
+        "43e7999419673c79feee9251e9b5a8fbcdcfe45fba33b28c32193554f92c0e83",
+        "5881d2b19ff109995a6b0c808c24e92145ff6a2d300512c7bdf88b61f5ed66ac",
+        "389705988c07de4170b701a6835331aa577e634729ce45b63d66784d9440682a",
+        "855262ff0e3fd255d2b76bf105cf5d6d39e4f7df454d62caf2bc2d20d26a0a6f",
+        "f006ab3477fa7f9760ee5fb467c66a42cbe720496f24b4ea9022b3ea66dd4ea1",
+        "4a97217803af048df91c151093007cde3092898c24e0e084f6808f43066637b0",
+        "f3560e8b4d35410ac5230fb230d749ebf615f72d96b747b5e8910e8066344894",
+        "a2c577af8a1e74ed539eb31eedaca2f5ea005097ae09db5e3ad32363d0661cc6"
+      ]
+    }
+  ],
+  "outputSha": "a2c577af8a1e74ed539eb31eedaca2f5ea005097ae09db5e3ad32363d0661cc6"
+}

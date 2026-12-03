@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "name": "Main Menu pageIn complete trace",
+      "pass": true,
+      "calls": 5,
+      "visibility": [
+        {
+          "object": 5422640,
+          "name": "Text.Split_Screen",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "MediaSelect showArrows trace",
+      "pass": true,
+      "calls": 10,
+      "visibility": 4,
+      "texts": 1
+    },
+    {
+      "name": "Main Menu start with explicit retail dev flag completes bounded model",
+      "pass": true,
+      "calls": 42,
+      "buttonStates": [
+        {
+          "button": 210148,
+          "name": "button2",
+          "list": "Button list",
+          "enabled": false
+        },
+        {
+          "button": 210540,
+          "name": "button9",
+          "list": "Button list",
+          "enabled": false
+        }
+      ],
+      "sceneStops": [
+        "button1_deselect",
+        "button2_deselect",
+        "button4_deselect",
+        "button5_deselect",
+        "button7_deselect",
+        "button8_deselect"
+      ]
+    },
+    {
+      "name": "Unspecified live selection stops without committing",
+      "pass": true,
+      "error": "0x188a54: Explicit current-button index required"
+    },
+    {
+      "name": "Explicit current-button index produces one-based saved index",
+      "pass": true,
+      "effects": [
+        {
+          "name": "prevPageMenuIndex",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "name": "Original vs queued sound-event trace",
+      "pass": true,
+      "original": {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_select"
+        ]
+      },
+      "modified": {
+        "name": "PlaySoundEvent",
+        "args": [
+          1,
+          "Menu_move"
+        ]
+      },
+      "originalCompleted": false,
+      "modifiedCompleted": false
+    },
+    {
+      "name": "No original file mutation",
+      "pass": true
+    },
+    {
+      "name": "Fixture cannot override selected scope",
+      "pass": true
+    },
+    {
+      "name": "Invalid action identity rejected",
+      "pass": true
+    }
+  ]
+}

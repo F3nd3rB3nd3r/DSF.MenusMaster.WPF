@@ -1,0 +1,435 @@
+{
+  "source": "GUI_FrontEnd(10).fchunk",
+  "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "scope": "Independent little-endian relocation/class table, object flag and scene membership check; not managed execution or framebuffer verification",
+  "pages": [
+    {
+      "page": "Main Menu",
+      "objects": 65,
+      "main_members": 39,
+      "main_eligible": 24,
+      "stored_flags_eligible_without_transitions": 0,
+      "excluded_from_main": [
+        {
+          "object": "0x42f0e4",
+          "name": "Curs",
+          "class": "CObjectCursor"
+        },
+        {
+          "object": "0x432854",
+          "name": "SplitScreenToggleHolder",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432900",
+          "name": "button6_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x4329ac",
+          "name": "button6_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432a58",
+          "name": "button3_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432b04",
+          "name": "button3_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432bb0",
+          "name": "button4_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432c5c",
+          "name": "button4_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432d08",
+          "name": "button5_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432db4",
+          "name": "button5_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432e60",
+          "name": "King_Null",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432f0c",
+          "name": "button2_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x432fb8",
+          "name": "button2_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x433064",
+          "name": "button1_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x433110",
+          "name": "button1_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x4331bc",
+          "name": "Null_deselected",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x433268",
+          "name": "null_selected",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x47ca14",
+          "name": "button3_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cae8",
+          "name": "button3_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cbbc",
+          "name": "button4_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cc90",
+          "name": "button4_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cd64",
+          "name": "button5_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47ce38",
+          "name": "button5_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cf0c",
+          "name": "button2_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47cfe0",
+          "name": "button2_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47d188",
+          "name": "button1_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47d25c",
+          "name": "button1_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47d330",
+          "name": "deselected",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x47d404",
+          "name": "selected",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x489c6c",
+          "name": "transition_main",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x489d40",
+          "name": "button6_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x489e14",
+          "name": "button6_select",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x4a4c9c",
+          "name": "masking_square_straight_1",
+          "class": "CObjectSprite"
+        },
+        {
+          "object": "0x4a4d60",
+          "name": "masking_square_straight_2",
+          "class": "CObjectSprite"
+        },
+        {
+          "object": "0x4a4e24",
+          "name": "masking_square_angle_1",
+          "class": "CObjectSprite"
+        },
+        {
+          "object": "0x4a4ee8",
+          "name": "masking_square_angle_2",
+          "class": "CObjectSprite"
+        },
+        {
+          "object": "0x52bbb8",
+          "name": "Text.MainMenu_Uplay",
+          "class": "CObjectText"
+        },
+        {
+          "object": "0x52be30",
+          "name": "Text.Split_Screen",
+          "class": "CObjectText"
+        },
+        {
+          "object": "0x52c45c",
+          "name": "Text.MainMenu_Link",
+          "class": "CObjectText"
+        },
+        {
+          "object": "0x52c598",
+          "name": "Text.MainMenu_XboxLiveParty",
+          "class": "CObjectText"
+        },
+        {
+          "object": "0x573258",
+          "name": "mask1_transition",
+          "class": "CObjectZone3D"
+        }
+      ],
+      "selection_events": [
+        {
+          "button": "button1",
+          "scene": "0x5a6480",
+          "added": [
+            {
+              "object": "0x47d25c",
+              "name": "button1_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button2",
+          "scene": "0x5a5fc0",
+          "added": [
+            {
+              "object": "0x47cf0c",
+              "name": "button2_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button4",
+          "scene": "0x5a5e90",
+          "added": [
+            {
+              "object": "0x47ca14",
+              "name": "button3_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button5",
+          "scene": "0x5a5d60",
+          "added": [
+            {
+              "object": "0x47cc90",
+              "name": "button4_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button7",
+          "scene": "0x5a5c30",
+          "added": [
+            {
+              "object": "0x47cd64",
+              "name": "button5_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button8",
+          "scene": "0x5a5b00",
+          "added": [
+            {
+              "object": "0x489e14",
+              "name": "button6_select",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        },
+        {
+          "button": "button9",
+          "scene": "0x5a53e0",
+          "added": [
+            {
+              "object": "0x47d404",
+              "name": "selected",
+              "class": "CObjectMesh2D"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": "PC_Settings_Audio",
+      "objects": 86,
+      "main_members": 76,
+      "main_eligible": 61,
+      "stored_flags_eligible_without_transitions": 0,
+      "excluded_from_main": [
+        {
+          "object": "0x436ad8",
+          "name": "musicVol",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436b84",
+          "name": "gameVol",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436c30",
+          "name": "speechVol",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436cdc",
+          "name": "engineVol",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436d88",
+          "name": "Text.PauseMenu_Options_FXvol_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436e34",
+          "name": "Text.PauseMenu_Options_FXvol_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436ee0",
+          "name": "Text.PauseMenu_Options_Enginevol_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x436f8c",
+          "name": "Text.PauseMenu_Options_Enginevol_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x437038",
+          "name": "Text.PauseMenu_Options_Musicvol_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x4370e4",
+          "name": "Text.PauseMenu_Options_Musicvol_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x437190",
+          "name": "Text.PauseMenu_Options_Speechvol_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x43723c",
+          "name": "Text.PauseMenu_Options_Speechvol_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x4372e8",
+          "name": "button6_null_deselect",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x437394",
+          "name": "button6_null_select",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x437440",
+          "name": "King_Null",
+          "class": "CObjectEmpty2D"
+        },
+        {
+          "object": "0x491978",
+          "name": "select3",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491a4c",
+          "name": "deselect3",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491b20",
+          "name": "select4",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491bf4",
+          "name": "deselect4",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491cc8",
+          "name": "select2",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491d9c",
+          "name": "deselect2",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491e70",
+          "name": "select1",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x491f44",
+          "name": "deselect1",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x492adc",
+          "name": "back_deselect",
+          "class": "CObjectMesh2D"
+        },
+        {
+          "object": "0x492bb0",
+          "name": "back_select",
+          "class": "CObjectMesh2D"
+        }
+      ],
+      "selection_events": []
+    }
+  ]
+}

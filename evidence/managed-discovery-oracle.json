@@ -1,0 +1,13 @@
+{
+  "scope": "JavaScript discovery reference checks; managed discovery not executed",
+  "cases": [
+    "unique five dependencies",
+    "nonrecursive ignores nested duplicate",
+    "duplicate localization rejected",
+    "same-size wrong hash excluded",
+    "duplicate authenticated shader excluded",
+    "missing required reported",
+    "suffix normalization"
+  ],
+  "passed": 7
+}

@@ -1,0 +1,145 @@
+{
+  "version": "0.43.0",
+  "baseline": "0.42.0",
+  "baselineFiles": 632,
+  "baselineFilesPreserved": 632,
+  "changedBaselineFiles": [
+    "Directory.Build.props",
+    "Editor/ManagedWorkspace.cs",
+    "Editor/ManagedWorkspaceViewport.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "newFiles": [
+    "Core/WorkspaceLogic.cs",
+    "Editor/WorkspaceLogicPane.cs",
+    "README_WPF_v0.43.0.md",
+    "Tests/WorkspaceLogicTests.cs",
+    "evidence/v0.43.0-logic-audit.json",
+    "evidence/v0.43.0-verification.json"
+  ],
+  "repositoryFiles": 638,
+  "nativeUnchanged": true,
+  "scriptRuntimeFiles": [],
+  "independentAudit": {
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "blocks": 2,
+        "pages": 37,
+        "buttons": 84,
+        "boundVisuals": 41,
+        "commandEvents": 1176,
+        "eventsWithCommandHeader": 145,
+        "eventCommandItems": 454,
+        "directLinks": 1,
+        "resolvedDirectLinks": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "blocks": 2,
+        "pages": 92,
+        "buttons": 400,
+        "boundVisuals": 319,
+        "commandEvents": 5600,
+        "eventsWithCommandHeader": 1007,
+        "eventCommandItems": 2479,
+        "directLinks": 55,
+        "resolvedDirectLinks": 30
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "blocks": 3,
+        "pages": 74,
+        "buttons": 467,
+        "boundVisuals": 362,
+        "commandEvents": 6538,
+        "eventsWithCommandHeader": 1287,
+        "eventCommandItems": 4218,
+        "directLinks": 68,
+        "resolvedDirectLinks": 39
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "blocks": 2,
+        "pages": 34,
+        "buttons": 51,
+        "boundVisuals": 39,
+        "commandEvents": 714,
+        "eventsWithCommandHeader": 147,
+        "eventCommandItems": 473
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "blocks": 2,
+        "pages": 41,
+        "buttons": 250,
+        "boundVisuals": 180,
+        "commandEvents": 3500,
+        "eventsWithCommandHeader": 565,
+        "eventCommandItems": 1487,
+        "directLinks": 21,
+        "resolvedDirectLinks": 18
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "blocks": 1,
+        "pages": 19,
+        "buttons": 86,
+        "boundVisuals": 76,
+        "commandEvents": 1204,
+        "eventsWithCommandHeader": 258,
+        "eventCommandItems": 621,
+        "directLinks": 1,
+        "resolvedDirectLinks": 0
+      }
+    ],
+    "total": {
+      "blocks": 12,
+      "pages": 297,
+      "buttons": 1338,
+      "boundVisuals": 1017,
+      "commandEvents": 18732,
+      "eventsWithCommandHeader": 3409,
+      "eventCommandItems": 9732,
+      "directLinks": 146,
+      "resolvedDirectLinks": 88
+    },
+    "retargetReferences": [
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha256": "b88a25b04e7cec3244ee089765d6d3e9765e4261f581ad422c3679b1026544ba"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha256": "de2b641814d10a3cd55ab6fece46c4658f1ab33b03d87dcfe47efc740457ae8f"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha256": "cf0cff8806b1c239e593474cec39140744557f49d09cc11cfc375d205777134d"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha256": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha256": "b2f1d05ca85578805afbf2b800386878454f28ed24a31aef234611f41d6d9f57"
+      }
+    ],
+    "eventReferences": [
+      "936ae351af183270b7c844b91c530d96ec606d37c18d413e935f2bf59443a9d0",
+      "e1753e82598b55dbbb40f83a19b6cb87dfd02e1499e428000e858f75b2a82d95",
+      "e859030984b5880703868fe1a59f72083ad1af978caf29c20c238c21da872f1d"
+    ]
+  },
+  "retargetReferenceHashesMatched": 5,
+  "eventReferenceHashesMatched": 3,
+  "managedAcceptanceGroups": 92,
+  "dotnetSdkAvailable": false,
+  "managedCompilation": "not executed",
+  "managedAcceptance": "not executed",
+  "wpfValidation": "not executed",
+  "gpuValidation": "not executed",
+  "inGameValidation": "not executed"
+}

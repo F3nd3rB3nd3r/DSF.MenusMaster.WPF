@@ -1,0 +1,777 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "generated-page-two-buttons-sound-and-reuse",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V039_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "57663007d036164f3fa62e94cf12e7ec0ab45c63a66d9d258fcc48a50c12957c",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_Second"
+          }
+        },
+        "sourceSha": "57663007d036164f3fa62e94cf12e7ec0ab45c63a66d9d258fcc48a50c12957c",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V039_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "a7f31262ad9a0a15cc477d2ff377289ab66278a4e02e90568bb52934e811d825",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_First",
+            "name": "V039_Label"
+          }
+        },
+        "sourceSha": "a7f31262ad9a0a15cc477d2ff377289ab66278a4e02e90568bb52934e811d825",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6913124,
+        "destinationName": "V039_First",
+        "name": "V039_Label",
+        "newObject": 6917516,
+        "previousObjects": 0,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6918524
+        ],
+        "priorHolders": 556,
+        "newHolders": [
+          6918564
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 24,
+        "outputSha": "87bea96f965ef2631b0e440661bfb17ba8d9bd4470f0768d95ebe2fb90029fda",
+        "outputBytes": 29380608,
+        "addedPayload": 1432,
+        "addedRelocations": 81,
+        "addedClasses": 18,
+        "changedOriginalWords": 25
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_First",
+            "name": "V039_Label2"
+          }
+        },
+        "sourceSha": "87bea96f965ef2631b0e440661bfb17ba8d9bd4470f0768d95ebe2fb90029fda",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6913124,
+        "destinationName": "V039_First",
+        "name": "V039_Label2",
+        "newObject": 6918948,
+        "previousObjects": 1,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 1,
+        "newAnimators": [
+          6919980
+        ],
+        "priorHolders": 557,
+        "newHolders": [
+          6920020
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 24,
+        "outputSha": "f8202051fd2628a4e58ded5458f574440e486588010fe3078055d3f4f6f13663",
+        "outputBytes": 29380608,
+        "addedPayload": 1460,
+        "addedRelocations": 76,
+        "addedClasses": 18,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_Second",
+            "name": "V039_Label3"
+          }
+        },
+        "sourceSha": "f8202051fd2628a4e58ded5458f574440e486588010fe3078055d3f4f6f13663",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6915316,
+        "destinationName": "V039_Second",
+        "name": "V039_Label3",
+        "newObject": 6920408,
+        "previousObjects": 0,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6921416
+        ],
+        "priorHolders": 558,
+        "newHolders": [
+          6921456
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 24,
+        "outputSha": "a06e1820858388906a7241a307216b4f1752d06be258c96c6b05165987b03bfc",
+        "outputBytes": 29384704,
+        "addedPayload": 1432,
+        "addedRelocations": 81,
+        "addedClasses": 18,
+        "changedOriginalWords": 25
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_First",
+            "op": "firstNavigationButton",
+            "donorPage": "Main Menu",
+            "donor": "button5",
+            "visual": "V039_Label",
+            "name": "V039_Enter",
+            "destination": "V039_Second"
+          }
+        },
+        "sourceSha": "a06e1820858388906a7241a307216b4f1752d06be258c96c6b05165987b03bfc",
+        "page": 6913124,
+        "pageName": "V039_First",
+        "donorPage": 5720740,
+        "donorPageName": "Main Menu",
+        "donor": 6416036,
+        "donorName": "button5",
+        "visual": 6917516,
+        "visualName": "V039_Label",
+        "visualClass": "CObjectText",
+        "name": "V039_Enter",
+        "destination": 6915316,
+        "destinationName": "V039_Second",
+        "button": 6922044,
+        "list": 6921840,
+        "zoneCategory": 1,
+        "listName": "Button list",
+        "auxiliary": true,
+        "eventCount": 14,
+        "outputSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+        "outputBytes": 29384704,
+        "addedPayload": 1172,
+        "addedRelocations": 57,
+        "addedClasses": 15,
+        "changedOriginalWords": 4
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_First",
+            "op": "seedPageSoundEvent",
+            "button": "V039_Enter",
+            "eventId": 2,
+            "donorPage": "Main Menu",
+            "donor": "event:6478384:0x18d964"
+          }
+        },
+        "sourceSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+        "outputSha": "7a63b48b1b0393cb518f0821c63ff7f16197a7f2c7c06f688f2fff134730a4cb",
+        "outputBytes": 29384704,
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6922044,
+        "eventId": 2,
+        "event": 6922600,
+        "donor": "event:6478384:0x18d964",
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newItem": 6923012,
+        "newExpression": 6923028,
+        "newRecord": "event:6922600:0x69a304",
+        "header": 6923104,
+        "append": false,
+        "addedPayload": 112
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_First",
+            "op": "navigationButton",
+            "donor": "V039_Enter",
+            "visual": "V039_Label2",
+            "name": "V039_Back",
+            "destination": "Main Menu"
+          }
+        },
+        "file": "current.fchunk",
+        "sourceSha": "7a63b48b1b0393cb518f0821c63ff7f16197a7f2c7c06f688f2fff134730a4cb",
+        "outputSha": "82117c3d500ee9f8c221ba9ab562e35d4dd61ecab54195bfae9421c379638dba",
+        "outputBytes": 29388800,
+        "sdf": 20029472,
+        "page": 6913124,
+        "pageName": "V039_First",
+        "donor": 6922044,
+        "donorName": "V039_Enter",
+        "visual": 6918948,
+        "visualName": "V039_Label2",
+        "visualClass": "CObjectText",
+        "name": "V039_Back",
+        "destination": 5720740,
+        "destinationName": "Main Menu",
+        "button": 6923124,
+        "eventCount": 14,
+        "auxiliary": true,
+        "buttonCount": 2,
+        "addedPayload": 972,
+        "changedOriginalWords": 4,
+        "addedClass": 15,
+        "addedRelocations": 49
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_Second",
+            "op": "firstNavigationButton",
+            "donorPage": "V039_First",
+            "donor": "V039_Enter",
+            "visual": "V039_Label3",
+            "name": "V039_Return",
+            "destination": "V039_First"
+          }
+        },
+        "sourceSha": "82117c3d500ee9f8c221ba9ab562e35d4dd61ecab54195bfae9421c379638dba",
+        "page": 6915316,
+        "pageName": "V039_Second",
+        "donorPage": 6913124,
+        "donorPageName": "V039_First",
+        "donor": 6922044,
+        "donorName": "V039_Enter",
+        "visual": 6920408,
+        "visualName": "V039_Label3",
+        "visualClass": "CObjectText",
+        "name": "V039_Return",
+        "destination": 6913124,
+        "destinationName": "V039_First",
+        "button": 6924300,
+        "list": 6924096,
+        "zoneCategory": 1,
+        "listName": "Button list",
+        "auxiliary": true,
+        "eventCount": 14,
+        "outputSha": "a46eb106a46cda3152b6948b347f960fc6af50eb6d1de0ed1f7cb9fbd38983c2",
+        "outputBytes": 29388800,
+        "addedPayload": 1172,
+        "addedRelocations": 57,
+        "addedClasses": 15,
+        "changedOriginalWords": 4
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_First",
+            "name": "V039_Label4"
+          }
+        },
+        "sourceSha": "a46eb106a46cda3152b6948b347f960fc6af50eb6d1de0ed1f7cb9fbd38983c2",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6913124,
+        "destinationName": "V039_First",
+        "name": "V039_Label4",
+        "newObject": 6925268,
+        "previousObjects": 2,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 2,
+        "newAnimators": [
+          6926324
+        ],
+        "priorHolders": 559,
+        "newHolders": [
+          6926364
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 6,
+        "privateAllocations": 24,
+        "outputSha": "704d31a159cf6d01f80a6987adbef5ec8c53e23665fa979e55fa44a73d773681",
+        "outputBytes": 29388800,
+        "addedPayload": 1488,
+        "addedRelocations": 76,
+        "addedClasses": 18,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_First",
+            "op": "navigationButton",
+            "donor": "V039_Enter",
+            "visual": "V039_Label4",
+            "name": "V039_ThirdLink",
+            "destination": "V039_Second"
+          }
+        },
+        "file": "current.fchunk",
+        "sourceSha": "704d31a159cf6d01f80a6987adbef5ec8c53e23665fa979e55fa44a73d773681",
+        "outputSha": "3dda2092e70725db7ec08e81202c5700434a6eebe0f939b8b679a914e0a7dfc8",
+        "outputBytes": 29392896,
+        "sdf": 20029472,
+        "page": 6913124,
+        "pageName": "V039_First",
+        "donor": 6922044,
+        "donorName": "V039_Enter",
+        "visual": 6925268,
+        "visualName": "V039_Label4",
+        "visualClass": "CObjectText",
+        "name": "V039_ThirdLink",
+        "destination": 6915316,
+        "destinationName": "V039_Second",
+        "button": 6926756,
+        "eventCount": 14,
+        "auxiliary": true,
+        "buttonCount": 3,
+        "addedPayload": 984,
+        "changedOriginalWords": 4,
+        "addedClass": 15,
+        "addedRelocations": 49
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "V039_First"
+          }
+        },
+        "sourceSha": "3dda2092e70725db7ec08e81202c5700434a6eebe0f939b8b679a914e0a7dfc8",
+        "outputSha": "6b4346541675100ad700abf60f3f7c022d81c496024eea8ff1d9615f925beaad",
+        "outputBytes": 29392896,
+        "button": 6416036,
+        "destinationName": "V039_First"
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "mesh-mode-zero",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_Mesh"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V039_Mesh",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "8f722a77c32880c11bdb65ff8139c78bf9dedf1fd727e5c50b8f754e0874f1ce",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "UniqueKey_Success",
+            "op": "copyToPage",
+            "object": "popup_panel_NEW",
+            "destination": "V039_Mesh",
+            "name": "V039_Panel"
+          }
+        },
+        "sourceSha": "8f722a77c32880c11bdb65ff8139c78bf9dedf1fd727e5c50b8f754e0874f1ce",
+        "page": 5733064,
+        "pageName": "UniqueKey_Success",
+        "object": 4864848,
+        "objectName": "popup_panel_NEW",
+        "destination": 6913124,
+        "destinationName": "V039_Mesh",
+        "name": "V039_Panel",
+        "newObject": 6915316,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 0,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6916024
+        ],
+        "priorHolders": 556,
+        "newHolders": [
+          6916064
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 51.5,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 26,
+        "outputSha": "a6e2e34a19893047fdd5993ca4325172b20500318ddf6d7c92d383d836c283f8",
+        "outputBytes": 29376512,
+        "addedPayload": 900,
+        "addedRelocations": 57,
+        "addedClasses": 17,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_Mesh",
+            "op": "firstNavigationButton",
+            "donorPage": "BonusContent",
+            "donor": "button2",
+            "visual": "V039_Panel",
+            "name": "V039_MeshLink",
+            "destination": "BonusContent"
+          }
+        },
+        "sourceSha": "a6e2e34a19893047fdd5993ca4325172b20500318ddf6d7c92d383d836c283f8",
+        "page": 6913124,
+        "pageName": "V039_Mesh",
+        "donorPage": 5742228,
+        "donorPageName": "BonusContent",
+        "donor": 6412432,
+        "donorName": "button2",
+        "visual": 6915316,
+        "visualName": "V039_Panel",
+        "visualClass": "CObjectMesh2D",
+        "name": "V039_MeshLink",
+        "destination": 5742228,
+        "destinationName": "BonusContent",
+        "button": 6916420,
+        "list": 6916216,
+        "zoneCategory": 1,
+        "listName": "Button list",
+        "auxiliary": false,
+        "eventCount": 14,
+        "outputSha": "d28290127d13f16e4eeadbfd854de69408365e6cf2c8cf3bf9979e2c458f73dc",
+        "outputBytes": 29380608,
+        "addedPayload": 848,
+        "addedRelocations": 54,
+        "addedClasses": 15,
+        "changedOriginalWords": 2
+      }
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "block": 1,
+    "name": "existing-page-mode-zero",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options_Controls_Presets",
+            "op": "copyToPage",
+            "object": "Text.ControlPresets_Title",
+            "destination": "PC_DeviceLostPage",
+            "name": "V039_Title"
+          }
+        },
+        "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "page": 1954844,
+        "pageName": "PauseMenu_Options_Controls_Presets",
+        "object": 1843144,
+        "objectName": "Text.ControlPresets_Title",
+        "destination": 1956740,
+        "destinationName": "PC_DeviceLostPage",
+        "name": "V039_Title",
+        "newObject": 2450208,
+        "previousObjects": 0,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 9,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 0,
+        "newAnimators": [
+          2451356
+        ],
+        "priorHolders": 130,
+        "newHolders": [
+          2451396
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 15.5,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 24,
+        "outputSha": "14fe54172d3cab6053c1f5dea594992210b1b0a487deb1db67cc36c8846fa550",
+        "outputBytes": 16805888,
+        "addedPayload": 1348,
+        "addedRelocations": 75,
+        "addedClasses": 18,
+        "changedOriginalWords": 25
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PC_DeviceLostPage",
+            "op": "firstNavigationButton",
+            "donorPage": "PauseMenu_Options",
+            "donor": "button1",
+            "visual": "V039_Title",
+            "name": "V039_SingleLink",
+            "destination": "PauseMenu_Options"
+          }
+        },
+        "sourceSha": "14fe54172d3cab6053c1f5dea594992210b1b0a487deb1db67cc36c8846fa550",
+        "page": 1956740,
+        "pageName": "PC_DeviceLostPage",
+        "donorPage": 1954528,
+        "donorPageName": "PauseMenu_Options",
+        "donor": 2221208,
+        "donorName": "button1",
+        "visual": 2450208,
+        "visualName": "V039_Title",
+        "visualClass": "CObjectText",
+        "name": "V039_SingleLink",
+        "destination": 1954528,
+        "destinationName": "PauseMenu_Options",
+        "button": 2451760,
+        "list": 2451556,
+        "zoneCategory": 1,
+        "listName": "Button list",
+        "auxiliary": false,
+        "eventCount": 14,
+        "outputSha": "07c053c07feb14a628bf46782b6ca703a8a35dc01caf0a125733b75a727a5fb0",
+        "outputBytes": 16805888,
+        "addedPayload": 852,
+        "addedRelocations": 54,
+        "addedClasses": 15,
+        "changedOriginalWords": 2
+      }
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "block": 1,
+    "name": "sprite-first",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ReplayMovieViewer",
+            "op": "firstNavigationButton",
+            "donorPage": "FootageEditor",
+            "donor": "button3",
+            "visual": "Spr.Replay_tint (2)",
+            "name": "V039_SpriteLink",
+            "destination": "FootageEditor"
+          }
+        },
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "page": 874120,
+        "pageName": "ReplayMovieViewer",
+        "donorPage": 879492,
+        "donorPageName": "FootageEditor",
+        "donor": 980872,
+        "donorName": "button3",
+        "visual": 801800,
+        "visualName": "Spr.Replay_tint (2)",
+        "visualClass": "CObjectSprite",
+        "name": "V039_SpriteLink",
+        "destination": 879492,
+        "destinationName": "FootageEditor",
+        "button": 1060184,
+        "list": 1059976,
+        "zoneCategory": 0,
+        "listName": "widgetButtons",
+        "auxiliary": false,
+        "eventCount": 14,
+        "outputSha": "a38dbf71497e49b7526cbbf668b7258565877d0eb3aac1e0de6b6345bf194027",
+        "outputBytes": 13258752,
+        "addedPayload": 852,
+        "addedRelocations": 54,
+        "addedClasses": 15,
+        "changedOriginalWords": 2
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "block": 1,
+    "name": "empty2d-first",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ControllerOverlays_Presets",
+            "op": "firstNavigationButton",
+            "donorPage": "icon_select",
+            "donor": "HorizontalEmpty",
+            "visual": "HolderMain",
+            "name": "V039_GroupLink",
+            "destination": "icon_select"
+          }
+        },
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "page": 3903432,
+        "pageName": "ControllerOverlays_Presets",
+        "donorPage": 3897744,
+        "donorPageName": "icon_select",
+        "donor": 4456800,
+        "donorName": "HorizontalEmpty",
+        "visual": 3025460,
+        "visualName": "HolderMain",
+        "visualClass": "CObjectEmpty2D",
+        "name": "V039_GroupLink",
+        "destination": 3897744,
+        "destinationName": "icon_select",
+        "button": 4973792,
+        "list": 4973584,
+        "zoneCategory": 0,
+        "listName": "HorizontalEmpty",
+        "auxiliary": false,
+        "eventCount": 14,
+        "outputSha": "df530716a995df640e8e8a5541648113cc86c646926011fccb7a1dafaeea9fa3",
+        "outputBytes": 26038272,
+        "addedPayload": 848,
+        "addedRelocations": 54,
+        "addedClasses": 15,
+        "changedOriginalWords": 2
+      }
+    ]
+  }
+]

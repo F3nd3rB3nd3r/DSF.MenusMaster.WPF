@@ -1,0 +1,700 @@
+{
+  "scope": "AD managed numeric scene/zone/layer/activation source implementation",
+  "baseline": "DSF_MenusMaster_WPF_Managed_Render_Preparation_Update.zip",
+  "sourceImplementation": {
+    "newCore": [
+      "Core/RenderScenes.cs",
+      "Core/SceneActivation.cs"
+    ],
+    "newUI": "ManagedPreview options",
+    "productionBackendChanged": false,
+    "nativeRendererChanged": false
+  },
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha256": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pages": 37,
+      "structuralSchedules": 37,
+      "fullyResolvedSchedules": 35,
+      "zones": 25,
+      "unmatched": 4,
+      "cameraEvents": 1,
+      "drawEntries": 2721,
+      "producerEntries": 83,
+      "consumerEntries": 129,
+      "scenes": 565,
+      "tracks": 12085,
+      "animatedTracks": 9749,
+      "keys": 38204,
+      "omittedTracks": 2283,
+      "frameSamples": 1533,
+      "sampleValues": 34205
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pages": 92,
+      "structuralSchedules": 92,
+      "fullyResolvedSchedules": 91,
+      "zones": 23,
+      "unmatched": 1,
+      "cameraEvents": 7,
+      "drawEntries": 2750,
+      "producerEntries": 41,
+      "consumerEntries": 184,
+      "scenes": 496,
+      "tracks": 3932,
+      "animatedTracks": 1326,
+      "keys": 3393,
+      "omittedTracks": 2889,
+      "frameSamples": 1338,
+      "sampleValues": 8124
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pages": 74,
+      "structuralSchedules": 73,
+      "fullyResolvedSchedules": 71,
+      "zones": 52,
+      "unmatched": 4,
+      "cameraEvents": 2,
+      "drawEntries": 7291,
+      "producerEntries": 191,
+      "consumerEntries": 239,
+      "scenes": 1376,
+      "tracks": 22838,
+      "animatedTracks": 20001,
+      "keys": 69753,
+      "omittedTracks": 2346,
+      "frameSamples": 3930,
+      "sampleValues": 67868
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha256": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pages": 34,
+      "structuralSchedules": 34,
+      "fullyResolvedSchedules": 33,
+      "zones": 1,
+      "unmatched": 1,
+      "cameraEvents": 0,
+      "drawEntries": 534,
+      "producerEntries": 2,
+      "consumerEntries": 3,
+      "scenes": 120,
+      "tracks": 1037,
+      "animatedTracks": 529,
+      "keys": 1294,
+      "omittedTracks": 417,
+      "frameSamples": 298,
+      "sampleValues": 2937
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha256": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pages": 41,
+      "structuralSchedules": 41,
+      "fullyResolvedSchedules": 39,
+      "zones": 37,
+      "unmatched": 4,
+      "cameraEvents": 1,
+      "drawEntries": 3554,
+      "producerEntries": 86,
+      "consumerEntries": 141,
+      "scenes": 774,
+      "tracks": 11775,
+      "animatedTracks": 9910,
+      "keys": 38718,
+      "omittedTracks": 1913,
+      "frameSamples": 2176,
+      "sampleValues": 34787
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha256": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pages": 19,
+      "structuralSchedules": 19,
+      "fullyResolvedSchedules": 19,
+      "zones": 0,
+      "unmatched": 0,
+      "cameraEvents": 2,
+      "drawEntries": 528,
+      "producerEntries": 0,
+      "consumerEntries": 0,
+      "scenes": 58,
+      "tracks": 853,
+      "animatedTracks": 408,
+      "keys": 1169,
+      "omittedTracks": 726,
+      "frameSamples": 156,
+      "sampleValues": 2133
+    }
+  ],
+  "sceneTotals": {
+    "pages": 297,
+    "structuralSchedules": 296,
+    "fullyResolvedSchedules": 288,
+    "zones": 138,
+    "unmatched": 14,
+    "cameraEvents": 13,
+    "drawEntries": 17378,
+    "producerEntries": 403,
+    "consumerEntries": 696,
+    "scenes": 3389,
+    "tracks": 52520,
+    "animatedTracks": 41923,
+    "keys": 152531,
+    "omittedTracks": 10574,
+    "frameSamples": 9431,
+    "sampleValues": 150054
+  },
+  "independentSceneAudit": {
+    "scope": "independent binary scene, track, key and schedule audit",
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "pages": 37,
+        "scenes": 565,
+        "omitted_tracks": 2283,
+        "tracks": 12085,
+        "keys": 38204,
+        "scheduled_events": 2722,
+        "mask_zones": 25,
+        "unmatched": 4,
+        "unsupported_pages": 0
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "pages": 92,
+        "scenes": 496,
+        "omitted_tracks": 2889,
+        "tracks": 3932,
+        "keys": 3393,
+        "scheduled_events": 2757,
+        "mask_zones": 23,
+        "unmatched": 1,
+        "unsupported_pages": 0
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "pages": 74,
+        "scenes": 1376,
+        "omitted_tracks": 2346,
+        "tracks": 22838,
+        "keys": 69753,
+        "scheduled_events": 7293,
+        "mask_zones": 52,
+        "unmatched": 4,
+        "unsupported_pages": 1
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "pages": 34,
+        "scenes": 120,
+        "omitted_tracks": 417,
+        "tracks": 1037,
+        "keys": 1294,
+        "scheduled_events": 534,
+        "mask_zones": 1,
+        "unmatched": 1,
+        "unsupported_pages": 0
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "pages": 41,
+        "scenes": 774,
+        "omitted_tracks": 1913,
+        "tracks": 11775,
+        "keys": 38718,
+        "scheduled_events": 3555,
+        "mask_zones": 37,
+        "unmatched": 4,
+        "unsupported_pages": 0
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "pages": 19,
+        "scenes": 58,
+        "omitted_tracks": 726,
+        "tracks": 853,
+        "keys": 1169,
+        "scheduled_events": 530,
+        "mask_zones": 0,
+        "unmatched": 0,
+        "unsupported_pages": 0
+      }
+    ],
+    "csharpExecuted": false,
+    "totals": {
+      "pages": 297,
+      "scenes": 3389,
+      "omitted_tracks": 10574,
+      "tracks": 52520,
+      "keys": 152531,
+      "scheduled_events": 17391,
+      "mask_zones": 138,
+      "unmatched": 14,
+      "unsupported_pages": 1
+    }
+  },
+  "independentEnvelopeAudit": {
+    "sceneSamples": 9431,
+    "realSampleValues": 150054,
+    "syntheticTracks": 45,
+    "syntheticValues": 502,
+    "csharpExecuted": false,
+    "method": "independent Python Hermite and B\u00e9zier evaluation compared to JS oracle"
+  },
+  "activationReference": {
+    "pages": 297,
+    "eligibleScenes": 3384,
+    "selectedScenes": 523,
+    "twoSceneCases": 226,
+    "deactivations": 523,
+    "combinedValues": 8888,
+    "conflicts": 50,
+    "unresolved": 0
+  },
+  "independentActivationAudit": {
+    "scope": "independent raw membership, activation and deactivation state hashes",
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "activated_states": 37,
+        "deactivated_states": 64,
+        "pages": 37
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "activated_states": 92,
+        "deactivated_states": 163,
+        "pages": 92
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "activated_states": 74,
+        "deactivated_states": 136,
+        "pages": 74
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "activated_states": 34,
+        "deactivated_states": 59,
+        "pages": 34
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "activated_states": 41,
+        "deactivated_states": 70,
+        "pages": 41
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "activated_states": 19,
+        "deactivated_states": 31,
+        "pages": 19
+      }
+    ],
+    "csharpExecuted": false,
+    "totals": {
+      "activated_states": 297,
+      "deactivated_states": 523,
+      "pages": 297
+    }
+  },
+  "referencePackets": {
+    "cases": 18,
+    "pages": 9,
+    "drawPackets": 1946,
+    "vertices": 66024,
+    "producerPackets": 48,
+    "consumerPackets": 32,
+    "deterministicRepeat": true,
+    "csharpExecuted": false,
+    "casesByPage": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "sdf": 11935776,
+        "page": 877912,
+        "name": "Error_Message",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2,
+          "CObjectMesh2D": 1
+        },
+        "maskProducers": 4,
+        "maskConsumers": 1,
+        "drawPackets": 71,
+        "vertices": 1092
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "sdf": 11935776,
+        "page": 877912,
+        "name": "Error_Message",
+        "scene": 909968,
+        "sceneName": "Main",
+        "frame": 50,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2,
+          "CObjectMesh2D": 1
+        },
+        "maskProducers": 4,
+        "maskConsumers": 1,
+        "drawPackets": 71,
+        "vertices": 1092
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "sdf": 11935776,
+        "page": 871276,
+        "name": "Message_Connecting",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2
+        },
+        "maskProducers": 4,
+        "maskConsumers": 1,
+        "drawPackets": 55,
+        "vertices": 912
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "sdf": 11935776,
+        "page": 871276,
+        "name": "Message_Connecting",
+        "scene": 920608,
+        "sceneName": "Main",
+        "frame": 20,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2
+        },
+        "maskProducers": 4,
+        "maskConsumers": 1,
+        "drawPackets": 55,
+        "vertices": 912
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "sdf": 20029472,
+        "page": 5720740,
+        "name": "Main Menu",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 4
+        },
+        "maskProducers": 0,
+        "maskConsumers": 1,
+        "drawPackets": 163,
+        "vertices": 1842
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "sdf": 20029472,
+        "page": 5720740,
+        "name": "Main Menu",
+        "scene": 5924576,
+        "sceneName": "Main",
+        "frame": 37.5,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 4
+        },
+        "maskProducers": 0,
+        "maskConsumers": 1,
+        "drawPackets": 163,
+        "vertices": 1842
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "sdf": 20029472,
+        "page": 5723268,
+        "name": "PauseMenu_Options",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2
+        },
+        "maskProducers": 2,
+        "maskConsumers": 1,
+        "drawPackets": 159,
+        "vertices": 17877
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "sdf": 20029472,
+        "page": 5723268,
+        "name": "PauseMenu_Options",
+        "scene": 5896912,
+        "sceneName": "Main",
+        "frame": 17,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 2
+        },
+        "maskProducers": 2,
+        "maskConsumers": 1,
+        "drawPackets": 159,
+        "vertices": 17877
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "sdf": 14471200,
+        "page": 3893636,
+        "name": "PC_Settings_Audio",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 104,
+        "vertices": 2190
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "sdf": 14471200,
+        "page": 3893636,
+        "name": "PC_Settings_Audio",
+        "scene": 4116188,
+        "sceneName": "Main",
+        "frame": 20,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 104,
+        "vertices": 2190
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "sdf": 2949152,
+        "page": 814568,
+        "name": "socialMedia_AccountLogIn",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 10
+        },
+        "maskProducers": 2,
+        "maskConsumers": 0,
+        "drawPackets": 155,
+        "vertices": 3168
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "sdf": 2949152,
+        "page": 814568,
+        "name": "socialMedia_AccountLogIn",
+        "scene": 862760,
+        "sceneName": "Main",
+        "frame": 20,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 10
+        },
+        "maskProducers": 2,
+        "maskConsumers": 0,
+        "drawPackets": 155,
+        "vertices": 3168
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "sdf": 13742112,
+        "page": 1955792,
+        "name": "PauseMenu_Options_Volumes_Popup",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 82,
+        "vertices": 1155
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "sdf": 13742112,
+        "page": 1955792,
+        "name": "PauseMenu_Options_Volumes_Popup",
+        "scene": 2027768,
+        "sceneName": "Main",
+        "frame": 7.75,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 82,
+        "vertices": 1155
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "sdf": 13742112,
+        "page": 1946312,
+        "name": "PC_Settings_Audio",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 102,
+        "vertices": 2178
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "sdf": 13742112,
+        "page": 1946312,
+        "name": "PC_Settings_Audio",
+        "scene": 2044184,
+        "sceneName": "Main",
+        "frame": 20,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {},
+        "maskProducers": 4,
+        "maskConsumers": 4,
+        "drawPackets": 102,
+        "vertices": 2178
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+        "sdf": 2285600,
+        "page": 1737432,
+        "name": "afterBuyPopUp",
+        "scene": null,
+        "sceneName": null,
+        "frame": null,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 1
+        },
+        "maskProducers": 0,
+        "maskConsumers": 0,
+        "drawPackets": 82,
+        "vertices": 2598
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+        "sdf": 2285600,
+        "page": 1737432,
+        "name": "afterBuyPopUp",
+        "scene": 1789612,
+        "sceneName": "Main",
+        "frame": 27.5,
+        "layers": true,
+        "cameraGroups": 0,
+        "referenceOmissions": {
+          "CObjectSprite": 1
+        },
+        "maskProducers": 0,
+        "maskConsumers": 0,
+        "drawPackets": 82,
+        "vertices": 2598
+      }
+    ]
+  },
+  "sourceContract": {
+    "namedControls": 73,
+    "handlers": 62,
+    "passed": true
+  },
+  "csharpExecuted": false,
+  "gpuExecuted": false,
+  "fullHistoricalRegressionRerun": false,
+  "knownLimits": [
+    "camera projection absent",
+    "unsupported/repeated or unmatched schedule fallback",
+    "no live scene lifecycle or resource dispatch",
+    "no native GPU parity",
+    "no production migration"
+  ],
+  "evidence": {
+    "managed-activation-independent.json": {
+      "bytes": 1032,
+      "sha256": "a7f28c9de1ea7967eac08b0f6cf94279b5313b1d53c83c9628d9d2bfbc267dc3"
+    },
+    "managed-activation-oracle.json": {
+      "bytes": 425836,
+      "sha256": "7a53294b5ef4f838070ecca7fe3bf8884575fa3a09426eb8211c485053156a86"
+    },
+    "managed-envelope-independent.json": {
+      "bytes": 226,
+      "sha256": "b732118ed0e92135ff308211abd2e6ff72a86dbf110f98553b9f6718daf19ab2"
+    },
+    "managed-envelope-synthetic.json": {
+      "bytes": 80724,
+      "sha256": "8978e41c2954dcccdde2c9e2b643e74725bab39f30691098039cda4a911bfa47"
+    },
+    "managed-render-scene-check.json": {
+      "bytes": 1899,
+      "sha256": "a46f31f6b8a56efe00640a055e159e6d2a0b20b885270302207f1d8d9111e901"
+    },
+    "managed-scene-independent.json": {
+      "bytes": 1983,
+      "sha256": "006cb05a3ccb1fbffaafe0b4beecc992293691dd52e076f1bdbccef39ebe5dcd"
+    },
+    "managed-scene-oracle.json": {
+      "bytes": 21354141,
+      "sha256": "d3ba71cc747d3c32492ad1fde3c5c13d79bd233ecc628945c2d67bcd6e3f3c77"
+    },
+    "managed-scene-packets.json": {
+      "bytes": 547306,
+      "sha256": "2484a977388f3690502cee6f4cb33cf9b79ace08e56d355ca015b24882259a9f"
+    }
+  }
+}

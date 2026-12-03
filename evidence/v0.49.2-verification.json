@@ -1,0 +1,106 @@
+{
+  "version": "0.49.2",
+  "baselineVersion": "0.49.1",
+  "baselineSha256": "347e002a053aea0e9875fce5bd02e92854c4634d1f8b17eda308e472c038405d",
+  "scope": "Multi-scene placement and animation-aware group movement",
+  "independentVerification": {
+    "authenticatedResourceFiles": 13,
+    "sourcePackagesUsedForNewReferences": 1,
+    "blankPages": 1,
+    "dependentPlacements": 4,
+    "placementsAfterFirstFeedback": 3,
+    "nativeControls": 3,
+    "storedIndices": [
+      0,
+      1,
+      2
+    ],
+    "sceneCounts": [
+      3,
+      3,
+      5,
+      5
+    ],
+    "secondaryAllocationSnapshotsChecked": [
+      0,
+      22,
+      22,
+      44
+    ],
+    "groupMove": {
+      "edits": [
+        {
+          "object": 6915348,
+          "name": "V492_Open",
+          "x": 0.3125,
+          "y": 0.375
+        },
+        {
+          "object": 6940724,
+          "name": "V492_Title",
+          "x": 0.3125,
+          "y": 0.25
+        },
+        {
+          "object": 6963480,
+          "name": "V492_Return",
+          "x": 0.3125,
+          "y": 0.875
+        }
+      ],
+      "outputSha": "d317935ac90d40731ef9e3283a96cc72e7380049c3e74f143d38987eda77a202",
+      "changedWords": 26,
+      "keyValues": 8,
+      "resetValues": 6,
+      "constantValues": 6
+    },
+    "distinctStageHashes": 33,
+    "historicalV491StageHashesReproduced": 15,
+    "reference": "evidence/v0.49.2-multi-scene-reference.json"
+  },
+  "managedAcceptance": {
+    "registered": 114,
+    "previousRegistered": 113,
+    "newGroup": "Multi-scene placement and animation-aware group translation",
+    "executed": false,
+    "compilation": "not executed (SDK unavailable)"
+  },
+  "WpfExecution": "not executed",
+  "inGameExecution": "not executed",
+  "limitations": [
+    "static leaf same-SDF donor; bounded multi-scene destination; single Main on empty pages",
+    "new reference uses one FrontEnd text style; broader non-text verification outstanding",
+    "animation-aware translation requires private root positions, saved reset axes, linear position curves and unshared holders",
+    "group rotation/resize and broader styling outstanding",
+    "new page not linked from existing menu; native input/playback unverified"
+  ],
+  "sourceChanges": {
+    "previousFilesRetained": 753,
+    "modified": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/CrossPageDestination.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/VisualToolboxCompiler.cs",
+      "Core/WorkspaceAuthoring.cs",
+      "Core/WorkspaceTransforms.cs",
+      "Directory.Build.props",
+      "Editor/ManagedVisualMove.cs",
+      "Editor/ManagedWorkspace.cs",
+      "Editor/ManagedWorkspaceViewport.cs",
+      "Editor/WorkspaceVisualToolboxDialog.cs",
+      "README.md",
+      "Tests/Program.cs",
+      "Tests/WorkspaceTransformsTests.cs"
+    ],
+    "newFiles": [
+      "Core/GroupPositionCompiler.cs",
+      "README_WPF_v0.49.2.md",
+      "Tests/MultiScenePlacementTests.cs",
+      "evidence/v0.49.2-multi-scene-reference.json",
+      "evidence/v0.49.2-verification.json"
+    ],
+    "nativeRendererModifications": 0,
+    "runtimeScriptingDependenciesAdded": 0
+  }
+}

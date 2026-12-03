@@ -1,0 +1,353 @@
+{
+  "cases": [
+    {
+      "sourceFile": "GUI_FrontEnd(10).fchunk",
+      "destinationFile": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "destinationSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sourceSdf": 28655648,
+      "sourcePage": 460644,
+      "sourceName": "ChapterSelect",
+      "object": 403376,
+      "name": "Spr.block",
+      "destinationSdf": 13742112,
+      "destinationPage": 1956740,
+      "destinationName": "PC_DeviceLostPage",
+      "newName": "V550_1",
+      "outputSha": "5a640789de3df6406c640d201a5e4f226aa78cbfc727c36543fc7f5bfa1aeb87",
+      "outputBytes": 16805888,
+      "newObject": 2450208,
+      "uid": 1465,
+      "resource": [
+        2394160,
+        "00125ad726b24c29",
+        "block"
+      ],
+      "sourceSdfAfter": 28655648,
+      "classes": [
+        [
+          "CObjectSprite",
+          22,
+          21
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CSizeBase2D<1>",
+          34,
+          32
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          31
+        ],
+        [
+          "CObjectList::CNode",
+          19,
+          18
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          19
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          19
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 684,
+      "sourcePreserved": true,
+      "textureSha": "eefe05e7bafa08cc5bc5121df04b8d602570127b6790811c57f12a2dc1503749"
+    },
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "destinationFile": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "destinationSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sourceSdf": 14471200,
+      "sourcePage": 3904380,
+      "sourceName": "backgroundMain",
+      "object": 3470992,
+      "name": "black_background",
+      "destinationSdf": 20029472,
+      "destinationPage": 5741596,
+      "destinationName": "backgroundMain",
+      "newName": "V550_2",
+      "outputSha": "33bdd5c6b295ad51dc375530e43a8c4caec432ac665f2afb1cd862d40e158335",
+      "outputBytes": 29376512,
+      "newObject": 6913124,
+      "uid": 4464,
+      "resource": [
+        6799724,
+        "001235680f2ab121",
+        "Spr_white"
+      ],
+      "sourceSdfAfter": 14471200,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 572,
+      "sourcePreserved": true,
+      "textureSha": "45a2b77d6f641b81e6323faaf7a39e32d1bb32f26ae8af93f344c13dba5fa43c"
+    },
+    {
+      "sourceFile": "GUI_SinglePlayer(3).fchunk",
+      "destinationFile": "GUI_Online(3).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "destinationSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sourceSdf": 13742112,
+      "sourcePage": 1952000,
+      "sourceName": "backgroundMain",
+      "object": 1756616,
+      "name": "black_background",
+      "destinationSdf": 14471200,
+      "destinationPage": 3904696,
+      "destinationName": "Blank",
+      "newName": "V550_3",
+      "outputSha": "eed8dfdd1c9adba6013c58df81fb93d9fb701e89323193a34e762b5b05960632",
+      "outputBytes": 26038272,
+      "newObject": 4973584,
+      "uid": 3074,
+      "resource": [
+        4822752,
+        "001235680f2ab121",
+        "Spr_white"
+      ],
+      "sourceSdfAfter": 13742112,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          21
+        ],
+        [
+          "CMatrix2D",
+          13,
+          13
+        ],
+        [
+          "CMatrix2D",
+          13,
+          13
+        ],
+        [
+          "CMatrix2D",
+          13,
+          13
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          32
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          31
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          31
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          18
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          19
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          19
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 572,
+      "sourcePreserved": true,
+      "textureSha": "45a2b77d6f641b81e6323faaf7a39e32d1bb32f26ae8af93f344c13dba5fa43c"
+    },
+    {
+      "sourceFile": "GUI_FrontEnd(10).fchunk",
+      "destinationFile": "GUI_Online(3).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "destinationSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sourceSdf": 28655648,
+      "sourcePage": 460644,
+      "sourceName": "ChapterSelect",
+      "object": 372832,
+      "name": "buttonPromptHolder",
+      "destinationSdf": 14471200,
+      "destinationPage": 3904696,
+      "destinationName": "Blank",
+      "newName": "V550_4",
+      "outputSha": "4c98730e7a4cf900b895885e3ec12e955907d5b4a24248f9df1e947e912afecd",
+      "outputBytes": 26038272,
+      "newObject": 4973584,
+      "uid": 3074,
+      "resource": null,
+      "sourceSdfAfter": 28655648,
+      "classes": [
+        [
+          "CObjectEmpty2D",
+          18,
+          17
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CMatrix2D",
+          14,
+          13
+        ],
+        [
+          "CSizeBase2D<1>",
+          34,
+          32
+        ],
+        [
+          "CObjectList::CNode",
+          19,
+          18
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          19
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          19
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 500,
+      "sourcePreserved": true
+    }
+  ]
+}

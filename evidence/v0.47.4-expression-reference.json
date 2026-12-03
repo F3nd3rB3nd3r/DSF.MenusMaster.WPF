@@ -1,0 +1,771 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "pair",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "setIntegerExpressionCondition": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": "V474_Expected"
+            }
+          ],
+          "join": 0
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "50fb2266369c2e12bc86f6778eaf0f069de4f86c547ef3e36c77cdd5bc76c81b"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 734300,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false
+      }
+    ],
+    "outputSha": "50fb2266369c2e12bc86f6778eaf0f069de4f86c547ef3e36c77cdd5bc76c81b",
+    "outputBytes": 29392896
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "and",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "setIntegerExpressionCondition": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 14,
+              "right": 0
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 14,
+              "right": 1
+            }
+          ],
+          "join": 15
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "c55616bf6eacccfb691d2dbe90c4ca23ce71155a1518556f480b90befbb64bed"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 734300,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false
+      }
+    ],
+    "outputSha": "c55616bf6eacccfb691d2dbe90c4ca23ce71155a1518556f480b90befbb64bed",
+    "outputBytes": 29392896
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "or",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "setIntegerExpressionCondition": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 14,
+              "right": 0
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 14,
+              "right": 1
+            }
+          ],
+          "join": 16
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "d5d04373efd77380cf27aa9ff66ee436c0941b62e3f51186eeaae1bd38cc537b"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 734300,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": true
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": true
+      }
+    ],
+    "outputSha": "d5d04373efd77380cf27aa9ff66ee436c0941b62e3f51186eeaae1bd38cc537b",
+    "outputBytes": 29392896
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "mixed-and",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "setIntegerExpressionCondition": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": "V474_Expected"
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 14,
+              "right": 1
+            }
+          ],
+          "join": 15
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "53e53d10919a50eb3ca548a4a9ff8646e16b94fecb6b3885f7b082f520274986"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 734300,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false
+      }
+    ],
+    "outputSha": "53e53d10919a50eb3ca548a4a9ff8646e16b94fecb6b3885f7b082f520274986",
+    "outputBytes": 29392896
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "mixed-or",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "setIntegerExpressionCondition": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": 0
+            },
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": "V474_Expected"
+            }
+          ],
+          "join": 16
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "5aeaeba206b2fd416776fdfa45d0c96a374eb19164abb24a3988fc8dc8496aaf"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 734300,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": true
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": true
+      }
+    ],
+    "outputSha": "5aeaeba206b2fd416776fdfa45d0c96a374eb19164abb24a3988fc8dc8496aaf",
+    "outputBytes": 29392896
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "branch-pair",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "branchIntegerExpression": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": "V474_Expected"
+            }
+          ],
+          "join": 0,
+          "trueCount": 1
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_AfterBranch",
+          "initial": -8
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "427fb09ba3ac2991c0dbe8c81d8b5e0a5342a49fe89d5db30b56889aaa81126f",
+      "ecf4ffcf1b36080c0ea23e1d74d1c1f3f8439f0d11dbba97a5b31970c65986e3"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 6931116,
+    "ifOffset": 6931080,
+    "gotoOffset": 6931100,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      }
+    ],
+    "outputSha": "ecf4ffcf1b36080c0ea23e1d74d1c1f3f8439f0d11dbba97a5b31970c65986e3",
+    "outputBytes": 29401088,
+    "finalAlias": 6939598,
+    "finalRetargetedValueSlots": 1657
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "branch-and",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "branchIntegerExpression": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 14,
+              "right": 0
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 14,
+              "right": 1
+            }
+          ],
+          "join": 15,
+          "trueCount": 1
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_AfterBranch",
+          "initial": -8
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "98171ea3b15bcc380b74063b272316f3f4b9b98aecd5983a5a9a49a4198f14b6",
+      "278b43ad15b39433108c7b0efe5ed85e3b4307a1e0d20a52d6a87d3f67e43440"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 6931116,
+    "ifOffset": 6931080,
+    "gotoOffset": 6931100,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      }
+    ],
+    "outputSha": "278b43ad15b39433108c7b0efe5ed85e3b4307a1e0d20a52d6a87d3f67e43440",
+    "outputBytes": 29401088,
+    "finalAlias": 6939662,
+    "finalRetargetedValueSlots": 1657
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "branch-or",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "branchIntegerExpression": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 14,
+              "right": 0
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 14,
+              "right": 1
+            }
+          ],
+          "join": 16,
+          "trueCount": 1
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_AfterBranch",
+          "initial": -8
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "5c09f919714a8037aebb1c916af4abb5abd9e214ffe51211421f153c2395ce54",
+      "a646d6f7d98edeca7a3a9816cea87fa270ac134bc85c2a703f2ca6d614f32ecc"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 6931116,
+    "ifOffset": 6931080,
+    "gotoOffset": 6931100,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      }
+    ],
+    "outputSha": "a646d6f7d98edeca7a3a9816cea87fa270ac134bc85c2a703f2ca6d614f32ecc",
+    "outputBytes": 29401088,
+    "finalAlias": 6939662,
+    "finalRetargetedValueSlots": 1657
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "label": "branch-and-neq",
+    "steps": [
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_State",
+          "initial": 0
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_Expected",
+          "initial": 1
+        }
+      },
+      {
+        "branchIntegerExpression": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "newsDetailsPlaySound",
+          "clauses": [
+            {
+              "variable": "V474_State",
+              "comparison": 13,
+              "right": 0
+            },
+            {
+              "variable": "V474_Expected",
+              "comparison": 13,
+              "right": 1
+            }
+          ],
+          "join": 15,
+          "trueCount": 1
+        }
+      },
+      {
+        "createMenuInteger": {
+          "sdf": 20029472,
+          "page": 5720740,
+          "name": "V474_AfterBranch",
+          "initial": -8
+        }
+      }
+    ],
+    "hashes": [
+      "b32a5c753de75ddc752f58d0ada716e017c2793a9243fca178e2db085acda8dc",
+      "a4c027864889969189b988e917a6d6fc1ae2fb7e9952c8cf625d4353f674a3a4",
+      "bac59686516f20e28bfd41d95c1f6def6e31c32663d0e9fc9b72ab9dc7e90e71",
+      "ee1be62143bb89b1d37711396c715f70a073d184f13a8dbd9ccf9c9c19878045"
+    ],
+    "action": 22556,
+    "pageName": "Main Menu",
+    "expression": 6931116,
+    "ifOffset": 6931080,
+    "gotoOffset": 6931100,
+    "truthCases": [
+      {
+        "left": 0,
+        "right": 0,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 0,
+        "right": 1,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      },
+      {
+        "left": 1,
+        "right": 0,
+        "truth": true,
+        "commands": [
+          1625956
+        ]
+      },
+      {
+        "left": 1,
+        "right": 1,
+        "truth": false,
+        "commands": [
+          1625652
+        ]
+      }
+    ],
+    "outputSha": "ee1be62143bb89b1d37711396c715f70a073d184f13a8dbd9ccf9c9c19878045",
+    "outputBytes": 29401088,
+    "finalAlias": 6939662,
+    "finalRetargetedValueSlots": 1657
+  }
+]

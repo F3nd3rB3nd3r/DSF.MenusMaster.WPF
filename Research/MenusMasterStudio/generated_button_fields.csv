@@ -1,0 +1,22 @@
+field,payload_offset,file_offset,raw4,is_relocation
+native button record,0x698080,0x19b20b4,2e000000,False
+button visual ref,0x69808c,0x19b20c0,a4866900,True
+button event list ref,0x698090,0x19b20c4,a0816900,True
+button list ref,0x698140,0x19b2174,40280400,True
+destination ref,0x698144,0x19b2178,bc993200,True
+destination length/metadata,0x698148,0x19b217c,01000c00,False
+destination string,0x3299bc,0x16439f0,43686170,False
+button array member ref,0x69867c,0x19b26b0,80806900,True
+visual object,0x6986a4,0x19b26d8,1d000000,False
+visual parent ref,0x6986e0,0x19b2714,54284300,True
+position matrix ref,0x698720,0x19b2754,2c886900,True
+position X float,0x698848,0x19b287c,d122db3e,False
+position Y float,0x69884c,0x19b2880,3f353e3f,False
+scale X float,0x698920,0x19b2954,0000803f,False
+scale Y float,0x698924,0x19b2958,0000803f,False
+rotation float,0x69873c,0x19b2770,7077d63d,False
+resource node ref,0x698760,0x19b2794,589b6900,True
+resource node,0x699b58,0x19b3b8c,35000000,False
+text resource,0x699b80,0x19b3bb4,27000000,False
+text buffer ref,0x699bb4,0x19b3be8,dc9b6900,True
+text buffer,0x699bdc,0x19b3c10,43484150,False

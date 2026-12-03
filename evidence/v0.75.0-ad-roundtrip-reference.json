@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "scope": "independent fixed matrix changes only; not C# or game execution",
+  "authenticated": [
+    "Fonts.fchunk",
+    "GUI_FilmDirector(2).fchunk",
+    "GUI_FrontEnd(10).fchunk",
+    "GUI_Online(3).fchunk",
+    "GUI_Permanent(3).fchunk",
+    "GUI_SinglePlayer(3).fchunk",
+    "SfxMisc(5).fchunk",
+    "SfxSprite(5).fchunk",
+    "global(2).fchunk",
+    "gui(4).sp",
+    "loc(2).sp",
+    "menusmaster(6).sp"
+  ],
+  "blocks": 12,
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "originalSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "bytes": 13258752,
+      "blocks": 2,
+      "ordinaryOuterRepack": true,
+      "nestedNoOpRepacks": 2,
+      "steps": [
+        {
+          "sdf": 5906464,
+          "page": 4105652,
+          "object": 3524272,
+          "name": "picture_null",
+          "pageName": "grain_and_scratches",
+          "cls": "CObjectEmpty2D",
+          "matrix": 2440504,
+          "oldPosition": [
+            -0.0007810000097379088,
+            -0.0013889999827370048
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 8347016,
+          "inputSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+          "outputSha": "b077e39959b54a7b2ead01ccc44d2c694c2d5ae12d2db6a821bab9765a3ce5d2"
+        },
+        {
+          "sdf": 11935776,
+          "page": 870644,
+          "object": 739832,
+          "name": "Msh.popup_selection.gck",
+          "pageName": "Changed_Storage_Screen",
+          "cls": "CObjectMesh2D",
+          "matrix": 431108,
+          "oldPosition": [
+            0.15184900164604187,
+            -0.009662999771535397
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 12366932,
+          "inputSha": "b077e39959b54a7b2ead01ccc44d2c694c2d5ae12d2db6a821bab9765a3ce5d2",
+          "outputSha": "6675fd003148ec4943c67d0635b9568d37a121ca4b4b833e727811bc06c96622"
+        }
+      ],
+      "outputSha": "6675fd003148ec4943c67d0635b9568d37a121ca4b4b833e727811bc06c96622",
+      "reverseSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "bytes": 29372416,
+      "blocks": 2,
+      "ordinaryOuterRepack": true,
+      "nestedNoOpRepacks": 2,
+      "steps": [
+        {
+          "sdf": 20029472,
+          "page": 5740964,
+          "object": 5341112,
+          "name": "Text.LegalLine1",
+          "pageName": "360StartScreen",
+          "cls": "CObjectText",
+          "matrix": 1763948,
+          "oldPosition": [
+            0.10158900171518326,
+            0.8058769702911377
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 21793468,
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "45141139f721965c88cb9e4df38f3de2d1fb1e0fa273e8ef1a3df47df44fe00d"
+        },
+        {
+          "sdf": 28655648,
+          "page": 460644,
+          "object": 372832,
+          "name": "buttonPromptHolder",
+          "pageName": "ChapterSelect",
+          "cls": "CObjectEmpty2D",
+          "matrix": 211684,
+          "oldPosition": [
+            -0.10000000149011612,
+            -0.17777800559997559
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 28867380,
+          "inputSha": "45141139f721965c88cb9e4df38f3de2d1fb1e0fa273e8ef1a3df47df44fe00d",
+          "outputSha": "f4d160eb5873712a0aa0347d0b67ed5665b8f6ea9276db727a6ded98a1011ebf"
+        }
+      ],
+      "outputSha": "f4d160eb5873712a0aa0347d0b67ed5665b8f6ea9276db727a6ded98a1011ebf",
+      "reverseSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "originalSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "bytes": 26038272,
+      "blocks": 3,
+      "ordinaryOuterRepack": true,
+      "nestedNoOpRepacks": 3,
+      "steps": [
+        {
+          "sdf": 8441888,
+          "page": 4103048,
+          "object": 3632716,
+          "name": "mp2_lb_icon_points",
+          "pageName": "Master",
+          "cls": "CObjectMesh2D",
+          "matrix": 2447688,
+          "oldPosition": [
+            0.007813000120222569,
+            -0.018055999651551247
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 10889624,
+          "inputSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+          "outputSha": "024125db4f5e7802555a2e3abf32f308eaf06da9e09f8e96c1a3835966196338"
+        },
+        {
+          "sdf": 14471200,
+          "page": 3903432,
+          "object": 3565856,
+          "name": "PS3_Btn_15",
+          "pageName": "ControllerOverlays_Presets",
+          "cls": "CObjectText",
+          "matrix": 1604504,
+          "oldPosition": [
+            0.007813000120222569,
+            -0.006943999789655209
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 16075752,
+          "inputSha": "024125db4f5e7802555a2e3abf32f308eaf06da9e09f8e96c1a3835966196338",
+          "outputSha": "f419c38f43207c2713eb95c0cdbf2801ab03329ef3275e220c9cee24dd4538c7"
+        },
+        {
+          "sdf": 20705312,
+          "page": 3658172,
+          "object": 3075524,
+          "name": "player5_dummy",
+          "pageName": "Info",
+          "cls": "CObjectEmpty2D",
+          "matrix": 1998236,
+          "oldPosition": [
+            0.7484369874000549,
+            -0.30138900876045227
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 22703596,
+          "inputSha": "f419c38f43207c2713eb95c0cdbf2801ab03329ef3275e220c9cee24dd4538c7",
+          "outputSha": "94ff71e1bfc3a78c3a1a631628f415f314b61b879a2c4bc63dcff113829287f5"
+        }
+      ],
+      "outputSha": "94ff71e1bfc3a78c3a1a631628f415f314b61b879a2c4bc63dcff113829287f5",
+      "reverseSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "originalSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "bytes": 4182016,
+      "blocks": 2,
+      "ordinaryOuterRepack": true,
+      "nestedNoOpRepacks": 2,
+      "steps": [
+        {
+          "sdf": 2658336,
+          "page": 189444,
+          "object": 174544,
+          "name": "selected",
+          "pageName": "Error_Message",
+          "cls": "CObjectMesh2D",
+          "matrix": 113720,
+          "oldPosition": [
+            0.296875,
+            0.41388899087905884
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 2772104,
+          "inputSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+          "outputSha": "ce49bbbca11186f3b6f3ee8b3dd8714ebb0732a171e770bb8a989737ea57d856"
+        },
+        {
+          "sdf": 2949152,
+          "page": 818992,
+          "object": 750452,
+          "name": "Text.ButtonACross",
+          "pageName": "OnlinePass",
+          "cls": "CObjectText",
+          "matrix": 391780,
+          "oldPosition": [
+            -0.18046900629997253,
+            0.03472200036048889
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 3340980,
+          "inputSha": "ce49bbbca11186f3b6f3ee8b3dd8714ebb0732a171e770bb8a989737ea57d856",
+          "outputSha": "62563ebdbac31598da99fe43a3fa20067fa8cc1d1997b45075141e54a5b794d4"
+        }
+      ],
+      "outputSha": "62563ebdbac31598da99fe43a3fa20067fa8cc1d1997b45075141e54a5b794d4",
+      "reverseSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "originalSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "bytes": 16805888,
+      "blocks": 2,
+      "ordinaryOuterRepack": true,
+      "nestedNoOpRepacks": 2,
+      "steps": [
+        {
+          "sdf": 7712800,
+          "page": 4103680,
+          "object": 3522616,
+          "name": "picture_null",
+          "pageName": "grain_and_scratches",
+          "cls": "CObjectEmpty2D",
+          "matrix": 2438848,
+          "oldPosition": [
+            -0.0007810000097379088,
+            -0.0013889999827370048
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 10151696,
+          "inputSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+          "outputSha": "806ec95f2e04789084465a86ca6ce377443b387c170a6b36c5e09bee7a4e37fd"
+        },
+        {
+          "sdf": 13742112,
+          "page": 1952316,
+          "object": 1659296,
+          "name": "Msh.mapIcon_garages",
+          "pageName": "backgroundPauseMap",
+          "cls": "CObjectMesh2D",
+          "matrix": 838904,
+          "oldPosition": [
+            0.8941879868507385,
+            0.20938900113105774
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 14581064,
+          "inputSha": "806ec95f2e04789084465a86ca6ce377443b387c170a6b36c5e09bee7a4e37fd",
+          "outputSha": "b79b26f675f8a730dd5350ce06a342316d3eb1d62c9969a8fc66a34b6887925c"
+        }
+      ],
+      "outputSha": "b79b26f675f8a730dd5350ce06a342316d3eb1d62c9969a8fc66a34b6887925c",
+      "reverseSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "originalSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "bytes": 4829184,
+      "blocks": 1,
+      "ordinaryOuterRepack": false,
+      "nestedNoOpRepacks": 0,
+      "steps": [
+        {
+          "sdf": 2285600,
+          "page": 1737432,
+          "object": 1635072,
+          "name": "Text.afterBuyPopup_Title",
+          "pageName": "afterBuyPopUp",
+          "cls": "CObjectText",
+          "matrix": 696028,
+          "oldPosition": [
+            0.11290699988603592,
+            0.2545349895954132
+          ],
+          "oldFlags": 5,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 2981676,
+          "inputSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+          "outputSha": "730a6b2655200db226c9a498c9e946c8c01fbd00a10306eecb5ed0451fb6a72f"
+        },
+        {
+          "sdf": 2285600,
+          "page": 1738380,
+          "object": 1384128,
+          "name": "Null_selected",
+          "pageName": "CategorySelect_Abilities",
+          "cls": "CObjectEmpty2D",
+          "matrix": 672188,
+          "oldPosition": [
+            0.0,
+            0.0
+          ],
+          "oldFlags": 7,
+          "position": [
+            0.125,
+            -0.25
+          ],
+          "absoluteWrite": 2957836,
+          "inputSha": "730a6b2655200db226c9a498c9e946c8c01fbd00a10306eecb5ed0451fb6a72f",
+          "outputSha": "70d4d866e3bafb18bea9cf2dacb067ebc44e2325cc2d67647be4108c51e0b8a7"
+        }
+      ],
+      "outputSha": "70d4d866e3bafb18bea9cf2dacb067ebc44e2325cc2d67647be4108c51e0b8a7",
+      "reverseSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "edits": 13
+}

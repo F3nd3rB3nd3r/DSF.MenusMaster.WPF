@@ -1,0 +1,80 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "nativeControlV476": {
+        "sdf": 20029472,
+        "page": 5720740,
+        "kind": "page",
+        "visual": 5422008,
+        "visualName": "Text.MainMenu_Uplay",
+        "name": "V476_page",
+        "destination": 5740964,
+        "list": -1,
+        "sound": true
+      }
+    },
+    "button": 6913124,
+    "index": 8,
+    "sound": "Menu_select",
+    "donorPage": 5729272,
+    "donor": "event:6557920:0x19dc94",
+    "event": 6913684,
+    "baseSha": "cd1b574988e46a4975badfa02703cc708e2b7fb82e154b0d5fe2b5650f99af97",
+    "outputSha": "89b8b16ee3807085b5df2d5e823c437375d0985d7b07c1d6b8e813d8c14a6688",
+    "outputBytes": 29376512
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "nativeControlV476": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "kind": "button",
+        "visual": 5341112,
+        "visualName": "Text.LegalLine1",
+        "name": "V476_button",
+        "destination": -1,
+        "list": -1,
+        "sound": true
+      }
+    },
+    "button": 6913124,
+    "index": 1,
+    "sound": "Menu_select",
+    "donorPage": 5722004,
+    "donor": "event:6507712:0x195494",
+    "event": 6913652,
+    "baseSha": "a8508cd9bc5790770cb18ced578db5db26438d8dd340a0247b8965817d4e360e",
+    "outputSha": "a21c2c752ef6a6dba27ab869e4de50c4eec5cfa75c5d03ae4517fbeb0a6ccb09",
+    "outputBytes": 29376512
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "nativeControlV476": {
+        "sdf": 20029472,
+        "page": 5733696,
+        "kind": "back",
+        "visual": 5398624,
+        "visualName": "Text.ButtonACross",
+        "name": "V476_back",
+        "destination": -1,
+        "list": -1,
+        "sound": true
+      }
+    },
+    "button": 6913124,
+    "index": 2,
+    "sound": "Menu_back",
+    "donorPage": 5726428,
+    "donor": "event:6524800:0x19b664",
+    "event": 6913656,
+    "baseSha": "e32c76f4ec8427fa3c0acd57e13c70899b6027fd933bec21b6e44bdf2201053d",
+    "outputSha": "00ac4dc4cc02b93925462d683d0021373d6a719f4ca3c9c8ff0cd556aa9d6b3f",
+    "outputBytes": 29376512
+  }
+]

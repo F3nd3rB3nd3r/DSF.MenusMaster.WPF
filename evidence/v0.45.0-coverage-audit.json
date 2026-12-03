@@ -1,0 +1,379 @@
+{
+  "scope": "Evidence aggregation from authenticated frozen inventories and previous independent scans; original resource digests newly checked; no managed execution or new eligibility claims.",
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "version": 173,
+      "pages": 37,
+      "objects": 2777,
+      "classProfileObjects": 2724,
+      "classCounts": {
+        "CObjectEmpty2D": 157,
+        "CObjectSprite": 1101,
+        "CObject3D": 1,
+        "CObjectCamera": 1,
+        "CObjectMesh2D": 840,
+        "CObjectText": 626,
+        "CObjectZone3D": 32,
+        "CObjectCursor": 19
+      }
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "version": 173,
+      "pages": 92,
+      "objects": 4728,
+      "classProfileObjects": 2766,
+      "classCounts": {
+        "CObjectMesh2D": 844,
+        "CObjectSprite": 451,
+        "CObjectText": 1041,
+        "CObjectCursor": 54,
+        "CObjectEmpty2D": 430,
+        "CObjectZone3D": 31,
+        "CObjectCamera": 7,
+        "CObjectEmpty3D": 162,
+        "CObjectSprite3D": 1460,
+        "CObjectText3D": 248
+      }
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "version": 173,
+      "pages": 74,
+      "objects": 7514,
+      "classProfileObjects": 7401,
+      "classCounts": {
+        "CObjectEmpty2D": 713,
+        "CObjectSprite": 2568,
+        "CObject3D": 2,
+        "CObjectCamera": 2,
+        "CObjectMesh2D": 2311,
+        "CObjectText": 1809,
+        "CObjectZone3D": 63,
+        "CObjectCursor": 46
+      }
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "version": 173,
+      "pages": 34,
+      "objects": 564,
+      "classProfileObjects": 551,
+      "classCounts": {
+        "CObjectCursor": 12,
+        "CObjectMesh2D": 198,
+        "CObjectSprite": 94,
+        "CObjectText": 212,
+        "CObjectEmpty2D": 47,
+        "CObjectZone3D": 1
+      }
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "version": 173,
+      "pages": 41,
+      "objects": 3631,
+      "classProfileObjects": 3565,
+      "classCounts": {
+        "CObjectEmpty2D": 380,
+        "CObjectSprite": 1215,
+        "CObject3D": 1,
+        "CObjectCamera": 1,
+        "CObjectMesh2D": 1114,
+        "CObjectText": 856,
+        "CObjectZone3D": 44,
+        "CObjectCursor": 20
+      }
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "version": 173,
+      "pages": 19,
+      "objects": 1158,
+      "classProfileObjects": 534,
+      "classCounts": {
+        "CObjectCursor": 12,
+        "CObjectMesh2D": 220,
+        "CObjectSprite": 51,
+        "CObjectText": 232,
+        "CObjectEmpty2D": 31,
+        "CObjectCamera": 2,
+        "CObjectEmpty3D": 80,
+        "CObjectSprite3D": 448,
+        "CObjectText3D": 80,
+        "CObjectZone3D": 2
+      }
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "version": 171,
+      "pages": 33,
+      "objects": 5620,
+      "classProfileObjects": 0,
+      "classCounts": {
+        "CObject3D": 1,
+        "CObjectCamera": 1,
+        "CObjectEmpty2D": 311,
+        "CObjectMesh2D": 1636,
+        "CObjectSprite": 2365,
+        "CObjectText": 1236,
+        "CObjectZone3D": 49,
+        "CObjectCursor": 21
+      }
+    }
+  ],
+  "sdf173ClassCounts": {
+    "CObjectEmpty2D": 1758,
+    "CObjectSprite": 5480,
+    "CObject3D": 4,
+    "CObjectCamera": 13,
+    "CObjectMesh2D": 5527,
+    "CObjectText": 4776,
+    "CObjectZone3D": 173,
+    "CObjectCursor": 163,
+    "CObjectEmpty3D": 242,
+    "CObjectSprite3D": 1908,
+    "CObjectText3D": 328
+  },
+  "sdf171ClassCounts": {
+    "CObject3D": 1,
+    "CObjectCamera": 1,
+    "CObjectEmpty2D": 311,
+    "CObjectMesh2D": 1636,
+    "CObjectSprite": 2365,
+    "CObjectText": 1236,
+    "CObjectZone3D": 49,
+    "CObjectCursor": 21
+  },
+  "sdf173Objects": 20372,
+  "classProfileObjects": 17541,
+  "privateFieldInventory": {
+    "position": 17541,
+    "scale": 17541,
+    "both": 17541
+  },
+  "mixedSubtree": {
+    "candidates": 1433,
+    "geometryPass": 1129,
+    "pass": 1065
+  },
+  "navigationDonor": {
+    "eligible": 47,
+    "total": 146
+  },
+  "destination": {
+    "copyEligible": 40,
+    "firstButtonEligible": 74,
+    "bothProfiles": 39,
+    "copyOnly": 1,
+    "inputOnly": 35,
+    "neither": 222,
+    "scope": "Different eligibility planners; intersection does not establish a successful combined operation."
+  },
+  "sceneTrackClasses": {
+    "CChannelAnimatorSingleValue": 46575,
+    "CChannelAnimatorInt": 481,
+    "CChannelAnimatorString": 178
+  },
+  "constantTypes": {
+    "6": 13270,
+    "5": 883,
+    "7": 1707
+  },
+  "logic": {
+    "blocks": 12,
+    "pages": 297,
+    "buttons": 1338,
+    "boundVisuals": 1017,
+    "commandEvents": 18732,
+    "eventsWithCommandHeader": 3409,
+    "eventCommandItems": 9732,
+    "directLinks": 146,
+    "resolvedDirectLinks": 88
+  },
+  "legacyCrosswalk": {
+    "fixture": 51,
+    "superseded": 2,
+    "build": 2,
+    "partial": 2
+  },
+  "resources": [
+    {
+      "file": "Fonts.fchunk",
+      "bytes": 1679360,
+      "sha256": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2",
+      "matches": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "bytes": 13258752,
+      "sha256": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "matches": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "bytes": 29372416,
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "matches": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "bytes": 26038272,
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "matches": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "bytes": 4182016,
+      "sha256": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "matches": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "bytes": 16805888,
+      "sha256": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "matches": true
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "bytes": 14266368,
+      "sha256": "8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7",
+      "matches": true
+    },
+    {
+      "file": "SfxMisc(5).fchunk",
+      "bytes": 5111808,
+      "sha256": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+      "matches": true
+    },
+    {
+      "file": "SfxSprite(5).fchunk",
+      "bytes": 69632,
+      "sha256": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651",
+      "matches": true
+    },
+    {
+      "file": "global(2).fchunk",
+      "bytes": 380928,
+      "sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "matches": true
+    },
+    {
+      "file": "gui(4).sp",
+      "bytes": 79419392,
+      "sha256": "aadb62925387307af7e2bc5091d5e583823e553c23d4e71c5dd6bb71936da11f",
+      "matches": true
+    },
+    {
+      "file": "loc(2).sp",
+      "bytes": 446464,
+      "sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "matches": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "bytes": 4829184,
+      "sha256": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "matches": true
+    }
+  ],
+  "acceptanceGroups": [
+    "Required original resources",
+    "Source dependency contract",
+    "Aggregate package inventory",
+    "Detailed legacy inventory",
+    "SDF 171 strict packet parity",
+    "Legacy batch and journal parity",
+    "Full sprite resource inventory",
+    "Edited sprite preview parity",
+    "Base position and original shader extraction",
+    "Fixed layout and navigation",
+    "Animation keys and inventory",
+    "Animation TCB",
+    "Animation key insertion/removal",
+    "Registered button binary proof",
+    "Sprite UV compiler",
+    "Stored text compiler",
+    "Logic compiler",
+    "Sprite binding compiler",
+    "Logic reference compiler",
+    "Action append compiler",
+    "Legacy action append sequence",
+    "Legacy animation and mixed editing",
+    "Legacy structural key round trips",
+    "Legacy resource rejection and journals",
+    "Legacy SFX dependency packet invariance",
+    "Legacy registered button preview geometry",
+    "Legacy stored scene crosscheck",
+    "Legacy action trace sequence",
+    "Legacy combined material baseline",
+    "Legacy sprite shader descriptors",
+    "Legacy Main pose and host overlay",
+    "Legacy headless compiler sequence",
+    "Legacy headless packet smoke",
+    "Legacy dynamic sprite fixture",
+    "Legacy standalone button export",
+    "ManagedDiscoveryTests.Run",
+    "ManagedTimingTests.Run",
+    "ManagedJournalAuthoringTests.Run",
+    "ManagedPendingEditsTests.Run",
+    "ManagedInspectorTests.Run",
+    "ManagedWorkspaceParityTests.Run",
+    "ManagedVisualLayoutTests.Run",
+    "ManagedTransformAuthoringTests.Run",
+    "ManagedMaterialTests.Run",
+    "ManagedGuiMaterialTests.Run",
+    "ManagedGuiStateReplayTests.Run",
+    "ManagedGuiViewportTests.Run",
+    "ManagedGuiMeshViewportTests.Run",
+    "ManagedGuiDepthViewportTests.Run",
+    "Structural ownership graph",
+    "Serialized child/sibling hierarchy",
+    "Same-parent child sprite duplication",
+    "Empty2D serialized allocation boundary profile",
+    "Flat root group duplication",
+    "Independent group animation duplication",
+    "Recursive same-page subtree duplication",
+    "Mixed subtree and independent resource ownership",
+    "Registered page navigation and independent event commands",
+    "Blank page creation and bounded cross-page copy",
+    "Populated destination and recursive cross-page copy",
+    "Cross-page keyed float animation transfer",
+    "Independent first navigation button and page sound event",
+    "Guarded recursive hierarchy deletion, movement and ordering",
+    "Unified workspace selection and property authoring",
+    "Integrated workspace animation timeline",
+    "Workspace transformation and batch arrangement",
+    "Integrated workspace logic and navigation",
+    "Atomic structural sequences and safe retargeting",
+    "ManagedViewportProfileTests.Run",
+    "ManagedGuiStencilViewportTests.Run",
+    "ManagedGuiNativeDrawTests.Run",
+    "ManagedGuiMergeTests.Run",
+    "ManagedGuiCompiledBaseTests.Run",
+    "ManagedGuiDeferredPackingTests.Run",
+    "ManagedShaderPassTests.Run",
+    "ManagedStencilTests.Run",
+    "ManagedHdrLabTests.Run",
+    "ManagedHdrNativeTests.Run",
+    "ManagedHdrChainTests.Run",
+    "ManagedHdrBloomTests.Run",
+    "ManagedHdrFullTests.Run",
+    "ManagedHdrResolveTests.Run",
+    "ManagedActionTests.Run",
+    "ManagedLifecycleTests.Run",
+    "ManagedLifecycleRequestTests.Run",
+    "ManagedBrowserTests.Run",
+    "ManagedRenderTests.Run",
+    "ManagedSceneTests.Run",
+    "ManagedCameraTests.Run",
+    "ProjectJournalTests.Run",
+    "ProjectJournalTests.RunStructure",
+    "RegisteredButtonTests.Run",
+    "Portable layout interaction math",
+    "Acceptance runner reporting"
+  ],
+  "nativeImports": 31,
+  "nativeExports": 32
+}

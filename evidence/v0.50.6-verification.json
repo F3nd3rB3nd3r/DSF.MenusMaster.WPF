@@ -1,0 +1,33 @@
+{
+  "version": "0.50.6",
+  "previousVersion": "0.50.5",
+  "authenticatedReferenceFiles": 13,
+  "referenceBytes": 195860480,
+  "independentResolutionModelCases": [
+    "nested canonical resources",
+    "same-size wrong language variants",
+    "duplicate identical hash",
+    "missing exact resource blocks"
+  ],
+  "boundaryMathCases": 3,
+  "fixtureMetadataCorrectionOnly": true,
+  "userAcceptance": {
+    "passed": 5,
+    "failed": 112,
+    "missingResourceFailures": 110,
+    "otherFailures": 2
+  },
+  "powershellExecuted": false,
+  "managedCompilationExecuted": false,
+  "changedFiles": [
+    "Build.ps1",
+    "Core/WorkspaceCanvasPlacement.cs",
+    "Directory.Build.props",
+    "README.md",
+    "README_WPF_v0.50.6.md",
+    "Resolve-ValidationResources.ps1",
+    "Tests/CanvasPlacementTests.cs",
+    "Validate-Managed.ps1",
+    "evidence/v0.50.1-native-transfer-reference.json"
+  ]
+}

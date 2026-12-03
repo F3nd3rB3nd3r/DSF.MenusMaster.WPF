@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "d1644e2292c477dbaccf7a0bae364a774cfbbca9c0b90d95fbd8f2ddc046d119"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "anchor-base",
+      "writes": 2,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "0c1cd61f0b8846daf3d7d68b833348f803d78b63c6f77d0284c26a6a5c03d5fd"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "b008444f8dcba94b52e3fca063c20115ee29a9a06cd9279080692bcfd67aeee6"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "anchor-propagate",
+      "writes": 4,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "702698cfcf68cbc5e965e518b3c032330ab8af691e7657d99506e948c37d305f"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "8e02ab685613a8b1f90ef0f73794b223ec602a11fbddb6697acd03734a99f72b"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "anchor-base",
+      "writes": 2,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "2683e4ef7ff787afe95b798d2842a8a62560794f57d9874f05a6f21c0d2db1b6"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "d4a82729f2b7b67aaec7c543bde384d4729c39632f7a79b3b5e0d98a774c90fd"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "anchor-propagate",
+      "writes": 7,
+      "tracks": 2,
+      "resets": 2,
+      "worldChanged": true,
+      "outputSha": "d802d551085d8c67ddd988b076ebfb7549f3409e1f4eda7a93cba78ddaa7044e"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "39adc9764d0a6b0acfaf0ecdd0ee2839e212c414e39082e726a2022343d22052"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "anchor-base",
+      "writes": 2,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "514fdfeab5c715ee2b86b67b4d6fd50f403502406ec3cb25eaefe3b5b0905c11"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "10c31a82e3ae1fb2e770befea38d58797f9cf8f23515830fddd5253cb0e7f047"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "anchor-propagate",
+      "writes": 4,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "85ae951e49a360940f47aa902d26f0a36320447c9ef795c21098d3af11d22763"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "d3da194f1460af6779e024bd4234c7599785bf0738c3be8349304341abdb531f"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "f348ac4a3b161173fa640ed2fb6ef08efbffa1a2e1bbf483b867a95d410c5bb8"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "anchor-base",
+      "writes": 3,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "7ecf6eb962a56f7e154c6500e902be8f91fe2d5b43485ff9d684dac3c87ccc71"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "anchor-propagate",
+      "writes": 4,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "d889019f9ed7a791c658a9f8a21eea5644ca600d43e4dad9c1bf6bca4877cc08"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "c9433d5672d972d479a14bebc534cc68d7ef3274a0e5eaaf2089fd390e3d1ea6"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "anchor-base",
+      "writes": 2,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "1d7f49f2a78fac0cfb907536d2a2bd081baf7b5bfdc3f404c9ea11811093e8be"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "6fd9dcccb655857b7813e87f0f0d1a26c1c9f8d8862d0a88c7b2bf60d4bc5e09"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "anchor-propagate",
+      "writes": 4,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "96174d29993a67887fdded7208a8e89122b4e1b9b07115280d19939a2ff50760"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "rotation-base",
+      "writes": 1,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "14323625bb9960596836b2f4e58af8d586c8f3099f6ce382ae3cba67d92538b9"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "anchor-base",
+      "writes": 2,
+      "tracks": 0,
+      "resets": 0,
+      "worldChanged": true,
+      "outputSha": "9b706b8545050d7c1f22706a524bcd745b1d5c792d29fc79e9b06eb4f61f64f8"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "anchor-propagate",
+      "writes": 7,
+      "tracks": 2,
+      "resets": 2,
+      "worldChanged": true,
+      "outputSha": "beb2457db00586d81bb645e5e3cf409a0918feafedbd8a4e8a806c71c56c13cb"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "rotation-propagate",
+      "writes": 3,
+      "tracks": 1,
+      "resets": 1,
+      "worldChanged": true,
+      "outputSha": "5b2f3ec75a8bada23b8e95a97fae1f94c9b959bea28923c4d059bcc6b6f89b24"
+    }
+  ],
+  "rejections": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105652,
+      "object": 3776208,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630964,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103680,
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630844,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103680,
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630844,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    }
+  ],
+  "csharpExecuted": false
+}

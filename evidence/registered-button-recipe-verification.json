@@ -1,0 +1,170 @@
+{
+  "cases": [
+    {
+      "name": "default",
+      "options": {
+        "name": "button225",
+        "label": "CUSTOM SETTINGS",
+        "destination": "PC_Settings_Audio",
+        "position": [
+          0.42800000309944153,
+          0.7429999709129333
+        ]
+      },
+      "sha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70",
+      "bytes": 29409280,
+      "binaryParity": true,
+      "audit": {
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70",
+        "pagesFirstSdf": 86,
+        "objectsBefore": 65,
+        "objectsAfter": 71,
+        "originalClassWordsPreserved": true,
+        "unrelatedChunksPreserved": true,
+        "anomalousOriginalRelocationsPreserved": 1,
+        "newInvalidRelocations": 0,
+        "resourceIndexes": 2,
+        "renderLists": 2,
+        "resetAndScenePositionVerified": true,
+        "wrappers": 21,
+        "scenes": 20,
+        "buttons": 9,
+        "events": 16,
+        "changedOriginalWords": 62,
+        "classDelta": 116,
+        "relocationDelta": 493,
+        "startCommands": 41,
+        "startNewSceneStop": "button225_deselect",
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "long",
+      "options": {
+        "name": "NewOptionsLonger",
+        "label": "OPTIONS",
+        "destination": "PC_Settings",
+        "position": [
+          -0.125,
+          1.25
+        ]
+      },
+      "sha": "f4413cfe5bb20031286e33c186d75f0168f2cd64c15065cdc672b9462164f82f",
+      "bytes": 29409280,
+      "binaryParity": true,
+      "audit": {
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "f4413cfe5bb20031286e33c186d75f0168f2cd64c15065cdc672b9462164f82f",
+        "pagesFirstSdf": 86,
+        "objectsBefore": 65,
+        "objectsAfter": 71,
+        "originalClassWordsPreserved": true,
+        "unrelatedChunksPreserved": true,
+        "anomalousOriginalRelocationsPreserved": 1,
+        "newInvalidRelocations": 0,
+        "resourceIndexes": 2,
+        "renderLists": 2,
+        "resetAndScenePositionVerified": true,
+        "wrappers": 21,
+        "scenes": 20,
+        "buttons": 9,
+        "events": 16,
+        "changedOriginalWords": 62,
+        "classDelta": 116,
+        "relocationDelta": 493,
+        "startCommands": 41,
+        "startNewSceneStop": "NewOptionsLonger_deselect",
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "short",
+      "options": {
+        "name": "Ab",
+        "label": "X",
+        "destination": "Main Menu",
+        "position": [
+          0.125,
+          -0.5
+        ]
+      },
+      "sha": "fb9cc65d375e47c8f6bfa35a1b9a65acd85d7f8b8c03a5395ddbb282f1d30cc9",
+      "bytes": 29409280,
+      "binaryParity": true,
+      "audit": {
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "fb9cc65d375e47c8f6bfa35a1b9a65acd85d7f8b8c03a5395ddbb282f1d30cc9",
+        "pagesFirstSdf": 86,
+        "objectsBefore": 65,
+        "objectsAfter": 71,
+        "originalClassWordsPreserved": true,
+        "unrelatedChunksPreserved": true,
+        "anomalousOriginalRelocationsPreserved": 1,
+        "newInvalidRelocations": 0,
+        "resourceIndexes": 2,
+        "renderLists": 2,
+        "resetAndScenePositionVerified": true,
+        "wrappers": 21,
+        "scenes": 20,
+        "buttons": 9,
+        "events": 16,
+        "changedOriginalWords": 62,
+        "classDelta": 116,
+        "relocationDelta": 493,
+        "startCommands": 41,
+        "startNewSceneStop": "Ab_deselect",
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "max",
+      "options": {
+        "name": "ABCDEFGHIJKLMNO0123456789",
+        "label": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz!?",
+        "destination": "PC_Settings_Audio",
+        "position": [
+          2,
+          -2
+        ]
+      },
+      "sha": "f9b6a14ff21b1920989e7f420f1ecacc0d8e0af8b548ecbb377c2e0eb6497874",
+      "bytes": 29409280,
+      "binaryParity": true,
+      "audit": {
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "f9b6a14ff21b1920989e7f420f1ecacc0d8e0af8b548ecbb377c2e0eb6497874",
+        "pagesFirstSdf": 86,
+        "objectsBefore": 65,
+        "objectsAfter": 71,
+        "originalClassWordsPreserved": true,
+        "unrelatedChunksPreserved": true,
+        "anomalousOriginalRelocationsPreserved": 1,
+        "newInvalidRelocations": 0,
+        "resourceIndexes": 2,
+        "renderLists": 2,
+        "resetAndScenePositionVerified": true,
+        "wrappers": 21,
+        "scenes": 20,
+        "buttons": 9,
+        "events": 16,
+        "changedOriginalWords": 62,
+        "classDelta": 116,
+        "relocationDelta": 493,
+        "startCommands": 41,
+        "startNewSceneStop": "ABCDEFGHIJKLMNO0123456789_deselect",
+        "nativeValidated": false
+      }
+    }
+  ],
+  "historicalProofJournal": {
+    "transactions": 2,
+    "sha": "50bb64c45f4ef3767be1cd38bbc816f69838fb0f796d72181bd6d8bbff867c4b",
+    "bytes": 29409280,
+    "sceneWrites": 2,
+    "resetWrites": 2,
+    "parity": true
+  },
+  "nativeValidated": false,
+  "managedExecuted": false
+}

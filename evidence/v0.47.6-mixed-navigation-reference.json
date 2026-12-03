@@ -1,0 +1,48 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "steps": [
+      {
+        "nativeControlV476": {
+          "sdf": 11935776,
+          "page": 878544,
+          "kind": "page",
+          "visual": 791216,
+          "visualName": "grain_mark_white",
+          "name": "V476_FirstPage",
+          "destination": 870644,
+          "list": -1
+        }
+      },
+      {
+        "nativeControlV476": {
+          "sdf": 11935776,
+          "page": 878544,
+          "kind": "button",
+          "visual": 791412,
+          "visualName": "grain_circle_white",
+          "name": "V476_button",
+          "destination": -1,
+          "list": -1
+        }
+      }
+    ],
+    "hashes": [
+      "3a74c13ce665a2e7ce4e5115d9efec80f67f9c59cb814eae80fe7224e3d26726",
+      "0ec7bb57409e6def92de00433750219dcb1737d17a33021639573385d77627b0"
+    ],
+    "buttons": [
+      1060184,
+      1060836
+    ],
+    "indices": [
+      0,
+      1
+    ],
+    "donorPage": 879492,
+    "donor": 46868,
+    "representative": 1060184,
+    "outputBytes": 13258752
+  }
+]

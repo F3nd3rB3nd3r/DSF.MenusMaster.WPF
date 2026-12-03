@@ -1,0 +1,102 @@
+{
+  "version": "0.39.0",
+  "baseline": "0.38.0",
+  "nativeAbi": "0x0002000C",
+  "originalPagesExamined": 297,
+  "originalButtonsExamined": 1338,
+  "eligibleNavigationDonors": 47,
+  "eligibleInputProfiles": 74,
+  "populatedInputProfiles": 61,
+  "emptyInputProfiles": 13,
+  "independentWorkflows": 5,
+  "independentOperations": 19,
+  "operationCounts": {
+    "blankPage": 3,
+    "copyToPage": 6,
+    "firstNavigationButton": 6,
+    "seedPageSoundEvent": 1,
+    "navigationButton": 2,
+    "retargetNavigation": 1
+  },
+  "createdEventRecords": 112,
+  "initialReferencePrefixHashesMatched": 14,
+  "additionalOneStepRepeatHashesMatched": 2,
+  "historicalActionAppendHashesMatched": 2,
+  "copyAfterInputPreserved": true,
+  "originalFilesRetained": 607,
+  "modifiedFiles": [
+    "Core/ActionAppendCompiler.cs",
+    "Core/AtomicJournalCompiler.cs",
+    "Core/CrossPageCopyCompiler.cs",
+    "Core/CrossPageDestination.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Editor/ManagedAuthoringDialog.cs",
+    "Editor/ManagedInspectorWindow.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "newFiles": [
+    "Core/FirstNavigationCompiler.cs",
+    "README_WPF_v0.39.0.md",
+    "Tests/FirstNavigationTests.cs",
+    "Tests/fixtures/v0.39.0-two-navigable-pages.json",
+    "evidence/v0.39.0-action-append-regression.json",
+    "evidence/v0.39.0-first-navigation-reference.json",
+    "evidence/v0.39.0-input-eligibility.json",
+    "evidence/v0.39.0-verification.json"
+  ],
+  "repositoryFiles": 615,
+  "managedAcceptanceGroups": 88,
+  "nativeSourceChanged": false,
+  "scriptingDependencyAudit": "static file audit passed",
+  "managedCompilation": "not executed: .NET SDK unavailable",
+  "managedAcceptance": "not executed",
+  "windowsGpuValidation": "not executed",
+  "inGameValidation": "not executed",
+  "independentReferenceHashes": [
+    {
+      "name": "generated-page-two-buttons-sound-and-reuse",
+      "hashes": [
+        "57663007d036164f3fa62e94cf12e7ec0ab45c63a66d9d258fcc48a50c12957c",
+        "a7f31262ad9a0a15cc477d2ff377289ab66278a4e02e90568bb52934e811d825",
+        "87bea96f965ef2631b0e440661bfb17ba8d9bd4470f0768d95ebe2fb90029fda",
+        "f8202051fd2628a4e58ded5458f574440e486588010fe3078055d3f4f6f13663",
+        "a06e1820858388906a7241a307216b4f1752d06be258c96c6b05165987b03bfc",
+        "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+        "7a63b48b1b0393cb518f0821c63ff7f16197a7f2c7c06f688f2fff134730a4cb",
+        "82117c3d500ee9f8c221ba9ab562e35d4dd61ecab54195bfae9421c379638dba",
+        "a46eb106a46cda3152b6948b347f960fc6af50eb6d1de0ed1f7cb9fbd38983c2",
+        "704d31a159cf6d01f80a6987adbef5ec8c53e23665fa979e55fa44a73d773681",
+        "3dda2092e70725db7ec08e81202c5700434a6eebe0f939b8b679a914e0a7dfc8",
+        "6b4346541675100ad700abf60f3f7c022d81c496024eea8ff1d9615f925beaad"
+      ]
+    },
+    {
+      "name": "mesh-mode-zero",
+      "hashes": [
+        "8f722a77c32880c11bdb65ff8139c78bf9dedf1fd727e5c50b8f754e0874f1ce",
+        "a6e2e34a19893047fdd5993ca4325172b20500318ddf6d7c92d383d836c283f8",
+        "d28290127d13f16e4eeadbfd854de69408365e6cf2c8cf3bf9979e2c458f73dc"
+      ]
+    },
+    {
+      "name": "existing-page-mode-zero",
+      "hashes": [
+        "14fe54172d3cab6053c1f5dea594992210b1b0a487deb1db67cc36c8846fa550",
+        "07c053c07feb14a628bf46782b6ca703a8a35dc01caf0a125733b75a727a5fb0"
+      ]
+    },
+    {
+      "name": "sprite-first",
+      "hashes": [
+        "a38dbf71497e49b7526cbbf668b7258565877d0eb3aac1e0de6b6345bf194027"
+      ]
+    },
+    {
+      "name": "empty2d-first",
+      "hashes": [
+        "df530716a995df640e8e8a5541648113cc86c646926011fccb7a1dafaeea9fa3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V036_New_Menu"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "MissionPopup",
+        "op": "copyToPage",
+        "object": "Msh.PopupPanelBGBorderWide",
+        "name": "V036_Panel",
+        "destination": "V036_New_Menu"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "retargetNavigation",
+        "button": "button5",
+        "destination": "V036_New_Menu"
+      }
+    }
+  ]
+}

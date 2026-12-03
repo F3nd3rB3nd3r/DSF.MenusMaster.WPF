@@ -1,0 +1,76 @@
+{
+  "sequence": [
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 211128,
+        "eventId": 7,
+        "donorPage": 5741280,
+        "donor": "event:6475504:0x188964",
+        "arguments": [
+          1,
+          "start"
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 211128,
+        "eventId": 7,
+        "donorPage": 5743176,
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 211128,
+        "eventId": 7,
+        "donorPage": 5743808,
+        "donor": "event:6477712:0x18b0e4",
+        "arguments": [
+          1,
+          "Main",
+          ""
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 211128,
+        "eventId": 7,
+        "donorPage": 5743808,
+        "donor": "event:6477712:0x18b0d4",
+        "arguments": [
+          1,
+          "Msh.yellowBarUnderline",
+          0
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 5740964,
+        "button": 211128,
+        "eventId": 7,
+        "donorPage": 5719160,
+        "donor": "event:6517312:0x193b84",
+        "arguments": [
+          1,
+          "AchievementsTrophies"
+        ]
+      }
+    }
+  ]
+}

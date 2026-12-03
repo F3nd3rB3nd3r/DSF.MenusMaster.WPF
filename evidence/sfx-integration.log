@@ -1,0 +1,10 @@
+PASS 17 captured SfxMisc effect pairs, 34 token streams authenticated {"pairs":17,"streams":34}
+PASS 2D shader pair byte-identical across SfxSprite and SfxMisc {}
+PASS 3D shader pair fallback from SfxMisc is byte-identical {}
+PASS Unchanged fallback and normalized 2D projection Main Menu {"packets":163,"vertices":1842,"candidates2d":138,"candidates3d":0}
+PASS Unchanged fallback and normalized 2D projection ChallengeBrowser {"packets":891,"vertices":6789,"candidates2d":161,"candidates3d":568}
+PASS Unchanged fallback and normalized 2D projection MediaSelect {"packets":212,"vertices":2385,"candidates2d":58,"candidates3d":89}
+PASS Unchanged fallback and normalized 2D projection PC_Settings {"packets":115,"vertices":1944,"candidates2d":88,"candidates3d":0}
+PASS SfxMisc authenticated dependency discovery and ambiguity handling {}
+PASS Original files unchanged {}
+PASS 9 focused cases

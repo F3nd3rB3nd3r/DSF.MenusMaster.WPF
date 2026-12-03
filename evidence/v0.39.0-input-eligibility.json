@@ -1,0 +1,1359 @@
+{
+  "examined": 297,
+  "originalButtons": 1338,
+  "donors": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": "FootageEditor",
+      "donor": "button3",
+      "category": 0,
+      "listName": "widgetButtons",
+      "visualClass": "CObjectSprite",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "BonusContent",
+      "donor": "button2",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectMesh2D",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "BonusContent",
+      "donor": "button3",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectMesh2D",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "BonusContent",
+      "donor": "button4",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectMesh2D",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "BonusContent",
+      "donor": "button5",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectMesh2D",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "Main Menu",
+      "donor": "button4",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "Main Menu",
+      "donor": "button5",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "Main Menu",
+      "donor": "button7",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "Main Menu",
+      "donor": "button8",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button1",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button2",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button3",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button4",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button5",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PauseMenu_Options",
+      "donor": "button6",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PC_2_QuitPopUp",
+      "donor": "button1",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "PC_Profiles_CreatePopUp",
+      "donor": "button1",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": "press_start_popup",
+      "donor": "continue",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.PC_Friends",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.privacy",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.cmp_lobby_options",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.cmp_lobby_tutorials",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.cmp_lobby_manage_profile",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.leaderboards_title",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "Competitive_Lobby",
+      "donor": "Text.quit_lobby",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "icon_select",
+      "donor": "HorizontalEmpty",
+      "category": 0,
+      "listName": "HorizontalEmpty",
+      "visualClass": "CObjectEmpty2D",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "leaderboards_selected",
+      "donor": "SortByScoreTime",
+      "category": 0,
+      "listName": "title_bar_buttons",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "options",
+      "donor": "button1",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "options",
+      "donor": "button2",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "options",
+      "donor": "button3",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "options",
+      "donor": "button4",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_01",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_02",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_03",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_04",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_05",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_06",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_07",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_08",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "player_list",
+      "donor": "Text.playerlist_menu_player_09",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "private_match_not_enough_players",
+      "donor": "Text.no",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "vehicle_profile",
+      "donor": "Text.Slot_text_01",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": "vehicle_profile",
+      "donor": "Text.Slot_text_02",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": "PauseMenu_Options",
+      "donor": "button1",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": "PauseMenu_Options",
+      "donor": "button2",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": "PauseMenu_Options",
+      "donor": "button3",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": "PauseMenu_Options",
+      "donor": "button4",
+      "category": 1,
+      "listName": "Button list",
+      "visualClass": "CObjectText",
+      "auxiliary": false
+    }
+  ],
+  "targets": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105652,
+      "pageName": "grain_and_scratches",
+      "objects": 14,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectSprite": 11
+      },
+      "zone": 322252
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4104704,
+      "pageName": "Overlays",
+      "objects": 24,
+      "classes": {
+        "CObjectEmpty2D": 8,
+        "CObjectText": 16
+      },
+      "zone": 322412
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105336,
+      "pageName": "PIP",
+      "objects": 4,
+      "classes": {
+        "CObjectEmpty2D": 2,
+        "CObjectSprite": 2
+      },
+      "zone": 322492
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 878544,
+      "pageName": "grain_and_scratches",
+      "objects": 14,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectSprite": 11
+      },
+      "zone": 56684
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 871276,
+      "pageName": "Message_Connecting",
+      "objects": 19,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 7,
+        "CObjectSprite": 7,
+        "CObjectText": 3,
+        "CObjectZone3D": 1
+      },
+      "zone": 56524
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 873172,
+      "pageName": "PC_Mouse_page",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 58444
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 873804,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 56764
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 874120,
+      "pageName": "ReplayMovieViewer",
+      "objects": 5,
+      "classes": {
+        "CObjectMesh2D": 2,
+        "CObjectSprite": 2,
+        "CObjectText": 1
+      },
+      "zone": 57644
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 874436,
+      "pageName": "savingFile",
+      "objects": 8,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 4,
+        "CObjectSprite": 1,
+        "CObjectText": 2
+      },
+      "zone": 58284
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 874752,
+      "pageName": "sendingFile",
+      "objects": 12,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 4,
+        "CObjectText": 7
+      },
+      "zone": 58524
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 875384,
+      "pageName": "start",
+      "objects": 0,
+      "classes": {},
+      "zone": 56284
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 875700,
+      "pageName": "Timeline",
+      "objects": 34,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectMesh2D": 14,
+        "CObjectSprite": 7,
+        "CObjectText": 10
+      },
+      "zone": 58764
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 876016,
+      "pageName": "trimmingClip",
+      "objects": 8,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 4,
+        "CObjectSprite": 1,
+        "CObjectText": 2
+      },
+      "zone": 57884
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5741596,
+      "pageName": "backgroundMain",
+      "objects": 0,
+      "classes": {},
+      "zone": 290260
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5741912,
+      "pageName": "BlackTextCursorScene",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 290180
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5744756,
+      "pageName": "ControllerOverlays_Presets",
+      "objects": 64,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectMesh2D": 8,
+        "CObjectSprite": 1,
+        "CObjectText": 52
+      },
+      "zone": 292260
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5718528,
+      "pageName": "cursorPulse",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 294100
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5719476,
+      "pageName": "ForegroundMain",
+      "objects": 4,
+      "classes": {
+        "CObjectText": 4
+      },
+      "zone": 293300
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5719792,
+      "pageName": "ForegroundMainOnWhite",
+      "objects": 0,
+      "classes": {},
+      "zone": 292980
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5734644,
+      "pageName": "PC_DeviceLostPage",
+      "objects": 0,
+      "classes": {},
+      "zone": 293860
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5734960,
+      "pageName": "PC_mouse_cursor",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 293700
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5737172,
+      "pageName": "PC_Reset",
+      "objects": 0,
+      "classes": {},
+      "zone": 294980
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5728640,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 296020
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5732748,
+      "pageName": "UniqueKey_PleaseWait",
+      "objects": 7,
+      "classes": {
+        "CObjectMesh2D": 3,
+        "CObjectSprite": 1,
+        "CObjectText": 3
+      },
+      "zone": 289460
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5725796,
+      "pageName": "uPlay_signingIn",
+      "objects": 9,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 3,
+        "CObjectSprite": 1,
+        "CObjectText": 4
+      },
+      "zone": 295540
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "page": 459380,
+      "pageName": "ForegroundMain",
+      "objects": 4,
+      "classes": {
+        "CObjectText": 4
+      },
+      "zone": 23332
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "page": 460960,
+      "pageName": "PC_mouse",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 23412
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "page": 460012,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 23252
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 28655648,
+      "page": 460328,
+      "pageName": "start",
+      "objects": 0,
+      "classes": {},
+      "zone": 23492
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "objects": 14,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectSprite": 11
+      },
+      "zone": 322252
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "page": 4103996,
+      "pageName": "Overlays",
+      "objects": 24,
+      "classes": {
+        "CObjectEmpty2D": 8,
+        "CObjectText": 16
+      },
+      "zone": 322412
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "page": 4103364,
+      "pageName": "PIP",
+      "objects": 4,
+      "classes": {
+        "CObjectEmpty2D": 2,
+        "CObjectSprite": 2
+      },
+      "zone": 322492
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904380,
+      "pageName": "backgroundMain",
+      "objects": 7,
+      "classes": {
+        "CObjectSprite": 7
+      },
+      "zone": 302224
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904696,
+      "pageName": "Blank",
+      "objects": 0,
+      "classes": {},
+      "zone": 302304
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3883524,
+      "pageName": "Competitive_Lobby_Player_List",
+      "objects": 0,
+      "classes": {},
+      "zone": 303024
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3883840,
+      "pageName": "connecting_game",
+      "objects": 78,
+      "classes": {
+        "CObjectMesh2D": 41,
+        "CObjectSprite": 1,
+        "CObjectText": 36
+      },
+      "zone": 304064
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3903432,
+      "pageName": "ControllerOverlays_Presets",
+      "objects": 68,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectMesh2D": 12,
+        "CObjectSprite": 1,
+        "CObjectText": 52
+      },
+      "zone": 303904
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3889844,
+      "pageName": "Free_drive",
+      "objects": 0,
+      "classes": {},
+      "zone": 304304
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3900904,
+      "pageName": "Pause_Menu_Player_List",
+      "objects": 0,
+      "classes": {},
+      "zone": 304708
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3901220,
+      "pageName": "PauseMenu_Options_Controls_Presets_overlay",
+      "objects": 52,
+      "classes": {
+        "CObjectMesh2D": 6,
+        "CObjectSprite": 2,
+        "CObjectText": 44
+      },
+      "zone": 303264
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3902168,
+      "pageName": "PC_DeviceLostPage",
+      "objects": 0,
+      "classes": {},
+      "zone": 305828
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3891424,
+      "pageName": "PC_Mouse_blue",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 306476
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3885104,
+      "pageName": "popupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 304788
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 20705312,
+      "page": 3658172,
+      "pageName": "Info",
+      "objects": 24,
+      "classes": {
+        "CObjectEmpty2D": 8,
+        "CObjectSprite": 16
+      },
+      "zone": 264016
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "page": 190392,
+      "pageName": "PC_Mouse_page",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 10972
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "page": 189128,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 10812
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 817096,
+      "pageName": "backgroundMain",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 59528
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 817412,
+      "pageName": "DeviceLostPage",
+      "objects": 1,
+      "classes": {
+        "CObjectText": 1
+      },
+      "zone": 59688
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 818360,
+      "pageName": "loading",
+      "objects": 56,
+      "classes": {
+        "CObjectEmpty2D": 1,
+        "CObjectMesh2D": 11,
+        "CObjectSprite": 14,
+        "CObjectText": 30
+      },
+      "zone": 61132
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 818676,
+      "pageName": "Message_Connecting",
+      "objects": 9,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 4,
+        "CObjectSprite": 1,
+        "CObjectText": 3
+      },
+      "zone": 60812
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 819308,
+      "pageName": "PC_mouse_page",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 60972
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 813620,
+      "pageName": "PC_Reset",
+      "objects": 0,
+      "classes": {},
+      "zone": 61052
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 813936,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 60892
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 814252,
+      "pageName": "sendingFile",
+      "objects": 13,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 6,
+        "CObjectSprite": 1,
+        "CObjectText": 5
+      },
+      "zone": 59768
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 812356,
+      "pageName": "socialMedia_Verifying",
+      "objects": 11,
+      "classes": {
+        "CObjectCursor": 1,
+        "CObjectMesh2D": 5,
+        "CObjectSprite": 1,
+        "CObjectText": 4
+      },
+      "zone": 61612
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2949152,
+      "page": 812672,
+      "pageName": "SS_popup_loading",
+      "objects": 23,
+      "classes": {
+        "CObjectMesh2D": 10,
+        "CObjectSprite": 6,
+        "CObjectText": 7
+      },
+      "zone": 59848
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "objects": 14,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectSprite": 11
+      },
+      "zone": 322252
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "page": 4103996,
+      "pageName": "Overlays",
+      "objects": 24,
+      "classes": {
+        "CObjectEmpty2D": 8,
+        "CObjectText": 16
+      },
+      "zone": 322412
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "page": 4103364,
+      "pageName": "PIP",
+      "objects": 4,
+      "classes": {
+        "CObjectEmpty2D": 2,
+        "CObjectSprite": 2
+      },
+      "zone": 322492
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1952000,
+      "pageName": "backgroundMain",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 147532
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1952316,
+      "pageName": "backgroundPauseMap",
+      "objects": 46,
+      "classes": {
+        "CObjectEmpty2D": 5,
+        "CObjectMesh2D": 9,
+        "CObjectSprite": 5,
+        "CObjectText": 27
+      },
+      "zone": 147856
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1952632,
+      "pageName": "ControllerOverlays_Presets",
+      "objects": 64,
+      "classes": {
+        "CObjectEmpty2D": 3,
+        "CObjectMesh2D": 8,
+        "CObjectSprite": 1,
+        "CObjectText": 52
+      },
+      "zone": 148736
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1952948,
+      "pageName": "cursorPulse",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 148896
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1953264,
+      "pageName": "ForegroundMain",
+      "objects": 9,
+      "classes": {
+        "CObjectMesh2D": 4,
+        "CObjectText": 5
+      },
+      "zone": 147776
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1953580,
+      "pageName": "grain_and_scratches",
+      "objects": 2,
+      "classes": {
+        "CObjectSprite": 2
+      },
+      "zone": 147936
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1956740,
+      "pageName": "PC_DeviceLostPage",
+      "objects": 0,
+      "classes": {},
+      "zone": 148976
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1957056,
+      "pageName": "PC_mouse_cursor",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 148816
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1951052,
+      "pageName": "popupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 150016
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1951684,
+      "pageName": "WillpowerDisplay",
+      "objects": 3,
+      "classes": {
+        "CObjectMesh2D": 2,
+        "CObjectText": 1
+      },
+      "zone": 150256
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1738064,
+      "pageName": "Background",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 93108
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1742172,
+      "pageName": "PC_Mouse_page",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 93668
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1742488,
+      "pageName": "PopupBackground",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 93828
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1742804,
+      "pageName": "popupBG",
+      "objects": 1,
+      "classes": {
+        "CObjectSprite": 1
+      },
+      "zone": 93748
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1743120,
+      "pageName": "Start",
+      "objects": 3,
+      "classes": {
+        "CObjectEmpty2D": 1,
+        "CObjectMesh2D": 2
+      },
+      "zone": 93988
+    }
+  ],
+  "failures": {
+    "input zones": 65,
+    "input already initialized": 151,
+    "input header": 7
+  },
+  "singleButtonLists": [
+    {
+      "high": 0,
+      "className": "CButton",
+      "count": 78
+    },
+    {
+      "high": 0,
+      "className": "CbuttonBackPage",
+      "count": 15
+    },
+    {
+      "high": 0,
+      "className": "CbuttonPage",
+      "count": 10
+    },
+    {
+      "high": 0,
+      "className": "CbuttonSlider",
+      "count": 14
+    }
+  ]
+}

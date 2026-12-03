@@ -1,0 +1,20 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "createLocalAction",
+        "name": "V471_Manual",
+        "templatePage": "AchievementsTrophies",
+        "template": "populateitems",
+        "donorPage": "ChallengeBrowser_OLD",
+        "donor": "event:6511312:0x194d34",
+        "arguments": [
+          1,
+          "Menu_select"
+        ]
+      }
+    }
+  ]
+}

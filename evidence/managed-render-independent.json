@@ -1,0 +1,105 @@
+{
+  "meshPackages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "meshes": 435,
+      "vertices": 37852,
+      "indices": 180270
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "meshes": 162,
+      "vertices": 24244,
+      "indices": 117228
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "meshes": 595,
+      "vertices": 53115,
+      "indices": 245748
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "meshes": 65,
+      "vertices": 2580,
+      "indices": 11085
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "meshes": 523,
+      "vertices": 50529,
+      "indices": 239946
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "meshes": 48,
+      "vertices": 9178,
+      "indices": 50448
+    }
+  ],
+  "dependencies": [
+    {
+      "file": "Fonts.fchunk",
+      "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2",
+      "strings": 0,
+      "stringSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "conflicts": 0,
+      "fonts": [
+        {
+          "hash": "0a406ed7",
+          "glyphs": 10,
+          "pairs": 0,
+          "sha": "8f3605e6933818ebcec1fab5c42845a270434067a36b54a3ca02cec74f2923ea"
+        },
+        {
+          "hash": "671481df",
+          "glyphs": 819,
+          "pairs": 0,
+          "sha": "71d4aa9d4f59a1493c1ed19dec6ffb2e1688f4c6bf99d4507152b973f9c0a6ca"
+        },
+        {
+          "hash": "6ffb8415",
+          "glyphs": 186,
+          "pairs": 0,
+          "sha": "17d4cd3e7aa3e8a124885c75860f81e283640b980b75ac0bffa3344a9fab2613"
+        }
+      ],
+      "textures": [
+        {
+          "uid": "0012ad05adad442e",
+          "sha": "d3e8cc69d09a16ddc7d99dd618e8b325a33fc2fe7beebf9e9acbabc3ba5232b3",
+          "bytes": 1048704
+        },
+        {
+          "uid": "00124ab50ac53429",
+          "sha": "8c142ccb454c5f0203f8b9f63162815fce16cb25b97228cc4fee45c95d63bee9",
+          "bytes": 43920
+        },
+        {
+          "uid": "a01221cc4b1eeb2c",
+          "sha": "4dcc77570b92ca8e92700736f260d8c1ecfbd52cbba390355d13a898038a3985",
+          "bytes": 512128
+        }
+      ]
+    },
+    {
+      "file": "loc(2).sp",
+      "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+      "strings": 2028,
+      "stringSha": "2ec7c471d16dfc95052bbffd28871af24a2b9fc4eec53e437e4637e3d4498735",
+      "conflicts": 0,
+      "fonts": [],
+      "textures": []
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+      "strings": 4537,
+      "stringSha": "1908d2ab380014d2874819e71fe8b2c0d8c400432c38534e658de29699b3edb8",
+      "conflicts": 0,
+      "fonts": [],
+      "textures": []
+    }
+  ],
+  "csharpExecuted": false
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 5906464,
+        "page": 4105652,
+        "name": "V473_TestState",
+        "initial": -7
+      }
+    },
+    "pageName": "grain_and_scratches",
+    "variableOffset": 4744496,
+    "retargetedSlots": 2923,
+    "outputSha": "9edd941edce9e9dc73bac4aebe17718adf26e3ecf499d9a4fcfc6d3e3df197b7",
+    "outputBytes": 13275136
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 11935776,
+        "page": 870644,
+        "name": "V473_TestState",
+        "initial": 0
+      }
+    },
+    "pageName": "Changed_Storage_Screen",
+    "variableOffset": 1060340,
+    "retargetedSlots": 206,
+    "outputSha": "bd3d27f30c839e6966575bc8b957c3e013d02cd95f0bab2f7ea4505b8f1e04ca",
+    "outputBytes": 13262848
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 28655648,
+        "page": 460644,
+        "name": "V473_TestState",
+        "initial": -7
+      }
+    },
+    "pageName": "ChapterSelect",
+    "variableOffset": 585564,
+    "retargetedSlots": 229,
+    "outputSha": "17adef21fa56c88051d0b22de202ed387712fa044011eb155d8dbc8a90e644be",
+    "outputBytes": 29372416
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 8441888,
+        "page": 4103680,
+        "name": "V473_TestState",
+        "initial": 0
+      }
+    },
+    "pageName": "grain_and_scratches",
+    "variableOffset": 4744632,
+    "retargetedSlots": 2923,
+    "outputSha": "9699f115cf4971fa733c8abeacba688a6f07a7f0effc37bee69a1afda824d10e",
+    "outputBytes": 26054656
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 14471200,
+        "page": 3904380,
+        "name": "V473_TestState",
+        "initial": -7
+      }
+    },
+    "pageName": "backgroundMain",
+    "variableOffset": 4974728,
+    "retargetedSlots": 644,
+    "outputSha": "3dbd6e3cbb814bdb60d42195eecba25168b0fa4ca23e3e0201361f1a6e1668e6",
+    "outputBytes": 26042368
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 20705312,
+        "page": 3658172,
+        "name": "V473_TestState",
+        "initial": 0
+      }
+    },
+    "pageName": "Info",
+    "variableOffset": 4182056,
+    "retargetedSlots": 3172,
+    "outputSha": "ffb82b12fd57cef7405cb3229538295bba03b06211f7ac685abfb67b19c210f4",
+    "outputBytes": 26054656
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 2658336,
+        "page": 189444,
+        "name": "V473_TestState",
+        "initial": -7
+      }
+    },
+    "pageName": "Error_Message",
+    "variableOffset": 239948,
+    "retargetedSlots": 27,
+    "outputSha": "f26cde73a70817ab741335b5696a057724741658f07b196b80751ab6dcd350c4",
+    "outputBytes": 4182016
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 2949152,
+        "page": 817096,
+        "name": "V473_TestState",
+        "initial": 0
+      }
+    },
+    "pageName": "backgroundMain",
+    "variableOffset": 993488,
+    "retargetedSlots": 426,
+    "outputSha": "a88c70df8106ece2c77540cb7887ccc7e73c6fc973793f8735d4a50ffee199b4",
+    "outputBytes": 4186112
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 7712800,
+        "page": 4103680,
+        "name": "V473_TestState",
+        "initial": -7
+      }
+    },
+    "pageName": "grain_and_scratches",
+    "variableOffset": 4744632,
+    "retargetedSlots": 2923,
+    "outputSha": "51deaf51cbabcc209e5e9fd1236f373b726104b1a0f349e92b096596e9125ab3",
+    "outputBytes": 16822272
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "step": {
+      "createMenuInteger": {
+        "sdf": 13742112,
+        "page": 1952000,
+        "name": "V473_TestState",
+        "initial": 0
+      }
+    },
+    "pageName": "backgroundMain",
+    "variableOffset": 2451160,
+    "retargetedSlots": 647,
+    "outputSha": "b6503e05f886ed20388dcde1eabfdb129e6e471004e34447e7e4d063c52005db",
+    "outputBytes": 16809984
+  }
+]

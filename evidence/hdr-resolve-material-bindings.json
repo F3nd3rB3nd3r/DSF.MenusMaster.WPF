@@ -1,0 +1,730 @@
+{
+  "scope": "Serialized original texture binding is authenticated; runtime texture-object identity is not proven. Resolve overrides slot 1 with a full-size texture. Capture manifest shows GUI draws after resolve.",
+  "sourceSha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+  "lookupUid": "30f21cff3475262d",
+  "materials": [
+    {
+      "uid": "e012e585ecf0702c",
+      "name": "R:\\Resources\\Misc\\PostProcess\\PostProcessCombiner_TonemapLinear.matxml",
+      "offset": 4696592,
+      "passes": [
+        {
+          "offset": 4696960,
+          "technique": "4e7019c2",
+          "effect": "64d6b6ad64000000",
+          "parameterOffset": 4697072,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4697184,
+          "technique": "620017ee",
+          "effect": "e59140f364000000",
+          "parameterOffset": 4697296,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4697408,
+          "technique": "25e73001",
+          "effect": "7c7d66bb64000000",
+          "parameterOffset": 4697520,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4697632,
+          "technique": "0c51db6b",
+          "effect": "e59140f364000000",
+          "parameterOffset": 4697744,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4697856,
+          "technique": "5f8b0cac",
+          "effect": "979099e264000000",
+          "parameterOffset": 4697968,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4698080,
+          "technique": "5e55b3fc",
+          "effect": "22c28b5564000000",
+          "parameterOffset": 4698192,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4698304,
+          "technique": "848c22bb",
+          "effect": "145c6ac964000000",
+          "parameterOffset": 4698416,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4698528,
+          "technique": "26ffde8e",
+          "effect": "3ddb71e264000000",
+          "parameterOffset": 4698640,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4698752,
+          "technique": "656a6822",
+          "effect": "57a0f45f64000000",
+          "parameterOffset": 4698864,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4698976,
+          "technique": "11091c8d",
+          "effect": "0fb4b59564000000",
+          "parameterOffset": 4699088,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4699200,
+          "technique": "af1f4e16",
+          "effect": "c91b785864000000",
+          "parameterOffset": 4699312,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4699424,
+          "technique": "fb62bf5f",
+          "effect": "d3cf4b1e64000000",
+          "parameterOffset": 4699536,
+          "textureUid": "30f21cff3475262d"
+        }
+      ]
+    },
+    {
+      "uid": "e012e58601f1702c",
+      "name": "R:\\Resources\\Misc\\PostProcess\\PostProcessCombiner_TonemapReinhard.matxml",
+      "offset": 4699680,
+      "passes": [
+        {
+          "offset": 4700048,
+          "technique": "4e7019c2",
+          "effect": "35cea40764000000",
+          "parameterOffset": 4700160,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4700272,
+          "technique": "620017ee",
+          "effect": "faed84cd64000000",
+          "parameterOffset": 4700384,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4700496,
+          "technique": "25e73001",
+          "effect": "dc3abbc464000000",
+          "parameterOffset": 4700608,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4700720,
+          "technique": "0c51db6b",
+          "effect": "faed84cd64000000",
+          "parameterOffset": 4700832,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4700944,
+          "technique": "5f8b0cac",
+          "effect": "c1d78aa764000000",
+          "parameterOffset": 4701056,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4701168,
+          "technique": "5e55b3fc",
+          "effect": "f60a5dbb64000000",
+          "parameterOffset": 4701280,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4701392,
+          "technique": "848c22bb",
+          "effect": "21b9f62564000000",
+          "parameterOffset": 4701504,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4701616,
+          "technique": "26ffde8e",
+          "effect": "521b6c1264000000",
+          "parameterOffset": 4701728,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4701840,
+          "technique": "656a6822",
+          "effect": "4e8da94a64000000",
+          "parameterOffset": 4701952,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4702064,
+          "technique": "11091c8d",
+          "effect": "2e44112264000000",
+          "parameterOffset": 4702176,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4702288,
+          "technique": "af1f4e16",
+          "effect": "5247d8f964000000",
+          "parameterOffset": 4702400,
+          "textureUid": "30f21cff3475262d"
+        },
+        {
+          "offset": 4702512,
+          "technique": "fb62bf5f",
+          "effect": "77ed4bc864000000",
+          "parameterOffset": 4702624,
+          "textureUid": "30f21cff3475262d"
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "material": "e012e585ecf0702c",
+      "step": 30,
+      "passOffset": 4698528,
+      "technique": "26ffde8e",
+      "effect": "3ddb71e264000000",
+      "textureUid": "30f21cff3475262d",
+      "sampler": "g_samAreaMap",
+      "stage": "PS",
+      "slot": 1,
+      "parameterLinkHash": 2005189273,
+      "shaderSha": "cd595c638990fb8b766cb8aba0bc489d07d1c9d94b427ecda8fc2b5b5a3a1c15"
+    },
+    {
+      "material": "e012e585ecf0702c",
+      "step": 31,
+      "passOffset": 4698976,
+      "technique": "11091c8d",
+      "effect": "0fb4b59564000000",
+      "textureUid": "30f21cff3475262d",
+      "sampler": "g_samAreaMap",
+      "stage": "PS",
+      "slot": 1,
+      "parameterLinkHash": 2005189273,
+      "shaderSha": "4a63f6c238c2c648c2e922c403c893b147b08af385c5b54582f8bb94a855e0b7"
+    },
+    {
+      "material": "e012e58601f1702c",
+      "step": 30,
+      "passOffset": 4701616,
+      "technique": "26ffde8e",
+      "effect": "521b6c1264000000",
+      "textureUid": "30f21cff3475262d",
+      "sampler": "g_samAreaMap",
+      "stage": "PS",
+      "slot": 1,
+      "parameterLinkHash": 2005189273,
+      "shaderSha": "cd595c638990fb8b766cb8aba0bc489d07d1c9d94b427ecda8fc2b5b5a3a1c15"
+    },
+    {
+      "material": "e012e58601f1702c",
+      "step": 31,
+      "passOffset": 4702064,
+      "technique": "11091c8d",
+      "effect": "2e44112264000000",
+      "textureUid": "30f21cff3475262d",
+      "sampler": "g_samAreaMap",
+      "stage": "PS",
+      "slot": 1,
+      "parameterLinkHash": 2005189273,
+      "shaderSha": "4a63f6c238c2c648c2e922c403c893b147b08af385c5b54582f8bb94a855e0b7"
+    }
+  ],
+  "materialReferences": 24,
+  "postResolveFrames": [
+    {
+      "frame": 2285,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 17,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 10,
+        "0xB1BAB43B/0xBDD42AB1": 7
+      },
+      "finalBlit": {
+        "beforeRow": 91,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 2568,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 26,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 12,
+        "0x457596DD/0x139B9A67": 8,
+        "0xB1BAB43B/0xBDD42AB1": 6
+      },
+      "finalBlit": {
+        "beforeRow": 100,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 2802,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 76,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 12,
+        "0x457596DD/0x139B9A67": 8,
+        "0xB1BAB43B/0xBDD42AB1": 56
+      },
+      "finalBlit": {
+        "beforeRow": 150,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 3127,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 92,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 12,
+        "0x457596DD/0x139B9A67": 24,
+        "0xB1BAB43B/0xBDD42AB1": 56
+      },
+      "finalBlit": {
+        "beforeRow": 166,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 3665,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 89,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 13,
+        "0x457596DD/0x139B9A67": 20,
+        "0xB1BAB43B/0xBDD42AB1": 56
+      },
+      "finalBlit": {
+        "beforeRow": 163,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 4080,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 66,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 9,
+        "0x457596DD/0x139B9A67": 48,
+        "0xB1BAB43B/0xBDD42AB1": 9
+      },
+      "finalBlit": {
+        "beforeRow": 140,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 4430,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 67,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 12,
+        "0x457596DD/0x139B9A67": 48,
+        "0xB1BAB43B/0xBDD42AB1": 7
+      },
+      "finalBlit": {
+        "beforeRow": 141,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 4790,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 38,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 11,
+        "0x457596DD/0x139B9A67": 20,
+        "0xB1BAB43B/0xBDD42AB1": 7
+      },
+      "finalBlit": {
+        "beforeRow": 112,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 5008,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 38,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 9,
+        "0x457596DD/0x139B9A67": 20,
+        "0xB1BAB43B/0xBDD42AB1": 9
+      },
+      "finalBlit": {
+        "beforeRow": 112,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 5459,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 17,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 10,
+        "0xB1BAB43B/0xBDD42AB1": 7
+      },
+      "finalBlit": {
+        "beforeRow": 91,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 5642,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 17,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 10,
+        "0xB1BAB43B/0xBDD42AB1": 7
+      },
+      "finalBlit": {
+        "beforeRow": 91,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 5991,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 26,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 12,
+        "0x457596DD/0x139B9A67": 8,
+        "0xB1BAB43B/0xBDD42AB1": 6
+      },
+      "finalBlit": {
+        "beforeRow": 100,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    },
+    {
+      "frame": 6305,
+      "resolveRow": 72,
+      "target": "0x052C57A0",
+      "guiDraws": 89,
+      "pairs": {
+        "0xAB61FBE9/0xB3A294A7": 13,
+        "0x457596DD/0x139B9A67": 20,
+        "0xB1BAB43B/0xBDD42AB1": 56
+      },
+      "finalBlit": {
+        "beforeRow": 163,
+        "source": "0x052C57A0",
+        "destination": "0x0514B420",
+        "filter": 1,
+        "sourceDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ],
+        "destinationDesc": [
+          21,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1920,
+          1080
+        ]
+      }
+    }
+  ],
+  "postResolveGuiDraws": 658,
+  "postResolvePairs": {
+    "0xAB61FBE9/0xB3A294A7": 145,
+    "0xB1BAB43B/0xBDD42AB1": 289,
+    "0x457596DD/0x139B9A67": 224
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "scope": "Managed workspace and JavaScript dependency reduction",
+  "baseline": "DSF_MenusMaster_WPF_Managed_Camera_Update.zip",
+  "validation": {
+    "csharpCompiled": false,
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false,
+    "gpuExecuted": false,
+    "fullHistoricalRegressionRerun": false
+  },
+  "timing": {
+    "scope": "independent binary wrapper, button-event, request and activation checks; numerical evaluation against previously independently authenticated track fixtures",
+    "csharpExecuted": false,
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "main_nodes": 39,
+        "buttons": 84,
+        "pages": 37,
+        "selection_events": 34
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "main_nodes": 94,
+        "selection_events": 173,
+        "buttons": 400,
+        "pages": 92,
+        "activation_cases": 33,
+        "numeric_values": 2673,
+        "numeric_values3d": 114
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "main_nodes": 74,
+        "buttons": 467,
+        "pages": 74,
+        "selection_events": 249,
+        "activation_cases": 3,
+        "numeric_values": 438,
+        "numeric_values3d": 0
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "main_nodes": 34,
+        "selection_events": 16,
+        "buttons": 51,
+        "pages": 34
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "main_nodes": 41,
+        "buttons": 250,
+        "pages": 41,
+        "selection_events": 76,
+        "activation_cases": 6,
+        "numeric_values": 633,
+        "numeric_values3d": 0
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "main_nodes": 19,
+        "selection_events": 86,
+        "buttons": 86,
+        "pages": 19,
+        "activation_cases": 3,
+        "numeric_values": 69,
+        "numeric_values3d": 378
+      }
+    ],
+    "totals": {
+      "main_nodes": 301,
+      "buttons": 1338,
+      "pages": 297,
+      "selection_events": 634,
+      "activation_cases": 45,
+      "numeric_values": 3813,
+      "numeric_values3d": 492
+    }
+  },
+  "discovery": {
+    "scope": "JavaScript discovery reference checks; managed discovery not executed",
+    "cases": [
+      "unique five dependencies",
+      "nonrecursive ignores nested duplicate",
+      "duplicate localization rejected",
+      "same-size wrong hash excluded",
+      "duplicate authenticated shader excluded",
+      "missing required reported",
+      "suffix normalization"
+    ],
+    "passed": 7
+  },
+  "staticSource": {
+    "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+    "checks": [
+      "managed build excludes legacy C# files",
+      "managed build excludes legacy XAML",
+      "reference files conditional on full build",
+      "App startup is explicit",
+      "managed startup instantiates managed workspace only",
+      "managed runtime code contains no worker process calls",
+      "managed build requires no node command",
+      "managed publish uses distinct clean output and metadata audit",
+      "lexical delimiters balanced in changed/new C# sources (not compilation)",
+      "ChapterSelect clone output hash",
+      "ChapterSelect redirect control output hash"
+    ],
+    "passed": 11,
+    "changed": [
+      "Core/RenderGeometry.cs",
+      "Core/SceneActivation.cs",
+      "Editor/App.xaml",
+      "Editor/App.xaml.cs",
+      "Editor/DSF.MenusMaster.Editor.csproj",
+      "Editor/MainWindow.xaml.cs",
+      "Editor/ManagedPreview.cs",
+      "Editor/ReferenceWorker.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "added": [
+      "Build-ManagedOnly.ps1",
+      "Core/DependencyDiscovery.cs",
+      "Core/ManagedJournalAuthoring.cs",
+      "Core/RenderTiming.cs",
+      "Editor/JsonRead.cs",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README_WPF_MANAGED_WORKSPACE_UPDATE.md",
+      "Tests/ManagedBuildContract.cs",
+      "Tests/ManagedDiscoveryTests.cs",
+      "Tests/ManagedJournalAuthoringTests.cs",
+      "Tests/ManagedTimingTests.cs",
+      "Tests/fixtures/chapterselect-project.json",
+      "Tests/managed-discovery-oracle.js",
+      "Tests/managed-timing-oracle.js",
+      "Tests/verify-managed-timing.py",
+      "Tests/verify-managed-workspace-source.py",
+      "evidence/managed-discovery-oracle.json",
+      "evidence/managed-timing-independent.json",
+      "evidence/managed-timing-oracle.json",
+      "evidence/managed-workspace-source.json"
+    ],
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false
+  },
+  "sourcePreflight": {
+    "xamlNamedControls": 73,
+    "xamlHandlers": 62,
+    "nativeRequiredExports": 21,
+    "compiledNativeAbiChecked": false
+  },
+  "managedAuthoredTests": {
+    "expectedTransactionHashes": 6,
+    "projects": [
+      "stage225-project.json",
+      "registered-button-project.json",
+      "chapterselect-project.json",
+      "ChapterSelect redirect control"
+    ],
+    "executed": false
+  },
+  "chapterSelectReferenceHashes": {
+    "newButton": "c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd",
+    "control": "92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41"
+  }
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "grain_and_scratches",
+    "step": {
+      "nativeControlV476": {
+        "sdf": 11935776,
+        "page": 878544,
+        "kind": "page",
+        "visual": 791216,
+        "visualName": "grain_mark_white",
+        "name": "V476_FirstPage",
+        "destination": 870644,
+        "list": -1
+      }
+    },
+    "donorPage": 879492,
+    "donor": 980872,
+    "targetList": 52472,
+    "category": 0,
+    "auxiliary": false,
+    "representative": -1,
+    "button": 1060184,
+    "index": 0,
+    "events": [
+      1060492,
+      1060516,
+      1060540,
+      1060564,
+      1060588,
+      1060612,
+      1060636,
+      1060660,
+      1060684,
+      1060708,
+      1060732,
+      1060756,
+      1060780,
+      1060804
+    ],
+    "outputSha": "3a74c13ce665a2e7ce4e5115d9efec80f67f9c59cb814eae80fe7224e3d26726",
+    "outputBytes": 13258752
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "pageName": "connecting_game",
+    "step": {
+      "nativeControlV476": {
+        "sdf": 14471200,
+        "page": 3883840,
+        "kind": "page",
+        "visual": 3581656,
+        "visualName": "Text.joining_game",
+        "name": "V476_FirstPage",
+        "destination": 3904380,
+        "list": -1
+      }
+    },
+    "donorPage": 3884788,
+    "donor": 4460616,
+    "targetList": 298668,
+    "category": 1,
+    "auxiliary": true,
+    "representative": -1,
+    "button": 4973788,
+    "index": 0,
+    "events": [
+      4974088,
+      4974112,
+      4974136,
+      4974160,
+      4974184,
+      4974208,
+      4974232,
+      4974256,
+      4974280,
+      4974304,
+      4974328,
+      4974352,
+      4974376,
+      4974400
+    ],
+    "outputSha": "cd6381bf0288dc8b9d8adb886af1dde21c3d5f4a904b2d3f61246ae2a93521cb",
+    "outputBytes": 26038272
+  }
+]

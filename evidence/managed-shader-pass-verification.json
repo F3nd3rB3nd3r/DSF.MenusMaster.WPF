@@ -1,0 +1,252 @@
+{
+  "checkpoint": "Managed shader pass and constant reconstruction",
+  "scope": "Independent reference/Python checks and static source audits; no C# or native GPU execution",
+  "shaderMetadata": {
+    "effects": 152,
+    "programs": 304,
+    "ctabConstants": 665,
+    "gppmRecords": 2905,
+    "gptsRecords": 1801,
+    "embeddedDefinitions": 477
+  },
+  "passBindings": {
+    "texture-to-sampler": 14,
+    "float4-direct": 14,
+    "unmappedParameters": 876,
+    "passes": 122
+  },
+  "eligibleMaterialPassShapes": {
+    "0x4e7019c2": {
+      "ordinary-shaped": 27
+    },
+    "0x1e64ced": {
+      "stencil-write-shaped": 27
+    },
+    "0x6814338e": {
+      "stencil-test-shaped": 27
+    },
+    "0xf252e434": {
+      "stencil-write-shaped": 27
+    }
+  },
+  "resourceAuthentication": {
+    "recipe": {
+      "effectFingerprints": 3,
+      "materialFingerprints": 12
+    },
+    "cases": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "verifiedEffects": [
+          "3d53b8e264000000",
+          "ae7b78d364000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00123cee4e9a5e26",
+          "30127c5f27abde2c",
+          "601221cf4cd1c22d"
+        ]
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00125a0400f5d228",
+          "00127c595001d32c",
+          "0012888955938624",
+          "30127c5f27abde2c"
+        ]
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00123cee4e9a5e26",
+          "00127c595001d32c",
+          "0012888955938624",
+          "30127c5f27abde2c"
+        ]
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00125a0400f5d228",
+          "0012888955938624",
+          "30127c5f27abde2c",
+          "601221cf4cd1c22d"
+        ]
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00123cee4e9a5e26",
+          "0012888955938624",
+          "30127c5f27abde2c",
+          "601221cf4cd1c22d"
+        ]
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00127c0aedf3d22c",
+          "00127c595001d32c",
+          "0012888955938624"
+        ]
+      },
+      {
+        "file": "GUI_FrontEnd_ChapterSelect_Control.fchunk",
+        "sha": "92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00125a0400f5d228",
+          "00127c595001d32c",
+          "0012888955938624",
+          "30127c5f27abde2c"
+        ]
+      },
+      {
+        "file": "GUI_FrontEnd_ChapterSelect_NewButton.fchunk",
+        "sha": "c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd",
+        "verifiedEffects": [
+          "3d53b8e264000000"
+        ],
+        "eligibleMaterials": [
+          "00122184e1daac28",
+          "00125a0400f5d228",
+          "00127c595001d32c",
+          "0012888955938624",
+          "30127c5f27abde2c"
+        ]
+      }
+    ],
+    "policyRejections": 4
+  },
+  "meshDraws": {
+    "previous": 3228,
+    "eligible": 3943,
+    "rejected": 35,
+    "vertices": 773172,
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "materials": 6,
+        "passes": 20,
+        "parameters": 140,
+        "shaderStreams": 2,
+        "eligibleMaterials": 4,
+        "draws": 715,
+        "vertices": 146181,
+        "rejected": 0
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "materials": 6,
+        "passes": 22,
+        "parameters": 166,
+        "shaderStreams": 2,
+        "eligibleMaterials": 5,
+        "draws": 439,
+        "vertices": 62259,
+        "rejected": 0
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "materials": 7,
+        "passes": 24,
+        "parameters": 174,
+        "shaderStreams": 2,
+        "eligibleMaterials": 5,
+        "draws": 1625,
+        "vertices": 323376,
+        "rejected": 35
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "materials": 5,
+        "passes": 20,
+        "parameters": 158,
+        "shaderStreams": 2,
+        "eligibleMaterials": 5,
+        "draws": 182,
+        "vertices": 16848,
+        "rejected": 0
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "materials": 7,
+        "passes": 24,
+        "parameters": 174,
+        "shaderStreams": 2,
+        "eligibleMaterials": 5,
+        "draws": 779,
+        "vertices": 170157,
+        "rejected": 0
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "materials": 3,
+        "passes": 12,
+        "parameters": 92,
+        "shaderStreams": 2,
+        "eligibleMaterials": 3,
+        "draws": 203,
+        "vertices": 54351,
+        "rejected": 0
+      }
+    ]
+  },
+  "preshader": {
+    "sha": "909d9a395b2c623d5d2fd388f13c7945e7ff05afbc7a4c4f8388ad29bd6f0ac6",
+    "instructions": 7,
+    "thresholdCases": 19,
+    "pixelCases": 576,
+    "vertexCases": 15,
+    "rawOutOfRangeCases": 178
+  },
+  "referenceRegressions": {
+    "material": 11,
+    "sfx": 9
+  },
+  "staticChecks": 11,
+  "nativeExports": 22,
+  "csharpExecuted": false,
+  "nativeBuildExecuted": false,
+  "gpuExecuted": false,
+  "inGameTested": false,
+  "fullHistoricalSuiteRerun": false,
+  "abi": "0x00020002",
+  "remaining": [
+    "native technique selection",
+    "state enum mapping",
+    "mask pass execution",
+    "HDR and multipass composition",
+    "Windows build and GPU parity"
+  ]
+}

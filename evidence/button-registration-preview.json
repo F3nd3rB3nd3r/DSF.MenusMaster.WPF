@@ -1,0 +1,110 @@
+{
+  "cases": [
+    {
+      "name": "Rebuilt menu generates Main scene draw packets",
+      "pass": true,
+      "vertices": 1992,
+      "draws": 180,
+      "newBounds": {
+        "object": 6915704,
+        "quad": [
+          [
+            388.17449951171875,
+            536.9605712890625
+          ],
+          [
+            546.3034746646881,
+            520.3405075445771
+          ],
+          [
+            549.3766186863741,
+            549.5794516375518
+          ],
+          [
+            391.24764353340476,
+            566.1995153820371
+          ]
+        ]
+      },
+      "originalBounds": {
+        "object": 5421692,
+        "quad": [
+          [
+            457.455078125,
+            423.6478576660156
+          ],
+          [
+            538.6080676698111,
+            415.1183148799098
+          ],
+          [
+            541.6812116914971,
+            444.35725897288444
+          ],
+          [
+            460.528222146686,
+            452.88680175899026
+          ]
+        ]
+      },
+      "omissions": {
+        "CObjectSprite": 4
+      }
+    },
+    {
+      "name": "Cloned hit-area geometry does not overlap six original area quads",
+      "pass": true,
+      "originalAreas": 6,
+      "newQuad": [
+        [
+          277.7511901855469,
+          548.2647705078125
+        ],
+        [
+          576.1077470779419,
+          516.9061596691608
+        ],
+        [
+          579.2436332079998,
+          546.7420536564507
+        ],
+        [
+          280.88707631560476,
+          578.1006644951024
+        ]
+      ]
+    },
+    {
+      "name": "Read-only editor inspection recognizes new button and object",
+      "pass": true
+    },
+    {
+      "name": "Worker proof export and existing-output rejection",
+      "pass": true
+    },
+    {
+      "name": "Independent selection wrapper parsed",
+      "pass": true,
+      "scene": "button225_select",
+      "members": [
+        6916796,
+        6918288
+      ],
+      "events": 16
+    },
+    {
+      "name": "Independent identity, label, position and destination",
+      "pass": true,
+      "sha": "1e595fe2f05c854ed95a9e7b12ba4154517f0d0f9d7ef67ea5e51b3d7b27ad62"
+    },
+    {
+      "name": "Deterministic registered clone replay",
+      "pass": true,
+      "sha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70"
+    },
+    {
+      "name": "Untrusted rebuilt source rejection",
+      "pass": true
+    }
+  ]
+}

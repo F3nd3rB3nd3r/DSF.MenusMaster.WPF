@@ -1,0 +1,1085 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "360StartScreen",
+    "object": "Msh.yellowBarUnderline",
+    "n": 1,
+    "keyed": 2,
+    "keys": 4,
+    "timing": [
+      0.0,
+      40.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "360StartScreen",
+    "object": "logo",
+    "n": 1,
+    "keyed": 5,
+    "keys": 10,
+    "timing": [
+      0.0,
+      40.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "360StartScreen",
+    "object": "background_fade",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      40.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "360StartScreen",
+    "object": "Text.LegalLine1",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      40.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "360StartScreen",
+    "object": "Text.LegalLine2",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      40.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect",
+    "object": "new_star_pos4",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect",
+    "object": "new_star_pos5",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect",
+    "object": "new_star_pos1",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect",
+    "object": "new_star_pos2",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect",
+    "object": "new_star_pos3",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect_OLD",
+    "object": "New_MovieChallenges",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      79.5
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect_OLD",
+    "object": "New_BonusChallenges",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      79.5
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "page": "ChallengeSelect_OLD",
+    "object": "New_UplayChallenges",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      79.5
+    ],
+    "targets": [
+      "backgroundMain",
+      "ForegroundMainOnWhite",
+      "PC_DeviceLostPage",
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "connecting_game",
+    "object": "busy_arrow",
+    "n": 1,
+    "keyed": 3,
+    "keys": 14,
+    "timing": [
+      0.0,
+      60.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "ControllerOverlays_Presets",
+    "object": "HolderMain",
+    "n": 68,
+    "keyed": 47,
+    "keys": 94,
+    "timing": [
+      0.0,
+      30.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_playlist",
+    "object": "Msh.Message_01_Black_NEW_online.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      60.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_playlist",
+    "object": "Msh.Message_Blueline_NEW_loading.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 6,
+    "timing": [
+      0.0,
+      60.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_playlist",
+    "object": "Msh.Message_Blueline_NEW_loading.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 6,
+    "timing": [
+      0.0,
+      60.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_playlist",
+    "object": "Text.gamertag",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      60.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_privacy_settings",
+    "object": "Msh.Message_Blueline_NEW_loading.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 6,
+    "timing": [
+      0.0,
+      45.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_privacy_settings",
+    "object": "Msh.Message_Blueline_NEW_loading.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 6,
+    "timing": [
+      0.0,
+      45.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_privacy_settings",
+    "object": "Msh.Message_01_Black_NEW_online.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      45.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_privacy_settings",
+    "object": "Text.privacy",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      45.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_privacy_settings",
+    "object": "Text.control_access_to_your_party",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      45.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Msh.Message_01_Black_NEW_online.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Msh.Message_Blueline_NEW_loading.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 5,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Msh.Message_Blueline_NEW_loading.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 6,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Spr.prototyping_square",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Text.quit",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "page": "options_quit",
+    "object": "Text.quit_sub_text",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      23.0
+    ],
+    "targets": [
+      "Blank",
+      "Competitive_Lobby_Player_List",
+      "Free_drive",
+      "Pause_Menu_Player_List",
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Msh.Message_Yellowline.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Msh.Message_Yellowline_NEW.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Msh.Message_01_Black.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Text.Error_Message_ButtonPromptConfirm",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Text.Error_Message_Copy",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message",
+    "object": "Text.Error_Message_Title",
+    "n": 1,
+    "keyed": 5,
+    "keys": 10,
+    "timing": [
+      0.0,
+      70.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message_With_Selection",
+    "object": "Msh.Message_Yellowline.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message_With_Selection",
+    "object": "Msh.Message_Yellowline_NEW.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message_With_Selection",
+    "object": "Msh.Message_01_Black.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message_With_Selection",
+    "object": "Text.Error_Message_Selection_Title",
+    "n": 1,
+    "keyed": 5,
+    "keys": 10,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Error_Message_With_Selection",
+    "object": "Text.Error_Message_Selection_Copy",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      80.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "Msh.Message_Yellowline.gck",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "Msh.Message_Yellowline_NEW.gck (2)",
+    "n": 1,
+    "keyed": 3,
+    "keys": 8,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "Msh.Message_01_Black.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "connectingIcon",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "Text.Message_Connecting_Title",
+    "n": 1,
+    "keyed": 5,
+    "keys": 10,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "page": "Message_Connecting",
+    "object": "Text.Message_Connecting_Copy",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      28.0
+    ],
+    "targets": [
+      "PC_Reset"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu",
+    "object": "willpower",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      22.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu",
+    "object": "credits_back",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      22.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu",
+    "object": "credits_bank",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      22.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Msh.yellow_underline_left.gck",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Msh.2d_ArrowBack",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Cell_Plate3",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Cell_Plate_back",
+    "n": 1,
+    "keyed": 3,
+    "keys": 10,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Cell_Plate_head",
+    "n": 1,
+    "keyed": 3,
+    "keys": 11,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.Controls_Preset_SubLabel (2)",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.ControlPresets_Title",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.ButtonBCircle (2)",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.ButtonStickL (2)",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.ButPrompt_ZapControls (2)",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "page": "PauseMenu_Options_Controls_Presets",
+    "object": "Text.Controls_Presets_DisplayLabel (2)",
+    "n": 1,
+    "keyed": 1,
+    "keys": 2,
+    "timing": [
+      0.0,
+      15.5
+    ],
+    "targets": [
+      "PC_DeviceLostPage"
+    ]
+  }
+]

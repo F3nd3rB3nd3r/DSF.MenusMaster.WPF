@@ -1,0 +1,68 @@
+{
+  "version": "0.47.3",
+  "baselineSha256": "e4ad031b547eb1a02cdd8e272f26ea83b7ba89825a1d9038b15623c92db5c0ab",
+  "independent": {
+    "resourcesMatched": 13,
+    "Sdf173BlocksAudited": 12,
+    "namedVariableOccurrences": 4165,
+    "integerOccurrences": 3972,
+    "stringOccurrences": 137,
+    "floatOccurrences": 56,
+    "observedLocalIntegerAssignments": 1526,
+    "strictTableBlocks": 11,
+    "ordinaryRepackSupportedBlocks": 10,
+    "registrationReferenceOutputs": 10,
+    "registrationRetargetedSlots": 14120,
+    "dependentWorkflows": 5,
+    "secondExpansionRetargetedSlots": 9434,
+    "namedBranchOutputs": 4,
+    "branchOutcomeTraces": 8,
+    "crossPageBranchDonorCases": 1,
+    "generatedActionStateWorkflows": 1,
+    "historicalShellAndActionHashesMatched": 2,
+    "uniqueNewReferenceOutputHashes": 32
+  },
+  "static": {
+    "baselineFiles": 677,
+    "baselineFilesUnchanged": 669,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ConditionalBranchCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceLogic.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceLogicPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFilesIncludingVerification": [
+      "Core/NamedVariableCompiler.cs",
+      "README_WPF_v0.47.3.md",
+      "Tests/NamedVariableTests.cs",
+      "evidence/v0.47.3-generated-state-reference.json",
+      "evidence/v0.47.3-named-branch-reference.json",
+      "evidence/v0.47.3-variable-audit.json",
+      "evidence/v0.47.3-variable-reference.json",
+      "evidence/v0.47.3-variable-workflows.json",
+      "evidence/v0.47.3-verification.json"
+    ],
+    "nativeFilesChanged": 0,
+    "nativeAbi": "0x0002000C",
+    "managedAcceptanceGroupsRegistered": 99,
+    "historicalGroupsPreserved": 98,
+    "jsonFilesParsedBeforeVerificationReport": 353,
+    "runtimeJsPyHtmlFiles": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (SDK unavailable)",
+    "managedAcceptance": "not run",
+    "WPF": "not run (Windows unavailable)",
+    "game": "not run"
+  },
+  "limitations": [
+    "main FrontEnd SDF 20029472 blocked by interior metadata reference",
+    "menusmaster(6).sp SDF 2285600 streamed wrapper protected",
+    "integer-only same-SDF named variable authoring; bounded Manual actions and terminal branches",
+    "no new page-specific variable table, generalized expressions, indirect recursion protection or runtime validation"
+  ]
+}

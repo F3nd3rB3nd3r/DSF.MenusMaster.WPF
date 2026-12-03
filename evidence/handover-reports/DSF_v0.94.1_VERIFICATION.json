@@ -1,0 +1,23 @@
+{
+  "version": "0.94.1",
+  "static_archive_checks": {
+    "full_archive_integrity": true,
+    "patch_archive_integrity": true,
+    "full_matches_working_files": true,
+    "patch_reconstructs_full_release": true,
+    "no_removed_files": true,
+    "native_renderer_unchanged": true,
+    "existing_core_sources_unchanged": true,
+    "existing_evidence_unchanged": true,
+    "no_new_js_or_python_files": true,
+    "managed_regression_registered": true,
+    "version_updated": true,
+    "reference_fixture_hash_verified": true
+  },
+  "independent_source_geometry_cases": 3,
+  "independent_scope": "Independent Python reading of original CHNK/MODL/SBBH/VXDT/IXDT and material records; applies reference edits in memory; does not execute C# or reconstruct output package. Output hashes are historical reference expectations, not new binary outputs.",
+  "managed_compile": "not run: SDK/compiler unavailable",
+  "managed_regression": "not run",
+  "windows_ui": "not run",
+  "stock_game": "not run"
+}

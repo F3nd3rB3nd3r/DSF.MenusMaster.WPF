@@ -1,0 +1,7 @@
+AD trace completed successfully against three exact SHA256 fixtures.
+Six new visual objects, button registration, text buffer, event ownership and scene-track traversal verified.
+Known negative result: generated and control destination length metadata stale.
+No runtime or build validation.
+Video SHA256: cd02f1856d33d51877dcfb943d02c43bfb2384ef3629fe8206799b8781f9dbb0
+WPF archive SHA256: b7ff42d49ff2f20804071fd5b61da570203d6bb7322b0511a7c7892e241d08a3
+Concept map rows: 28

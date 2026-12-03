@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "AchievementsTrophies",
+      "object": "Spr.thumbnail_sprite_large_1",
+      "draws": 216,
+      "vertices": 1737,
+      "changedPackets": 11,
+      "changedFields": [
+        "meshShader",
+        "texture"
+      ]
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "leaderboards_selected",
+      "object": "Spr.loading_icon",
+      "draws": 538,
+      "vertices": 6063,
+      "changedPackets": 1,
+      "changedFields": [
+        "texture"
+      ]
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "PauseMenu",
+      "object": "Cell_Plate_head",
+      "draws": 125,
+      "vertices": 1833,
+      "changedPackets": 1,
+      "changedFields": [
+        "texture"
+      ]
+    }
+  ],
+  "windowsGpuTested": false
+}

@@ -1,0 +1,384 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "steps": [
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sourceSdf": 14471200,
+      "sourcePage": 3888580,
+      "object": 3562720,
+      "name": "Spr.uplay",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V552_1",
+      "finalSdf": 20029472,
+      "outputSha": "ba6a5f926031b07f65ac6f0448b7782667f0471a3edbd09fdcb907d6128c6fe9",
+      "outputBytes": 29388800,
+      "addedSprite": 1,
+      "addedImage": 0,
+      "addedTexture": 0,
+      "textureUid": "e0125a9d52fcaa29",
+      "newObject": 6927240,
+      "uid": 4464,
+      "resource": [
+        6913124,
+        "e0125a9d52fcaa29",
+        "uplay"
+      ],
+      "sourceSdfAfter": 14471200,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 672,
+      "sourcePreserved": true
+    },
+    {
+      "sourceFile": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sourceSdf": 13742112,
+      "sourcePage": 1953896,
+      "object": 1759752,
+      "name": "Spr.PauseMap_Feather_Bottom",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V552_2",
+      "finalSdf": 20029472,
+      "outputSha": "74a4f36e9b56c35d194c838a8e29be5bcc13da836c9fec79052c992625692773",
+      "outputBytes": 29405184,
+      "addedSprite": 1,
+      "addedImage": 0,
+      "addedTexture": 0,
+      "textureUid": "001235680f2ab121",
+      "newObject": 6942056,
+      "uid": 4465,
+      "resource": [
+        6927912,
+        "001235680f2ab121",
+        "PauseMap_Feather"
+      ],
+      "sourceSdfAfter": 13742112,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 708,
+      "sourcePreserved": true
+    },
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sourceSdf": 14471200,
+      "sourcePage": 3897744,
+      "object": 3483144,
+      "name": "Spr.locked_player_icon_1",
+      "destinationSdf": 20029472,
+      "destinationPage": 5737172,
+      "newName": "V552_3",
+      "finalSdf": 20033568,
+      "outputSha": "dd28a923b931d8cfd2d1be62b81a8b36665b10cd03f98b7889506ef4beed1beb",
+      "outputBytes": 29425664,
+      "addedSprite": 1,
+      "addedImage": 1,
+      "addedTexture": 1,
+      "textureUid": "80f26d258c69592d",
+      "newObject": 6957976,
+      "uid": 4466,
+      "resource": [
+        6942960,
+        "80f26d258c69592d",
+        "locked_player_icon"
+      ],
+      "sourceSdfAfter": 14471200,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 620,
+      "sourcePreserved": true
+    },
+    {
+      "sourceFile": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sourceSdf": 14471200,
+      "sourcePage": 3897744,
+      "object": 3483144,
+      "name": "Spr.locked_player_icon_1",
+      "destinationSdf": 20033568,
+      "destinationPage": 5737172,
+      "newName": "V552_4",
+      "finalSdf": 20033568,
+      "outputSha": "9bc9522d0438e1da1317f886201c88225594c815470487fa1f6b8c9e32e9f438",
+      "outputBytes": 29425664,
+      "addedSprite": 0,
+      "addedImage": 0,
+      "addedTexture": 0,
+      "textureUid": "80f26d258c69592d",
+      "newObject": 6958596,
+      "uid": 4467,
+      "resource": [
+        6942960,
+        "80f26d258c69592d",
+        "locked_player_icon"
+      ],
+      "sourceSdfAfter": 14471200,
+      "classes": [
+        [
+          "CObjectSprite",
+          21,
+          27
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CMatrix2D",
+          13,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          32,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          31,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          18,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          19,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 644,
+      "sourcePreserved": true
+    }
+  ]
+}

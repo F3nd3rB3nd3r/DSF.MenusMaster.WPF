@@ -1,0 +1,11 @@
+{
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "effect": "3d53b8e264000000",
+  "materials": {
+    "00122184e1daac28": "R:\\Resources\\MenusMaster\\Meshes\\master\\2d_mission_panels.matxml",
+    "00125a0400f5d228": "R:\\Resources\\MenusMaster\\Textures\\pause\\pausePopupPanelBG.matxml",
+    "00127c595001d32c": "R:\\Resources\\MenusMaster\\Textures\\takeARide\\2d_mission_panels.matxml",
+    "30127c5f27abde2c": "R:\\Resources\\MenusMaster\\Textures\\ErrorMessages\\pausePopupPanelBG.matxml",
+    "0012888955938624": "R:\\Resources\\MenusMaster\\Materials\\2d_mesh.matxml"
+  }
+}

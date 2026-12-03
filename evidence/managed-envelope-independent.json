@@ -1,0 +1,8 @@
+{
+  "sceneSamples": 9431,
+  "realSampleValues": 150054,
+  "syntheticTracks": 45,
+  "syntheticValues": 502,
+  "csharpExecuted": false,
+  "method": "independent Python Hermite and B\u00e9zier evaluation compared to JS oracle"
+}

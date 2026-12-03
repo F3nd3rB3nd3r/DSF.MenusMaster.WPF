@@ -1,0 +1,58 @@
+{
+  "baseline": 486,
+  "files": 493,
+  "missingPreviousFiles": [],
+  "modifiedPreviousFiles": [
+    "Build-ManagedOnly.ps1",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "newFiles": [
+    "Core/HdrPassLab.cs",
+    "Editor/HdrPassLabWindow.cs",
+    "README_WPF_MANAGED_HDR_PASS_LAB_UPDATE.md",
+    "Tests/ManagedHdrLabTests.cs",
+    "Tests/verify-hdr-pass-lab.py",
+    "evidence/managed-hdr-pass-oracle.json"
+  ],
+  "scope": "Offline CPU diagnostic, not native or C# execution",
+  "sourceSha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+  "oracleSha256": "7134c9897166a8967828e9116be2541c5c758122748e6b1b5bef169eb58a4f7a",
+  "repeatOracleByteIdentical": true,
+  "steps": 31,
+  "eligibleSteps": 27,
+  "eligiblePairs": 9,
+  "distinctPairs": 13,
+  "unsupportedSteps": [
+    14,
+    28,
+    29,
+    30
+  ],
+  "sampleCases": 324,
+  "closedFormComparisons": 324,
+  "textureReads": 1680,
+  "reductionChains": 2,
+  "reductionStages": 16,
+  "reductionIntermediatePixels": 43690,
+  "chainTokenChecks": 42,
+  "finalFixtureValues": [
+    0.9502595663070679,
+    1.4272699356079102
+  ],
+  "materialRegressions": 11,
+  "sfxRegressions": 9,
+  "sourceContract": {
+    "namedControls": 73,
+    "eventHandlers": 62
+  },
+  "nativeAbi": "0x00020003",
+  "nativeSourceUnchanged": true,
+  "managedCompiled": false,
+  "managedTestsExecuted": false,
+  "nativeCompiled": false,
+  "gpuExecuted": false,
+  "inGameTested": false,
+  "fullHistoricalSuiteRerun": false
+}

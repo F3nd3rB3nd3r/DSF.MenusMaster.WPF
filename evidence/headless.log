@@ -1,0 +1,29 @@
+PASS package {"file":"GUI_FilmDirector(2).fchunk","sha":"ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2","pages":37,"objects":2777,"textures":77,"blocks":2,"privatePositions":2724}
+PASS packet {"file":"GUI_FilmDirector(2).fchunk","page":"Master","vertices":167151,"draws":4456,"textures":16,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"unresolved mask schedule":2,"CObjectZone3D":28,"masked object omitted":126,"unsupported 3D camera profile":1,"CObjectText":4,"CObjectMesh2D":2,"missing text/font metrics":1,"CObjectSprite":9}}
+PASS package {"file":"GUI_FrontEnd(10).fchunk","sha":"f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28","pages":92,"objects":4728,"textures":81,"blocks":2,"privatePositions":2766}
+PASS package {"file":"GUI_Online(3).fchunk","sha":"8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3","pages":74,"objects":7514,"textures":96,"blocks":3,"privatePositions":7401}
+PASS packet {"file":"GUI_Online(3).fchunk","page":"Master","vertices":167151,"draws":4456,"textures":16,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"unresolved mask schedule":2,"CObjectZone3D":28,"masked object omitted":126,"unsupported 3D camera profile":1,"CObjectText":4,"CObjectMesh2D":2,"missing text/font metrics":1,"CObjectSprite":9}}
+PASS package {"file":"GUI_Permanent(3).fchunk","sha":"77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9","pages":34,"objects":564,"textures":17,"blocks":2,"privatePositions":551}
+PASS packet {"file":"GUI_Permanent(3).fchunk","page":"Error_Message","vertices":705,"draws":78,"textures":2,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":1}}
+PASS package {"file":"GUI_SinglePlayer(3).fchunk","sha":"3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527","pages":41,"objects":3631,"textures":51,"blocks":2,"privatePositions":3565}
+PASS packet {"file":"GUI_SinglePlayer(3).fchunk","page":"Master","vertices":167151,"draws":4456,"textures":16,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"unresolved mask schedule":2,"CObjectZone3D":28,"masked object omitted":126,"unsupported 3D camera profile":1,"CObjectText":4,"CObjectMesh2D":2,"missing text/font metrics":1,"CObjectSprite":9}}
+PASS package {"file":"menusmaster(6).sp","sha":"8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786","pages":19,"objects":1158,"textures":10,"blocks":1,"privatePositions":534}
+PASS packet {"file":"menusmaster(6).sp","page":"afterBuyPopUp","vertices":2598,"draws":82,"textures":2,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":1}}
+PASS package {"file":"GUI_SplitScreen(4).fchunk","sha":"8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7","pages":33,"objects":5620,"textures":33,"blocks":2,"privatePositions":0}
+PASS packet {"file":"GUI_SplitScreen(4).fchunk","page":"Master","vertices":124698,"draws":4776,"textures":12,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":36,"CObjectZone3D":30,"masked object omitted":127,"missing text/font metrics":20,"unsupported 3D camera profile":1,"CObjectText":27,"CObjectMesh2D":1}}
+PASS packet {"file":"FrontEnd","page":"Main Menu","vertices":1842,"draws":163,"textures":5,"cameraGroups":0,"maskProducers":0,"maskConsumers":1,"skipped":{"CObjectSprite":4,"missing text/font metrics":1}}
+PASS packet {"file":"FrontEnd","page":"CategorySelect_Background","vertices":3768,"draws":628,"textures":3,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":1}}
+PASS packet {"file":"FrontEnd","page":"ChallengeBrowser","vertices":6789,"draws":891,"textures":4,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":6,"missing text/font metrics":5,"CObjectMesh2D":49}}
+PASS packet {"file":"FrontEnd","page":"ChapterSelect","vertices":2454,"draws":320,"textures":6,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectMesh2D":1}}
+PASS packet {"file":"FrontEnd","page":"MediaSelect","vertices":2385,"draws":212,"textures":2,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"missing text/font metrics":1}}
+PASS packet {"file":"FrontEnd","page":"MissionBrowser","vertices":774,"draws":110,"textures":6,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectSprite":1}}
+PASS packet {"file":"FrontEnd","page":"ChallengeSelect_OLD","vertices":8262,"draws":1294,"textures":5,"cameraGroups":1,"maskProducers":0,"maskConsumers":0,"skipped":{"CObjectMesh2D":1}}
+PASS packet {"file":"FrontEnd","page":"ChallengeBrowser_OLD","vertices":480,"draws":64,"textures":1,"cameraGroups":0,"maskProducers":0,"maskConsumers":0,"skipped":{"unsupported 3D camera profile":1,"CObjectSprite":1}}
+PASS packet {"file":"FrontEnd","page":"PC_Settings_Audio","vertices":2190,"draws":104,"textures":4,"cameraGroups":0,"maskProducers":4,"maskConsumers":4,"skipped":{}}
+PASS drag [ 0.46000704169273376, 0.4421299397945404 ]
+PASS combined fixed edit 7b440b1f5605f6fef803269cade5f0410f704391404643de18c53fe9a61b1a91
+PASS structural clone 90816dd8015e789ab774f8edaf45533d5e571d376fcdc57bc8850c54d48801fd
+PASS Stage 225 journal byte parity 34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a
+PASS 3 negative cases
+PASS native-port oracle prepared 8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413
+PASS complete headless suite

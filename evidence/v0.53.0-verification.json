@@ -1,0 +1,44 @@
+{
+  "version": "0.53.0",
+  "baseline": "0.52.0",
+  "baselineSha": "40a4af77f492162154aa861e88ada5be005dc99fd6214e5bd48c7b09c16f8ee6",
+  "scope": "private sprite/still-image registration and embedded DDS import into texture-only DRSP",
+  "previousFiles": 796,
+  "previousFilesRetained": 796,
+  "authenticatedResources": 13,
+  "independentCases": 2,
+  "distinctStageHashes": 6,
+  "identicalIndependentRuns": 2,
+  "caseHashes": [
+    "0017f8ae575a4093b0f240206f48cf8e2d5b505f6c8e19f088414b18cf169d6c",
+    "3f8e9e70bc323c5ff3beb5c68494372050e712e1d061f62d1c3d2b3d41a7d765"
+  ],
+  "originalTextures": 81,
+  "finalTextures": 82,
+  "largeSdfShift": 16384,
+  "managedAcceptanceGroups": 120,
+  "managedCompilation": "not executed (SDK unavailable)",
+  "managedExecution": "not executed",
+  "gameExecution": "not executed",
+  "limits": [
+    "DXT1 and DXT5 independently verified; DXT3 accepted profile but not positively tested",
+    "texture-only renderer group and local donor",
+    "candidate UID algorithm not native-verified",
+    "no material or shader creation",
+    "no cross-package UID validation"
+  ],
+  "changedFiles": [
+    "Core/AtomicJournalCompiler.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Core/TextureImportCompiler.cs",
+    "Directory.Build.props",
+    "Editor/ManagedInspectorWindow.cs",
+    "README.md",
+    "README_WPF_v0.53.0.md",
+    "Tests/Program.cs",
+    "Tests/TextureImportTests.cs",
+    "evidence/v0.53.0-texture-import-reference.json",
+    "evidence/v0.53.0-verification.json"
+  ],
+  "archiveIntegrity": "checked by packaging script"
+}

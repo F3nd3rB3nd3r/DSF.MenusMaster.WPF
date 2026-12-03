@@ -1,0 +1,87 @@
+{
+  "scope": "Reference and independent binary checks; no executed C# or GPU parity",
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false,
+  "gpuExecuted": false,
+  "independent": {
+    "scope": "independent source binary spool, authored resource joins and reference fixture projection; interpreter visibility reused, no C# or GPU execution",
+    "csharpExecuted": false,
+    "stats": {
+      "spool_rows": 921,
+      "name_hashes": 829,
+      "catalog_matches": 685,
+      "card_roots": 40,
+      "header_joins": 40,
+      "text_joins": 80,
+      "carousels": 2,
+      "panel_joins": 280,
+      "entry_joins": 72,
+      "fixtures": 12,
+      "hidden_identities": 2929,
+      "texture_bindings": 54
+    }
+  },
+  "referencePlans": 12,
+  "referencePlansCompleted": 12,
+  "referenceWorkerCases": 6,
+  "referencePackets": 1682,
+  "referenceVertices": 33684,
+  "referenceActionRegressions": 9,
+  "source": {
+    "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+    "checks": [
+      "managed build excludes legacy C# files",
+      "managed build excludes legacy XAML",
+      "reference files conditional on full build",
+      "App startup is explicit",
+      "managed startup instantiates managed workspace only",
+      "managed runtime code contains no worker process calls",
+      "managed build requires no node command",
+      "managed publish uses distinct clean output and metadata audit",
+      "lexical delimiters balanced in changed/new C# sources (not compilation)",
+      "ChapterSelect clone output hash",
+      "ChapterSelect redirect control output hash"
+    ],
+    "passed": 11,
+    "changed": [
+      "Core/DSF.MenusMaster.Core.csproj",
+      "Core/DependencyDiscovery.cs",
+      "Core/RenderCamera.cs",
+      "Core/RenderGeometry.cs",
+      "Editor/ManagedPreview.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "added": [
+      "Core/BrowserCatalog.json",
+      "Core/ManagedBrowser.cs",
+      "Editor/ManagedBrowserWindow.cs",
+      "README_WPF_MANAGED_BROWSER_UPDATE.md",
+      "Tests/ManagedBrowserTests.cs",
+      "Tests/managed-browser-oracle.js",
+      "Tests/managed-browser-packets.js",
+      "Tests/verify-managed-browser.py",
+      "evidence/managed-browser-action-regression.json",
+      "evidence/managed-browser-independent.json",
+      "evidence/managed-browser-oracle.json",
+      "evidence/managed-browser-packets.json",
+      "evidence/managed-browser-source.json"
+    ],
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false
+  },
+  "chapterSelectTestsUnchanged": true,
+  "managedTestsAuthored": {
+    "positivePlans": 12,
+    "rejections": 9,
+    "strictPacketCases": 6
+  },
+  "limitations": [
+    "C# not built or run",
+    "legacy full editor still JavaScript-backed",
+    "ChapterSelect/MissionBrowser dynamic host state not available",
+    "channel writes remain trace-only",
+    "full historical renderer regressions not rerun"
+  ]
+}

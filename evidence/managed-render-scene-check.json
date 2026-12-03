@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "FootageEditor_DropCamOptions",
+      "draws": 169,
+      "vertices": 1284,
+      "textObjects": 20
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "page": "MultiplayerLabels",
+      "draws": 104,
+      "vertices": 624,
+      "textObjects": 8
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "LeaderBoards",
+      "draws": 437,
+      "vertices": 14169,
+      "textObjects": 66
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "page": "ChallengePopup",
+      "draws": 422,
+      "vertices": 7422,
+      "textObjects": 44
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "leaderboards_selected",
+      "draws": 538,
+      "vertices": 6063,
+      "textObjects": 77
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "page": "PC_Friends",
+      "draws": 398,
+      "vertices": 12414,
+      "textObjects": 42
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "page": "loading",
+      "draws": 1232,
+      "vertices": 10566,
+      "textObjects": 24
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "page": "SS_popup_loading",
+      "draws": 97,
+      "vertices": 1590,
+      "textObjects": 7
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "backgroundPauseMap",
+      "draws": 194,
+      "vertices": 5346,
+      "textObjects": 27
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "page": "PC_Player_Details",
+      "draws": 114,
+      "vertices": 1536,
+      "textObjects": 13
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "page": "LeaderBoards",
+      "draws": 331,
+      "vertices": 22434,
+      "textObjects": 62
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "page": "Cityscape",
+      "draws": 13,
+      "vertices": 876,
+      "textObjects": 1
+    }
+  ],
+  "csharpExecuted": false
+}

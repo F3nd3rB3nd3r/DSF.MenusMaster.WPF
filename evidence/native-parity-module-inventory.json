@@ -1,0 +1,1728 @@
+{
+  "scope": "55 imported reference modules and 57 retired tests; subsystem mapping, not function-by-function semantic certification",
+  "modules": [
+    {
+      "file": "Reference/discover.js",
+      "exports": [
+        "discover",
+        "canonical"
+      ],
+      "subsystem": "Package and dependency parsing",
+      "candidateNativeFiles": [
+        "Package.cs",
+        "DependencyDiscovery.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/worker.js",
+      "exports": [
+        "main",
+        "inventory"
+      ],
+      "subsystem": "Worker orchestration",
+      "candidateNativeFiles": [
+        "../Editor/ManagedWorkspace.cs",
+        "../Editor/ManagedPreview.cs",
+        "Package.cs",
+        "ProjectJournalCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_action152.js",
+      "exports": [
+        "run",
+        "project",
+        "schedule"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_action_catalog.js",
+      "exports": [
+        "block",
+        "browserCards136",
+        "browserHidden136",
+        "browserPlan143",
+        "browserState143"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_action_insert_wpf.js",
+      "exports": [
+        "profile",
+        "rebuild"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_action_sources.js",
+      "exports": [
+        "data array (6 rows)"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_action_trace_wpf.js",
+      "exports": [
+        "catalog",
+        "trace"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_button225.js",
+      "exports": [
+        "detachCommands"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_button_detached_wpf.js",
+      "exports": [
+        "detachButton"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_button_register_wpf.js",
+      "exports": [
+        "assemble"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_colour82.js",
+      "exports": [
+        "resolve",
+        "text",
+        "scene"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_compile225.js",
+      "exports": [
+        "compile",
+        "snapshot",
+        "append",
+        "replay"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_dependencies.js",
+      "exports": [
+        "parse",
+        "textureIndex",
+        "localization",
+        "fonts"
+      ],
+      "subsystem": "Package and dependency parsing",
+      "candidateNativeFiles": [
+        "Package.cs",
+        "DependencyDiscovery.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_document.js",
+      "exports": [
+        "key",
+        "hierarchy",
+        "index",
+        "parse",
+        "decodeText"
+      ],
+      "subsystem": "Package and dependency parsing",
+      "candidateNativeFiles": [
+        "Package.cs",
+        "DependencyDiscovery.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_dynamic165.js",
+      "exports": [
+        "missionNames",
+        "priceText",
+        "vehicleEntries",
+        "groups",
+        "parseEntries",
+        "plan"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_host_init_wpf.js",
+      "exports": [
+        "plan",
+        "SOURCE",
+        "EXE"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_3d.js",
+      "exports": [
+        "adapt",
+        "build"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_activation.js",
+      "exports": [
+        "profile",
+        "allowed",
+        "combine"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_edit.js",
+      "exports": [
+        "key",
+        "eligible",
+        "position",
+        "project",
+        "compile",
+        "exportCopy"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_geometry.js",
+      "exports": [
+        "fontHash",
+        "catalog",
+        "decode",
+        "points",
+        "textMetrics",
+        "textContent",
+        "extendedScale"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_mask.js",
+      "exports": [
+        "schedule",
+        "maskPage",
+        "abCameraProfile"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_preview.js",
+      "exports": [
+        "decodeDDS",
+        "uvRect",
+        "geometry",
+        "order",
+        "sample",
+        "rebuildRotation"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_import_sprite.js",
+      "exports": [
+        "select",
+        "render",
+        "stockPage"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_key_structure_wpf.js",
+      "exports": [
+        "rebuild",
+        "supported"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_keyframes_wpf.js",
+      "exports": [
+        "catalog",
+        "resolve",
+        "project",
+        "compile",
+        "presentation"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_layout185.js",
+      "exports": [
+        "key",
+        "posOK",
+        "scaleOK",
+        "canPropagate",
+        "trackChanges",
+        "set",
+        "project",
+        "compile",
+        "exportCopy",
+        "corners",
+        "bounds",
+        "contains",
+        "pick",
+        "jacobian",
+        "delta",
+        "history"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_logic195.js",
+      "exports": [
+        "build",
+        "key",
+        "compileEdit",
+        "set",
+        "replace",
+        "compile",
+        "patched",
+        "verify",
+        "exportCopy",
+        "types",
+        "compare",
+        "native",
+        "literalCall"
+      ],
+      "subsystem": "Logic and navigation",
+      "candidateNativeFiles": [
+        "LogicCompiler.cs",
+        "LogicReferenceCompiler.cs",
+        "NativeLogicCatalog.cs",
+        "DirectNavigationCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_main83.js",
+      "exports": [
+        "sample",
+        "describe"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_mesh_material_wpf.js",
+      "exports": [
+        "descriptor",
+        "shade",
+        "packet",
+        "branches",
+        "catalog"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_native195.js",
+      "exports": [
+        "data array (215 rows)"
+      ],
+      "subsystem": "Logic and navigation",
+      "candidateNativeFiles": [
+        "LogicCompiler.cs",
+        "LogicReferenceCompiler.cs",
+        "NativeLogicCatalog.cs",
+        "DirectNavigationCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_navigation205.js",
+      "exports": [
+        "block",
+        "build",
+        "actionRows",
+        "catalog",
+        "key",
+        "set",
+        "compile",
+        "graph",
+        "exportCopy"
+      ],
+      "subsystem": "Logic and navigation",
+      "candidateNativeFiles": [
+        "LogicCompiler.cs",
+        "LogicReferenceCompiler.cs",
+        "NativeLogicCatalog.cs",
+        "DirectNavigationCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_resource_wpf.js",
+      "exports": [
+        "catalog",
+        "rebuild",
+        "usable"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_scene_detached_wpf.js",
+      "exports": [
+        "detachScenes"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_selection83.js",
+      "exports": [
+        "resolve",
+        "choices",
+        "sample"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_spool152.js",
+      "exports": [
+        "parse",
+        "apply",
+        "hashName",
+        "labels",
+        "identity",
+        "resolve",
+        "vehicle",
+        "vehicleIds",
+        "challengeNames",
+        "headerTarget",
+        "headerWindow",
+        "headerPlan"
+      ],
+      "subsystem": "Action execution and browser/lifecycle",
+      "candidateNativeFiles": [
+        "ManagedActionCatalog.cs",
+        "ManagedActionInterpreter.cs",
+        "ManagedActionProjection.cs",
+        "ManagedBrowser.cs",
+        "ManagedLifecycleRequests.cs",
+        "ManagedRetailHostFixture.cs",
+        "ManagedActionTextResources.cs",
+        "ManagedChapterLabels.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_sprite_rebind_wpf.js",
+      "exports": [
+        "catalog",
+        "rebuild"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_sprite_shader_wpf.js",
+      "exports": [
+        "SOURCE",
+        "UID",
+        "rows",
+        "fnv",
+        "verify",
+        "packet"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_structure215.js",
+      "exports": [
+        "hashName",
+        "graph",
+        "plan",
+        "candidates",
+        "resources",
+        "exportCopy",
+        "chunk",
+        "packSdf",
+        "textPlan225",
+        "exportText225"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/menu_visual_detached_wpf.js",
+      "exports": [
+        "detachVisual"
+      ],
+      "subsystem": "Structural rebuilding and journals",
+      "candidateNativeFiles": [
+        "ActionAppendCompiler.cs",
+        "RegisteredButtonProofCompiler.cs",
+        "ProjectJournalCompiler.cs",
+        "ManagedJournalAuthoring.cs",
+        "SpriteResourceCompiler.cs",
+        "SpriteRebindCompiler.cs",
+        "SpriteStructureCompiler.cs",
+        "TextResourceCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_3d.js",
+      "exports": [
+        "identity",
+        "point",
+        "multiply",
+        "convert",
+        "view",
+        "spriteSubmission",
+        "preparedWorld"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_3d_animation.js",
+      "exports": [
+        "matchingPage",
+        "scenes",
+        "apply",
+        "activeTint",
+        "tintColor",
+        "spriteColors"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_3d_raster.js",
+      "exports": [
+        "rgba",
+        "triangles",
+        "screen",
+        "sample",
+        "frame",
+        "raster",
+        "build",
+        "render",
+        "blendOpaque",
+        "relativeTextExtents95",
+        "runtimeProjection105",
+        "referenceWidth111",
+        "glyphQuad119",
+        "browserProfile136",
+        "browserIdentity136",
+        "structuralProfile175"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_3d_scene.js",
+      "exports": [
+        "euler",
+        "effective",
+        "worlds",
+        "filterParent",
+        "nativeWorlds",
+        "zoneCamera",
+        "quad",
+        "clip",
+        "screen",
+        "project"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_3d_schedule.js",
+      "exports": [
+        "eligible",
+        "zonePage",
+        "slot",
+        "order"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_activation.js",
+      "exports": [
+        "pageFor",
+        "create",
+        "snapshot",
+        "filter"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_matrix.js",
+      "exports": [
+        "multiply",
+        "prepare",
+        "layout",
+        "inherit"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/pc_text.js",
+      "exports": [
+        "layout",
+        "layoutWrapped",
+        "constraintBox"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/src/static_sprite_material78.js",
+      "exports": [
+        "prepare"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/area17.js",
+      "exports": [
+        "rect",
+        "rootZone"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/envelope.js",
+      "exports": [
+        "valueAt",
+        "segment",
+        "outgoing",
+        "incoming"
+      ],
+      "subsystem": "Layout and numeric animation",
+      "candidateNativeFiles": [
+        "LayoutInteraction.cs",
+        "LayoutPropagationCompiler.cs",
+        "BasePositionCompiler.cs",
+        "AnimationKeyframeCompiler.cs",
+        "AnimationKeyStructureCompiler.cs",
+        "RenderScenes.cs",
+        "TransformAuthoringCompiler.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/native20.js",
+      "exports": [
+        "identity",
+        "zero",
+        "sameMatrix",
+        "pageUpdate",
+        "batch",
+        "orthographic",
+        "blendState",
+        "rgb",
+        "compositeRGBA"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/native21.js",
+      "exports": [
+        "multiply",
+        "vector",
+        "sinNative",
+        "perspective",
+        "cameraProjection",
+        "cameraMatrix",
+        "rigidInverse",
+        "compose",
+        "gate3d",
+        "parentZone"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/native22.js",
+      "exports": [
+        "channels",
+        "pack",
+        "multiply",
+        "candidate"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/native23.js",
+      "exports": [
+        "blend",
+        "activeTint",
+        "size50",
+        "geometry",
+        "eligible"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    },
+    {
+      "file": "Reference/work/stage25/native25.js",
+      "exports": [
+        "modeRoute",
+        "channelColor",
+        "pivotEligible",
+        "pivotGeometry"
+      ],
+      "subsystem": "Geometry/material/scene preview and research helpers",
+      "candidateNativeFiles": [
+        "RenderGeometry.cs",
+        "RenderMaterials.cs",
+        "RenderScenes.cs",
+        "RenderCamera.cs",
+        "RenderTiming.cs",
+        "SceneActivation.cs",
+        "OriginalShaders.cs",
+        "StencilShaderPlan.cs",
+        "RenderDependencies.cs"
+      ],
+      "assessment": "Subsystem crosswalk only; individual function semantics and all cases not certified."
+    }
+  ],
+  "retiredTests": [
+    {
+      "file": "Tests/action-append-parity-oracle.js",
+      "sameStemEvidence": [
+        "action-append-parity-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/action-insert-update.js",
+      "sameStemEvidence": [
+        "action-insert-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/action-trace-update.js",
+      "sameStemEvidence": [
+        "action-trace-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/button-detached.js",
+      "sameStemEvidence": [
+        "button-detached.json",
+        "button-detached-registration-regression.json",
+        "button-detached-registration-regression.log"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/button-proof-journal.js",
+      "sameStemEvidence": [
+        "button-proof-journal.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/button-registration-preview.js",
+      "sameStemEvidence": [
+        "button-registration-preview.log",
+        "button-registration-preview.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/button-registration.js",
+      "sameStemEvidence": [
+        "button-registration-preview.log",
+        "button-registration.json",
+        "button-registration-preview.json",
+        "button-registration-independent.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/compiler-update.js",
+      "sameStemEvidence": [
+        "compiler-update.json",
+        "compiler-update.log",
+        "compiler-update.exit"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/fixed-parity-oracle.js",
+      "sameStemEvidence": [
+        "fixed-parity-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/headless.js",
+      "sameStemEvidence": [
+        "headless.exit",
+        "headless.log",
+        "headless-update.log",
+        "headless-results.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/key-structure-update.js",
+      "sameStemEvidence": [
+        "key-structure-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/keyframe-parity-oracle.js",
+      "sameStemEvidence": [
+        "keyframe-parity-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/keyframes-update.js",
+      "sameStemEvidence": [
+        "keyframes-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/layout-structure-extra.js",
+      "sameStemEvidence": [
+        "layout-structure-extra.log",
+        "layout-structure-extra.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ProjectJournalTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/logic-parity-oracle.js",
+      "sameStemEvidence": [
+        "logic-parity-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/logic-reference-oracle.js",
+      "sameStemEvidence": [
+        "logic-reference-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-action-host-oracle.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-action-oracle.js",
+      "sameStemEvidence": [
+        "managed-action-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedActionTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-activation-oracle.js",
+      "sameStemEvidence": [
+        "managed-activation-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedSceneTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-browser-oracle.js",
+      "sameStemEvidence": [
+        "managed-browser-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedBrowserTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-browser-packets.js",
+      "sameStemEvidence": [
+        "managed-browser-packets.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedBrowserTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-camera-clip-oracle.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-camera-oracle.js",
+      "sameStemEvidence": [
+        "managed-camera-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedCameraTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-camera-shader-oracle.js",
+      "sameStemEvidence": [
+        "managed-camera-shader-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedCameraTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-camera-tracks.js",
+      "sameStemEvidence": [
+        "managed-camera-tracks-independent.json",
+        "managed-camera-tracks.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedCameraTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-discovery-oracle.js",
+      "sameStemEvidence": [
+        "managed-discovery-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-envelope-synthetic.js",
+      "sameStemEvidence": [
+        "managed-envelope-synthetic.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedSceneTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-inspector-oracle.js",
+      "sameStemEvidence": [
+        "managed-inspector-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedInspectorTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-lifecycle-oracle.js",
+      "sameStemEvidence": [
+        "managed-lifecycle-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedLifecycleTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-lifecycle-requests-oracle.js",
+      "sameStemEvidence": [
+        "managed-lifecycle-requests-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedLifecycleRequestTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-material-oracle.js",
+      "sameStemEvidence": [
+        "managed-material-oracle-before-pass-update.json",
+        "managed-material-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedMaterialTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-mission-pose-oracle.js",
+      "sameStemEvidence": [
+        "managed-mission-pose-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedLifecycleRequestTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-render-oracle.js",
+      "sameStemEvidence": [
+        "managed-render-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedRenderTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-render-scene-check.js",
+      "sameStemEvidence": [
+        "managed-render-scene-check.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-render-synthetic.js",
+      "sameStemEvidence": [
+        "managed-render-synthetic.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedRenderTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-scene-oracle.js",
+      "sameStemEvidence": [
+        "managed-scene-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedSceneTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-scene-packets.js",
+      "sameStemEvidence": [
+        "managed-scene-packets.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedSceneTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-stencil-oracle.js",
+      "sameStemEvidence": [
+        "managed-stencil-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedStencilTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-timing-oracle.js",
+      "sameStemEvidence": [
+        "managed-timing-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedTimingTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-transform-authoring-oracle.js",
+      "sameStemEvidence": [
+        "managed-transform-authoring-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedTransformAuthoringTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-visual-align-oracle.js",
+      "sameStemEvidence": [
+        "managed-visual-align-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedVisualLayoutTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/managed-visual-layout-oracle.js",
+      "sameStemEvidence": [
+        "managed-visual-layout-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ManagedVisualLayoutTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/material-update.js",
+      "sameStemEvidence": [
+        "material-update.log",
+        "material-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/native-abi.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/project-journal-oracle.js",
+      "sameStemEvidence": [
+        "project-journal-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/ProjectJournalTests.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/renderer-update.js",
+      "sameStemEvidence": [
+        "renderer-update.log",
+        "renderer-update.exit",
+        "renderer-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/resource-inventory.js",
+      "sameStemEvidence": [
+        "resource-inventory.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/resource-update.js",
+      "sameStemEvidence": [
+        "resource-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/sfx-integration.js",
+      "sameStemEvidence": [
+        "sfx-integration.log",
+        "sfx-integration.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/source-contract.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/sprite-rebind-preview.js",
+      "sameStemEvidence": [
+        "sprite-rebind-preview.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/sprite-rebind-update.js",
+      "sameStemEvidence": [
+        "sprite-rebind-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/sprite-shader-update.js",
+      "sameStemEvidence": [
+        "sprite-shader-update.json",
+        "sprite-shader-update.log"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/sprite-structure-oracle.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/tcb-update.js",
+      "sameStemEvidence": [
+        "tcb-update.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/text-parity-oracle.js",
+      "sameStemEvidence": [
+        "text-parity-oracle.json"
+      ],
+      "managedTestFilesWithExactStemJsonReference": [
+        "Tests/Program.cs"
+      ],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    },
+    {
+      "file": "Tests/trace-registered-button.js",
+      "sameStemEvidence": [],
+      "managedTestFilesWithExactStemJsonReference": [],
+      "assessment": "Exact stem reference is only a traceability hint, not equivalent coverage; no match does not imply absence of a counterpart."
+    }
+  ],
+  "callbackMap": {
+    "legacyRows": 215,
+    "uniqueNames": 213,
+    "managedEntries": 213,
+    "lastWinsMatches": true
+  }
+}

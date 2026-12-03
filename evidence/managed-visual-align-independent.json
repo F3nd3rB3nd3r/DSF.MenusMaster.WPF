@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "object": "grain_mark_white",
+      "alignment": "Left",
+      "residual": 4.9591064453125e-05,
+      "outputSha": "60933e9e13b350e03eaa2074a3ae6f3b157d7921b4fa5147fe9a6291a35a03f0"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "object": "grain_stripe",
+      "alignment": "Center X",
+      "residual": 7.042616863373041e-05,
+      "outputSha": "02437002952945f597069cbdd28d3d6bc62cd8f63f494984d15c533e8c824bca"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "object": "2d_resource_bar_shade",
+      "alignment": "Right",
+      "residual": 0.0,
+      "outputSha": "3087f71e6d69c83bf4877991618dfb1650d8609b637ca4916d363cc7f691ce6d"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "object": "Msh.yellowBarUnderline",
+      "alignment": "Top",
+      "residual": 1.2516975402832031e-06,
+      "outputSha": "faec15334d009aaa3a56ead5afd37b8c1ebec2442c642bc36ab721dec193233e"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "object": "Msh.main_menu_panel_Rewards.gck",
+      "alignment": "Center Y",
+      "residual": 0.0,
+      "outputSha": "6b893d13524febe73cdb19fc7b1f91decc63f35934c99ab8ce9f89be9f0d1d5d"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "object": "Spr.ps3Trophy1",
+      "alignment": "Bottom",
+      "residual": 4.2265593947377056e-05,
+      "outputSha": "e079928bae023b23b18cd8f9da927dc7671d8a8fd9ba27dee1019399852716b9"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "object": "grain_mark_white",
+      "alignment": "Left",
+      "residual": 4.9591064453125e-05,
+      "outputSha": "5084989b90f92ab471ec128b86659957603be89d37b3baadfdabde416dccedef"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "object": "grain_stripe",
+      "alignment": "Center X",
+      "residual": 7.042616863373041e-05,
+      "outputSha": "76a6f1987eb3dac3fbaed7e97f77ba4e13f3546474bb9a7afb4ff8f4ca4ab89b"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "object": "focus_highlight_background",
+      "alignment": "Right",
+      "residual": 0,
+      "outputSha": "18b3c5e4aaaa2b2961b96660c4cba6241a9cb0fb70d6142b5d8019fa5f8d9a3a"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "object": "selected",
+      "alignment": "Top",
+      "residual": 2.4139881134033203e-05,
+      "outputSha": "41baf00d0a41651a6d60f33f231ee803a6d0fa3370c766536b35ba80b302d3f5"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "object": "2d_uplay_icon_U.gck",
+      "alignment": "Center Y",
+      "residual": 0.0,
+      "outputSha": "cfdd6cf0d02feb3c6183c89aaab735bfdf01aa3e0cfb4d408e202c722fd00838"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "object": "grain_mark_white",
+      "alignment": "Bottom",
+      "residual": 1.52587890625e-05,
+      "outputSha": "3ff74db7b8b688d1bba3f6ebc353a96175c4a23538c188f000486417e3c6a096"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "object": "grain_stripe",
+      "alignment": "Left",
+      "residual": 2.09808349609375e-05,
+      "outputSha": "17e1eaeeb223e4ad01a42037f23f3528d2120ebe59fecc015ee236c05068e5d9"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "object": "focus_highlight_background",
+      "alignment": "Center X",
+      "residual": 0.0,
+      "outputSha": "ce013a2b56de7d0fccd533b676f3acecace1acb36f3eb8eca0ab587379cca89b"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "object": "selected",
+      "alignment": "Right",
+      "residual": 0.0,
+      "outputSha": "1e3ef309a473418948dbf26fc468c2ba4eb21546c0ae824ecf190227f043d3bb"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "object": "Msh.main_menu_panel.gck",
+      "alignment": "Top",
+      "residual": 3.814697265625e-06,
+      "outputSha": "36cad5e7e27c9c4ad805c35aafe9bbe22f290df094fe7d9ee3db8706a3e11df0"
+    }
+  ],
+  "csharpExecuted": false
+}

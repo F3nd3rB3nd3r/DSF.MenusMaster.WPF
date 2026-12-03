@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "baseline": {
+    "file": "DSF_MenusMaster_WPF_Managed_Button_Update.zip",
+    "sha256": "b2360d5bc88d153d09fc2753773faa7010555037cce0b3b37b4196a64086ec14"
+  },
+  "csharpCompiled": false,
+  "csharpExecuted": false,
+  "wpfGpuValidated": false,
+  "inGameValidated": false,
+  "historicalSuiteRerun": false,
+  "productionBackend": "JavaScript reference",
+  "managedPreview": "experimental bounded profile",
+  "localReference": {
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "pages": 37,
+        "meshes": 435,
+        "transforms": 2613,
+        "textObjects": 0,
+        "draws": 1607,
+        "vertices": 151533,
+        "omissions": 898
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "pages": 92,
+        "meshes": 162,
+        "transforms": 2728,
+        "textObjects": 0,
+        "draws": 631,
+        "vertices": 63411,
+        "omissions": 1678
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "pages": 74,
+        "meshes": 595,
+        "transforms": 7154,
+        "textObjects": 0,
+        "draws": 3570,
+        "vertices": 362826,
+        "omissions": 2869
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "pages": 34,
+        "meshes": 65,
+        "transforms": 548,
+        "textObjects": 0,
+        "draws": 194,
+        "vertices": 16920,
+        "omissions": 292
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "pages": 41,
+        "meshes": 523,
+        "transforms": 3466,
+        "textObjects": 0,
+        "draws": 1663,
+        "vertices": 175461,
+        "omissions": 1461
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+        "pages": 19,
+        "meshes": 48,
+        "transforms": 527,
+        "textObjects": 0,
+        "draws": 227,
+        "vertices": 54495,
+        "omissions": 272
+      }
+    ],
+    "totals": {
+      "pages": 297,
+      "meshes": 1828,
+      "transforms": 17036,
+      "textObjects": 0,
+      "draws": 7892,
+      "vertices": 824646,
+      "omissions": 7470
+    },
+    "dependencies": []
+  },
+  "dependencyReference": {
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "pages": 37,
+        "meshes": 435,
+        "transforms": 2692,
+        "textObjects": 622,
+        "draws": 6997,
+        "vertices": 195093,
+        "omissions": 210
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "pages": 92,
+        "meshes": 162,
+        "transforms": 2743,
+        "textObjects": 935,
+        "draws": 8763,
+        "vertices": 137610,
+        "omissions": 417
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "pages": 74,
+        "meshes": 595,
+        "transforms": 7347,
+        "textObjects": 1725,
+        "draws": 17714,
+        "vertices": 500082,
+        "omissions": 476
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "pages": 34,
+        "meshes": 65,
+        "transforms": 548,
+        "textObjects": 201,
+        "draws": 4500,
+        "vertices": 44388,
+        "omissions": 62
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "pages": 41,
+        "meshes": 523,
+        "transforms": 3540,
+        "textObjects": 792,
+        "draws": 7827,
+        "vertices": 244233,
+        "omissions": 284
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+        "pages": 19,
+        "meshes": 48,
+        "transforms": 532,
+        "textObjects": 230,
+        "draws": 1746,
+        "vertices": 64275,
+        "omissions": 23
+      }
+    ],
+    "totals": {
+      "pages": 297,
+      "meshes": 1828,
+      "transforms": 17402,
+      "textObjects": 4505,
+      "draws": 47547,
+      "vertices": 1185681,
+      "omissions": 1472
+    },
+    "dependencies": [
+      {
+        "file": "Fonts.fchunk",
+        "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2",
+        "strings": 0,
+        "fonts": 3,
+        "textures": 3
+      },
+      {
+        "file": "loc(2).sp",
+        "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+        "strings": 2028,
+        "fonts": 0,
+        "textures": 0
+      },
+      {
+        "file": "global(2).fchunk",
+        "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+        "strings": 4537,
+        "fonts": 0,
+        "textures": 0
+      }
+    ]
+  },
+  "independentRaw": {
+    "meshPackages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "meshes": 435,
+        "vertices": 37852,
+        "indices": 180270
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "meshes": 162,
+        "vertices": 24244,
+        "indices": 117228
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "meshes": 595,
+        "vertices": 53115,
+        "indices": 245748
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "meshes": 65,
+        "vertices": 2580,
+        "indices": 11085
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "meshes": 523,
+        "vertices": 50529,
+        "indices": 239946
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "meshes": 48,
+        "vertices": 9178,
+        "indices": 50448
+      }
+    ],
+    "dependencies": [
+      {
+        "file": "Fonts.fchunk",
+        "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2",
+        "strings": 0,
+        "stringSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "conflicts": 0,
+        "fonts": [
+          {
+            "hash": "0a406ed7",
+            "glyphs": 10,
+            "pairs": 0,
+            "sha": "8f3605e6933818ebcec1fab5c42845a270434067a36b54a3ca02cec74f2923ea"
+          },
+          {
+            "hash": "671481df",
+            "glyphs": 819,
+            "pairs": 0,
+            "sha": "71d4aa9d4f59a1493c1ed19dec6ffb2e1688f4c6bf99d4507152b973f9c0a6ca"
+          },
+          {
+            "hash": "6ffb8415",
+            "glyphs": 186,
+            "pairs": 0,
+            "sha": "17d4cd3e7aa3e8a124885c75860f81e283640b980b75ac0bffa3344a9fab2613"
+          }
+        ],
+        "textures": [
+          {
+            "uid": "0012ad05adad442e",
+            "sha": "d3e8cc69d09a16ddc7d99dd618e8b325a33fc2fe7beebf9e9acbabc3ba5232b3",
+            "bytes": 1048704
+          },
+          {
+            "uid": "00124ab50ac53429",
+            "sha": "8c142ccb454c5f0203f8b9f63162815fce16cb25b97228cc4fee45c95d63bee9",
+            "bytes": 43920
+          },
+          {
+            "uid": "a01221cc4b1eeb2c",
+            "sha": "4dcc77570b92ca8e92700736f260d8c1ecfbd52cbba390355d13a898038a3985",
+            "bytes": 512128
+          }
+        ]
+      },
+      {
+        "file": "loc(2).sp",
+        "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+        "strings": 2028,
+        "stringSha": "2ec7c471d16dfc95052bbffd28871af24a2b9fc4eec53e437e4637e3d4498735",
+        "conflicts": 0,
+        "fonts": [],
+        "textures": []
+      },
+      {
+        "file": "global(2).fchunk",
+        "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+        "strings": 4537,
+        "stringSha": "1908d2ab380014d2874819e71fe8b2c0d8c400432c38534e658de29699b3edb8",
+        "conflicts": 0,
+        "fonts": [],
+        "textures": []
+      }
+    ],
+    "csharpExecuted": false
+  },
+  "referenceWorkerComparisons": {
+    "cases": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "page": "FootageEditor_DropCamOptions",
+        "draws": 169,
+        "vertices": 1284,
+        "textObjects": 20
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "page": "MultiplayerLabels",
+        "draws": 104,
+        "vertices": 624,
+        "textObjects": 8
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "page": "LeaderBoards",
+        "draws": 437,
+        "vertices": 14169,
+        "textObjects": 66
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "page": "ChallengePopup",
+        "draws": 422,
+        "vertices": 7422,
+        "textObjects": 44
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "page": "leaderboards_selected",
+        "draws": 538,
+        "vertices": 6063,
+        "textObjects": 77
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "page": "PC_Friends",
+        "draws": 398,
+        "vertices": 12414,
+        "textObjects": 42
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "page": "loading",
+        "draws": 1232,
+        "vertices": 10566,
+        "textObjects": 24
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "page": "SS_popup_loading",
+        "draws": 97,
+        "vertices": 1590,
+        "textObjects": 7
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "page": "backgroundPauseMap",
+        "draws": 194,
+        "vertices": 5346,
+        "textObjects": 27
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "page": "PC_Player_Details",
+        "draws": 114,
+        "vertices": 1536,
+        "textObjects": 13
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "page": "LeaderBoards",
+        "draws": 331,
+        "vertices": 22434,
+        "textObjects": 62
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "page": "Cityscape",
+        "draws": 13,
+        "vertices": 876,
+        "textObjects": 1
+      }
+    ],
+    "csharpExecuted": false
+  },
+  "referenceWorkerTotals": {
+    "pages": 12,
+    "draws": 4049,
+    "vertices": 84324
+  },
+  "syntheticReference": {
+    "cases": 12,
+    "colors": 192,
+    "matrices": 16
+  },
+  "xamlStatic": {
+    "namedControls": 73,
+    "eventHandlers": 62,
+    "passed": true
+  },
+  "evidenceSha256": {
+    "managed-render-oracle.json": "f669088e89764383ce4803f5231210182777c63560ac7d7460901c9585e804d8",
+    "managed-render-deps-oracle.json": "a0cc6600466916c759e551346600474db8f4527d2b6f1d2f86ebddc8e8bae5d2",
+    "managed-render-independent.json": "95c992f9e5b8f781e25dfa99aef65e40ac3eba593c84877d13ace886737725a6",
+    "managed-render-scene-check.json": "a46f31f6b8a56efe00640a055e159e6d2a0b20b885270302207f1d8d9111e901",
+    "managed-render-synthetic.json": "5b4c09664c996a8cb69f2ae9127e3dc38d48b7aa3459acc35dd57daaa90821e3"
+  },
+  "limitations": [
+    ".NET SDK unavailable; SDK host access failed",
+    "Native renderer unchanged; no GPU or in-game parity",
+    "No historical regression sweep",
+    "Bounded stored 2D profile; masks, zones, page layers, dynamic pose, camera 3D and original shader bindings omitted"
+  ]
+}

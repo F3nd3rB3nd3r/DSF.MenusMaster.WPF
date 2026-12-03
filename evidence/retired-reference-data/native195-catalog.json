@@ -1,0 +1,1735 @@
+[
+  {
+    "name": "ContextGetPage",
+    "registry": 16571888,
+    "address": 11492400,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetAction",
+    "registry": 16571904,
+    "address": 11492720,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetButtonList",
+    "registry": 16571920,
+    "address": 11493040,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetButton",
+    "registry": 16571936,
+    "address": 11493360,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetButtonParamDirection",
+    "registry": 16571952,
+    "address": 11494320,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec40c745"
+  },
+  {
+    "name": "ContextInitializingButton",
+    "registry": 16571968,
+    "address": 11494640,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec40c745"
+  },
+  {
+    "name": "ContextGetButtonParamAction",
+    "registry": 16571984,
+    "address": 11493680,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetButtonParamType",
+    "registry": 16572000,
+    "address": 11494000,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetScene",
+    "registry": 16572016,
+    "address": 11494976,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "ContextGetParameterInteger",
+    "registry": 16572032,
+    "address": 11495296,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "ContextGetParameterFloat",
+    "registry": 16572048,
+    "address": 11495808,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "ContextGetParameterChar",
+    "registry": 16572064,
+    "address": 11496320,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "ContextGetParameterString",
+    "registry": 16572080,
+    "address": 11496832,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "GetActionParamInteger",
+    "registry": 16572096,
+    "address": 11495296,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "GetActionParamFloat",
+    "registry": 16572112,
+    "address": 11495808,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "GetActionParamChar",
+    "registry": 16572128,
+    "address": 11496320,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "GetActionParamString",
+    "registry": 16572144,
+    "address": 11496832,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "GetDisplayWidth",
+    "registry": 16572160,
+    "address": 11497360,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec54c745"
+  },
+  {
+    "name": "GetDisplayHeight",
+    "registry": 16572176,
+    "address": 11497680,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec54c745"
+  },
+  {
+    "name": "SceneStart",
+    "registry": 16572192,
+    "address": 11498000,
+    "min": 2,
+    "max": 8,
+    "entry": "558bec81ec180100"
+  },
+  {
+    "name": "ScenePause",
+    "registry": 16572208,
+    "address": 11500416,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SceneGoTo",
+    "registry": 16572224,
+    "address": 11501568,
+    "min": 3,
+    "max": 4,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "SceneStop",
+    "registry": 16572240,
+    "address": 11502800,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec8c0000"
+  },
+  {
+    "name": "SceneGetStatus",
+    "registry": 16572256,
+    "address": 11503808,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetCurrentWay",
+    "registry": 16572272,
+    "address": 11504624,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetCurrentFrame",
+    "registry": 16572288,
+    "address": 11505440,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetCurrentFirstFrame",
+    "registry": 16572304,
+    "address": 11507104,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetCurrentLastFrame",
+    "registry": 16572320,
+    "address": 11507936,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetCurrentSpeed",
+    "registry": 16572336,
+    "address": 11506272,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetDefaultFirstFrame",
+    "registry": 16572352,
+    "address": 11508768,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetDefaultLastFrame",
+    "registry": 16572368,
+    "address": 11509600,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneGetDefaultSpeed",
+    "registry": 16572384,
+    "address": 11510432,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "SceneSetSpeed",
+    "registry": 16572400,
+    "address": 11511264,
+    "min": 1,
+    "max": 4,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "If",
+    "registry": 16572416,
+    "address": 11512464,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "UserMessage",
+    "registry": 16572432,
+    "address": 11512960,
+    "min": 4,
+    "max": 127,
+    "entry": "558bec81ec6c0100"
+  },
+  {
+    "name": "ChangePage",
+    "registry": 16572448,
+    "address": 11519984,
+    "min": 2,
+    "max": 6,
+    "entry": "558bec81eca80000"
+  },
+  {
+    "name": "UnstackPageUntil",
+    "registry": 16572464,
+    "address": 11521504,
+    "min": 2,
+    "max": 5,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "GoBackPage",
+    "registry": 16572480,
+    "address": 11522864,
+    "min": 0,
+    "max": 4,
+    "entry": "558bec83ec64c745"
+  },
+  {
+    "name": "EndMenu",
+    "registry": 16572496,
+    "address": 11523792,
+    "min": 0,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "GetResourceType",
+    "registry": 16572512,
+    "address": 11524256,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec64c745"
+  },
+  {
+    "name": "GetSubResourceType",
+    "registry": 16572528,
+    "address": 11524816,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "SetSubResource",
+    "registry": 16572544,
+    "address": 11525584,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "GetSubResource",
+    "registry": 16572560,
+    "address": 11526608,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "PlaySnd",
+    "registry": 16572576,
+    "address": 11527376,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "PauseSnd",
+    "registry": 16572592,
+    "address": 11528432,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "StopSnd",
+    "registry": 16572608,
+    "address": 11529488,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "PlaySound",
+    "registry": 16572624,
+    "address": 11527376,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "PauseSound",
+    "registry": 16572640,
+    "address": 11528432,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "StopSound",
+    "registry": 16572656,
+    "address": 11529488,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "SetSoundVolume",
+    "registry": 16572672,
+    "address": 11530544,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec74c745"
+  },
+  {
+    "name": "GetSoundVolume",
+    "registry": 16572688,
+    "address": 11531280,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "SetSoundPan",
+    "registry": 16572704,
+    "address": 11531872,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec74c745"
+  },
+  {
+    "name": "GetSoundPan",
+    "registry": 16572720,
+    "address": 11532608,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "SetSoundFrequency",
+    "registry": 16572736,
+    "address": 11533200,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec74c745"
+  },
+  {
+    "name": "GetSoundFrequency",
+    "registry": 16572752,
+    "address": 11533936,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "PlayVideo",
+    "registry": 16572768,
+    "address": 11535408,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "LoadVideo",
+    "registry": 16572784,
+    "address": 11534528,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "PauseVideo",
+    "registry": 16572800,
+    "address": 11536672,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "StopVideo",
+    "registry": 16572816,
+    "address": 11537696,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SetVideoPosRatio",
+    "registry": 16572832,
+    "address": 11538720,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec70c745"
+  },
+  {
+    "name": "GetVideoPosRatio",
+    "registry": 16572848,
+    "address": 11539440,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "GetVideoDuration",
+    "registry": 16572864,
+    "address": 11540016,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "IsVideoPaused",
+    "registry": 16572880,
+    "address": 11540592,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "IsVideoPlaying",
+    "registry": 16572896,
+    "address": 11541168,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "PlayCamera",
+    "registry": 16572912,
+    "address": 11541744,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "StopCamera",
+    "registry": 16572928,
+    "address": 11542768,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "TakeCameraPicture",
+    "registry": 16572944,
+    "address": 11543792,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "UpdateTextResource",
+    "registry": 16572960,
+    "address": 11544672,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "GetTextObjectSelectionStartCB",
+    "registry": 16572976,
+    "address": 11545552,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetTextObjectSelectionEndCB",
+    "registry": 16572992,
+    "address": 11546400,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetTextObjectCursorPos",
+    "registry": 16573008,
+    "address": 11547248,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "MoveTextObjectCursor",
+    "registry": 16573024,
+    "address": 11548096,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "ShowObject",
+    "registry": 16573040,
+    "address": 11559328,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SetObjectVisible",
+    "registry": 16573056,
+    "address": 11560480,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81ec800000"
+  },
+  {
+    "name": "EnableObjectHierarchy",
+    "registry": 16573072,
+    "address": 11561504,
+    "min": 3,
+    "max": 4,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "IsObjectVisible",
+    "registry": 16573088,
+    "address": 11562672,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "SetObjectResource",
+    "registry": 16573104,
+    "address": 11563248,
+    "min": 3,
+    "max": 4,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "GetObjectResource",
+    "registry": 16573120,
+    "address": 11564528,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec74c745"
+  },
+  {
+    "name": "UpdateObjectTextResource",
+    "registry": 16573136,
+    "address": 11565296,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec81ec8c0000"
+  },
+  {
+    "name": "UpdateObjectChannel",
+    "registry": 16573152,
+    "address": 11568208,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec81eca80000"
+  },
+  {
+    "name": "UpdateObjectChannelEx",
+    "registry": 16573168,
+    "address": 11566416,
+    "min": 4,
+    "max": 4,
+    "entry": "558bec81ecc40000"
+  },
+  {
+    "name": "GetObjectChannel",
+    "registry": 16573184,
+    "address": 11569680,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "GetObjectNativeWidth",
+    "registry": 16573200,
+    "address": 11549104,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectNativeHeight",
+    "registry": 16573216,
+    "address": 11549952,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectNativeDepth",
+    "registry": 16573232,
+    "address": 11550800,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectRenderedWidth",
+    "registry": 16573248,
+    "address": 11551648,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectRenderedHeight",
+    "registry": 16573264,
+    "address": 11552496,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectRenderedDepth",
+    "registry": 16573280,
+    "address": 11553344,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetObjectBoundingBoxWidth",
+    "registry": 16573296,
+    "address": 11554192,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "GetObjectBoundingBoxHeight",
+    "registry": 16573312,
+    "address": 11555040,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "GetObjectWorldXCB",
+    "registry": 16573328,
+    "address": 11555888,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "GetObjectWorldYCB",
+    "registry": 16573344,
+    "address": 11557072,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "GetObjectWorldZCB",
+    "registry": 16573360,
+    "address": 11558256,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "GetObjectWorldX",
+    "registry": 16573376,
+    "address": 11555888,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "GetObjectWorldY",
+    "registry": 16573392,
+    "address": 11557072,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "GetObjectWorldZ",
+    "registry": 16573408,
+    "address": 11558256,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "KeyPress",
+    "registry": 16573424,
+    "address": 11571008,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec83ec60c745"
+  },
+  {
+    "name": "KeyBackSpace",
+    "registry": 16573440,
+    "address": 11571856,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "KeyValidate",
+    "registry": 16573456,
+    "address": 11572608,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "StrLen",
+    "registry": 16573472,
+    "address": 11573360,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "StrClr",
+    "registry": 16573488,
+    "address": 11573792,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "StrCat",
+    "registry": 16573504,
+    "address": 11574464,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "StrCpyPart",
+    "registry": 16573520,
+    "address": 11576048,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "StrCpy",
+    "registry": 16573536,
+    "address": 11577552,
+    "min": 2,
+    "max": 5,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "StrSup",
+    "registry": 16573552,
+    "address": 11578416,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec70c745"
+  },
+  {
+    "name": "StrBS",
+    "registry": 16573568,
+    "address": 11578416,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec70c745"
+  },
+  {
+    "name": "StrTrimLeft",
+    "registry": 16573584,
+    "address": 11579152,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "StrTrimRight",
+    "registry": 16573600,
+    "address": 11579792,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "StrReplace",
+    "registry": 16573616,
+    "address": 11580416,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec7cc745"
+  },
+  {
+    "name": "StrUpper",
+    "registry": 16573632,
+    "address": 11581360,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "StrLower",
+    "registry": 16573648,
+    "address": 11581952,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec68c745"
+  },
+  {
+    "name": "StrGetAt",
+    "registry": 16573664,
+    "address": 11582544,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec54c745"
+  },
+  {
+    "name": "StrSetAt",
+    "registry": 16573680,
+    "address": 11583136,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec7cc745"
+  },
+  {
+    "name": "StrCompare",
+    "registry": 16573696,
+    "address": 11575168,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec83ec64c745"
+  },
+  {
+    "name": "StrToInteger",
+    "registry": 16573712,
+    "address": 11584000,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec54c745"
+  },
+  {
+    "name": "StrToFloat",
+    "registry": 16573728,
+    "address": 11584576,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "DoAction",
+    "registry": 16573744,
+    "address": 11585008,
+    "min": 2,
+    "max": 127,
+    "entry": "558bec81ecf80000"
+  },
+  {
+    "name": "DrawPage",
+    "registry": 16573760,
+    "address": 11586384,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec81ecbc0000"
+  },
+  {
+    "name": "SetCurBackgroundPage",
+    "registry": 16573776,
+    "address": 11587440,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "SetCurFrontPage",
+    "registry": 16573792,
+    "address": 11588592,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec81ec980000"
+  },
+  {
+    "name": "GetCurBackgroundPage",
+    "registry": 16573808,
+    "address": 11589744,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "GetCurFrontPage",
+    "registry": 16573824,
+    "address": 11590032,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "GetCurPage",
+    "registry": 16573840,
+    "address": 11590320,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "GetHostPage",
+    "registry": 16573856,
+    "address": 11590608,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "SetDefaultPage",
+    "registry": 16573872,
+    "address": 11590896,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec83ec70c745"
+  },
+  {
+    "name": "IsCurFrontPageSomethingToDo",
+    "registry": 16573888,
+    "address": 11591632,
+    "min": 0,
+    "max": 2,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "IsCurBackgroundPageSomethingToDo",
+    "registry": 16573904,
+    "address": 11592224,
+    "min": 0,
+    "max": 2,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "IsCurPageSomethingToDo",
+    "registry": 16573920,
+    "address": 11592816,
+    "min": 0,
+    "max": 2,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "PlayMenuScene",
+    "registry": 16573936,
+    "address": 11593424,
+    "min": 2,
+    "max": 7,
+    "entry": "558bec81ecb40000"
+  },
+  {
+    "name": "StopMenuScene",
+    "registry": 16573952,
+    "address": 11595152,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec8c0000"
+  },
+  {
+    "name": "InitButtonZone",
+    "registry": 16573968,
+    "address": 11596432,
+    "min": 4,
+    "max": 6,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "InitButtonZoneOfPage",
+    "registry": 16573984,
+    "address": 11596144,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "StartSwiping",
+    "registry": 16574000,
+    "address": 11597808,
+    "min": 5,
+    "max": 6,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "StopSwiping",
+    "registry": 16574016,
+    "address": 11599168,
+    "min": 4,
+    "max": 5,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "IsSwiping",
+    "registry": 16574032,
+    "address": 11600384,
+    "min": 1,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "EnableButtonListNext",
+    "registry": 16574048,
+    "address": 11601264,
+    "min": 5,
+    "max": 5,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "EnableButtonListPrevious",
+    "registry": 16574064,
+    "address": 11602480,
+    "min": 5,
+    "max": 5,
+    "entry": "558bec81ec880000"
+  },
+  {
+    "name": "GetCurrentButtonIndex",
+    "registry": 16574080,
+    "address": 11603696,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "SetCurButtonList",
+    "registry": 16574096,
+    "address": 11606448,
+    "min": 4,
+    "max": 5,
+    "entry": "558bec81ecc40000"
+  },
+  {
+    "name": "GetCurButtonList",
+    "registry": 16574112,
+    "address": 11608496,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec60c745"
+  },
+  {
+    "name": "GetLastSelection",
+    "registry": 16574128,
+    "address": 11604560,
+    "min": 3,
+    "max": 3,
+    "entry": "558bec83ec78c745"
+  },
+  {
+    "name": "ForgetLastSelection",
+    "registry": 16574144,
+    "address": 11605424,
+    "min": 4,
+    "max": 4,
+    "entry": "558bec81ec800000"
+  },
+  {
+    "name": "UpdateStringVariable",
+    "registry": 16574160,
+    "address": 11609152,
+    "min": 2,
+    "max": 127,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "Sprintf",
+    "registry": 16574176,
+    "address": 11609152,
+    "min": 2,
+    "max": 127,
+    "entry": "558bec83ec6cc745"
+  },
+  {
+    "name": "GetObjectTextResource",
+    "registry": 16574192,
+    "address": 11609872,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "GetTextResource",
+    "registry": 16574208,
+    "address": 11611120,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec81ec9c0000"
+  },
+  {
+    "name": "SetVariableArrayValue",
+    "registry": 16574224,
+    "address": 11612288,
+    "min": 3,
+    "max": 4,
+    "entry": "558bec83ec6456c7"
+  },
+  {
+    "name": "GetVariableArrayValue",
+    "registry": 16574240,
+    "address": 11613024,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec6856c7"
+  },
+  {
+    "name": "SetVariableValue",
+    "registry": 16574256,
+    "address": 11613808,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec64c745"
+  },
+  {
+    "name": "GetVariableValue",
+    "registry": 16574272,
+    "address": 11614608,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec5cc745"
+  },
+  {
+    "name": "IsInputConnected",
+    "registry": 16574288,
+    "address": 11615184,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec50c745"
+  },
+  {
+    "name": "GetMouseX",
+    "registry": 16574304,
+    "address": 11615632,
+    "min": 0,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "GetMouseY",
+    "registry": 16574320,
+    "address": 11616064,
+    "min": 0,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "GetMouseKey",
+    "registry": 16574336,
+    "address": 11616496,
+    "min": 0,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "SetDataListItem",
+    "registry": 16574352,
+    "address": 11616928,
+    "min": 3,
+    "max": 4,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "IsDataListText",
+    "registry": 16574368,
+    "address": 11618960,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "IsDataListInteger",
+    "registry": 16574384,
+    "address": 11619776,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "IsDataListFloat",
+    "registry": 16574400,
+    "address": 11620608,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "IsDataListChar",
+    "registry": 16574416,
+    "address": 11621440,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "GetDataListSize",
+    "registry": 16574432,
+    "address": 11618144,
+    "min": 1,
+    "max": 2,
+    "entry": "558bec81ec840000"
+  },
+  {
+    "name": "GetDataListItem",
+    "registry": 16574448,
+    "address": 11622272,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "GetDataListInt",
+    "registry": 16574464,
+    "address": 11623536,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec8c0000"
+  },
+  {
+    "name": "GetDataListFloat",
+    "registry": 16574480,
+    "address": 11625536,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "GetDataListChar",
+    "registry": 16574496,
+    "address": 11624528,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec900000"
+  },
+  {
+    "name": "GetDataListString",
+    "registry": 16574512,
+    "address": 11626544,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SearchIntegerInDataList",
+    "registry": 16574528,
+    "address": 11629024,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SearchFloatInDataList",
+    "registry": 16574544,
+    "address": 11630096,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SearchCharInDataList",
+    "registry": 16574560,
+    "address": 11631184,
+    "min": 2,
+    "max": 3,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "SearchStringInDataList",
+    "registry": 16574576,
+    "address": 11627600,
+    "min": 2,
+    "max": 5,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "Rand",
+    "registry": 16574592,
+    "address": 11632256,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec50c745"
+  },
+  {
+    "name": "Abs",
+    "registry": 16574608,
+    "address": 11632704,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec74c745"
+  },
+  {
+    "name": "Min",
+    "registry": 16574624,
+    "address": 11633664,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "Max",
+    "registry": 16574640,
+    "address": 11634256,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec58c745"
+  },
+  {
+    "name": "Log",
+    "registry": 16574656,
+    "address": 11634848,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "Floor",
+    "registry": 16574672,
+    "address": 11635280,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "Sqrt",
+    "registry": 16574688,
+    "address": 11635712,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "Sin",
+    "registry": 16574704,
+    "address": 11636144,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "Cos",
+    "registry": 16574720,
+    "address": 11636576,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "Tan",
+    "registry": 16574736,
+    "address": 11637008,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "ArcCos",
+    "registry": 16574752,
+    "address": 11637440,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "ArcSin",
+    "registry": 16574768,
+    "address": 11637872,
+    "min": 1,
+    "max": 1,
+    "entry": "558bec83ec4cc745"
+  },
+  {
+    "name": "ArcTan",
+    "registry": 16574784,
+    "address": 11638304,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec54c745"
+  },
+  {
+    "name": "TextButtonDeleteChar",
+    "registry": 16574800,
+    "address": 11638880,
+    "min": 6,
+    "max": 7,
+    "entry": "558bec81ecc40000"
+  },
+  {
+    "name": "TextButtonAddChar",
+    "registry": 16574816,
+    "address": 11640720,
+    "min": 7,
+    "max": 7,
+    "entry": "558bec81ecc00000"
+  },
+  {
+    "name": "TextButtonCopy",
+    "registry": 16574832,
+    "address": 11642544,
+    "min": 6,
+    "max": 6,
+    "entry": "558bec81ecbc0000"
+  },
+  {
+    "name": "TextButtonCut",
+    "registry": 16574848,
+    "address": 11644224,
+    "min": 6,
+    "max": 6,
+    "entry": "558bec81ecbc0000"
+  },
+  {
+    "name": "TextButtonPaste",
+    "registry": 16574864,
+    "address": 11645904,
+    "min": 6,
+    "max": 6,
+    "entry": "558bec81ecbc0000"
+  },
+  {
+    "name": "EditTextObject",
+    "registry": 16574880,
+    "address": 11647584,
+    "min": 2,
+    "max": 7,
+    "entry": "558bec81ecc80000"
+  },
+  {
+    "name": "ButtonSelect",
+    "registry": 16574896,
+    "address": 11649536,
+    "min": 5,
+    "max": 9,
+    "entry": "558bec81eccc0000"
+  },
+  {
+    "name": "ButtonGray",
+    "registry": 16574912,
+    "address": 11651984,
+    "min": 5,
+    "max": 6,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "ButtonEnable",
+    "registry": 16574928,
+    "address": 11653520,
+    "min": 5,
+    "max": 6,
+    "entry": "558bec81eca40000"
+  },
+  {
+    "name": "ButtonIsGray",
+    "registry": 16574944,
+    "address": 11656224,
+    "min": 4,
+    "max": 4,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "ButtonIsEnabled",
+    "registry": 16574960,
+    "address": 11655056,
+    "min": 4,
+    "max": 4,
+    "entry": "558bec81ec940000"
+  },
+  {
+    "name": "ButtonGetObject",
+    "registry": 16574976,
+    "address": 11657392,
+    "min": 5,
+    "max": 5,
+    "entry": "558bec81eca00000"
+  },
+  {
+    "name": "ButtonGetAnimationIndex",
+    "registry": 16574992,
+    "address": 11658784,
+    "min": 5,
+    "max": 6,
+    "entry": "558bec81eca80000"
+  },
+  {
+    "name": "ButtonSetAnimationIndex",
+    "registry": 16575008,
+    "address": 11662064,
+    "min": 6,
+    "max": 9,
+    "entry": "558bec81ecc40000"
+  },
+  {
+    "name": "ButtonSetCarouselRange",
+    "registry": 16575024,
+    "address": 11660336,
+    "min": 7,
+    "max": 7,
+    "entry": "558bec81ecb40000"
+  },
+  {
+    "name": "GetTime",
+    "registry": 16575040,
+    "address": 11664176,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "GetDeltaTime",
+    "registry": 16575056,
+    "address": 11664448,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec3cc745"
+  },
+  {
+    "name": "GetHandlesCounter",
+    "registry": 16575072,
+    "address": 11664720,
+    "min": 0,
+    "max": 0,
+    "entry": "558bec83ec38c745"
+  },
+  {
+    "name": "CopyText",
+    "registry": 16575088,
+    "address": 11664976,
+    "min": 2,
+    "max": 4,
+    "entry": "558bec83ec70c745"
+  },
+  {
+    "name": "PasteText",
+    "registry": 16575104,
+    "address": 11665968,
+    "min": 2,
+    "max": 2,
+    "entry": "558bec83ec7cc745"
+  },
+  {
+    "name": "GetProjectionZ",
+    "registry": 7473136,
+    "address": 7466816,
+    "min": null,
+    "max": null,
+    "entry": "81ec80000000538b",
+    "scope": "host"
+  },
+  {
+    "name": "GetSystemDate",
+    "registry": 7473164,
+    "address": 7463488,
+    "min": null,
+    "max": null,
+    "entry": "83ec20538b5c2428",
+    "scope": "host"
+  },
+  {
+    "name": "GetSystemTime",
+    "registry": 7473192,
+    "address": 7464048,
+    "min": null,
+    "max": null,
+    "entry": "83ec20538b5c2428",
+    "scope": "host"
+  },
+  {
+    "name": "GetDisplayWidth",
+    "registry": 7473220,
+    "address": 7464608,
+    "min": null,
+    "max": null,
+    "entry": "83ec0c568b742414",
+    "scope": "host"
+  },
+  {
+    "name": "GetDisplayHeight",
+    "registry": 7473248,
+    "address": 7464720,
+    "min": null,
+    "max": null,
+    "entry": "83ec0c568b742414",
+    "scope": "host"
+  },
+  {
+    "name": "MoveObjectToMouse",
+    "registry": 7473276,
+    "address": 7467872,
+    "min": null,
+    "max": null,
+    "entry": "83ec1c5355b8b811",
+    "scope": "host"
+  },
+  {
+    "name": "TypeOf",
+    "registry": 7473304,
+    "address": 7464832,
+    "min": null,
+    "max": null,
+    "entry": "8b4c240c8b49f0b8",
+    "scope": "host"
+  },
+  {
+    "name": "Constant_EOF",
+    "registry": 7473332,
+    "address": 7465136,
+    "min": null,
+    "max": null,
+    "entry": "518b4c2408c70424",
+    "scope": "host"
+  },
+  {
+    "name": "Constant_PI",
+    "registry": 7473360,
+    "address": 7465168,
+    "min": null,
+    "max": null,
+    "entry": "51f30f10054818ec",
+    "scope": "host"
+  },
+  {
+    "name": "SetObjectARGB",
+    "registry": 7473388,
+    "address": 7468496,
+    "min": null,
+    "max": null,
+    "entry": "83ec5c5355568b74",
+    "scope": "host"
+  },
+  {
+    "name": "PlaySoundEvent",
+    "registry": 7473416,
+    "address": 7472512,
+    "min": null,
+    "max": null,
+    "entry": "83ec1c53558b6c24",
+    "scope": "host"
+  },
+  {
+    "name": "ScrollTextObject",
+    "registry": 7473444,
+    "address": 7470000,
+    "min": null,
+    "max": null,
+    "entry": "81ece40000005355",
+    "scope": "host"
+  },
+  {
+    "name": "UpdateScrollPosition",
+    "registry": 7473472,
+    "address": 7465216,
+    "min": null,
+    "max": null,
+    "entry": "83ec7c5355568bb4",
+    "scope": "host"
+  }
+]

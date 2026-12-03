@@ -1,0 +1,113 @@
+{
+  "scope": "Synthetic CPU comparison; C# and GPU not executed",
+  "cases": [
+    {
+      "name": "identical",
+      "width": 2,
+      "height": 2,
+      "baseline": "f7b6ad59bef53327d337d739b5dd2da3",
+      "candidate": "f7b6ad59bef53327d337d739b5dd2da3",
+      "expected": {
+        "changedPixels": 0,
+        "maxChannelDelta": 0,
+        "meanAbsoluteChannelDelta": 0.0,
+        "left": null,
+        "top": null,
+        "right": null,
+        "bottom": null,
+        "baselineRgbSha256": "1866a670b7392317935f81c7b39cb3d1b9e008e1b0f1bd6a4c491868c46f8764",
+        "candidateRgbSha256": "1866a670b7392317935f81c7b39cb3d1b9e008e1b0f1bd6a4c491868c46f8764"
+      }
+    },
+    {
+      "name": "X only",
+      "width": 3,
+      "height": 2,
+      "baseline": "9849f11ef48e154bc9282e4d43ec6d6288873307698c47d7",
+      "candidate": "9849f1fff48e15ffc9282eff43ec6dff888733ff698c47ff",
+      "expected": {
+        "changedPixels": 0,
+        "maxChannelDelta": 0,
+        "meanAbsoluteChannelDelta": 0.0,
+        "left": null,
+        "top": null,
+        "right": null,
+        "bottom": null,
+        "baselineRgbSha256": "5958ef9ccea3e2c98f53d6c2458b4ca0e7de47f21beafcacde984fad9076d94c",
+        "candidateRgbSha256": "5958ef9ccea3e2c98f53d6c2458b4ca0e7de47f21beafcacde984fad9076d94c"
+      }
+    },
+    {
+      "name": "single pixel",
+      "width": 4,
+      "height": 3,
+      "baseline": "9826384d81f37ae0f3c84b48c51c21b4d09521ba6edcd9d62ee927811b5b1f4b490da992af52c7d8f4d7bf5c58b684a8",
+      "candidate": "9826384d81f37ae0f3c84b48c51c21b4d09521ba00dcffd62ee927811b5b1f4b490da992af52c7d8f4d7bf5c58b684a8",
+      "expected": {
+        "changedPixels": 1,
+        "maxChannelDelta": 110,
+        "meanAbsoluteChannelDelta": 4.111111111111111,
+        "left": 1,
+        "top": 1,
+        "right": 1,
+        "bottom": 1,
+        "baselineRgbSha256": "785eeebc1892080d02b0f519f6aad67315826eea774a60acba7f442ba0997d03",
+        "candidateRgbSha256": "faa77b8060ee94a11a4088997b07f91a087e8b3ccaf146d1e09b298c65d22c48"
+      }
+    },
+    {
+      "name": "opposite corners",
+      "width": 4,
+      "height": 3,
+      "baseline": "b7e024acf32758f177194a5e66de3b136b27100a9886dd27979b1122ad1e624df8db9118551c4fd107603cd5af2ccce8",
+      "candidate": "b70024acf32758f177194a5e66de3b136b27100a9886dd27979b1122ad1e624df8db9118551c4fd107603cd5af2cffe8",
+      "expected": {
+        "changedPixels": 2,
+        "maxChannelDelta": 224,
+        "meanAbsoluteChannelDelta": 7.638888888888889,
+        "left": 0,
+        "top": 0,
+        "right": 3,
+        "bottom": 2,
+        "baselineRgbSha256": "6bfd2b3872e37bfe1878e27ac29c38cda56be23915535b821b425cee7d492816",
+        "candidateRgbSha256": "e00f47a13c582ad40fe86675ea9ced6fe6f4e3d64a0ca488f0141f2056de2d6f"
+      }
+    },
+    {
+      "name": "full frame",
+      "width": 3,
+      "height": 3,
+      "baseline": "a05cf61ed3504049e3545de4d4f5af521d764249dc9f1305701dfcd2ebc09626eb909ffd",
+      "candidate": "0000001e00000049000000e4000000520000004900000005000000d200000026000000fd",
+      "expected": {
+        "changedPixels": 9,
+        "maxChannelDelta": 252,
+        "meanAbsoluteChannelDelta": 148.44444444444446,
+        "left": 0,
+        "top": 0,
+        "right": 2,
+        "bottom": 2,
+        "baselineRgbSha256": "6c0b07b018029c4f59ab84766699350413b4221847eed474aaed16d1641c0b48",
+        "candidateRgbSha256": "ea49aa9f6f6cf2d53d454e628ba5a339cc000230c4651655d0237711d747f50b"
+      }
+    },
+    {
+      "name": "sparse RGB and X",
+      "width": 7,
+      "height": 5,
+      "baseline": "a0a710694a626dffd2034d79f2330ef13782563807ccec3ed572098dacba1ed82af71d718b77909d74653df23088cb26b63b100551f7d6ad3efac1d3fb9f94664908ca7950f2a0a9da36c60493825c1062ffed89e1229c5e99144874864a50945ef6f20bb1145ab3e68f8dbfbc985ee11b3951d9fb954347f7655957c128c84e6d42a93ea5a177e760fd1178",
+      "candidate": "a0b710694a626dffd2037e79f23359f17b825638074aec3cd541118dacba1ed82af71d718b77909d74653df23088cb26f43b102451f7d6ad3efac1d3fb9f946649dbc17950f25ca9da36c604933ade1062ffed3ce1229c5e9914d674724a50315ef6f20bb1675ab37c8f8dbfbc985ee11b3951d9fb9543cef7655957c128c84e6d42a93e6ea177e760fd1178",
+      "expected": {
+        "changedPixels": 15,
+        "maxChannelDelta": 211,
+        "meanAbsoluteChannelDelta": 12.885714285714286,
+        "left": 0,
+        "top": 0,
+        "right": 6,
+        "bottom": 4,
+        "baselineRgbSha256": "2167334d5875655bc94a75de1708ca2adfba5efc0f3bb9ae7b403b377e312974",
+        "candidateRgbSha256": "87f1a84e56339600de43563ae6fb35c52f2a9260c34e3e92b08a875cf993cff7"
+      }
+    }
+  ]
+}

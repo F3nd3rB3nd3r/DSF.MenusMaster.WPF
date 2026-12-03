@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "object": "grain_circle_white",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "6ed41a7ebb5a9721fbd7e6aadb125bfc4cb9515229123578a140d45f6c8258c5"
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "object": "2d_TV_Cam",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "6afed81781b24ff1acc6950eb587b5d808805f4bf5be4cc938bd2e6f67be198d"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "object": "Msh.yellowBarUnderline",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "object": "scrollArrowTop",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "5ca20c88d5543d2a6a83f2dd0013ea00fe035d0ed278fe0de70064c18d359daa"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "object": "grain_circle_white",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "9c8017e3102f721a24bbbda79670c7c91d20f2ce284956e3152a5adc03508dac"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "object": "2d_TV_Cam",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "cc96ec8a989cab156ff7ecdc29074516cce4e1832412efe47f3d53dd437a5a20"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "object": "selected",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "object": "saving_ring_icon",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "0a259d08905a780e6f3ce0d8ca04e148d580b4bc81abd9fa7fe040e920ed9a3b"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "object": "grain_circle_white",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "722315590ca68f940db27024d8e211c80c091a5c82dda313237742dab3e6a78a"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "object": "2d_TV_Cam",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "415bf7b27d9c264b7ddcf86ecfa639d1f97cd8f635780295dcb7b85fa011d772"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "object": "selected",
+      "propagate": false,
+      "writes": 2,
+      "outputSha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "object": "Msh.challengePopupHighlight6",
+      "propagate": true,
+      "writes": 4,
+      "outputSha": "19a889e5a7fdf96a7930a61daa4dfe57fd799872fd154c86d5944572a4855c13"
+    }
+  ],
+  "csharpExecuted": false
+}

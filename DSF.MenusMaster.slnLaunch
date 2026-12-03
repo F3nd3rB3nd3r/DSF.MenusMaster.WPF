@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "MenusMaster editor",
+    "Projects": [
+      {
+        "Path": "Editor\\DSF.MenusMaster.Editor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

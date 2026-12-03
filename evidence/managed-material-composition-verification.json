@@ -1,0 +1,106 @@
+{
+  "scope": "Offline material and composition source development; no C# or C++ execution or game validation",
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "materials": 6,
+      "passes": 20,
+      "parameters": 140,
+      "shaderStreams": 2,
+      "eligibleMaterials": 0,
+      "draws": 0,
+      "vertices": 0,
+      "rejected": 715
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "materials": 6,
+      "passes": 22,
+      "parameters": 166,
+      "shaderStreams": 2,
+      "eligibleMaterials": 5,
+      "draws": 439,
+      "vertices": 62259,
+      "rejected": 0
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "materials": 7,
+      "passes": 24,
+      "parameters": 174,
+      "shaderStreams": 2,
+      "eligibleMaterials": 5,
+      "draws": 1625,
+      "vertices": 323376,
+      "rejected": 35
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "materials": 5,
+      "passes": 20,
+      "parameters": 158,
+      "shaderStreams": 2,
+      "eligibleMaterials": 5,
+      "draws": 182,
+      "vertices": 16848,
+      "rejected": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "materials": 7,
+      "passes": 24,
+      "parameters": 174,
+      "shaderStreams": 2,
+      "eligibleMaterials": 5,
+      "draws": 779,
+      "vertices": 170157,
+      "rejected": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "materials": 3,
+      "passes": 12,
+      "parameters": 92,
+      "shaderStreams": 2,
+      "eligibleMaterials": 3,
+      "draws": 203,
+      "vertices": 54351,
+      "rejected": 0
+    }
+  ],
+  "totals": {
+    "materials": 34,
+    "passes": 122,
+    "parameters": 904,
+    "shaderStreams": 12,
+    "eligibleMaterials": 23,
+    "draws": 3228,
+    "vertices": 626991,
+    "rejected": 750
+  },
+  "referencePages": 297,
+  "captureEvidence": {
+    "frames": 16,
+    "sameFormatA8FinalCopies": 16,
+    "allBlits": 29,
+    "meshAlphaStateDraws": 303,
+    "hdrFrames": 13,
+    "hdrSteps": 31,
+    "scope": "Previously audited capture manifest only; no new native game execution"
+  },
+  "syntheticAlphaCases": 6,
+  "materialRegressionCases": 11,
+  "sfxRegressionCases": 9,
+  "staticChecks": 11,
+  "nativeExportListChecks": 22,
+  "xamlNamedControls": 73,
+  "xamlEventHandlers": 62,
+  "nativeAbi": "0x00020002",
+  "csharpCompiled": false,
+  "csharpExecuted": false,
+  "nativeCompiled": false,
+  "gpuExecuted": false,
+  "inGameExecuted": false,
+  "fullHistoricalSuiteRerun": false,
+  "chapterSelectTestHashesUnchanged": true
+}

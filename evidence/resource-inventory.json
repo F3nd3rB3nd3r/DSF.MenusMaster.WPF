@@ -1,0 +1,87 @@
+{
+  "packages": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "pages": 92,
+      "resources": 114,
+      "textured": 89,
+      "eligible": 86,
+      "shared": 78,
+      "consumers": 1905,
+      "consumers3d": 1460
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "pages": 74,
+      "resources": 225,
+      "textured": 220,
+      "eligible": 214,
+      "shared": 123,
+      "consumers": 2561,
+      "consumers3d": 0
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "pages": 41,
+      "resources": 94,
+      "textured": 91,
+      "eligible": 89,
+      "shared": 63,
+      "consumers": 1215,
+      "consumers3d": 0
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "pages": 37,
+      "resources": 134,
+      "textured": 131,
+      "eligible": 128,
+      "shared": 85,
+      "consumers": 1100,
+      "consumers3d": 0
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "pages": 34,
+      "resources": 14,
+      "textured": 9,
+      "eligible": 9,
+      "shared": 5,
+      "consumers": 94,
+      "consumers3d": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "pages": 19,
+      "resources": 41,
+      "textured": 30,
+      "eligible": 30,
+      "shared": 38,
+      "consumers": 498,
+      "consumers3d": 448
+    }
+  ],
+  "preview": [
+    {
+      "page": "Main Menu",
+      "resource": [
+        "Img.logo"
+      ],
+      "consumers": 3,
+      "draws": 163,
+      "vertices": 1842,
+      "changedPackets": 18
+    },
+    {
+      "page": "ChallengeBrowser",
+      "resource": [
+        "garage_icon"
+      ],
+      "consumers": 40,
+      "draws": 891,
+      "vertices": 6789,
+      "changedPackets": 31
+    }
+  ],
+  "windowsGpuTested": false
+}

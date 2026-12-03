@@ -1,0 +1,88 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V037_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "blankPage",
+        "name": "V037_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "blankPage",
+        "name": "V037_Third"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "MissionPopup",
+        "op": "copyToPage",
+        "object": "Msh.PopupPanelBGBorderWide",
+        "destination": "V037_First",
+        "name": "V037_Panel"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "ChallengePopup",
+        "op": "copyToPage",
+        "object": "headerHolder",
+        "destination": "V037_First",
+        "name": "V037_Header"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "AchievementsTrophies",
+        "op": "copyToPage",
+        "object": "360_GSHolder",
+        "destination": "V037_First",
+        "name": "V037_Score"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "copyToPage",
+        "object": "V037_Panel",
+        "destination": "V037_Second",
+        "name": "V037_SecondPanel"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "copyToPage",
+        "object": "V037_Score",
+        "destination": "V037_Second",
+        "name": "V037_SecondScore"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "copyToPage",
+        "object": "V037_Header",
+        "destination": "V037_Third",
+        "name": "V037_ThirdHeader"
+      }
+    }
+  ]
+}

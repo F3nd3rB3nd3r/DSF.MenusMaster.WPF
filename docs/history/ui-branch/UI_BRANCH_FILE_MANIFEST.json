@@ -1,0 +1,365 @@
+{
+  "version": "0.89.0-ui.1",
+  "upstream": "0.76.4",
+  "incremental_base": "0.88.2-ui.1",
+  "self_excluded": "UI_BRANCH_FILE_MANIFEST.json",
+  "cumulative": {
+    "added": [
+      {
+        "path": "Editor/WorkspaceBottomDock.cs",
+        "sha256": "714f0880d3619ba207a89941e43e9838a7a6ae96db5390f4e93127d4d1ebab00"
+      },
+      {
+        "path": "Editor/WorkspaceDdsThumbnail.cs",
+        "sha256": "c14302c5e1cf619a2f3b9b209c9413933bc9e825ab3a8ed14c6a3b2ec906b1d6"
+      },
+      {
+        "path": "Editor/WorkspaceDopeSheet.cs",
+        "sha256": "744984f6804049bbcabbc5c1419aeca9f677010b3155ca159e3d4a6bb8509b1c"
+      },
+      {
+        "path": "Editor/WorkspaceEditProfile.cs",
+        "sha256": "02dfd56abb21fad5469cc2e56c34de2e3336867abc9e5aef07d7c47d181c7057"
+      },
+      {
+        "path": "Editor/WorkspacePreferences.cs",
+        "sha256": "f0a5596c4369f16563db0698f738456e21a770cfc115c1c26b8f3869c39f0249"
+      },
+      {
+        "path": "Editor/WorkspaceResourceBrowser.cs",
+        "sha256": "508f780fe0ac5faeb67bd82ab5000557f0b94fdc1aa3b4d3e19fb41bb1608c01"
+      },
+      {
+        "path": "Editor/WorkspaceSingleLine.cs",
+        "sha256": "b0961bcc84770e428d4a51e8e9efff5f32d1c6e855ddd69ed878e38780b71b1f"
+      },
+      {
+        "path": "Editor/WorkspaceTheme.cs",
+        "sha256": "dc9796ba7eb1216412bc62e05bc9deabb3ea7bf682483fb05aaef2ade87dc8dd"
+      },
+      {
+        "path": "Editor/WorkspaceTransformGizmo.cs",
+        "sha256": "d1930de06f36a8ddaac46c19fb2fa856e7f72328f90d1d6dd161608cfd4b3a1c"
+      },
+      {
+        "path": "Editor/WorkspaceViewportCamera.cs",
+        "sha256": "d08d1fa215ba4281fc2ccba2228a0712e2d83da0869d00593d3db0f33286423e"
+      },
+      {
+        "path": "README_UI_v0.77.0-ui.1.md",
+        "sha256": "46c7e642be572d966423356eab8c00c9a400a4184f62a8e839c46c7805c3a7f1"
+      },
+      {
+        "path": "README_UI_v0.78.0-ui.1.md",
+        "sha256": "404f7d5f862876a671970494d8335cc6060224b62646c67629211cb10b89d6b4"
+      },
+      {
+        "path": "README_UI_v0.79.0-ui.1.md",
+        "sha256": "d1047ab5c4f0a0de55210c55be5519bf567ffd02f473d3184c24dfeb31ef097d"
+      },
+      {
+        "path": "README_UI_v0.80.0-ui.1.md",
+        "sha256": "b5e2b93af83ee1cf3af2f37343ad415c83b08c014ca4e193dedbc58af2eb3219"
+      },
+      {
+        "path": "README_UI_v0.81.0-ui.1.md",
+        "sha256": "2aa14e8084491ce8551a7eacb15062a6249943f5e906d3f9fc434955b57335d4"
+      },
+      {
+        "path": "README_UI_v0.81.1-ui.1.md",
+        "sha256": "8ebb524b40ffd3c8a65eb78b5cbae52164a9a8ca17c21dbcfc541d62c2ed483a"
+      },
+      {
+        "path": "README_UI_v0.81.2-ui.1.md",
+        "sha256": "b81983f60e66ae9edc04e6abdb85a808d05b64a48516c4408a3cda3444bb3a0b"
+      },
+      {
+        "path": "README_UI_v0.82.0-ui.1.md",
+        "sha256": "92f538641f9153d44feeb656b7fc2328a515baf41e29c16d4077800a4aecdf95"
+      },
+      {
+        "path": "README_UI_v0.83.0-ui.1.md",
+        "sha256": "410c692cf5dcb9efc5c694d609c8121ae868c2e06a759fcf12298cc2b5dbc427"
+      },
+      {
+        "path": "README_UI_v0.84.0-ui.1.md",
+        "sha256": "dd6972dc97dd4edbb4f539b7a2fbd132dfa25b61cbfef4b39e426832b6a6710a"
+      },
+      {
+        "path": "README_UI_v0.85.0-ui.1.md",
+        "sha256": "abda27b5ecbfc9ed692e25a93b096ff5c28d5739c11162c7d8cbf50d194fd26b"
+      },
+      {
+        "path": "README_UI_v0.85.1-ui.1.md",
+        "sha256": "1491fcd2773d1173880b5949c042b63a0a9f9c7f4a31e4f6de05cbc0889cda59"
+      },
+      {
+        "path": "README_UI_v0.86.0-ui.1.md",
+        "sha256": "52048e46acfc7272814c6de74681a58e72c334126daf7f1ea117d61d06fd92bd"
+      },
+      {
+        "path": "README_UI_v0.87.0-ui.1.md",
+        "sha256": "54f8a7945fe8be2ed90fd0f4be68c04ccdd218e9a838155ac0e67f1f9aae861e"
+      },
+      {
+        "path": "README_UI_v0.87.1-ui.1.md",
+        "sha256": "d2ff813728df3afdc654dac68ad430433309d6d0b415ac2e25e39fc1099a55a4"
+      },
+      {
+        "path": "README_UI_v0.87.2-ui.1.md",
+        "sha256": "3f5aceacad8de23d49d39a66ae6d0a71cd4093aa85c09a8fdd45d13d4ea6c8c6"
+      },
+      {
+        "path": "README_UI_v0.87.3-ui.1.md",
+        "sha256": "9de285c9e2908b570d94ef2ef31b2f771f6bffb40a8f812bebfb2909d010b589"
+      },
+      {
+        "path": "README_UI_v0.88.0-ui.1.md",
+        "sha256": "d52b0c2b76dadc19217ee7cb523b2d0d23446bbd670b146aa8fad5c7d1543767"
+      },
+      {
+        "path": "README_UI_v0.88.1-ui.1.md",
+        "sha256": "79fcc4e2ac8d172fc9506bc251e19dfd5d8bec2e98b52a1732c78a067f4683e0"
+      },
+      {
+        "path": "README_UI_v0.88.2-ui.1.md",
+        "sha256": "7e94c5968b3591f2423201ea8acaafd4549ed44740271d3b5c8550dfc17d0c02"
+      },
+      {
+        "path": "README_UI_v0.89.0-ui.1.md",
+        "sha256": "6782ec4151297c3c69b61bcdc259d12c537303b65181d4d75eff32ad35dba4e8"
+      },
+      {
+        "path": "UI_BRANCH_BASELINE.json",
+        "sha256": "1e68fe0191a3678ab1870d290f251ca1f7183800475faedfeea390191c1b9fed"
+      },
+      {
+        "path": "UI_BRANCH_CHANGELOG.md",
+        "sha256": "3c9cccab934a48675af9fbd227278c5372fe6b17587c54a951a7b2de43298f24"
+      },
+      {
+        "path": "UI_BRANCH_MERGE_NOTES.md",
+        "sha256": "ef96dfccd559fb900f712eda1059d2cfb90ec1b1a36e64d32f0a7902cbe1a201"
+      },
+      {
+        "path": "UI_BRANCH_VERIFICATION.json",
+        "sha256": "15fb775b6a3cf113666347ae04bfb724612ad6fdf25cc681896e35ee7bc8d159"
+      },
+      {
+        "path": "UI_ROADMAP.md",
+        "sha256": "39f7b93e6eb52bd36a398d11ecd6d833bca18b93bcd3272180c1046ef7179839"
+      }
+    ],
+    "modified": [
+      {
+        "path": "Editor/App.xaml",
+        "before_sha256": "1edd8151411024a453cf059988148f831c39c0e41d660a0a9dd2e57d51e6020d",
+        "after_sha256": "870d04e940459e58bf4d507aad10b4a923366d8da904240aef5ddf7686eb9833"
+      },
+      {
+        "path": "Editor/App.xaml.cs",
+        "before_sha256": "73138585bf1616f8f455591d980f9a892bf4ef4637025cab55e774d590da8356",
+        "after_sha256": "8494596f276b3333015a2810ad5fa266a69fb4483b97b3013be9e9ea87db7e9a"
+      },
+      {
+        "path": "Editor/D3DViewport.cs",
+        "before_sha256": "227e225b1cf06f1634f6f7f4fb3203f440bc2a9d4b205dd8270489f8d86fb943",
+        "after_sha256": "4147c13f2f130205b0fa57874d94cd57b1b9cbc5e411eba886603dd3ca8b30b1"
+      },
+      {
+        "path": "Editor/DSF.MenusMaster.Editor.csproj",
+        "before_sha256": "7f9a0e5340f98a9cbe7021340445cfebd07859530e49811758768fa5284ef110",
+        "after_sha256": "1f8b3dcbe272789bd7d0c881ea15ea4857a037b30b92bf3e9ed16f985d911eaf"
+      },
+      {
+        "path": "Editor/ManagedVisualMove.cs",
+        "before_sha256": "c2728bfa770ced896d8cca2caa7dab5df1b43c0eaa2b2670d1289d7c14eeb521",
+        "after_sha256": "d3c706585d0e6f371dbfb22f03b34e8fb9f50f1997d1fbe6db1589389c7d1180"
+      },
+      {
+        "path": "Editor/ManagedWorkspace.cs",
+        "before_sha256": "b705a15091da9fdf5e1e4517dc9200c3ce45cad174a517d7c79bd660b24415b2",
+        "after_sha256": "2c5c9a889f151d6ca8c86384acfafae0112f4266998e56d32192ac404837a897"
+      },
+      {
+        "path": "Editor/ManagedWorkspaceViewport.cs",
+        "before_sha256": "7c8093c9f1079f78a048f833e3ecc2efe6dca978649626210cb9978711b911fe",
+        "after_sha256": "b11f1d2aae5dbfcaa087ea7df8ce11c7f184f6e90bd596518e7a76a5d20e3be7"
+      },
+      {
+        "path": "Editor/WorkspaceAnimationPane.cs",
+        "before_sha256": "6e4dee81274af609606aa5a2870e70d7f094b5b0091664dbc0637330955315fa",
+        "after_sha256": "e88a2eccfcfb309fb5a22ccf64463eda35b26bf2e75356bb48910cf4292c2f27"
+      },
+      {
+        "path": "Editor/WorkspaceLogicPane.cs",
+        "before_sha256": "4c7361ebb2ac456e7cb48f036cb77fe29853b162d15411044ee0f6fdee49f885",
+        "after_sha256": "babfd41c7c397904439a02d857a670a2db57139768a20fb32aa433acca73a7ac"
+      },
+      {
+        "path": "Editor/WorkspacePropertyPane.cs",
+        "before_sha256": "2c41c53e9982f6e8418706de6005cab821d6303feb7e72f436899a291a352eef",
+        "after_sha256": "a8db403d806373e7e8f72ab2401d6981058f49f0851aedb9035585a585fdaac8"
+      },
+      {
+        "path": "Editor/WorkspaceVisualToolboxDialog.cs",
+        "before_sha256": "4cb44d15adda75af9bdd3821b97cfe312cb29dc5fa4bb9dd3c1453b4487a4956",
+        "after_sha256": "ae679c226af4dbe75ad723338c60ba0f9b7f843de5aa7893042cd91bbbf6662f"
+      }
+    ],
+    "removed": []
+  },
+  "incremental": {
+    "added": [
+      {
+        "path": "README_UI_v0.89.0-ui.1.md",
+        "sha256": "6782ec4151297c3c69b61bcdc259d12c537303b65181d4d75eff32ad35dba4e8"
+      }
+    ],
+    "modified": [
+      {
+        "path": "Editor/App.xaml",
+        "before_sha256": "dccb1a4152ea4ac9c7fd3e12658800bf5652573b5b69d020c02b9cee2d847370",
+        "after_sha256": "870d04e940459e58bf4d507aad10b4a923366d8da904240aef5ddf7686eb9833"
+      },
+      {
+        "path": "Editor/DSF.MenusMaster.Editor.csproj",
+        "before_sha256": "54cb55e6c12193f0a782ee9339f61cfc01e11709e2287fbcfd0463cd745a84de",
+        "after_sha256": "1f8b3dcbe272789bd7d0c881ea15ea4857a037b30b92bf3e9ed16f985d911eaf"
+      },
+      {
+        "path": "Editor/ManagedWorkspace.cs",
+        "before_sha256": "b37b0389463e960ed8a1181b633ab1e6ec317843fa157d5f1d3c8a9fa079a74d",
+        "after_sha256": "2c5c9a889f151d6ca8c86384acfafae0112f4266998e56d32192ac404837a897"
+      },
+      {
+        "path": "Editor/WorkspaceTheme.cs",
+        "before_sha256": "c4170f01b4f70ffd0997b41cac12371e09c3eb2a6448cc3afa54bb0019635135",
+        "after_sha256": "dc9796ba7eb1216412bc62e05bc9deabb3ea7bf682483fb05aaef2ade87dc8dd"
+      },
+      {
+        "path": "UI_BRANCH_CHANGELOG.md",
+        "before_sha256": "18a3ae3c3ba975ca1fd6e6043d5f81208079099b43a8216bbc297937710097f4",
+        "after_sha256": "3c9cccab934a48675af9fbd227278c5372fe6b17587c54a951a7b2de43298f24"
+      },
+      {
+        "path": "UI_BRANCH_MERGE_NOTES.md",
+        "before_sha256": "b6b3008ccb081909bbfbb0415f490a19a8e37956b3c7679611da2b5cc17abdf6",
+        "after_sha256": "ef96dfccd559fb900f712eda1059d2cfb90ec1b1a36e64d32f0a7902cbe1a201"
+      },
+      {
+        "path": "UI_BRANCH_VERIFICATION.json",
+        "before_sha256": "170de219ae8da9fffe55c777cc7cdcdf6ca460ebc022a69646ee08cb4ec061e6",
+        "after_sha256": "15fb775b6a3cf113666347ae04bfb724612ad6fdf25cc681896e35ee7bc8d159"
+      },
+      {
+        "path": "UI_ROADMAP.md",
+        "before_sha256": "99405f2b6ec73cdbc8263cdf27214dc4c28a3898ce857c9e3e9940b36070e184",
+        "after_sha256": "39f7b93e6eb52bd36a398d11ecd6d833bca18b93bcd3272180c1046ef7179839"
+      }
+    ],
+    "removed": []
+  },
+  "editor_only": {
+    "added": [
+      {
+        "path": "Editor/WorkspaceBottomDock.cs",
+        "sha256": "714f0880d3619ba207a89941e43e9838a7a6ae96db5390f4e93127d4d1ebab00"
+      },
+      {
+        "path": "Editor/WorkspaceDdsThumbnail.cs",
+        "sha256": "c14302c5e1cf619a2f3b9b209c9413933bc9e825ab3a8ed14c6a3b2ec906b1d6"
+      },
+      {
+        "path": "Editor/WorkspaceDopeSheet.cs",
+        "sha256": "744984f6804049bbcabbc5c1419aeca9f677010b3155ca159e3d4a6bb8509b1c"
+      },
+      {
+        "path": "Editor/WorkspaceEditProfile.cs",
+        "sha256": "02dfd56abb21fad5469cc2e56c34de2e3336867abc9e5aef07d7c47d181c7057"
+      },
+      {
+        "path": "Editor/WorkspacePreferences.cs",
+        "sha256": "f0a5596c4369f16563db0698f738456e21a770cfc115c1c26b8f3869c39f0249"
+      },
+      {
+        "path": "Editor/WorkspaceResourceBrowser.cs",
+        "sha256": "508f780fe0ac5faeb67bd82ab5000557f0b94fdc1aa3b4d3e19fb41bb1608c01"
+      },
+      {
+        "path": "Editor/WorkspaceSingleLine.cs",
+        "sha256": "b0961bcc84770e428d4a51e8e9efff5f32d1c6e855ddd69ed878e38780b71b1f"
+      },
+      {
+        "path": "Editor/WorkspaceTheme.cs",
+        "sha256": "dc9796ba7eb1216412bc62e05bc9deabb3ea7bf682483fb05aaef2ade87dc8dd"
+      },
+      {
+        "path": "Editor/WorkspaceTransformGizmo.cs",
+        "sha256": "d1930de06f36a8ddaac46c19fb2fa856e7f72328f90d1d6dd161608cfd4b3a1c"
+      },
+      {
+        "path": "Editor/WorkspaceViewportCamera.cs",
+        "sha256": "d08d1fa215ba4281fc2ccba2228a0712e2d83da0869d00593d3db0f33286423e"
+      }
+    ],
+    "modified": [
+      {
+        "path": "Editor/App.xaml",
+        "before_sha256": "1edd8151411024a453cf059988148f831c39c0e41d660a0a9dd2e57d51e6020d",
+        "after_sha256": "870d04e940459e58bf4d507aad10b4a923366d8da904240aef5ddf7686eb9833"
+      },
+      {
+        "path": "Editor/App.xaml.cs",
+        "before_sha256": "73138585bf1616f8f455591d980f9a892bf4ef4637025cab55e774d590da8356",
+        "after_sha256": "8494596f276b3333015a2810ad5fa266a69fb4483b97b3013be9e9ea87db7e9a"
+      },
+      {
+        "path": "Editor/D3DViewport.cs",
+        "before_sha256": "227e225b1cf06f1634f6f7f4fb3203f440bc2a9d4b205dd8270489f8d86fb943",
+        "after_sha256": "4147c13f2f130205b0fa57874d94cd57b1b9cbc5e411eba886603dd3ca8b30b1"
+      },
+      {
+        "path": "Editor/DSF.MenusMaster.Editor.csproj",
+        "before_sha256": "7f9a0e5340f98a9cbe7021340445cfebd07859530e49811758768fa5284ef110",
+        "after_sha256": "1f8b3dcbe272789bd7d0c881ea15ea4857a037b30b92bf3e9ed16f985d911eaf"
+      },
+      {
+        "path": "Editor/ManagedVisualMove.cs",
+        "before_sha256": "c2728bfa770ced896d8cca2caa7dab5df1b43c0eaa2b2670d1289d7c14eeb521",
+        "after_sha256": "d3c706585d0e6f371dbfb22f03b34e8fb9f50f1997d1fbe6db1589389c7d1180"
+      },
+      {
+        "path": "Editor/ManagedWorkspace.cs",
+        "before_sha256": "b705a15091da9fdf5e1e4517dc9200c3ce45cad174a517d7c79bd660b24415b2",
+        "after_sha256": "2c5c9a889f151d6ca8c86384acfafae0112f4266998e56d32192ac404837a897"
+      },
+      {
+        "path": "Editor/ManagedWorkspaceViewport.cs",
+        "before_sha256": "7c8093c9f1079f78a048f833e3ecc2efe6dca978649626210cb9978711b911fe",
+        "after_sha256": "b11f1d2aae5dbfcaa087ea7df8ce11c7f184f6e90bd596518e7a76a5d20e3be7"
+      },
+      {
+        "path": "Editor/WorkspaceAnimationPane.cs",
+        "before_sha256": "6e4dee81274af609606aa5a2870e70d7f094b5b0091664dbc0637330955315fa",
+        "after_sha256": "e88a2eccfcfb309fb5a22ccf64463eda35b26bf2e75356bb48910cf4292c2f27"
+      },
+      {
+        "path": "Editor/WorkspaceLogicPane.cs",
+        "before_sha256": "4c7361ebb2ac456e7cb48f036cb77fe29853b162d15411044ee0f6fdee49f885",
+        "after_sha256": "babfd41c7c397904439a02d857a670a2db57139768a20fb32aa433acca73a7ac"
+      },
+      {
+        "path": "Editor/WorkspacePropertyPane.cs",
+        "before_sha256": "2c41c53e9982f6e8418706de6005cab821d6303feb7e72f436899a291a352eef",
+        "after_sha256": "a8db403d806373e7e8f72ab2401d6981058f49f0851aedb9035585a585fdaac8"
+      },
+      {
+        "path": "Editor/WorkspaceVisualToolboxDialog.cs",
+        "before_sha256": "4cb44d15adda75af9bdd3821b97cfe312cb29dc5fa4bb9dd3c1453b4487a4956",
+        "after_sha256": "ae679c226af4dbe75ad723338c60ba0f9b7f843de5aa7893042cd91bbbf6662f"
+      }
+    ],
+    "removed": []
+  }
+}

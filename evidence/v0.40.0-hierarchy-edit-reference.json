@@ -1,0 +1,2124 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "two-shells-repeated-copy",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V037_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V037_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Second"
+          }
+        },
+        "sourceSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Third"
+          }
+        },
+        "sourceSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Third",
+        "newPage": 6917516,
+        "pageCount": 89,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "MissionPopup",
+            "op": "copyToPage",
+            "object": "Msh.PopupPanelBGBorderWide",
+            "destination": "V037_First",
+            "name": "V037_Panel"
+          }
+        },
+        "sourceSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "page": 5722004,
+        "pageName": "MissionPopup",
+        "object": 4710512,
+        "objectName": "Msh.PopupPanelBGBorderWide",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Panel",
+        "newObject": 6919716,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 2,
+        "classes": {
+          "CObjectMesh2D": 2
+        },
+        "constantTracks": 19,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 53,
+        "outputSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "outputBytes": 29384704,
+        "addedPayload": 2040,
+        "addedRelocations": 125,
+        "addedClasses": 26,
+        "changedOriginalWords": 18
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "ChallengePopup",
+            "op": "copyToPage",
+            "object": "headerHolder",
+            "destination": "V037_First",
+            "name": "V037_Header"
+          }
+        },
+        "sourceSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "object": 4399516,
+        "objectName": "headerHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Header",
+        "newObject": 6921756,
+        "previousObjects": 2,
+        "textObjects": 3,
+        "members": 5,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 3,
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 48,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 5,
+        "renderMemberships": 10,
+        "affectedRenderMemberships": 14,
+        "privateAllocations": 119,
+        "outputSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "outputBytes": 29392896,
+        "addedPayload": 5432,
+        "addedRelocations": 294,
+        "addedClasses": 63,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "AchievementsTrophies",
+            "op": "copyToPage",
+            "object": "360_GSHolder",
+            "destination": "V037_First",
+            "name": "V037_Score"
+          }
+        },
+        "sourceSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "object": 4393840,
+        "objectName": "360_GSHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Score",
+        "newObject": 6927188,
+        "previousObjects": 7,
+        "textObjects": 6,
+        "members": 7,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 6
+        },
+        "constantTracks": 6,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 7,
+        "renderMemberships": 14,
+        "affectedRenderMemberships": 28,
+        "privateAllocations": 165,
+        "outputSha": "8693d5d09082631d4fc6469e56bf2efc843b50485335a2fa5bbf80a836b03a1a",
+        "outputBytes": 29396992,
+        "addedPayload": 5832,
+        "addedRelocations": 292,
+        "addedClasses": 92,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "moveHierarchy",
+            "object": "V037_Header",
+            "parent": null,
+            "index": 0
+          }
+        },
+        "members": [
+          6921756,
+          6922164,
+          6922904,
+          6923644,
+          6924284
+        ],
+        "oldParent": null,
+        "newParent": null,
+        "index": 0,
+        "roots": [
+          6921756,
+          6919716,
+          6927188
+        ],
+        "outputSha": "33ee1ee90d681238ff6f671760c86479797ab3d03bb5a75611a072744e0788bb",
+        "outputBytes": 29396992,
+        "addedPayload": 0,
+        "addedRelocations": 0,
+        "addedClasses": 0,
+        "changedOriginalWords": 3
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "moveHierarchy",
+            "object": "V037_Panel",
+            "parent": "V037_Header",
+            "index": 0
+          }
+        },
+        "members": [
+          6919716,
+          6920312
+        ],
+        "oldParent": null,
+        "newParent": 6921756,
+        "index": 0,
+        "roots": [
+          6921756,
+          6927188
+        ],
+        "outputSha": "8ccadfe3832d05bf4ab8618c7893ea8110415e423ffec947e0b785cf603d2319",
+        "outputBytes": 29396992,
+        "addedPayload": 0,
+        "addedRelocations": 0,
+        "addedClasses": -1,
+        "changedOriginalWords": 4
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "moveHierarchy",
+            "object": "V037_Panel",
+            "parent": null,
+            "index": 2
+          }
+        },
+        "members": [
+          6919716,
+          6920312
+        ],
+        "oldParent": 6921756,
+        "newParent": null,
+        "index": 2,
+        "roots": [
+          6921756,
+          6927188,
+          6919716
+        ],
+        "outputSha": "54ce38a8f338636b658f460270a278605a7a7c4b62ebbc1f0e1e148c3c0403e3",
+        "outputBytes": 29396992,
+        "addedPayload": 16,
+        "addedRelocations": 0,
+        "addedClasses": 1,
+        "changedOriginalWords": 4
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "moveHierarchy",
+            "object": "V037_Header_1",
+            "parent": "V037_Header",
+            "index": 3
+          }
+        },
+        "members": [
+          6922164
+        ],
+        "oldParent": 6921756,
+        "newParent": 6921756,
+        "index": 3,
+        "roots": [
+          6921756,
+          6927188,
+          6919716
+        ],
+        "outputSha": "607bed4ef1ed3ca69e1e52b64222ffc7e4e669acebde8a981558bda3207a9008",
+        "outputBytes": 29396992,
+        "addedPayload": 8,
+        "addedRelocations": 1,
+        "addedClasses": 0,
+        "changedOriginalWords": 3
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "moveHierarchy",
+            "object": "V037_Score_1",
+            "parent": "V037_Header",
+            "index": 1
+          }
+        },
+        "members": [
+          6927596
+        ],
+        "oldParent": 6927188,
+        "newParent": 6921756,
+        "index": 1,
+        "roots": [
+          6921756,
+          6927188,
+          6919716
+        ],
+        "outputSha": "d658065e9d67975e3034cc8af9602b7833333ae11c7e01643225de38269dc23d",
+        "outputBytes": 29396992,
+        "addedPayload": 0,
+        "addedRelocations": 0,
+        "addedClasses": 0,
+        "changedOriginalWords": 4
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "deleteHierarchy",
+            "object": "V037_Header"
+          }
+        },
+        "members": [
+          6921756,
+          6922904,
+          6927596,
+          6923644,
+          6924284,
+          6922164
+        ],
+        "classes": {
+          "CObjectMesh2D": 1,
+          "CObjectText": 4,
+          "CObjectEmpty2D": 1
+        },
+        "removedTracks": 49,
+        "removedFloatTracks": 0,
+        "removedHolders": 0,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 277,
+        "removedText": 4,
+        "roots": [
+          6927188,
+          6919716
+        ],
+        "outputSha": "3012a2717ac5e15d4c9169604f25084e94163bdefe2ed378754cd7b14e4a771f",
+        "outputBytes": 29396992,
+        "addedPayload": 216,
+        "addedRelocations": -339,
+        "addedClasses": -77,
+        "changedOriginalWords": 19
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "deleteHierarchy",
+            "object": "V037_Score"
+          }
+        },
+        "members": [
+          6927188,
+          6928336,
+          6929076,
+          6929816,
+          6930556,
+          6931296
+        ],
+        "classes": {
+          "CObjectText": 5,
+          "CObjectEmpty2D": 1
+        },
+        "removedTracks": 5,
+        "removedFloatTracks": 0,
+        "removedHolders": 0,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 184,
+        "removedText": 5,
+        "roots": [
+          6919716
+        ],
+        "outputSha": "16992b707dc52d4657718d35336a1e3e529c16d54203fea5f5cca8dd8b74663c",
+        "outputBytes": 29396992,
+        "addedPayload": 52,
+        "addedRelocations": -248,
+        "addedClasses": -78,
+        "changedOriginalWords": 20
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "animated-new-page-and-recopy",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V038_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V038_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "5457fd1b651c8301d7f2e1d14f282fc37e3b0ae67a2f04ddbb4b438a29bef37d",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V038_Second"
+          }
+        },
+        "sourceSha": "5457fd1b651c8301d7f2e1d14f282fc37e3b0ae67a2f04ddbb4b438a29bef37d",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V038_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "06f60e0b36c0de8b38afa4d82f5d962daf2df195248ac9295682b462e68cfe68",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "logo",
+            "destination": "V038_First",
+            "name": "V038_Logo"
+          }
+        },
+        "sourceSha": "06f60e0b36c0de8b38afa4d82f5d962daf2df195248ac9295682b462e68cfe68",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 4872020,
+        "objectName": "logo",
+        "destination": 6913124,
+        "destinationName": "V038_First",
+        "name": "V038_Logo",
+        "newObject": 6917516,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectSprite": 1
+        },
+        "constantTracks": 0,
+        "floatTracks": 5,
+        "keys": 10,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6918096,
+          6918304,
+          6918512,
+          6918720,
+          6918928
+        ],
+        "priorHolders": 556,
+        "newHolders": [
+          6918136,
+          6918344,
+          6918552,
+          6918760,
+          6918968
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 20,
+        "outputSha": "148fd9ce7e9b8197edca2660c72e631ef2163dc214169ca80ec3932d4c02e734",
+        "outputBytes": 29380608,
+        "addedPayload": 1604,
+        "addedRelocations": 99,
+        "addedClasses": 31,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V038_First",
+            "name": "V038_Legal"
+          }
+        },
+        "sourceSha": "148fd9ce7e9b8197edca2660c72e631ef2163dc214169ca80ec3932d4c02e734",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6913124,
+        "destinationName": "V038_First",
+        "name": "V038_Legal",
+        "newObject": 6919120,
+        "previousObjects": 1,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 5,
+        "newAnimators": [
+          6920152
+        ],
+        "priorHolders": 561,
+        "newHolders": [
+          6920192
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 24,
+        "outputSha": "3742d6962ce4aeb8395494e6b56d0f1b9b411353e843dc44fb40e140bf7a4108",
+        "outputBytes": 29384704,
+        "addedPayload": 1456,
+        "addedRelocations": 76,
+        "addedClasses": 18,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V038_First",
+            "op": "deleteHierarchy",
+            "object": "V038_Logo"
+          }
+        },
+        "members": [
+          6917516
+        ],
+        "classes": {
+          "CObjectSprite": 1
+        },
+        "removedTracks": 5,
+        "removedFloatTracks": 5,
+        "removedHolders": 5,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 63,
+        "removedText": 0,
+        "roots": [
+          6919120
+        ],
+        "outputSha": "fafd1252fad3f59c98b4a79d4b4036ba7d44f4ea93355227d224884ba30bf711",
+        "outputBytes": 29380608,
+        "addedPayload": 24,
+        "addedRelocations": -94,
+        "addedClasses": -31,
+        "changedOriginalWords": 19
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "block": 1,
+    "name": "large-animated-mixed-hierarchy",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ControllerOverlays_Presets",
+            "op": "copyToPage",
+            "object": "HolderMain",
+            "destination": "Blank",
+            "name": "V038_Controls"
+          }
+        },
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "page": 3903432,
+        "pageName": "ControllerOverlays_Presets",
+        "object": 3025460,
+        "objectName": "HolderMain",
+        "destination": 3904696,
+        "destinationName": "Blank",
+        "name": "V038_Controls",
+        "newObject": 4973584,
+        "previousObjects": 0,
+        "textObjects": 52,
+        "members": 68,
+        "classes": {
+          "CObjectEmpty2D": 3,
+          "CObjectSprite": 1,
+          "CObjectMesh2D": 12,
+          "CObjectText": 52
+        },
+        "constantTracks": 4,
+        "floatTracks": 47,
+        "keys": 94,
+        "priorAnimators": 0,
+        "newAnimators": [
+          5025676,
+          5025884,
+          5026092,
+          5026300,
+          5026508,
+          5026716,
+          5026924,
+          5027132,
+          5027340,
+          5027548,
+          5027756,
+          5027964,
+          5028172,
+          5028380,
+          5028588,
+          5028796,
+          5029004,
+          5029324,
+          5029532,
+          5029740,
+          5029948,
+          5030156,
+          5030364,
+          5030572,
+          5030780,
+          5030988,
+          5031196,
+          5031404,
+          5031612,
+          5031820,
+          5032028,
+          5032236,
+          5032444,
+          5032652,
+          5032860,
+          5033068,
+          5033276,
+          5033484,
+          5033692,
+          5033900,
+          5034108,
+          5034316,
+          5034524,
+          5034732,
+          5034940,
+          5035148,
+          5035356
+        ],
+        "priorHolders": 931,
+        "newHolders": [
+          5025716,
+          5025924,
+          5026132,
+          5026340,
+          5026548,
+          5026756,
+          5026964,
+          5027172,
+          5027380,
+          5027588,
+          5027796,
+          5028004,
+          5028212,
+          5028420,
+          5028628,
+          5028836,
+          5029044,
+          5029364,
+          5029572,
+          5029780,
+          5029988,
+          5030196,
+          5030404,
+          5030612,
+          5030820,
+          5031028,
+          5031236,
+          5031444,
+          5031652,
+          5031860,
+          5032068,
+          5032276,
+          5032484,
+          5032692,
+          5032900,
+          5033108,
+          5033316,
+          5033524,
+          5033732,
+          5033940,
+          5034148,
+          5034356,
+          5034564,
+          5034772,
+          5034980,
+          5035188,
+          5035396
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 30.0,
+        "sceneMemberships": 68,
+        "renderMemberships": 136,
+        "affectedRenderMemberships": 136,
+        "privateAllocations": 1620,
+        "outputSha": "a7b6e2728cc99e97c9da0f8fa02538add5875a4b4b14beb0728e7955a1a3869b",
+        "outputBytes": 26116096,
+        "addedPayload": 62712,
+        "addedRelocations": 3299,
+        "addedClasses": 1081,
+        "changedOriginalWords": 25
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "Blank",
+            "op": "copyToPage",
+            "object": "V038_Controls",
+            "destination": "Competitive_Lobby_Player_List",
+            "name": "V038_Controls2"
+          }
+        },
+        "sourceSha": "a7b6e2728cc99e97c9da0f8fa02538add5875a4b4b14beb0728e7955a1a3869b",
+        "page": 3904696,
+        "pageName": "Blank",
+        "object": 4973584,
+        "objectName": "V038_Controls",
+        "destination": 3883524,
+        "destinationName": "Competitive_Lobby_Player_List",
+        "name": "V038_Controls2",
+        "newObject": 5036296,
+        "previousObjects": 0,
+        "textObjects": 52,
+        "members": 68,
+        "classes": {
+          "CObjectEmpty2D": 3,
+          "CObjectSprite": 1,
+          "CObjectMesh2D": 12,
+          "CObjectText": 52
+        },
+        "constantTracks": 4,
+        "floatTracks": 47,
+        "keys": 94,
+        "priorAnimators": 0,
+        "newAnimators": [
+          5088424,
+          5088632,
+          5088840,
+          5089048,
+          5089256,
+          5089464,
+          5089672,
+          5089880,
+          5090088,
+          5090296,
+          5090504,
+          5090712,
+          5090920,
+          5091128,
+          5091336,
+          5091544,
+          5091752,
+          5092072,
+          5092280,
+          5092488,
+          5092696,
+          5092904,
+          5093112,
+          5093320,
+          5093528,
+          5093736,
+          5093944,
+          5094152,
+          5094360,
+          5094568,
+          5094776,
+          5094984,
+          5095192,
+          5095400,
+          5095608,
+          5095816,
+          5096024,
+          5096232,
+          5096440,
+          5096648,
+          5096856,
+          5097064,
+          5097272,
+          5097480,
+          5097688,
+          5097896,
+          5098104
+        ],
+        "priorHolders": 978,
+        "newHolders": [
+          5088464,
+          5088672,
+          5088880,
+          5089088,
+          5089296,
+          5089504,
+          5089712,
+          5089920,
+          5090128,
+          5090336,
+          5090544,
+          5090752,
+          5090960,
+          5091168,
+          5091376,
+          5091584,
+          5091792,
+          5092112,
+          5092320,
+          5092528,
+          5092736,
+          5092944,
+          5093152,
+          5093360,
+          5093568,
+          5093776,
+          5093984,
+          5094192,
+          5094400,
+          5094608,
+          5094816,
+          5095024,
+          5095232,
+          5095440,
+          5095648,
+          5095856,
+          5096064,
+          5096272,
+          5096480,
+          5096688,
+          5096896,
+          5097104,
+          5097312,
+          5097520,
+          5097728,
+          5097936,
+          5098144
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 30.0,
+        "sceneMemberships": 68,
+        "renderMemberships": 136,
+        "affectedRenderMemberships": 136,
+        "privateAllocations": 1620,
+        "outputSha": "d982b2a9fc2e6f9b2c7ff01ff26634172c9cfce671999dd726c166131559b37c",
+        "outputBytes": 26198016,
+        "addedPayload": 62748,
+        "addedRelocations": 3299,
+        "addedClasses": 1081,
+        "changedOriginalWords": 25
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "Blank",
+            "op": "copyToPage",
+            "object": "V038_Controls",
+            "destination": "Competitive_Lobby_Player_List",
+            "name": "V040_Keep"
+          }
+        },
+        "sourceSha": "d982b2a9fc2e6f9b2c7ff01ff26634172c9cfce671999dd726c166131559b37c",
+        "page": 3904696,
+        "pageName": "Blank",
+        "object": 4973584,
+        "objectName": "V038_Controls",
+        "destination": 3883524,
+        "destinationName": "Competitive_Lobby_Player_List",
+        "name": "V040_Keep",
+        "newObject": 5099044,
+        "previousObjects": 68,
+        "textObjects": 52,
+        "members": 68,
+        "classes": {
+          "CObjectEmpty2D": 3,
+          "CObjectSprite": 1,
+          "CObjectMesh2D": 12,
+          "CObjectText": 52
+        },
+        "constantTracks": 4,
+        "floatTracks": 47,
+        "keys": 94,
+        "priorAnimators": 47,
+        "newAnimators": [
+          5152496,
+          5152704,
+          5152912,
+          5153120,
+          5153328,
+          5153536,
+          5153744,
+          5153952,
+          5154160,
+          5154368,
+          5154576,
+          5154784,
+          5154992,
+          5155200,
+          5155408,
+          5155616,
+          5155824,
+          5156144,
+          5156352,
+          5156560,
+          5156768,
+          5156976,
+          5157184,
+          5157392,
+          5157600,
+          5157808,
+          5158016,
+          5158224,
+          5158432,
+          5158640,
+          5158848,
+          5159056,
+          5159264,
+          5159472,
+          5159680,
+          5159888,
+          5160096,
+          5160304,
+          5160512,
+          5160720,
+          5160928,
+          5161136,
+          5161344,
+          5161552,
+          5161760,
+          5161968,
+          5162176
+        ],
+        "priorHolders": 1025,
+        "newHolders": [
+          5152536,
+          5152744,
+          5152952,
+          5153160,
+          5153368,
+          5153576,
+          5153784,
+          5153992,
+          5154200,
+          5154408,
+          5154616,
+          5154824,
+          5155032,
+          5155240,
+          5155448,
+          5155656,
+          5155864,
+          5156184,
+          5156392,
+          5156600,
+          5156808,
+          5157016,
+          5157224,
+          5157432,
+          5157640,
+          5157848,
+          5158056,
+          5158264,
+          5158472,
+          5158680,
+          5158888,
+          5159096,
+          5159304,
+          5159512,
+          5159720,
+          5159928,
+          5160136,
+          5160344,
+          5160552,
+          5160760,
+          5160968,
+          5161176,
+          5161384,
+          5161592,
+          5161800,
+          5162008,
+          5162216
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 30.0,
+        "sceneMemberships": 68,
+        "renderMemberships": 136,
+        "affectedRenderMemberships": 272,
+        "privateAllocations": 1620,
+        "outputSha": "cfa5856bfaf3a2baf60b3ee321d4c433f48b1cc00f4d9b27250b599d70506b3f",
+        "outputBytes": 26279936,
+        "addedPayload": 64280,
+        "addedRelocations": 3294,
+        "addedClasses": 1081,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "Competitive_Lobby_Player_List",
+            "op": "deleteHierarchy",
+            "object": "V038_Controls2"
+          }
+        },
+        "members": [
+          5036296,
+          5036708,
+          5037336,
+          5037792,
+          5038436,
+          5039080,
+          5039724,
+          5040368,
+          5041012,
+          5041656,
+          5042400,
+          5043144,
+          5043888,
+          5044632,
+          5045376,
+          5046120,
+          5046752,
+          5047496,
+          5048128,
+          5048872,
+          5049504,
+          5050136,
+          5050768,
+          5051400,
+          5052032,
+          5052776,
+          5053520,
+          5054264,
+          5055008,
+          5055752,
+          5056496,
+          5057240,
+          5057984,
+          5058728,
+          5059472,
+          5060216,
+          5060672,
+          5061316,
+          5061960,
+          5062604,
+          5063248,
+          5063892,
+          5064536,
+          5065280,
+          5066024,
+          5066768,
+          5067512,
+          5068256,
+          5069000,
+          5069744,
+          5070488,
+          5071232,
+          5071976,
+          5072720,
+          5073352,
+          5073984,
+          5074616,
+          5075248,
+          5075880,
+          5076512,
+          5077256,
+          5077888,
+          5078632,
+          5079376,
+          5080120,
+          5080864,
+          5081608,
+          5082352
+        ],
+        "classes": {
+          "CObjectText": 52,
+          "CObjectEmpty2D": 3,
+          "CObjectSprite": 1,
+          "CObjectMesh2D": 12
+        },
+        "removedTracks": 51,
+        "removedFloatTracks": 47,
+        "removedHolders": 47,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 2283,
+        "removedText": 52,
+        "roots": [
+          5099044
+        ],
+        "outputSha": "f5b638d5f44c42645485e85afea63701e7c2f248eb511caf04696a1c41b67b7a",
+        "outputBytes": 26263552,
+        "addedPayload": 1844,
+        "addedRelocations": -3294,
+        "addedClasses": -1081,
+        "changedOriginalWords": 21
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 28655648,
+    "block": 1,
+    "name": "second-sdf-text-group",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "eManualDetails",
+            "op": "copyToPage",
+            "object": "Titles",
+            "destination": "ForegroundMain",
+            "name": "V037_Titles"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "object": 380744,
+        "objectName": "Titles",
+        "destination": 459380,
+        "destinationName": "ForegroundMain",
+        "name": "V037_Titles",
+        "newObject": 585348,
+        "previousObjects": 4,
+        "textObjects": 21,
+        "members": 22,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 21
+        },
+        "constantTracks": 0,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 10,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 22,
+        "renderMemberships": 44,
+        "affectedRenderMemberships": 52,
+        "privateAllocations": 548,
+        "outputSha": "61b594bf8f61efdc2053cc7271b47b4e2b6031188087fff9a4ab6cd4722a2274",
+        "outputBytes": 29396992,
+        "addedPayload": 18204,
+        "addedRelocations": 918,
+        "addedClasses": 304,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ChapterSelect",
+            "op": "copyToPage",
+            "object": "Text.ChapterBrowser_Title",
+            "destination": "ForegroundMain",
+            "name": "V037_Title"
+          }
+        },
+        "sourceSha": "61b594bf8f61efdc2053cc7271b47b4e2b6031188087fff9a4ab6cd4722a2274",
+        "page": 460644,
+        "pageName": "ChapterSelect",
+        "object": 427812,
+        "objectName": "Text.ChapterBrowser_Title",
+        "destination": 459380,
+        "destinationName": "ForegroundMain",
+        "name": "V037_Title",
+        "newObject": 603552,
+        "previousObjects": 26,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 7,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 10,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 54,
+        "privateAllocations": 24,
+        "outputSha": "c1b57d6870fc8db4c2ba2bd0fdc756ea279d87b8164f84477aca456bb7cd9599",
+        "outputBytes": 29396992,
+        "addedPayload": 1808,
+        "addedRelocations": 54,
+        "addedClasses": 14,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "ForegroundMain",
+            "op": "deleteHierarchy",
+            "object": "V037_Titles"
+          }
+        },
+        "members": [
+          585348,
+          585868,
+          586608,
+          587348,
+          588088,
+          588828,
+          589568,
+          590308,
+          591048,
+          591788,
+          592528,
+          593268,
+          594008,
+          594748,
+          595488,
+          596228,
+          596968,
+          597708,
+          598448,
+          599188,
+          599928,
+          600668
+        ],
+        "classes": {
+          "CObjectText": 21,
+          "CObjectEmpty2D": 1
+        },
+        "removedTracks": 0,
+        "removedFloatTracks": 0,
+        "removedHolders": 0,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 662,
+        "removedText": 21,
+        "roots": [
+          457832,
+          458148,
+          458464,
+          458780,
+          603552
+        ],
+        "outputSha": "ef91aa93a0aa449b720f54a3eb7d85b2afc3cfaa0100aed67e37d7f7aea9eb09",
+        "outputBytes": 29392896,
+        "addedPayload": 144,
+        "addedRelocations": -918,
+        "addedClasses": -304,
+        "changedOriginalWords": 18
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "original-shared-holder-deletion",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "UniqueKey_PleaseWait",
+            "op": "deleteHierarchy",
+            "object": "Msh.Message_Yellowline.gck"
+          }
+        },
+        "members": [
+          4863576
+        ],
+        "classes": {
+          "CObjectMesh2D": 1
+        },
+        "removedTracks": 3,
+        "removedFloatTracks": 3,
+        "removedHolders": 0,
+        "preservedSharedHolders": 3,
+        "retiredSpans": 40,
+        "removedText": 0,
+        "roots": [
+          5610976,
+          4949440,
+          5611292,
+          5611608,
+          4863788,
+          4864000
+        ],
+        "outputSha": "538013ac4e24be192682d8a343739bf0acdb43392a1ed59d6cdaf640889962f6",
+        "outputBytes": 29372416,
+        "addedPayload": 144,
+        "addedRelocations": -55,
+        "addedClasses": -16,
+        "changedOriginalWords": 17
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "button-bound-protection",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_Mesh"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V039_Mesh",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "8f722a77c32880c11bdb65ff8139c78bf9dedf1fd727e5c50b8f754e0874f1ce",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "UniqueKey_Success",
+            "op": "copyToPage",
+            "object": "popup_panel_NEW",
+            "destination": "V039_Mesh",
+            "name": "V039_Panel"
+          }
+        },
+        "sourceSha": "8f722a77c32880c11bdb65ff8139c78bf9dedf1fd727e5c50b8f754e0874f1ce",
+        "page": 5733064,
+        "pageName": "UniqueKey_Success",
+        "object": 4864848,
+        "objectName": "popup_panel_NEW",
+        "destination": 6913124,
+        "destinationName": "V039_Mesh",
+        "name": "V039_Panel",
+        "newObject": 6915316,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 0,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6916024
+        ],
+        "priorHolders": 556,
+        "newHolders": [
+          6916064
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 51.5,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 26,
+        "outputSha": "a6e2e34a19893047fdd5993ca4325172b20500318ddf6d7c92d383d836c283f8",
+        "outputBytes": 29376512,
+        "addedPayload": 900,
+        "addedRelocations": 57,
+        "addedClasses": 17,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_Mesh",
+            "op": "firstNavigationButton",
+            "donorPage": "BonusContent",
+            "donor": "button2",
+            "visual": "V039_Panel",
+            "name": "V039_MeshLink",
+            "destination": "BonusContent"
+          }
+        },
+        "sourceSha": "a6e2e34a19893047fdd5993ca4325172b20500318ddf6d7c92d383d836c283f8",
+        "page": 6913124,
+        "pageName": "V039_Mesh",
+        "donorPage": 5742228,
+        "donorPageName": "BonusContent",
+        "donor": 6412432,
+        "donorName": "button2",
+        "visual": 6915316,
+        "visualName": "V039_Panel",
+        "visualClass": "CObjectMesh2D",
+        "name": "V039_MeshLink",
+        "destination": 5742228,
+        "destinationName": "BonusContent",
+        "button": 6916420,
+        "list": 6916216,
+        "zoneCategory": 1,
+        "listName": "Button list",
+        "auxiliary": false,
+        "eventCount": 14,
+        "outputSha": "d28290127d13f16e4eeadbfd854de69408365e6cf2c8cf3bf9979e2c458f73dc",
+        "outputBytes": 29380608,
+        "addedPayload": 848,
+        "addedRelocations": 54,
+        "addedClasses": 15,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "UniqueKey_Success",
+            "op": "copyToPage",
+            "object": "Text.UniqueKey_Success_Title",
+            "destination": "V039_Mesh",
+            "name": "V040_Unbound"
+          }
+        },
+        "sourceSha": "d28290127d13f16e4eeadbfd854de69408365e6cf2c8cf3bf9979e2c458f73dc",
+        "page": 5733064,
+        "pageName": "UniqueKey_Success",
+        "object": 5613188,
+        "objectName": "Text.UniqueKey_Success_Title",
+        "destination": 6913124,
+        "destinationName": "V039_Mesh",
+        "name": "V040_Unbound",
+        "newObject": 6917064,
+        "previousObjects": 1,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 0,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 1,
+        "newAnimators": [
+          6917900
+        ],
+        "priorHolders": 557,
+        "newHolders": [
+          6917940
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 51.5,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 24,
+        "outputSha": "50b0bfde8caf09abda55ddab938391c114867cb1836667d8e828841440b26907",
+        "outputBytes": 29380608,
+        "addedPayload": 1036,
+        "addedRelocations": 52,
+        "addedClasses": 18,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_Mesh",
+            "op": "moveHierarchy",
+            "object": "V040_Unbound",
+            "parent": null,
+            "index": 0
+          }
+        },
+        "members": [
+          6917064
+        ],
+        "oldParent": null,
+        "newParent": null,
+        "index": 0,
+        "roots": [
+          6917064,
+          6915316
+        ],
+        "outputSha": "540b43470a7c177efb24b41fe4ca903986cdaaa47de80002e0f1074226179668",
+        "outputBytes": 29380608,
+        "addedPayload": 0,
+        "addedRelocations": 0,
+        "addedClasses": 0,
+        "changedOriginalWords": 3
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_Mesh",
+            "op": "deleteHierarchy",
+            "object": "V040_Unbound"
+          }
+        },
+        "members": [
+          6917064
+        ],
+        "classes": {
+          "CObjectText": 1
+        },
+        "removedTracks": 1,
+        "removedFloatTracks": 1,
+        "removedHolders": 1,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 40,
+        "removedText": 1,
+        "roots": [
+          6915316
+        ],
+        "outputSha": "45a433462d11e846affceb624ba357439bb655bc55bc2fe6fee9970b4c7b412d",
+        "outputBytes": 29380608,
+        "addedPayload": 28,
+        "addedRelocations": -52,
+        "addedClasses": -18,
+        "changedOriginalWords": 23
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "child-deletion-head-and-only-child",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V037_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V037_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Second"
+          }
+        },
+        "sourceSha": "120635e69ac93aad2c965457c1462c525490566f1903308994bdf901ce4d9b45",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "blankPage",
+            "name": "V037_Third"
+          }
+        },
+        "sourceSha": "196f9dc01a153728063570fff2d5ed4f654a62da5e2463c1959a77eb054ac635",
+        "page": 6913124,
+        "pageName": "V037_First",
+        "name": "V037_Third",
+        "newPage": 6917516,
+        "pageCount": 89,
+        "privateSpans": 41,
+        "privateBytes": 1844,
+        "outputSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "MissionPopup",
+            "op": "copyToPage",
+            "object": "Msh.PopupPanelBGBorderWide",
+            "destination": "V037_First",
+            "name": "V037_Panel"
+          }
+        },
+        "sourceSha": "9c61978417079d63a12e28b1442ac969061eeaaa87f193d474b8369defa53dfa",
+        "page": 5722004,
+        "pageName": "MissionPopup",
+        "object": 4710512,
+        "objectName": "Msh.PopupPanelBGBorderWide",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Panel",
+        "newObject": 6919716,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 2,
+        "classes": {
+          "CObjectMesh2D": 2
+        },
+        "constantTracks": 19,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 2,
+        "renderMemberships": 4,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 53,
+        "outputSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "outputBytes": 29384704,
+        "addedPayload": 2040,
+        "addedRelocations": 125,
+        "addedClasses": 26,
+        "changedOriginalWords": 18
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "ChallengePopup",
+            "op": "copyToPage",
+            "object": "headerHolder",
+            "destination": "V037_First",
+            "name": "V037_Header"
+          }
+        },
+        "sourceSha": "3682e2b802f43d315a93adeb5bf53282d959708313e8cce4f77b4e1f0ca19592",
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "object": 4399516,
+        "objectName": "headerHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Header",
+        "newObject": 6921756,
+        "previousObjects": 2,
+        "textObjects": 3,
+        "members": 5,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 3,
+          "CObjectMesh2D": 1
+        },
+        "constantTracks": 48,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 5,
+        "renderMemberships": 10,
+        "affectedRenderMemberships": 14,
+        "privateAllocations": 119,
+        "outputSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "outputBytes": 29392896,
+        "addedPayload": 5432,
+        "addedRelocations": 294,
+        "addedClasses": 63,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "AchievementsTrophies",
+            "op": "copyToPage",
+            "object": "360_GSHolder",
+            "destination": "V037_First",
+            "name": "V037_Score"
+          }
+        },
+        "sourceSha": "11007b171fcad0221420593ab8a4d740751b66aac9a2f01a2fc3a0e300f3997b",
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "object": 4393840,
+        "objectName": "360_GSHolder",
+        "destination": 6913124,
+        "destinationName": "V037_First",
+        "name": "V037_Score",
+        "newObject": 6927188,
+        "previousObjects": 7,
+        "textObjects": 6,
+        "members": 7,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 6
+        },
+        "constantTracks": 6,
+        "floatTracks": 0,
+        "keys": 0,
+        "priorAnimators": 0,
+        "newAnimators": [],
+        "priorHolders": 556,
+        "newHolders": [],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 0.0,
+        "sceneMemberships": 7,
+        "renderMemberships": 14,
+        "affectedRenderMemberships": 28,
+        "privateAllocations": 165,
+        "outputSha": "8693d5d09082631d4fc6469e56bf2efc843b50485335a2fa5bbf80a836b03a1a",
+        "outputBytes": 29396992,
+        "addedPayload": 5832,
+        "addedRelocations": 292,
+        "addedClasses": 92,
+        "changedOriginalWords": 20
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "deleteHierarchy",
+            "object": "V037_Header_1"
+          }
+        },
+        "members": [
+          6922164
+        ],
+        "classes": {
+          "CObjectText": 1
+        },
+        "removedTracks": 12,
+        "removedFloatTracks": 0,
+        "removedHolders": 0,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 58,
+        "removedText": 1,
+        "roots": [
+          6919716,
+          6921756,
+          6927188
+        ],
+        "outputSha": "f7c131e9eb502903c7244c8080d80c6da4c9afa54492da09433b59c116fc9b6f",
+        "outputBytes": 29396992,
+        "addedPayload": 348,
+        "addedRelocations": -66,
+        "addedClasses": -14,
+        "changedOriginalWords": 18
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V037_First",
+            "op": "deleteHierarchy",
+            "object": "V037_Panel_1"
+          }
+        },
+        "members": [
+          6920312
+        ],
+        "classes": {
+          "CObjectMesh2D": 1
+        },
+        "removedTracks": 12,
+        "removedFloatTracks": 0,
+        "removedHolders": 0,
+        "preservedSharedHolders": 0,
+        "retiredSpans": 58,
+        "removedText": 0,
+        "roots": [
+          6919716,
+          6921756,
+          6927188
+        ],
+        "outputSha": "2b79023edf4de60fdd50bb2ffbe404c7a65911f4cbbc01ba385ec928104cd162",
+        "outputBytes": 29396992,
+        "addedPayload": 288,
+        "addedRelocations": -65,
+        "addedClasses": -13,
+        "changedOriginalWords": 16
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "block": 0,
+    "name": "keyed-root-reordering",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V038_First"
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V038_First",
+        "newPage": 6913124,
+        "pageCount": 87,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "5457fd1b651c8301d7f2e1d14f282fc37e3b0ae67a2f04ddbb4b438a29bef37d",
+        "outputBytes": 29376512,
+        "addedPayload": 2192,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V038_Second"
+          }
+        },
+        "sourceSha": "5457fd1b651c8301d7f2e1d14f282fc37e3b0ae67a2f04ddbb4b438a29bef37d",
+        "page": 5737172,
+        "pageName": "PC_Reset",
+        "name": "V038_Second",
+        "newPage": 6915316,
+        "pageCount": 88,
+        "privateSpans": 41,
+        "privateBytes": 1840,
+        "outputSha": "06f60e0b36c0de8b38afa4d82f5d962daf2df195248ac9295682b462e68cfe68",
+        "outputBytes": 29380608,
+        "addedPayload": 2200,
+        "addedRelocations": 63,
+        "addedClasses": 0,
+        "changedOriginalWords": 2
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "logo",
+            "destination": "V038_First",
+            "name": "V038_Logo"
+          }
+        },
+        "sourceSha": "06f60e0b36c0de8b38afa4d82f5d962daf2df195248ac9295682b462e68cfe68",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 4872020,
+        "objectName": "logo",
+        "destination": 6913124,
+        "destinationName": "V038_First",
+        "name": "V038_Logo",
+        "newObject": 6917516,
+        "previousObjects": 0,
+        "textObjects": 0,
+        "members": 1,
+        "classes": {
+          "CObjectSprite": 1
+        },
+        "constantTracks": 0,
+        "floatTracks": 5,
+        "keys": 10,
+        "priorAnimators": 0,
+        "newAnimators": [
+          6918096,
+          6918304,
+          6918512,
+          6918720,
+          6918928
+        ],
+        "priorHolders": 556,
+        "newHolders": [
+          6918136,
+          6918344,
+          6918552,
+          6918760,
+          6918968
+        ],
+        "timingAdopted": true,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 2,
+        "privateAllocations": 20,
+        "outputSha": "148fd9ce7e9b8197edca2660c72e631ef2163dc214169ca80ec3932d4c02e734",
+        "outputBytes": 29380608,
+        "addedPayload": 1604,
+        "addedRelocations": 99,
+        "addedClasses": 31,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V038_First",
+            "name": "V038_Legal"
+          }
+        },
+        "sourceSha": "148fd9ce7e9b8197edca2660c72e631ef2163dc214169ca80ec3932d4c02e734",
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "object": 5341112,
+        "objectName": "Text.LegalLine1",
+        "destination": 6913124,
+        "destinationName": "V038_First",
+        "name": "V038_Legal",
+        "newObject": 6919120,
+        "previousObjects": 1,
+        "textObjects": 1,
+        "members": 1,
+        "classes": {
+          "CObjectText": 1
+        },
+        "constantTracks": 12,
+        "floatTracks": 1,
+        "keys": 2,
+        "priorAnimators": 5,
+        "newAnimators": [
+          6920152
+        ],
+        "priorHolders": 561,
+        "newHolders": [
+          6920192
+        ],
+        "timingAdopted": false,
+        "first": 0.0,
+        "last": 40.0,
+        "sceneMemberships": 1,
+        "renderMemberships": 2,
+        "affectedRenderMemberships": 4,
+        "privateAllocations": 24,
+        "outputSha": "3742d6962ce4aeb8395494e6b56d0f1b9b411353e843dc44fb40e140bf7a4108",
+        "outputBytes": 29384704,
+        "addedPayload": 1456,
+        "addedRelocations": 76,
+        "addedClasses": 18,
+        "changedOriginalWords": 23
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V038_First",
+            "op": "moveHierarchy",
+            "object": "V038_Logo",
+            "parent": null,
+            "index": 1
+          }
+        },
+        "members": [
+          6917516
+        ],
+        "oldParent": null,
+        "newParent": null,
+        "index": 1,
+        "roots": [
+          6919120,
+          6917516
+        ],
+        "outputSha": "cfc374e47f14d3e2e910f4a15ac9412864d88c0ff2c9911f91f0f04640566a6f",
+        "outputBytes": 29384704,
+        "addedPayload": 0,
+        "addedRelocations": 0,
+        "addedClasses": 0,
+        "changedOriginalWords": 3
+      }
+    ]
+  }
+]

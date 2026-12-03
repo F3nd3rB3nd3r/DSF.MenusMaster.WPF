@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "scope": "Bounded managed 3D camera preparation source update; independent/reference tests only",
+  "execution": {
+    "csharpBuild": false,
+    "csharpRuntime": false,
+    "gpu": false,
+    "inGame": false,
+    "fullHistoricalRegression": false,
+    "sourceContract": {
+      "passed": true,
+      "namedControls": 73,
+      "eventHandlers": 62
+    }
+  },
+  "topology": {
+    "menuPackages": 6,
+    "cameraBearingPages": 13,
+    "supportedPages": 8,
+    "rejectedPages": 5
+  },
+  "binary": {
+    "scope": "independent source binary field, zone list and stored world matrix reconstruction",
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "list_entries": 1355,
+        "projections": 6,
+        "objects": 1366,
+        "sprites": 1040,
+        "text": 188,
+        "world_records": 1366,
+        "pages": 6
+      },
+      {
+        "file": "GUI_Online(3).fchunk"
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk"
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk"
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "list_entries": 608,
+        "projections": 2,
+        "objects": 610,
+        "sprites": 448,
+        "text": 80,
+        "world_records": 610,
+        "pages": 2
+      }
+    ],
+    "csharpExecuted": false,
+    "gpuExecuted": false,
+    "totals": {
+      "list_entries": 1963,
+      "projections": 8,
+      "objects": 1976,
+      "sprites": 1488,
+      "text": 268,
+      "world_records": 1976,
+      "pages": 8
+    },
+    "reference_cases": 16,
+    "reference_packets": 8416,
+    "reference_vertices": 50820
+  },
+  "clipping": {
+    "scope": "independent projection and homogeneous clipping of reference adapter input quads, compared to every submitted worker vertex",
+    "csharpExecuted": false,
+    "gpuExecuted": false,
+    "totals": {
+      "vertices": 50820,
+      "packets": 8416,
+      "clipped_packets": 104,
+      "animation_tracks": 847,
+      "duplicate_animation_writes": 0,
+      "cases": 16
+    },
+    "cases": [
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "CategorySelect_Background",
+        "scene": null,
+        "vertices": 3768,
+        "packets": 628,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "CategorySelect_Background",
+        "scene": "Main",
+        "vertices": 3768,
+        "packets": 628,
+        "clipped_packets": 0,
+        "animation_tracks": 140,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChallengeBrowser",
+        "scene": null,
+        "vertices": 4296,
+        "packets": 716,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChallengeBrowser",
+        "scene": "Main",
+        "vertices": 4296,
+        "packets": 716,
+        "clipped_packets": 0,
+        "animation_tracks": 146,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChallengeSelect_OLD",
+        "scene": null,
+        "vertices": 7578,
+        "packets": 1240,
+        "clipped_packets": 45,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChallengeSelect_OLD",
+        "scene": "Main",
+        "vertices": 7578,
+        "packets": 1240,
+        "clipped_packets": 45,
+        "animation_tracks": 139,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChapterSelect",
+        "scene": null,
+        "vertices": 720,
+        "packets": 120,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "ChapterSelect",
+        "scene": "Main",
+        "vertices": 720,
+        "packets": 120,
+        "clipped_packets": 0,
+        "animation_tracks": 38,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "MediaSelect",
+        "scene": null,
+        "vertices": 858,
+        "packets": 143,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "MediaSelect",
+        "scene": "mediaSelect",
+        "animation_tracks": 70,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "MissionBrowser",
+        "scene": null,
+        "vertices": 414,
+        "packets": 66,
+        "clipped_packets": 6,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "MissionBrowser",
+        "scene": "transIn",
+        "vertices": 429,
+        "packets": 67,
+        "clipped_packets": 7,
+        "animation_tracks": 56,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "name": "CategorySelect_Background",
+        "scene": null,
+        "vertices": 3834,
+        "packets": 639,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "name": "CategorySelect_Background",
+        "scene": "Main",
+        "vertices": 3834,
+        "packets": 639,
+        "clipped_packets": 0,
+        "animation_tracks": 120,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "name": "ItemBrowser",
+        "scene": null,
+        "vertices": 4362,
+        "packets": 727,
+        "clipped_packets": 0,
+        "animation_tracks": 0,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "name": "ItemBrowser",
+        "scene": "transIn",
+        "vertices": 4365,
+        "packets": 727,
+        "clipped_packets": 1,
+        "animation_tracks": 138,
+        "duplicate_animation_writes": 0,
+        "cases": 1
+      }
+    ]
+  },
+  "tracks": {
+    "scope": "independent raw 3D scene track and numerical envelope verification",
+    "csharpExecuted": false,
+    "packages": [
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "pages": 6,
+        "tracks": 972,
+        "keys": 1290,
+        "animated_tracks": 632,
+        "samples": 2916,
+        "frames": 42,
+        "scenes": 14
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "pages": 2,
+        "tracks": 522,
+        "keys": 646,
+        "animated_tracks": 384,
+        "samples": 1566,
+        "frames": 15,
+        "scenes": 5
+      }
+    ],
+    "totals": {
+      "pages": 8,
+      "tracks": 1494,
+      "keys": 1936,
+      "animated_tracks": 1016,
+      "samples": 4482,
+      "frames": 57,
+      "scenes": 19
+    }
+  },
+  "shaders": {
+    "scope": "independent source/stream SHA and FNV, local quad shader matrix+vertex hashes",
+    "sourcePackages": 2,
+    "streamHashes": 4,
+    "packetHashes": 7088,
+    "csharpExecuted": false,
+    "gpuExecuted": false
+  },
+  "shaderSources": [
+    {
+      "file": "SfxSprite(5).fchunk",
+      "sha": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651",
+      "rows": [
+        {
+          "stage": "pixel",
+          "offset": 33640,
+          "bytes": 712,
+          "fnv": "139B9A67",
+          "sha256": "92426d75c8d106196363a215540148631a24acf47b251758ee68200fb4a35ea9",
+          "effect": "be184b1a64000000"
+        },
+        {
+          "stage": "vertex",
+          "offset": 34376,
+          "bytes": 3204,
+          "fnv": "457596DD",
+          "sha256": "83b37204b7978a5aa66446aff49beee8eda1434b6fbe04cc1b54c49520c8ba32",
+          "effect": "be184b1a64000000"
+        }
+      ]
+    },
+    {
+      "file": "SfxMisc(5).fchunk",
+      "sha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+      "rows": [
+        {
+          "stage": "pixel",
+          "offset": 256360,
+          "bytes": 712,
+          "fnv": "139B9A67",
+          "sha256": "92426d75c8d106196363a215540148631a24acf47b251758ee68200fb4a35ea9",
+          "effect": "be184b1a64000000"
+        },
+        {
+          "stage": "vertex",
+          "offset": 257096,
+          "bytes": 3204,
+          "fnv": "457596DD",
+          "sha256": "83b37204b7978a5aa66446aff49beee8eda1434b6fbe04cc1b54c49520c8ba32",
+          "effect": "be184b1a64000000"
+        }
+      ]
+    }
+  ],
+  "chapterSelect": {
+    "objects": 73,
+    "tracks": 38,
+    "storedPackets": 120,
+    "sampledPackets": 120,
+    "verticesPerPose": 720,
+    "sample": "Main@40"
+  },
+  "productionBackendChanged": false,
+  "nativeCodeChanged": false,
+  "gamePackageChanged": false,
+  "evidence": [
+    {
+      "file": "evidence/managed-camera-clip-inputs.json",
+      "size": 5435577,
+      "sha256": "24cada6a5bf91dae92fbdcd6364e66fb02405b59d668aa6699ad95c45277c788"
+    },
+    {
+      "file": "evidence/managed-camera-clipping-independent.json",
+      "size": 4623,
+      "sha256": "486deb2b3b4649a24ad2ad6460809e615c255017f50cf8196acd796142389b46"
+    },
+    {
+      "file": "evidence/managed-camera-independent.json",
+      "size": 1061,
+      "sha256": "fa52d45c038a3d9d87797892819761aba9886fdda1035ace6b4bb3b395b7e2bf"
+    },
+    {
+      "file": "evidence/managed-camera-oracle.json",
+      "size": 10483904,
+      "sha256": "34a27eac68384a0320a0e335876f2159aa6004a99b853258c778241db6aa655b"
+    },
+    {
+      "file": "evidence/managed-camera-shader-independent.json",
+      "size": 214,
+      "sha256": "b463d09ed6afe12d06ce0494cfb16c89b42526fb9d85f8d4ccecdca06440ccea"
+    },
+    {
+      "file": "evidence/managed-camera-shader-oracle.json",
+      "size": 483986,
+      "sha256": "04dda5c551061666b3dc1d21f4ba68d46a183e7129871ca7a01131812086dd85"
+    },
+    {
+      "file": "evidence/managed-camera-tracks-independent.json",
+      "size": 691,
+      "sha256": "7be6bac8d2c6749490bf537d6954c988d242c67a419fe61488ca5027482fd4f8"
+    },
+    {
+      "file": "evidence/managed-camera-tracks.json",
+      "size": 423303,
+      "sha256": "814c6cd9c5f270e33b4de52e11fd36297146210c39be6e26d7f4ed85c32cf423"
+    }
+  ]
+}

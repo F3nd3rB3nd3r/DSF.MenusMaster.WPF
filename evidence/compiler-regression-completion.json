@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "name": "Stage 225 existing journal replay",
+      "pass": true,
+      "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+    },
+    {
+      "name": "C# position compiler oracle unchanged",
+      "pass": true,
+      "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+    },
+    {
+      "name": "Tampered journal rejection",
+      "pass": true
+    },
+    {
+      "name": "Untrusted source rejection",
+      "pass": true
+    },
+    {
+      "name": "Invalid destination rejection",
+      "pass": true
+    }
+  ]
+}

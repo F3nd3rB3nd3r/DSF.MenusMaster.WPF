@@ -1,0 +1,29 @@
+﻿studio_concept,record_class_or_container,AD_field_path,WPF_reference,evidence_and_limit
+Project / page list,CMenu,+0x1B0 count; +0x1B4 page refs,Core/Package.cs,AD source
+Page object collection,page,+0xAC object container; container +0x14 lookup; lookup +0x08 array,Core/Package.cs,AD source
+Object name,CObject*,+0x04 name reference,Core/Package.cs,AD source and fixture
+Object hierarchy,CObject*,+0x10 owner page; +0x3C parent,Core/Package.cs,AD source and fixture
+Object position X/Y,CObjectText / Sprite / Mesh2D / Empty2D,+0x7C -> CMatrix2D +0x1C/+0x20; +0x24 flags,Core/BasePositionCompiler.cs,"AD source and fixture; normalized values, not Studio pixels"
+Object scale X/Y,2D object,+0x94 -> CSizeBase2D<1> +0x04/+0x08,Core/Package.cs; Core/LayoutPropagationCompiler.cs,AD source and fixture
+Object anchor X/Y,2D object,+0x80 -> CMatrix2D +0x1C/+0x20,Core/TransformAuthoringCompiler.cs,"AD source, bounded private profile"
+Object rotation,2D object,+0x98 float radians; channel 25,Core/TransformAuthoringCompiler.cs,AD source and fixture
+Width/height,CObjectSprite / CObjectMesh2D / CObjectText,+0xC0 for sprite/mesh; +0xD0 for text -> CSizeBase2D<0> +0x04/+0x08,Core/Package.cs,AD source; authoring-pixel conversion not verified
+Resource assignment,CObjectSprite / CObjectText / CObjectMesh2D,+0xBC -> IResNode; node +0x1C -> typed resource,Core/Package.cs; Core/ResourceForkCompiler.cs,AD source and fixture
+Sprite texture and UV,CResSprite,+0x2C image node; +0x30 eight float UV values; image resource +0x10 UID ref,Core/PrivateSpriteAppearanceCompiler.cs; Core/Package.cs,"AD source, bounded private profile"
+Text resource buffer,CResText,+0x2C encoding; +0x30 capacity; +0x34 string reference,Core/Package.cs,AD source and fixture
+Language variants,loc.sp,"SLRR/SLRH/SLRC/SLRS; ID-to-string lookup, external package",Core/LocalizationPackageCompiler.cs,AD source; Studio CSV not same format
+3D zone camera,CObjectZone3D,+0xE8 -> CObjectCamera,Core/RenderCamera.cs,"AD source, bounded camera profile"
+3D camera fields,CObjectCamera,+0x98 five floats; +0xAC projection,Core/RenderCamera.cs,AD source; individual projection semantics not inferred here
+Scene group,page,+0xC4 -> group; group +0x08 page owner; +0x0C first scene,Core/RenderScenes.cs,AD source and fixture
+Named scene,scene,+0x28 next; +0x3C packed count; +0x40 members; +0x4C/+0x50 first/last frame,Core/RenderScenes.cs,AD source and fixture
+Scene object,scene member,+0x04 object; +0x08 first track; +0x0C next,Core/RenderScenes.cs,AD source and fixture
+Channel track,24-byte record,+0x04 animator; +0x08 static value; +0x0C channel ID; +0x10 format; +0x14 next,Core/RenderScenes.cs,AD source and fixture
+Float curve,CChannelAnimatorSingleValue,animator +0x14 holder; holder +0x0C envelope; envelope +0x04 first key; +0x08 last; +0x0C count; +0x10/+0x14 pre/post,Core/RenderScenes.cs,AD source; sampling not native authenticated
+Float key,CKeyFloat (44 bytes),+0x04 next; +0x08 prev; +0x0C frame; +0x14 shape; +0x18 value; +0x1C four floats,Core/RenderScenes.cs; Core/WorkspaceAnimation.cs,AD source; historical TCB label confirms UI term only
+Native page button,CbuttonPage (212 bytes),+0x0C visual; +0x10 event list; +0xBC index; +0xC0 button list; +0xC4 destination; +0xC8 metadata,Core/DirectNavigationCompiler.cs; Core/RegisteredNavigationCompiler.cs,AD source and fixture; older fixture length mismatch
+Button command event,CbuttonParamCommand (24 bytes),+0x04 family; +0x08 subtype; +0x0C button; +0x10 next; +0x14 command owner,Core/ManagedActionCatalog.cs,AD source and fixture
+Page-local action group,page,+0xB0 action group; menu +0x22C global action group,Core/ManagedActionCatalog.cs,AD source
+Shared variables,CMenu,+0x64 count; +0x68 values; +0x6C declarations (20 bytes each),Core/NamedVariableCompiler.cs,AD source; bounded authoring
+Saved/reset values,page,+0x11C reset registry; object and channel linked records,Core/TransformAuthoringCompiler.cs; Core/LayoutPropagationCompiler.cs,"AD source, bounded profiles; not identical to scene tracks"
+Material technique,MACO/MARC/MARH/MARP,method hash + effect UID + typed properties; historical XML names,Core/GuiCompiledBase.cs; Core/RenderMaterials.cs,Historical differential; retail effect behavior differs
+Serialization plumbing,SDFD,SDF4 header + payload + relocation slots + class slots + names + tail,Core/Package.cs; Core/DirectNavigationCompiler.cs,AD source and fixture; regenerated metadata is not a user-authored object

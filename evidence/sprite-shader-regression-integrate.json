@@ -1,0 +1,113 @@
+{
+  "platform": "linux",
+  "windowsGpuTested": false,
+  "csharpExecuted": false,
+  "cases": [
+    {
+      "name": "Captured 3D pair exact source, resource identity and stream hashes",
+      "pass": true,
+      "rows": [
+        {
+          "stage": "pixel",
+          "offset": 33640,
+          "bytes": 712,
+          "fnv": "139B9A67",
+          "sha256": "92426d75c8d106196363a215540148631a24acf47b251758ee68200fb4a35ea9",
+          "effect": "be184b1a64000000"
+        },
+        {
+          "stage": "vertex",
+          "offset": 34376,
+          "bytes": 3204,
+          "fnv": "457596DD",
+          "sha256": "83b37204b7978a5aa66446aff49beee8eda1434b6fbe04cc1b54c49520c8ba32",
+          "effect": "be184b1a64000000"
+        }
+      ]
+    },
+    {
+      "name": "Local vertex slot, matrix transposition, pixel offset and invalid input guards",
+      "pass": true
+    },
+    {
+      "name": "Screenshot omissions resolved without adding artwork",
+      "pass": true,
+      "vertices": 6789,
+      "draws": 891,
+      "nonDrawn": {
+        "unbound resource / zero stored size": 50,
+        "transparent constrained rectangle": 5
+      },
+      "skipped": {},
+      "interactionBounds": 5
+    },
+    {
+      "name": "ChallengeBrowser original shader candidate packet parity",
+      "pass": true,
+      "candidates": 568,
+      "draws": 891,
+      "vertices": 6789
+    },
+    {
+      "name": "Camera shader candidates CategorySelect_Background",
+      "pass": true,
+      "candidates": 568,
+      "draws": 628,
+      "vertices": 3768
+    },
+    {
+      "name": "Camera shader candidates MediaSelect",
+      "pass": true,
+      "candidates": 89,
+      "draws": 212,
+      "vertices": 2385
+    },
+    {
+      "name": "Camera shader candidates ChapterSelect",
+      "pass": true,
+      "candidates": 112,
+      "draws": 320,
+      "vertices": 2454
+    },
+    {
+      "name": "Camera shader candidates ChallengeSelect_OLD",
+      "pass": true,
+      "candidates": 1032,
+      "draws": 1294,
+      "vertices": 8262
+    },
+    {
+      "name": "Coordinated challenge fixture with captured shader candidates",
+      "pass": true,
+      "dynamic": {
+        "count": 3,
+        "index": 1,
+        "art": 2,
+        "substituted": 0,
+        "missingPlaceholder": [
+          3
+        ],
+        "windowStart": 0,
+        "windowCount": 3,
+        "textResources": 6,
+        "panels": 27,
+        "omittedPanelFormats": [],
+        "selectedItemState": 4,
+        "actionSteps": 158,
+        "visibilityWrites": 6,
+        "frame": 14.736842155456543,
+        "internalTitles": 3,
+        "scope": "explicit offline fixture; preview only"
+      },
+      "candidates": 54
+    },
+    {
+      "name": "Authenticated dependency discovery and ambiguity handling",
+      "pass": true
+    },
+    {
+      "name": "Source files unchanged",
+      "pass": true
+    }
+  ]
+}

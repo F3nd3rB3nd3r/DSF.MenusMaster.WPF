@@ -1,0 +1,385 @@
+{
+  "baseline": "DSF_MenusMaster_WPF_Managed_Journal_Update.zip",
+  "scope": "retail PC",
+  "csharpCompiled": false,
+  "csharpExecuted": false,
+  "nativeValidated": false,
+  "referenceRegression": {
+    "cases": [
+      {
+        "name": "Stage 225 existing journal replay",
+        "pass": true,
+        "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+      },
+      {
+        "name": "C# position compiler oracle unchanged",
+        "pass": true,
+        "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+      },
+      {
+        "name": "Tampered journal rejection",
+        "pass": true
+      },
+      {
+        "name": "Untrusted source rejection",
+        "pass": true
+      },
+      {
+        "name": "Invalid destination rejection",
+        "pass": true
+      }
+    ]
+  },
+  "referenceDeletion": {
+    "pass": true,
+    "sha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+    "report": {
+      "op": "delete",
+      "source": "Spr.Stage225_Combined",
+      "name": null,
+      "page": "BonusContent",
+      "sourceSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+      "sourceBytes": 29376512,
+      "outputBytes": 29376512,
+      "newOffset": null,
+      "uid": null,
+      "classes": -13,
+      "relocations": -40,
+      "payloadGrowth": 896,
+      "changedOriginalWords": 16,
+      "retiredRelocations": 78,
+      "pages": 92,
+      "resource": null,
+      "nativeValidated": false
+    },
+    "csharpExecuted": false
+  },
+  "referenceExtra": {
+    "cases": [
+      {
+        "name": "Private static position and scale scene propagation",
+        "file": "GUI_FrontEnd(10).fchunk",
+        "journal": {
+          "format": "DSF-MM-PC-225",
+          "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "originalBytes": 29372416,
+          "steps": [
+            {
+              "step": {
+                "layout": [
+                  [
+                    "20029472:5741280:4700124",
+                    {
+                      "sdf": 20029472,
+                      "page": 5741280,
+                      "object": 4700124,
+                      "name": "scrollArrowTop",
+                      "position": [
+                        0.4429120123386383,
+                        0.22614499926567078
+                      ],
+                      "scale": [
+                        0.7699999809265137,
+                        0.7699999809265137
+                      ],
+                      "scene185": true
+                    }
+                  ]
+                ]
+              },
+              "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+              "outputSha": "b2ee73354d03243c72a866d6de63741acdb8bd5612b2c0bcc78a73145eb97a35",
+              "outputBytes": 29372416
+            }
+          ]
+        },
+        "report": {
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "b2ee73354d03243c72a866d6de63741acdb8bd5612b2c0bcc78a73145eb97a35",
+          "inputBytes": 29372416,
+          "outputBytes": 29372416,
+          "layout": 6,
+          "logic": 0,
+          "navigation": 0,
+          "reset": 0,
+          "keyframes": 0,
+          "structural": null,
+          "offlineButtonProof": false,
+          "nativeValidated": false
+        },
+        "writes": [
+          {
+            "offset": 20488376,
+            "before": 1060320051,
+            "after": 1061494456
+          },
+          {
+            "offset": 20488380,
+            "before": 1060320051,
+            "after": 1061494456
+          },
+          {
+            "offset": 21836428,
+            "before": 1054277301,
+            "after": 1055049053
+          },
+          {
+            "offset": 21836432,
+            "before": 1048115969,
+            "after": 1046975118
+          },
+          {
+            "offset": 26283132,
+            "before": 1060320051,
+            "after": 1061494456
+          },
+          {
+            "offset": 26283136,
+            "before": 1060320051,
+            "after": 1061494456
+          }
+        ]
+      },
+      {
+        "name": "Sprite clone with compatible alternate resource",
+        "file": "GUI_FrontEnd(10).fchunk",
+        "journal": {
+          "format": "DSF-MM-PC-225",
+          "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "originalBytes": 29372416,
+          "steps": [
+            {
+              "step": {
+                "structural": {
+                  "pid": {
+                    "sdf": 20029472,
+                    "page": 5742228
+                  },
+                  "object": 4868688,
+                  "name": "Spr.thumbnail_sprite_large_4",
+                  "options": {
+                    "op": "clone",
+                    "name": "Spr.ManagedResourceClone",
+                    "x": 0.21,
+                    "y": 0.32,
+                    "resource": 6802884
+                  }
+                }
+              },
+              "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+              "outputSha": "2abab6c9cc71879f1dbee95734a78b014634d9b01b04c90c982fa2fdafab078e",
+              "outputBytes": 29376512
+            }
+          ]
+        },
+        "report": {
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "2abab6c9cc71879f1dbee95734a78b014634d9b01b04c90c982fa2fdafab078e",
+          "inputBytes": 29372416,
+          "outputBytes": 29376512,
+          "layout": 0,
+          "logic": 0,
+          "navigation": 0,
+          "reset": 0,
+          "keyframes": 0,
+          "structural": {
+            "op": "clone",
+            "source": "Spr.thumbnail_sprite_large_4",
+            "name": "Spr.ManagedResourceClone",
+            "page": "BonusContent",
+            "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "sourceBytes": 29372416,
+            "outputBytes": 29376512,
+            "newOffset": 6913124,
+            "uid": 4464,
+            "classes": 13,
+            "relocations": 40,
+            "payloadGrowth": 1588,
+            "changedOriginalWords": 16,
+            "retiredRelocations": 38,
+            "pages": 92,
+            "resource": {
+              "node": 6802884,
+              "object": "Spr.thumbnail_sprite_large_5",
+              "page": "BonusContent",
+              "texture": "10125ae11cd2e829"
+            },
+            "nativeValidated": false
+          },
+          "offlineButtonProof": false,
+          "nativeValidated": false
+        },
+        "writes": []
+      }
+    ],
+    "csharpExecuted": false
+  },
+  "independent": {
+    "historicalTransactions": [
+      {
+        "sha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+        "bytes": 29376512,
+        "fixedWrites": 4,
+        "newObject": 6913124
+      },
+      {
+        "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+        "bytes": 29376512,
+        "fixedWrites": 4,
+        "newObject": null
+      }
+    ],
+    "delete": {
+      "sha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+      "bytes": 29376512,
+      "relocationDelta": -40,
+      "classDelta": -13
+    },
+    "csharpExecuted": false,
+    "nativeValidated": false,
+    "journal": {
+      "format": "DSF-MM-PC-225",
+      "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "originalBytes": 29372416,
+      "steps": [
+        {
+          "step": {
+            "layout": [
+              [
+                "20029472:5720740:5423272",
+                {
+                  "sdf": 20029472,
+                  "page": 5720740,
+                  "object": 5423272,
+                  "name": "Text.MainMenu_StoryMode",
+                  "position": [
+                    0.4600070118904114,
+                    0.3976849913597107
+                  ],
+                  "scene185": true
+                }
+              ]
+            ],
+            "logic": [
+              [
+                "20029472:5720740:event:6493960:0x18d884",
+                {
+                  "sdf": 20029472,
+                  "page": 5720740,
+                  "record": "event:6493960:0x18d884",
+                  "values": {
+                    "1": 646248
+                  }
+                }
+              ]
+            ],
+            "navigation": [
+              [
+                "20029472:5720740:6416036",
+                {
+                  "sdf": 20029472,
+                  "page": 5720740,
+                  "button": 6416036,
+                  "destination": 5737804
+                }
+              ]
+            ],
+            "structural": {
+              "pid": {
+                "sdf": 20029472,
+                "page": 5742228
+              },
+              "object": 4880448,
+              "name": "Spr.thumbnail_sprite_large_1",
+              "options": {
+                "op": "clone",
+                "name": "Spr.Stage225_Combined",
+                "x": 0.25,
+                "y": 0.3
+              }
+            }
+          },
+          "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+          "outputSha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+          "outputBytes": 29376512
+        },
+        {
+          "step": {
+            "layout": [
+              [
+                "20029472:5742228:6913124",
+                {
+                  "sdf": 20029472,
+                  "page": 5742228,
+                  "object": 6913124,
+                  "name": "Spr.Stage225_Combined",
+                  "position": [
+                    0.4000000059604645,
+                    0.44999998807907104
+                  ],
+                  "scene185": true
+                }
+              ]
+            ],
+            "logic": [],
+            "navigation": [],
+            "structural": null
+          },
+          "inputSha": "f40853b05392ed956e94fa6b1f3a4f9ad50880a6cbac3ca4f3fce9a4a7bbe55f",
+          "outputSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+          "outputBytes": 29376512
+        },
+        {
+          "step": {
+            "layout": [],
+            "logic": [],
+            "navigation": [],
+            "structural": {
+              "pid": {
+                "sdf": 20029472,
+                "page": 5742228
+              },
+              "object": 6913124,
+              "name": "Spr.Stage225_Combined",
+              "options": {
+                "op": "delete"
+              }
+            }
+          },
+          "inputSha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a",
+          "outputSha": "5abf75cd58125601deec2d198cdbd7130ee28ce68265a499c379a8d479e419f3",
+          "outputBytes": 29376512
+        }
+      ]
+    },
+    "extraCases": [
+      {
+        "name": "Private static position and scale scene propagation",
+        "sha": "b2ee73354d03243c72a866d6de63741acdb8bd5612b2c0bcc78a73145eb97a35",
+        "bytes": 29372416
+      },
+      {
+        "name": "Sprite clone with compatible alternate resource",
+        "sha": "2abab6c9cc71879f1dbee95734a78b014634d9b01b04c90c982fa2fdafab078e",
+        "bytes": 29376512
+      }
+    ]
+  },
+  "sourceContract": {
+    "pass": true,
+    "namedControls": 73,
+    "eventHandlers": 61
+  },
+  "managedTestsAuthored": {
+    "positive": 4,
+    "negative": 3
+  },
+  "executedCounts": {
+    "referenceRegressions": 5,
+    "referenceDeletion": 1,
+    "referenceExtra": 2,
+    "independentHashChecks": 5,
+    "sourceContract": 1
+  },
+  "notes": "No managed build/runtime, GPU or full historical renderer suite executed. Reference/Python tests overlap by design."
+}

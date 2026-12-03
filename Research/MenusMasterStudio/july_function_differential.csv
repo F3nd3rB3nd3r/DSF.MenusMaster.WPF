@@ -1,0 +1,203 @@
+﻿revision,name,payloads,variants,group,min_args,max_args,special_indices,call_tokens,observed_arg_counts,wpf_min,wpf_max,status
+0xAB,Abs,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ArcCos,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ArcSin,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ArcTan,4,1,Internal,2,2,,0,,2,2,match
+0xAB,ButtonEnable,4,1,Internal,5,6,3,109,6,5,6,match
+0xAB,ButtonGetAnimationIndex,4,1,Internal,5,6,3,3,5,5,6,match
+0xAB,ButtonGetObject,4,1,Internal,5,5,3,23,5,5,5,match
+0xAB,ButtonGray,4,1,Internal,5,6,3,0,,5,6,match
+0xAB,ButtonIsEnabled,4,1,Internal,4,4,2,0,,4,4,match
+0xAB,ButtonIsGray,4,1,Internal,4,4,2,0,,4,4,match
+0xAB,ButtonSelect,4,1,Internal,5,9,3,80,5 6 8 9,5,9,match
+0xAB,ButtonSetAnimationIndex,4,1,Internal,6,9,3,9,6 9,6,9,match
+0xAB,ButtonSetCarouselRange,4,1,Internal,7,7,3,4,7,7,7,match
+0xAB,ChangePage,4,1,Internal,2,6,1 2,19,2 5,2,6,match
+0xAB,Constant_EOF,4,1,DRIVER NG Script Plugin,0,0,,0,,,,retail_bounds_unspecified
+0xAB,Constant_PI,4,1,DRIVER NG Script Plugin,0,0,,0,,,,retail_bounds_unspecified
+0xAB,ContextGetAction,4,1,Internal,0,0,,0,,0,0,match
+0xAB,ContextGetButton,4,1,Internal,0,0,,21,0,0,0,match
+0xAB,ContextGetButtonList,4,1,Internal,0,0,,0,,0,0,match
+0xAB,ContextGetButtonParamAction,4,1,Internal,0,0,,0,,0,0,match
+0xAB,ContextGetButtonParamDirection,4,1,Internal,0,0,,30,0,0,0,match
+0xAB,ContextGetButtonParamType,4,1,Internal,0,0,,0,,0,0,match
+0xAB,ContextGetPage,4,1,Internal,0,0,,3,0,0,0,match
+0xAB,ContextGetParameterChar,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ContextGetParameterFloat,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ContextGetParameterInteger,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ContextGetParameterString,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ContextGetScene,4,1,Internal,0,0,,0,,0,0,match
+0xAB,ContextInitializingButton,4,1,Internal,0,0,,0,,0,0,match
+0xAB,Cos,4,1,Internal,1,1,,0,,1,1,match
+0xAB,DoAction,4,1,Internal,2,127,1 2,768,2 4 5 6,2,127,match
+0xAB,EditTextObject,4,1,Internal,2,7,3 6,0,,2,7,match
+0xAB,EnableButtonListNext,4,1,Internal,5,5,1,12,5,5,5,match
+0xAB,EnableButtonListPrevious,4,1,Internal,5,5,1,8,5,5,5,match
+0xAB,EnableObjectHierarchy,4,1,Internal,3,4,1 3,0,,3,4,match
+0xAB,EndMenu,4,1,Internal,0,1,,0,,0,1,match
+0xAB,Floor,4,1,Internal,1,1,,0,,1,1,match
+0xAB,ForgetLastSelection,4,1,Internal,4,4,1,0,,4,4,match
+0xAB,GetActionParamChar,4,1,Internal,1,1,,0,,1,1,match
+0xAB,GetActionParamFloat,4,1,Internal,1,1,,0,,1,1,match
+0xAB,GetActionParamInteger,4,1,Internal,1,1,,4,1,1,1,match
+0xAB,GetActionParamString,4,1,Internal,1,1,,9,1,1,1,match
+0xAB,GetCurBackgroundPage,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetCurFrontPage,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetCurPage,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetCurrentButtonIndex,4,1,Internal,3,3,0,33,3,3,3,match
+0xAB,GetDataListChar,4,1,Internal,2,3,0 2,0,,2,3,match
+0xAB,GetDataListFloat,4,1,Internal,2,3,0 2,0,,2,3,match
+0xAB,GetDataListInt,4,1,Internal,2,3,0 2,14,2,2,3,match
+0xAB,GetDataListItem,4,1,Internal,2,3,0 2,86,2 3,2,3,match
+0xAB,GetDataListSize,4,1,Internal,1,2,0 1,23,1,1,2,match
+0xAB,GetDataListString,4,1,Internal,2,3,0 2,14,2 3,2,3,match
+0xAB,GetDeltaTime,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetDisplayHeight,4,1,Internal,0,0,,0,,,,retail_bounds_unspecified
+0xAB,GetDisplayWidth,4,1,Internal,0,0,,0,,,,retail_bounds_unspecified
+0xAB,GetHandlesCounter,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetHostPage,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetLastSelection,4,1,Internal,3,3,0,0,,3,3,match
+0xAB,GetMouseKey,4,1,Internal,0,1,,0,,0,1,match
+0xAB,GetMouseX,4,1,Internal,0,1,,0,,0,1,match
+0xAB,GetMouseY,4,1,Internal,0,1,,0,,0,1,match
+0xAB,GetObjectBoundingBoxHeight,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectBoundingBoxWidth,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectChannel,4,1,Internal,2,2,0 1,192,2,2,2,match
+0xAB,GetObjectNativeDepth,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectNativeHeight,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectNativeWidth,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectRenderedDepth,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectRenderedHeight,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectRenderedWidth,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectResource,4,1,Internal,1,2,0,1,1,1,2,match
+0xAB,GetObjectTextResource,4,1,Internal,2,2,1,2,2,2,2,match
+0xAB,GetObjectWorldX,4,1,Internal,1,2,0 1,3,1,1,2,match
+0xAB,GetObjectWorldXCB,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectWorldY,4,1,Internal,1,2,0 1,3,1,1,2,match
+0xAB,GetObjectWorldYCB,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectWorldZ,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetObjectWorldZCB,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetProjectionZ,4,1,DRIVER NG Script Plugin,2,3,,0,,,,retail_bounds_unspecified
+0xAB,GetResourceType,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GetSoundFrequency,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GetSoundPan,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GetSoundVolume,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GetSubResource,4,1,Internal,1,2,0,0,,1,2,match
+0xAB,GetSubResourceType,4,1,Internal,1,2,0,0,,1,2,match
+0xAB,GetSystemDate,4,1,DRIVER NG Script Plugin,1,1,,0,,,,retail_bounds_unspecified
+0xAB,GetSystemTime,4,1,DRIVER NG Script Plugin,1,1,,0,,,,retail_bounds_unspecified
+0xAB,GetTextObjectCursorPos,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,GetTextResource,4,1,Internal,2,2,1,31,2,2,2,match
+0xAB,GetTime,4,1,Internal,0,0,,0,,0,0,match
+0xAB,GetVariableArrayValue,4,1,Internal,2,2,,0,,2,2,match
+0xAB,GetVariableValue,4,1,Internal,1,1,,26,1,1,1,match
+0xAB,GetVideoDuration,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GetVideoPosRatio,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,GoBackPage,4,1,Internal,0,4,,49,3,0,4,match
+0xAB,If,4,1,Internal,3,3,,0,,3,3,match
+0xAB,InitButtonZone,4,1,Internal,4,6,1,1,5,4,6,match
+0xAB,InitButtonZoneOfPage,4,1,Internal,0,0,,0,,0,0,match
+0xAB,IsCurBackgroundPageSomethingToDo,4,1,Internal,0,2,,0,,0,2,match
+0xAB,IsCurFrontPageSomethingToDo,4,1,Internal,0,2,,0,,0,2,match
+0xAB,IsCurPageSomethingToDo,4,1,Internal,0,2,,0,,0,2,match
+0xAB,IsDataListChar,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,IsDataListFloat,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,IsDataListInteger,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,IsDataListText,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,IsInputConnected,4,1,Internal,1,1,,0,,1,1,match
+0xAB,IsObjectVisible,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,IsSwiping,4,1,Internal,1,3,0,0,,1,3,match
+0xAB,IsVideoPaused,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,IsVideoPlaying,4,1,Internal,1,1,0,0,,1,1,match
+0xAB,KeyBackSpace,4,1,Internal,1,2,,0,,1,2,match
+0xAB,KeyPress,4,1,Internal,2,3,,0,,2,3,match
+0xAB,KeyValidate,4,1,Internal,1,2,,0,,1,2,match
+0xAB,LoadVideo,4,1,Internal,3,3,1,0,,3,3,match
+0xAB,Log,4,1,Internal,1,1,,0,,1,1,match
+0xAB,Max,4,1,Internal,2,2,,0,,2,2,match
+0xAB,Min,4,1,Internal,2,2,,0,,2,2,match
+0xAB,MoveObjectToMouse,4,1,DRIVER NG Script Plugin,2,2,,0,,,,retail_bounds_unspecified
+0xAB,MoveTextObjectCursor,4,1,Internal,2,3,0 1,0,,2,3,match
+0xAB,PauseSnd,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PauseSound,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PauseVideo,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PlayCamera,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PlayMenuScene,4,1,Internal,2,7,1 2,117,2 3 4 6 7,2,7,match
+0xAB,PlaySnd,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PlaySound,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,PlaySoundEvent,4,1,DRIVER NG Script Plugin,2,2,,315,2,,,retail_bounds_unspecified
+0xAB,PlayVideo,4,1,Internal,2,4,1 2,0,,2,4,match
+0xAB,Rand,4,1,Internal,1,1,,0,,1,1,match
+0xAB,SceneGetCurrentFirstFrame,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetCurrentFrame,4,1,Internal,1,2,0 1,12,1,1,2,match
+0xAB,SceneGetCurrentLastFrame,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetCurrentSpeed,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetCurrentWay,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetDefaultFirstFrame,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetDefaultLastFrame,4,1,Internal,1,2,0 1,8,1,1,2,match
+0xAB,SceneGetDefaultSpeed,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGetStatus,4,1,Internal,1,2,0 1,0,,1,2,match
+0xAB,SceneGoTo,4,1,Internal,3,4,1 3,0,,3,4,match
+0xAB,ScenePause,4,1,Internal,2,4,1 3,0,,2,4,match
+0xAB,SceneSetSpeed,4,1,Internal,1,4,1 3,0,,1,4,match
+0xAB,SceneStart,4,1,Internal,2,8,1 7,3,2,2,8,match
+0xAB,SceneStop,4,1,Internal,2,3,1 2,19,2,2,3,match
+0xAB,ScrollTextObject,4,1,DRIVER NG Script Plugin,5,7,1 2 3 4 5 6,1,7,,,retail_bounds_unspecified
+0xAB,SearchCharInDataList,4,1,Internal,2,3,0 2,0,,2,3,match
+0xAB,SearchFloatInDataList,4,1,Internal,2,3,0 2,0,,2,3,match
+0xAB,SearchIntegerInDataList,4,1,Internal,2,3,0 2,0,,2,3,match
+0xAB,SearchStringInDataList,4,1,Internal,2,5,0 4,0,,2,5,match
+0xAB,SetCurBackgroundPage,4,1,Internal,2,4,1 2,0,,2,4,match
+0xAB,SetCurButtonList,4,1,Internal,4,4,3,0,,4,5,different
+0xAB,SetCurFrontPage,4,1,Internal,2,4,1 2,0,,2,4,match
+0xAB,SetDataListItem,4,1,Internal,3,4,0 3,4,3,3,4,match
+0xAB,SetDefaultPage,4,1,Internal,1,2,0,0,,1,2,match
+0xAB,SetObjectARGB,4,1,DRIVER NG Script Plugin,6,7,1 6,0,,,,retail_bounds_unspecified
+0xAB,SetObjectResource,4,1,Internal,3,4,1 2,412,3,3,4,match
+0xAB,SetObjectVisible,4,1,Internal,2,4,1,665,3 4,2,4,match
+0xAB,SetSoundFrequency,4,1,Internal,2,2,0,0,,2,2,match
+0xAB,SetSoundPan,4,1,Internal,2,2,0,0,,2,2,match
+0xAB,SetSoundVolume,4,1,Internal,2,2,0,0,,2,2,match
+0xAB,SetSubResource,4,1,Internal,2,3,0 1,0,,2,3,match
+0xAB,SetVariableArrayValue,4,1,Internal,3,4,,0,,3,4,match
+0xAB,SetVariableValue,4,1,Internal,2,2,,199,2,2,2,match
+0xAB,SetVideoPosRatio,4,1,Internal,2,2,0,0,,2,2,match
+0xAB,ShowObject,4,1,Internal,2,4,1 3,0,,2,4,match
+0xAB,Sin,4,1,Internal,1,1,,0,,1,1,match
+0xAB,Sprintf,4,1,Internal,2,127,,0,,2,127,match
+0xAB,Sqrt,4,1,Internal,1,1,,0,,1,1,match
+0xAB,StartSwiping,4,1,Internal,5,6,1,0,,5,6,match
+0xAB,StopCamera,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,StopMenuScene,4,1,Internal,2,3,1 2,24,2 3,2,3,match
+0xAB,StopSnd,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,StopSound,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,StopSwiping,4,1,Internal,4,5,1,0,,4,5,match
+0xAB,StopVideo,4,1,Internal,2,3,1 2,0,,2,3,match
+0xAB,StrBS,4,1,Internal,1,2,,0,,1,2,match
+0xAB,StrCat,4,1,Internal,2,2,,0,,2,2,match
+0xAB,StrClr,4,1,Internal,2,2,,0,,2,2,match
+0xAB,StrCompare,4,1,Internal,2,4,,16,2 3,2,4,match
+0xAB,StrCpy,4,1,Internal,2,5,,0,,2,5,match
+0xAB,StrCpyPart,4,1,Internal,2,3,,0,,2,3,match
+0xAB,StrGetAt,4,1,Internal,2,2,,0,,2,2,match
+0xAB,StrLen,4,1,Internal,1,1,,2,1,1,1,match
+0xAB,StrLower,4,1,Internal,1,1,,0,,1,1,match
+0xAB,StrReplace,4,1,Internal,3,3,,0,,3,3,match
+0xAB,StrSetAt,4,1,Internal,3,3,,0,,3,3,match
+0xAB,StrSup,4,1,Internal,1,2,,0,,1,2,match
+0xAB,StrToFloat,4,1,Internal,1,1,,0,,1,1,match
+0xAB,StrToInteger,4,1,Internal,1,2,,0,,1,2,match
+0xAB,StrTrimLeft,4,1,Internal,1,1,,0,,1,1,match
+0xAB,StrTrimRight,4,1,Internal,1,1,,0,,1,1,match
+0xAB,StrUpper,4,1,Internal,1,1,,0,,1,1,match
+0xAB,TakeCameraPicture,4,1,Internal,2,3,1,0,,2,3,match
+0xAB,Tan,4,1,Internal,1,1,,0,,1,1,match
+0xAB,TypeOf,4,1,DRIVER NG Script Plugin,1,1,,0,,,,retail_bounds_unspecified
+0xAB,UnstackPageUntil,4,1,Internal,2,5,1 2,0,,2,5,match
+0xAB,UpdateObjectChannel,4,1,Internal,3,3,0 1,1187,3,3,3,match
+0xAB,UpdateObjectChannelEx,4,1,Internal,4,4,0 1 2,0,,4,4,match
+0xAB,UpdateObjectTextResource,4,1,Internal,3,3,1,4,3,3,3,match
+0xAB,UpdateScrollPosition,4,1,DRIVER NG Script Plugin,4,4,0 1 2 3,1,4,,,retail_bounds_unspecified
+0xAB,UpdateStringVariable,4,1,Internal,2,127,,131,2 3 4 6,2,127,match
+0xAB,UpdateTextResource,4,1,Internal,3,3,1,284,3,3,3,match
+0xAB,UserMessage,4,1,Internal,4,127,,36,4 5 6,4,127,match

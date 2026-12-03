@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "name": "Proof project matches previous detached proof hash",
+      "pass": true,
+      "sha": "3270c869617501ca93c9d7244b09141b833749bc045b56e76d8d7f81c942df70"
+    },
+    {
+      "name": "Combined cloned-button move, label and destination edit",
+      "pass": true,
+      "sha": "50bb64c45f4ef3767be1cd38bbc816f69838fb0f796d72181bd6d8bbff867c4b",
+      "reset": 2,
+      "position": [
+        0.46,
+        0.78
+      ],
+      "label": "CUSTOM AUDIO OPTIONS"
+    },
+    {
+      "name": "Original Settings identity and label preserved",
+      "pass": true
+    },
+    {
+      "name": "Rebuilt start trace includes cloned scene stop",
+      "pass": true,
+      "calls": 43
+    },
+    {
+      "name": "Two-transaction journal replay byte-identical",
+      "pass": true
+    },
+    {
+      "name": "Reject proof disguised as ordinary project",
+      "pass": true
+    },
+    {
+      "name": "Reject unverified modified input",
+      "pass": true
+    },
+    {
+      "name": "Reject tampered experimental journal",
+      "pass": true
+    }
+  ],
+  "nativeValidated": false
+}

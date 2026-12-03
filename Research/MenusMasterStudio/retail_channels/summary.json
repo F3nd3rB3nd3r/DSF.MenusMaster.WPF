@@ -1,0 +1,38 @@
+{
+  "unique_sdf_binary_hashes": 11,
+  "payloads": 11,
+  "files": 5,
+  "standard": 229,
+  "extended": 265,
+  "groups": 63,
+  "descriptor_occurrences": 6138,
+  "unique_catalog_ids": 494,
+  "metadata_conflicts": [],
+  "missing_in_some_payload": [],
+  "standard_historical_name_matches": 216,
+  "standard_ad_additions": 13,
+  "tracks": 61515,
+  "matched": 61515,
+  "observed_ids": 80,
+  "observed_standard_ids": 80,
+  "observed_extended_ids": 0,
+  "type_exceptions": 0,
+  "static_tracks": 15087,
+  "groups_unresolved_standard": 11,
+  "skipped": [
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sha256": "8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7",
+      "sdf": "0x685020",
+      "version": 171,
+      "reason": "not AD"
+    },
+    {
+      "file": "GUI_SplitScreen(4).fchunk",
+      "sha256": "8f7c133493e8e4cadd53fdd063a70a5ef42d090816114f34d6b7db9e1fa07cb7",
+      "sdf": "0xBDB020",
+      "version": 171,
+      "reason": "not AD"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "independent raw 3D scene track and numerical envelope verification",
+  "csharpExecuted": false,
+  "packages": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "pages": 6,
+      "tracks": 972,
+      "keys": 1290,
+      "animated_tracks": 632,
+      "samples": 2916,
+      "frames": 42,
+      "scenes": 14
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "pages": 2,
+      "tracks": 522,
+      "keys": 646,
+      "animated_tracks": 384,
+      "samples": 1566,
+      "frames": 15,
+      "scenes": 5
+    }
+  ],
+  "totals": {
+    "pages": 8,
+    "tracks": 1494,
+    "keys": 1936,
+    "animated_tracks": 1016,
+    "samples": 4482,
+    "frames": 57,
+    "scenes": 19
+  }
+}

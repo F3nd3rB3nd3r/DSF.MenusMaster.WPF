@@ -1,0 +1,264 @@
+{
+  "cases": [
+    {
+      "name": "UV roundtrip GUI_FrontEnd(10).fchunk",
+      "pass": true,
+      "page": "360StartScreen",
+      "resource": [
+        "Img.logo"
+      ],
+      "users": 3,
+      "bytesChanged": 28
+    },
+    {
+      "name": "UV journal deterministic",
+      "pass": true
+    },
+    {
+      "name": "Reject degenerate, outside-range and folded UV",
+      "pass": true
+    },
+    {
+      "name": "Reject unknown resource",
+      "pass": true
+    },
+    {
+      "name": "Reject mixed transaction",
+      "pass": true
+    },
+    {
+      "name": "UV roundtrip GUI_Online(3).fchunk",
+      "pass": true,
+      "page": "grain_and_scratches",
+      "resource": [
+        "grain_black_circle_1"
+      ],
+      "users": 2,
+      "bytesChanged": 28
+    },
+    {
+      "name": "UV roundtrip GUI_SinglePlayer(3).fchunk",
+      "pass": true,
+      "page": "grain_and_scratches",
+      "resource": [
+        "grain_black_circle_1"
+      ],
+      "users": 2,
+      "bytesChanged": 28
+    },
+    {
+      "name": "UV roundtrip GUI_FilmDirector(2).fchunk",
+      "pass": true,
+      "page": "grain_and_scratches",
+      "resource": [
+        "grain_black_circle_1"
+      ],
+      "users": 2,
+      "bytesChanged": 28
+    },
+    {
+      "name": "UV roundtrip GUI_Permanent(3).fchunk",
+      "pass": true,
+      "page": "Message_Connecting",
+      "resource": [
+        "loading_ring_icon"
+      ],
+      "users": 1,
+      "bytesChanged": 28
+    },
+    {
+      "name": "UV roundtrip menusmaster(6).sp",
+      "pass": true,
+      "page": "afterBuyPopUp",
+      "resource": [
+        "Img.afterBuyPopup_Image"
+      ],
+      "users": 2,
+      "bytesChanged": 28
+    }
+  ],
+  "oracle": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5740964,
+      "resource": 5767860,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 3,
+      "output": "36d8676940c1d016e7d662c909a2582047a0728f16ae04ee64142bc4f47c14b2",
+      "bytesChanged": 28
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103680,
+      "resource": 4154824,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 2,
+      "output": "df5f7d26559c6e109fb1204b284f898b92e7850f2e152f88b29245c2b46d5545",
+      "bytesChanged": 28
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103680,
+      "resource": 4154824,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 2,
+      "output": "8726b00424bceb23918476fed7e7fab4d8229f6dd3c9264e392692b9a4c53a0e",
+      "bytesChanged": 28
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "source": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105652,
+      "resource": 4148812,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 2,
+      "output": "d4ad0ae350ab1098681d1d32e7d2b95122f18fb73a2ba17c4b1f9aac585301b8",
+      "bytesChanged": 28
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "source": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "sdf": 2658336,
+      "page": 190076,
+      "resource": 201772,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 1,
+      "output": "07193d03e11a827571eff2a1c3fbe6e70d68886238e193a7c45725bb5209f2a6",
+      "bytesChanged": 28
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "source": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "sdf": 2285600,
+      "page": 1737432,
+      "resource": 1758384,
+      "uv": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.10000000149011612,
+        0.10000000149011612,
+        0.8999999761581421,
+        0.8999999761581421,
+        0.8999999761581421
+      ],
+      "sourceUv": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "users": 2,
+      "output": "2aae6f3f3ec6a9923f5d2bc347b42204e4f93fc4e0fae6c74e02870d17e629e4",
+      "bytesChanged": 28
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

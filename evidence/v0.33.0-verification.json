@@ -1,0 +1,227 @@
+{
+  "version": "0.33.0",
+  "baseline": "0.32.0",
+  "nativeAbi": "0x0002000C",
+  "independentPlanner": {
+    "candidates": 1433,
+    "geometryPass": 1129,
+    "pass": 1065,
+    "failureReasons": {
+      "reset ids": 66,
+      "activation": 80,
+      "list profile": 57,
+      "render memberships": 29,
+      "animation shape": 62,
+      "no scenes": 31,
+      "object slots": 8,
+      "resource": 16,
+      "key values": 2,
+      "extra inbound": 17
+    },
+    "eligibleCategories": {
+      "mesh only": 900,
+      "mesh+text": 99,
+      "text only": 66
+    }
+  },
+  "mixedReconstructions": {
+    "passed": 7,
+    "objects": 101,
+    "privateAllocations": 2602,
+    "textRegistryClones": 16,
+    "floatTracks": 100,
+    "keyframes": 270,
+    "fixtures": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "null_MP2_icon",
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "outputSha": "4198895ce9520521a8b1ef4b3ffa95c3dc7f323650530e6baf0f6dc685b83b7d",
+        "outputBytes": 13312000,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectMesh2D": 2
+        }
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "mission_rewards_marker_1",
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "outputSha": "ac1a25db76cac01054b266eb84bcefeaa23bb2f5be1a94cc890df3c781445840",
+        "outputBytes": 13340672,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectMesh2D": 8,
+          "CObjectSprite": 3,
+          "CObjectText": 5
+        }
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "null_dare_panel_6_willpower",
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "outputSha": "b9fd9dabc1913a46c8b9ff21ecdd0fa00d925c36ff97719c98141f37a633f293",
+        "outputBytes": 13324288,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 1,
+          "CObjectMesh2D": 4
+        }
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "null_multi_timer",
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "outputSha": "19a058ad2943ad9fe56e946e3acd742853f8f7a4abaee1b93281ec059950bebd",
+        "outputBytes": 26099712,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectSprite": 3,
+          "CObjectMesh2D": 1,
+          "CObjectText": 4
+        }
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "shift_thumbnail_reticule",
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "outputSha": "554d614f2910a8413a474df332f329724af22ed887ffddabe734076f685dab1a",
+        "outputBytes": 13373440,
+        "classes": {
+          "CObjectEmpty2D": 4,
+          "CObjectMesh2D": 49,
+          "CObjectText": 5
+        }
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "King_Null",
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "250283c173f5b513a65dd318ff389d79ebcc6eeee6651506b4dc0e67a5cac780",
+        "outputBytes": 29384704,
+        "classes": {
+          "CObjectEmpty2D": 3,
+          "CObjectMesh2D": 2
+        }
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "null_selected",
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "7641d77581be4628775a30752339173fcc4bd425cdc762be8f3eababc91300cb",
+        "outputBytes": 29380608,
+        "classes": {
+          "CObjectEmpty2D": 1,
+          "CObjectText": 1,
+          "CObjectMesh2D": 1
+        }
+      }
+    ]
+  },
+  "resourceForks": {
+    "passed": 5,
+    "independentEditProofs": 5,
+    "fixtures": [
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "Text.LegalLine1",
+        "resourceClass": "CResText",
+        "consumers": 2,
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "bb32151d684f8dcbefcaea47fd400403f930f930fd37965a82531d285b2ab6c3",
+        "editedSha": "53f8c3c9272a72f16b0d843d36b3dc397e01a04300cc8c3ee09be8db35d093b8"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "grain_mark_white",
+        "resourceClass": "CResSprite",
+        "consumers": 2,
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "outputSha": "52cfbb98c06c69e5a0f592b27eec45e5562d86673d4dfb5385aa9a23d71c8001",
+        "editedSha": "7a1dea0aa2d57b01b0f30c73dec48bef9638c62c2b3b08667c50f86e8637b394"
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "Text.ButtonACross",
+        "resourceClass": "CResText",
+        "consumers": 36,
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "outputSha": "42cb85466329e4ce68cc213dacee898425c3e3d5bd7897ef720fc1a244d5a27d",
+        "editedSha": "8075e3f820272af6729cf59ad2fbee22f4dc29748c2539b561a5e62c473f34f2"
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "logo",
+        "resourceClass": "CResSprite",
+        "consumers": 3,
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "672e5d82e0ea1a8db54071560462ef0098e1e4e022f4c5f62267e61615db57ba",
+        "editedSha": "0fede507d77987966876df10cc1a3dd80f47cef4088a1714e36a3851688e69a0"
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "V033_Mixed_2_4",
+        "resourceClass": "CResText",
+        "consumers": 2,
+        "sourceSha": "ac1a25db76cac01054b266eb84bcefeaa23bb2f5be1a94cc890df3c781445840",
+        "outputSha": "968d8a850d82e3d67d0868b62702ef47cb1b94a2b2c7a3302a9bb0befaeaabe9",
+        "editedSha": "c7d76614cc48ef6a17ea4ac0d1485e8e237b7751c45bd5a813a922229a86aa8f"
+      }
+    ]
+  },
+  "previousHashes": {
+    "matched": 8,
+    "total": 8,
+    "cases": [
+      {
+        "name": "null_multi_glowblast",
+        "outputSha": "382d1bdc06d3cdbeeadde88a1a997028a41040bb9b72ec938d45646e180bf702"
+      },
+      {
+        "name": "null_ability_tutorial_flare",
+        "outputSha": "29304eae5e116228f012123a8637bf4fa4e3f542852f452d3ecda1e9beba3037"
+      },
+      {
+        "name": "null_leaderboard_glowblast_05 (2)",
+        "outputSha": "f2a35f19750df144d8676517d8bb281a83cd6bce36af5e5fe1fee4beb1b37633"
+      },
+      {
+        "name": "King_Null",
+        "outputSha": "4afde3bea46d5adc92e4cb8b7c7b1f3987f31542f27e3726c582c15f3061310d"
+      },
+      {
+        "name": "prompt_primary_multi_Blue",
+        "outputSha": "44641ba371e65717665df57291e07293193022ccc000bf7baaeefd4f4c79b863"
+      },
+      {
+        "name": "null_ability_tutorial_flare",
+        "outputSha": "3a0a680e0331fb8b5ba80ee550a67341f0b7b73818a1ef1d1c9bde565772a4c1"
+      },
+      {
+        "name": "null_ability_tutorial_shake",
+        "outputSha": "ed1310fe5f0cab675d4839bef2d56025275fdcbf33c65b39fcdc8b42f2542143"
+      },
+      {
+        "name": "null_ability_tutorial_shake",
+        "outputSha": "9c102bb49d0454324e8454a0dca23a3ef0fe3b127d2e88d7a7b27af6b9090c96"
+      }
+    ]
+  },
+  "baselineFilesRetained": 558,
+  "changedBaselineFiles": [
+    "Core/GroupDuplicationCompiler.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Directory.Build.props",
+    "Editor/ManagedInspectorWindow.cs",
+    "README.md",
+    "Tests/Program.cs",
+    "Tests/SubtreeDuplicationTests.cs"
+  ],
+  "repositoryFiles": 566,
+  "staticDependencyAudit": "passed (independent file/worker scan)",
+  "managedAcceptanceGroupsDefined": 82,
+  "managedCompile": "not executed; no .NET SDK",
+  "managedAcceptance": "not executed",
+  "windowsGpu": "not executed",
+  "inGame": "not executed"
+}

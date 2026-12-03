@@ -1,0 +1,89 @@
+{
+  "version": "0.49.0",
+  "baseline": {
+    "files": 742,
+    "sha256": "dd4956bb94aad74dcec2da75c527575570ad6e007652719bbefd2a5bb0302a23"
+  },
+  "independent": {
+    "referenceCases": 6,
+    "inputPackage": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "uniqueFinalHashes": 6,
+    "uniqueIntermediateHashes": 10,
+    "variants": [
+      {
+        "kind": "text",
+        "sound": false,
+        "feedbackOffset": 0,
+        "sha256": "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+      },
+      {
+        "kind": "back",
+        "sound": false,
+        "feedbackOffset": 0,
+        "sha256": "f63edf0f349daba1a08db0d874c583eb9ad118a636dc0d2fae3d5875a40e4ede"
+      },
+      {
+        "kind": "back",
+        "sound": true,
+        "feedbackOffset": 0,
+        "sha256": "0c6f881cf85ec42c9e1eedf89381c4389f478dd1efa9f240898f99087395d9d6"
+      },
+      {
+        "kind": "button",
+        "sound": false,
+        "feedbackOffset": 0,
+        "sha256": "51f5343c74d90ee8a47dd9c4eead0c2c874391f69ec16f0ebb1e9a18c95567bc"
+      },
+      {
+        "kind": "page",
+        "sound": false,
+        "feedbackOffset": 0,
+        "sha256": "ac57a4b9c698bc165bfa3157a9f6ad03bf840216cdc0fe25ef08fe34196ca000"
+      },
+      {
+        "kind": "page",
+        "sound": false,
+        "feedbackOffset": 0.125,
+        "sha256": "f539e30203c82e7588fad0a33fa701afd73d892f309bd2089611afd6a6b92bc8"
+      }
+    ]
+  },
+  "static": {
+    "baselineFilesRetained": 742,
+    "changedBaselineFiles": [
+      "Core/GroupDuplicationCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceAuthoring.cs",
+      "Directory.Build.props",
+      "Editor/ManagedWorkspace.cs",
+      "Editor/ManagedWorkspaceViewport.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/VisualToolboxCompiler.cs",
+      "Editor/WorkspaceVisualToolboxDialog.cs",
+      "README_WPF_v0.49.0.md",
+      "Tests/VisualToolboxTests.cs",
+      "evidence/v0.49.0-visual-toolbox-reference.json",
+      "evidence/v0.49.0-verification.json"
+    ],
+    "managedAcceptanceGroups": 112,
+    "previousAcceptanceGroups": 111,
+    "nativeFilesChanged": 0,
+    "runtimeScriptFiles": []
+  },
+  "execution": {
+    "managedCompilation": "not executed (SDK unavailable)",
+    "managedAcceptance": "not executed",
+    "wpf": "not executed",
+    "game": "not executed"
+  },
+  "limitations": [
+    "Independent end-to-end proof only for static same-page text styles on one FrontEnd page",
+    "Other toolbox types, cross-page placement and empty-page placement are source integrations awaiting focused verification",
+    "Numeric placement dialog rather than direct canvas placement",
+    "Native runtime behavior and rendering unverified"
+  ]
+}

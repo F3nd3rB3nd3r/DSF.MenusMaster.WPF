@@ -1,0 +1,117 @@
+{
+  "cases": [
+    {
+      "name": "Six PC packages audited",
+      "pass": true
+    },
+    {
+      "name": "Projected animation key and original preservation",
+      "pass": true
+    },
+    {
+      "name": "Binary keyframe export and exact changed byte bounds",
+      "pass": true,
+      "changed": 5,
+      "sha": "ff96743590ed22deed0e2e7a42000c61c21fa50b8103ef48e9d7d6214fca5645",
+      "writes": [
+        {
+          "offset": 21752576,
+          "before": 0,
+          "after": 1065353216
+        },
+        {
+          "offset": 21752588,
+          "before": 3215638424,
+          "after": 3204448256
+        }
+      ]
+    },
+    {
+      "name": "New journal deterministic replay",
+      "pass": true
+    },
+    {
+      "name": "Combined keyframe/layout/navigation export",
+      "pass": true,
+      "report": {
+        "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "outputSha": "77e965447a2be36650edda48562caba20996118837acbea838eabbf16c75f5f0",
+        "inputBytes": 29372416,
+        "outputBytes": 29372416,
+        "layout": 2,
+        "logic": 0,
+        "navigation": 1,
+        "reset": 0,
+        "keyframes": 2,
+        "structural": null,
+        "offlineButtonProof": false,
+        "nativeValidated": false
+      }
+    },
+    {
+      "name": "Reject shared envelope",
+      "pass": true
+    },
+    {
+      "name": "Reject duplicate frame",
+      "pass": true
+    },
+    {
+      "name": "Reject outside scene",
+      "pass": true
+    },
+    {
+      "name": "Reject bad value",
+      "pass": true
+    },
+    {
+      "name": "Headless preview changes and exact draw restoration",
+      "pass": true,
+      "packets": 163
+    }
+  ],
+  "packages": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "pages": 92,
+      "total": 356,
+      "eligible": 120,
+      "keys": 246
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "pages": 74,
+      "total": 7763,
+      "eligible": 1859,
+      "keys": 4612
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "pages": 41,
+      "total": 3648,
+      "eligible": 655,
+      "keys": 1844
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "pages": 37,
+      "total": 3663,
+      "eligible": 684,
+      "keys": 2028
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "pages": 34,
+      "total": 170,
+      "eligible": 53,
+      "keys": 146
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "pages": 19,
+      "total": 196,
+      "eligible": 62,
+      "keys": 124
+    }
+  ]
+}

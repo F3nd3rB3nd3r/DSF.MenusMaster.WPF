@@ -1,0 +1,328 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "cases": [
+    {
+      "step": {
+        "crossSdfTransferV520": {
+          "sourceSdf": 28655648,
+          "sourcePage": 460644,
+          "object": 403376,
+          "name": "Spr.block",
+          "destinationSdf": 20029472,
+          "destinationPage": 5737172,
+          "newName": "V520_ChapterSprite"
+        }
+      },
+      "outputSha": "23242c16391c9fd6f03130fa0d6808f752cfa7349b5f9c3a5fad4dfaa091db6b",
+      "outputBytes": 29376512,
+      "sourceName": "ChapterSelect",
+      "destinationName": "PC_Reset",
+      "newObject": 6913124,
+      "uid": 4464,
+      "resource": [
+        6799884,
+        "00125ad726b24c29",
+        "block"
+      ],
+      "sourceSdfAfter": 28659744,
+      "classes": [
+        [
+          "CObjectSprite",
+          22,
+          27
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          34,
+          42
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          41
+        ],
+        [
+          "CSizeBase2D<0>",
+          33,
+          41
+        ],
+        [
+          "CObjectList::CNode",
+          19,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 696,
+      "sourcePreserved": true
+    },
+    {
+      "step": {
+        "crossSdfTransferV520": {
+          "sourceSdf": 28655648,
+          "sourcePage": 460644,
+          "object": 372832,
+          "name": "buttonPromptHolder",
+          "destinationSdf": 20029472,
+          "destinationPage": 5737172,
+          "newName": "V520_ChapterContainer"
+        }
+      },
+      "outputSha": "b98f9f4335c34de179b539869831833f9dc00b98cdb139c6edc7a2f455813aa2",
+      "outputBytes": 29376512,
+      "sourceName": "ChapterSelect",
+      "destinationName": "PC_Reset",
+      "newObject": 6913124,
+      "uid": 4464,
+      "resource": null,
+      "sourceSdfAfter": 28659744,
+      "classes": [
+        [
+          "CObjectEmpty2D",
+          18,
+          22
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CMatrix2D",
+          14,
+          16
+        ],
+        [
+          "CSizeBase2D<1>",
+          34,
+          42
+        ],
+        [
+          "CObjectList::CNode",
+          19,
+          24
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          25
+        ],
+        [
+          "CObjectList::CNodeRef",
+          20,
+          25
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 516,
+      "sourcePreserved": true
+    },
+    {
+      "step": {
+        "crossSdfTransferV520": {
+          "sourceSdf": 20029472,
+          "sourcePage": 5741280,
+          "object": 4392980,
+          "name": "King_Null",
+          "destinationSdf": 28655648,
+          "destinationPage": 460012,
+          "newName": "V520_FrontContainer"
+        }
+      },
+      "outputSha": "532359dff4c29440f2fef97e9ec5c26a69877a4c186ba91a01628dee0a3111a1",
+      "outputBytes": 29372416,
+      "sourceName": "AchievementsTrophies",
+      "destinationName": "PopupBackground",
+      "newObject": 585348,
+      "uid": 314,
+      "resource": null,
+      "sourceSdfAfter": 20029472,
+      "classes": [
+        [
+          "CObjectEmpty2D",
+          22,
+          18
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CSizeBase2D<1>",
+          42,
+          34
+        ],
+        [
+          "CObjectList::CNode",
+          24,
+          19
+        ],
+        [
+          "CObjectList::CNodeRef",
+          25,
+          20
+        ],
+        [
+          "CObjectList::CNodeRef",
+          25,
+          20
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 536,
+      "sourcePreserved": true
+    },
+    {
+      "step": {
+        "crossSdfTransferV520": {
+          "sourceSdf": 20029472,
+          "sourcePage": 5743492,
+          "object": 4896716,
+          "name": "Spr.block",
+          "destinationSdf": 28655648,
+          "destinationPage": 460012,
+          "newName": "V520_FrontSprite"
+        }
+      },
+      "outputSha": "cf3d8c20e0c9cdf6c6dcc8b0d67d9df9255b92138b345856769c8a140c8bf3a6",
+      "outputBytes": 29372416,
+      "sourceName": "ChallengePopup",
+      "destinationName": "PopupBackground",
+      "newObject": 585348,
+      "uid": 314,
+      "resource": [
+        556420,
+        "00125ad726b24c29",
+        "block"
+      ],
+      "sourceSdfAfter": 20029472,
+      "classes": [
+        [
+          "CObjectSprite",
+          27,
+          22
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CMatrix2D",
+          16,
+          14
+        ],
+        [
+          "CSizeBase2D<1>",
+          42,
+          34
+        ],
+        [
+          "CSizeBase2D<0>",
+          41,
+          33
+        ],
+        [
+          "CSizeBase2D<0>",
+          41,
+          33
+        ],
+        [
+          "CSizeBase2D<0>",
+          41,
+          33
+        ],
+        [
+          "CSizeBase2D<0>",
+          41,
+          33
+        ],
+        [
+          "CObjectList::CNode",
+          24,
+          19
+        ],
+        [
+          "CObjectList::CNodeRef",
+          25,
+          20
+        ],
+        [
+          "CObjectList::CNodeRef",
+          25,
+          20
+        ]
+      ],
+      "constants": 0,
+      "addedBytes": 592,
+      "sourcePreserved": true
+    }
+  ]
+}

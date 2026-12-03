@@ -1,0 +1,494 @@
+[
+  {
+    "name": "navigation-events-retarget",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "navigationButton",
+            "donor": "button5",
+            "visual": "Text.MainMenu_Uplay",
+            "name": "V034_Navigation_1",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "062271a8d06e70f323d91eb3570800fa38863cfde4ec588966ee6d94179c643f",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "seedButtonEvent",
+            "button": "V034_Navigation_1",
+            "eventId": 2,
+            "donor": "event:6478384:0x18d964"
+          }
+        },
+        "outputSha": "936ae351af183270b7c844b91c530d96ec606d37c18d413e935f2bf59443a9d0",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "seedButtonEvent",
+            "button": "V034_Navigation_1",
+            "eventId": 1,
+            "donor": "event:6478360:0x18d954"
+          }
+        },
+        "outputSha": "e1753e82598b55dbbb40f83a19b6cb87dfd02e1499e428000e858f75b2a82d95",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "appendButtonEvent",
+            "button": "V034_Navigation_1",
+            "eventId": 2,
+            "donor": "event:6478336:0x18d934"
+          }
+        },
+        "outputSha": "e859030984b5880703868fe1a59f72083ad1af978caf29c20c238c21da872f1d",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "V034_Navigation_1",
+            "destination": "PC_Settings"
+          }
+        },
+        "outputSha": "1fa54c1748dd665247a6bbbac1e69124686f7d9601223c31bc7db01a13fc57e0",
+        "outputBytes": 29376512
+      }
+    ],
+    "retarget": {
+      "button": 6913124,
+      "oldDestination": "ChapterSelect",
+      "destination": "PC_Settings",
+      "oldPacked": 917505,
+      "newPacked": 786433,
+      "sdf": 20029472,
+      "destinationOffset": 5737488
+    },
+    "finalButton": "V034_Navigation_1",
+    "finalPage": "Main Menu",
+    "finalBlock": 0,
+    "finalDestination": "PC_Settings"
+  },
+  {
+    "name": "clone-fork-text-navigation-retarget",
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "cloneGroup",
+            "object": "null_selected",
+            "name": "V034_Visual_4",
+            "x": 0.125,
+            "y": 0.25
+          }
+        },
+        "outputSha": "141ed48f69dff42e73713fb7f3fd3e7429b1c38262d23bc500dc8b4a6fa9683f",
+        "outputBytes": 16809984
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "forkResource",
+            "object": "V034_Visual_4_1",
+            "name": "V035_Private_Label"
+          }
+        },
+        "outputSha": "15d78b5277e7b6c5473e1acf70df39d57934613eb5298f6dbb6616c733eca103",
+        "outputBytes": 16822272
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "text",
+            "object": "V034_Visual_4_1",
+            "text": "V035 independent menu label"
+          }
+        },
+        "outputSha": "83c9b2b129d0418eae1e96b8e1c531cf4be7e68895186c84e4e823b3113474bb",
+        "outputBytes": 16822272
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "navigationButton",
+            "donor": "button1",
+            "visual": "V034_Visual_4_1",
+            "name": "V034_Combined_4",
+            "destination": "PauseMenu_Options_Controls_Presets"
+          }
+        },
+        "outputSha": "fabf158d95f33ecca35ae83428cad14b7c37751a74bd82a07becef82e08d4d74",
+        "outputBytes": 16822272
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "retargetNavigation",
+            "button": "V034_Combined_4",
+            "destination": "PauseMenu_Options_Subtitles"
+          }
+        },
+        "outputSha": "f7b57879d414106f53e8d0a73de54153df1864fdcf4895d16ba946fdac1482ed",
+        "outputBytes": 16822272
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "PauseMenu_Options",
+            "op": "layout",
+            "object": "V034_Visual_4",
+            "position": [
+              0.375,
+              0.5
+            ],
+            "scene185": false
+          }
+        },
+        "outputSha": "3e07bbcd76d32ac34d1354f58b3e2fd398db3fa4d99f39f3c29fdd135610b43b",
+        "outputBytes": 16822272
+      }
+    ],
+    "retarget": {
+      "button": 2465800,
+      "oldDestination": "PauseMenu_Options_Controls_Presets",
+      "destination": "PauseMenu_Options_Subtitles",
+      "oldPacked": 2293761,
+      "newPacked": 1835009,
+      "sdf": 13742112,
+      "destinationOffset": 1955160
+    },
+    "finalButton": "V034_Combined_4",
+    "finalPage": "PauseMenu_Options",
+    "finalBlock": 1,
+    "finalDestination": "PauseMenu_Options_Subtitles",
+    "clonedText": "V034_Visual_4_1",
+    "originalTextObject": 1841248,
+    "finalText": "V035 independent menu label",
+    "layoutObject": "V034_Visual_4",
+    "layoutPosition": [
+      0.375,
+      0.5
+    ]
+  },
+  {
+    "name": "cross-block-relocation",
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Master",
+            "op": "cloneGroup",
+            "object": "shift_thumbnail_reticule",
+            "name": "V033_Mixed_5",
+            "x": 0.125,
+            "y": 0.25
+          }
+        },
+        "outputSha": "554d614f2910a8413a474df332f329724af22ed887ffddabe734076f685dab1a",
+        "outputBytes": 13373440
+      },
+      {
+        "step": {
+          "named": {
+            "block": 1,
+            "page": "FootageEditor",
+            "op": "navigationButton",
+            "donor": "button3",
+            "visual": "Spr.Icon_01",
+            "name": "V034_Navigation_3",
+            "destination": "FootageEditor_TrimMode"
+          }
+        },
+        "outputSha": "85ed833bb79db9b50f4426008c2e9a7fd8ff774c048f2686b75105ca661c6882",
+        "outputBytes": 13373440
+      }
+    ],
+    "oldSdf": 11935776,
+    "newSdf": 12050464,
+    "finalButton": "V034_Navigation_3",
+    "finalPage": "FootageEditor",
+    "finalBlock": 1,
+    "finalDestination": "FootageEditor_TrimMode"
+  },
+  {
+    "name": "thirteen-operation-transaction",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "PC_Settings_Audio"
+          }
+        },
+        "outputSha": "c3e6b4fb7cfbc3cac92e392ea2ad020687018dc7f58a60ac672605989ec37043",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "ChapterSelect"
+          }
+        },
+        "outputSha": "349dfa765464ec125a50a359bc3b4934d9fd7375ea5290aa495655ee11e6031c",
+        "outputBytes": 29372416
+      }
+    ],
+    "retarget": {
+      "button": 6416036,
+      "oldDestination": "PC_Settings_Audio",
+      "destination": "ChapterSelect",
+      "oldPacked": 1179649,
+      "newPacked": 917505,
+      "sdf": 20029472,
+      "destinationOffset": 5744440
+    },
+    "finalButton": "button5",
+    "finalPage": "Main Menu",
+    "finalBlock": 0,
+    "finalDestination": "ChapterSelect"
+  },
+  {
+    "name": "legacy-raw-fixed-sequence",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "layout": [],
+          "logic": [
+            [
+              "20029472:5742860:local:9884:0x194454",
+              {
+                "sdf": 20029472,
+                "page": 5742860,
+                "record": "local:9884:0x194454",
+                "values": {
+                  "0": 2,
+                  "3": 1
+                }
+              }
+            ]
+          ],
+          "navigation": [],
+          "structural": null
+        },
+        "outputSha": "d6c63b486a6d828667cc8007f4b454e3a95f21d0118dff4a3df339d727242536",
+        "outputBytes": 29372416
+      },
+      {
+        "step": {
+          "layout": [],
+          "logic": [],
+          "navigation": [],
+          "structural": null,
+          "keyframes": [
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "id": "5892960:4699700:299236",
+              "index": 0,
+              "value": -0.26015999913215637
+            },
+            {
+              "sdf": 20029472,
+              "page": 5740964,
+              "id": "5892960:4699700:299236",
+              "index": 1,
+              "value": 0.2898399829864502
+            }
+          ]
+        },
+        "outputSha": "2235a3ab07d81f22cde70c7d084ca439cad099d659cdc740677f52a8513bd285",
+        "outputBytes": 29372416
+      }
+    ]
+  }
+]

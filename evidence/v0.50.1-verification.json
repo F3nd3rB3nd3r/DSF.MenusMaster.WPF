@@ -1,0 +1,71 @@
+{
+  "version": "0.50.1",
+  "baselineVersion": "0.50.0",
+  "baselineSha256": "29c2ae28e4251690df929a1c459956fb4b977161cfd9c67e99c6221535fc92ac",
+  "scope": "Native controlled subtree transfer and bounded populated-page duplication",
+  "independentVerification": {
+    "authenticatedResourceFiles": 13,
+    "historicalStageHashesReproduced": 15,
+    "sourcePackagesUsedForNewReferences": 1,
+    "duplicatedPageRoots": 4,
+    "duplicatedPageControls": 3,
+    "extraControlledRootTransfers": 1,
+    "nativeControlTypes": 3,
+    "freshCommandEvents": 56,
+    "literalSoundCopies": 2,
+    "registrationOrderListsVerified": [
+      "roots",
+      "saved",
+      "scene",
+      "text",
+      "render:M:10000061",
+      "render:M:20000271",
+      "render:M:20000371",
+      "render:M:10000071",
+      "render:D:10000061"
+    ],
+    "selfLinkRemapping": true,
+    "standaloneRootPreservesOriginalDestination": true,
+    "distinctNewStageHashes": 18,
+    "reference": "evidence/v0.50.1-native-transfer-reference.json",
+    "duplicateSha256": "b91b9f25233c4988c9158b5cacdea36ebbfb14be98c8bc5c0aab88d14d768885",
+    "finalSha256": "c08129e768f731a72f4950221e14acf9e91812ff889aa9e556208864d543a5fd"
+  },
+  "managedAcceptance": {
+    "registered": 116,
+    "previousRegistered": 115,
+    "executed": false,
+    "compilation": "not executed (SDK unavailable)"
+  },
+  "WpfExecution": "not executed",
+  "inGameExecution": "not executed",
+  "limitations": [
+    "static Main source only; same ordinary SDF 173",
+    "whole-page source must have a compatible shell; one native input list, matching auxiliary/category profile",
+    "empty commands or one literal activation sound; no local action duplication or secondary scene transfer",
+    "four independent text roots verified; nested controlled hierarchy implementation not independently reconstructed",
+    "existing resources shared; no deep copy or external resource import",
+    "no managed/game execution"
+  ],
+  "sourceChanges": {
+    "baselineFilesRetained": 764,
+    "modified": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/GroupDuplicationCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "new": [
+      "Core/NativeSubtreeTransferCompiler.cs",
+      "README_WPF_v0.50.1.md",
+      "Tests/NativeSubtreeTransferTests.cs",
+      "evidence/v0.50.1-native-transfer-reference.json",
+      "evidence/v0.50.1-verification.json"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "af4e3dcb2f3f2efac622bea7a879c8ecff08ccee0fccccbfe70b970f917374e6",
+      "pass": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "345be771533dd987b8d2cb9b7864eff207a86a94d1ccf9ae312ef9df340f12dd",
+      "pass": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3d4caaad8136867e7bbeb819b5640583d27373f677c0500b3c0d64b1b67f7880",
+      "pass": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "423aed784613b353c9a88e26464b3292b3c42037ca6807d2063be183a8c946bc",
+      "pass": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "3baa8f8b7685b188191b4d3eafd6ad9a1e4e418a24f813d3abccf3e45da7940f",
+      "pass": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "02a9c9d9ab4bf3e2b520a400cb148d266f7495eff19f50377464941042e1a9e8",
+      "pass": true
+    }
+  ]
+}

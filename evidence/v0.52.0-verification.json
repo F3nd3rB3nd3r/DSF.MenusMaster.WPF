@@ -1,0 +1,47 @@
+{
+  "version": "0.52.0",
+  "baseline": "0.51.0",
+  "baselineSha": "2411e95ebe8a24754a6d8252771a105fdaf982307eb4f8c35b8384d5f78100b9",
+  "scope": "same-package AD cross-SDF static visual transfer",
+  "previousFiles": 791,
+  "previousFilesRetained": 791,
+  "authenticatedResources": 13,
+  "independentCases": 4,
+  "distinctOutputHashes": 4,
+  "identicalIndependentRuns": 2,
+  "typedClassWrites": 42,
+  "sourceSdfPreserved": 4,
+  "resourceBindingCases": 2,
+  "caseHashes": [
+    "23242c16391c9fd6f03130fa0d6808f752cfa7349b5f9c3a5fad4dfaa091db6b",
+    "b98f9f4335c34de179b539869831833f9dc00b98cdb139c6edc7a2f455813aa2",
+    "532359dff4c29440f2fef97e9ec5c26a69877a4c186ba91a01628dee0a3111a1",
+    "cf3d8c20e0c9cdf6c6dcc8b0d67d9df9255b92138b345856769c8a140c8bf3a6"
+  ],
+  "managedAcceptanceGroups": 119,
+  "managedCompilation": "not executed (SDK unavailable)",
+  "managedExecution": "not executed",
+  "gameExecution": "not executed",
+  "limits": [
+    "leaf cases only in independent oracle",
+    "nested and numeric constant support not independently demonstrated",
+    "same-package only",
+    "no text/mesh/new resources/native controls or logic transfer"
+  ],
+  "changedFiles": [
+    "Core/AtomicJournalCompiler.cs",
+    "Core/CrossSdfTransferCompiler.cs",
+    "Core/ProjectJournalCompiler.cs",
+    "Core/WorkspaceAuthoring.cs",
+    "Directory.Build.props",
+    "Editor/ManagedAuthoringDialog.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "README_WPF_v0.52.0.md",
+    "Tests/CrossSdfTransferTests.cs",
+    "Tests/Program.cs",
+    "evidence/v0.52.0-cross-sdf-reference.json",
+    "evidence/v0.52.0-verification.json"
+  ],
+  "archiveIntegrity": "checked by packaging script"
+}

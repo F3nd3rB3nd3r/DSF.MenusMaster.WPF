@@ -1,0 +1,8 @@
+{
+  "scope": "independent source/stream SHA and FNV, local quad shader matrix+vertex hashes",
+  "sourcePackages": 2,
+  "streamHashes": 4,
+  "packetHashes": 7088,
+  "csharpExecuted": false,
+  "gpuExecuted": false
+}

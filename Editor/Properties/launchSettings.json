@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "MenusMaster WPF": {
+      "commandName": "Project"
+    },
+    "MenusMaster WPF (managed + native)": {
+      "commandName": "Project",
+      "nativeDebugging": true
+    }
+  }
+}

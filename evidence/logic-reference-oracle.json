@@ -1,0 +1,136 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "page": 5720740,
+      "sdf": 20029472,
+      "pageName": "Main Menu",
+      "record": "local:22556:0x18cf64",
+      "kind": "string",
+      "index": 1,
+      "reference": 646248,
+      "choice": "Menu_move",
+      "call": "PlaySoundEvent",
+      "expectedSha": "72a91c9e2984e1e06a3412e8188f664c871f1bf3ada9e02f08c368d15b4d1c0c",
+      "writes": [
+        {
+          "relative": 1310572,
+          "before": 645044,
+          "after": 646248,
+          "offset": 21340064,
+          "page": 5720740,
+          "sdf": 20029472,
+          "record": "local:22556:0x18cf64"
+        }
+      ]
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "page": 5720740,
+      "sdf": 20029472,
+      "pageName": "Main Menu",
+      "record": "local:22236:0x18d0f4",
+      "kind": "cached-action",
+      "index": 1,
+      "reference": 652072,
+      "choice": "mainMenuUplaySkuCheck",
+      "call": "DoAction",
+      "expectedSha": "8cdff5c79c5452d4436b01c678bc44e9962aadc1a5ed75f99bc04b13620f7cda",
+      "writes": [
+        {
+          "relative": 1263804,
+          "before": 649144,
+          "after": 652072,
+          "offset": 21293296,
+          "page": 5720740,
+          "sdf": 20029472,
+          "record": "local:22236:0x18d0f4"
+        }
+      ]
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "page": 5720740,
+      "sdf": 20029472,
+      "pageName": "Main Menu",
+      "record": "local:22236:0x186ea0",
+      "kind": "variable",
+      "index": 0,
+      "reference": 6400836,
+      "choice": "newChallenge",
+      "expectedSha": "4f3219c50ceb51d5eddc9b266f17638a8dc16c35298af869d3d42a0557eb5e44",
+      "writes": [
+        {
+          "relative": 1311036,
+          "before": 6400716,
+          "after": 6400836,
+          "offset": 21340528,
+          "page": 5720740,
+          "sdf": 20029472,
+          "record": "local:22236:0x186ea0"
+        }
+      ]
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "page": 5742860,
+      "sdf": 20029472,
+      "pageName": "ChallengeBrowser",
+      "record": "local:9884:0x194484",
+      "kind": "function",
+      "index": 3,
+      "reference": 1702296,
+      "choice": "SceneStart · keep original arguments",
+      "call": "SceneStop",
+      "expectedSha": "974f288d99fa0e2b5d089b89088e5fed64e98aefa84dc0e47d27e742f169ddc4",
+      "writes": [
+        {
+          "relative": 905484,
+          "before": 1702380,
+          "after": 1702296,
+          "offset": 20934976,
+          "page": 5742860,
+          "sdf": 20029472,
+          "record": "local:9884:0x194484"
+        }
+      ]
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "page": 5742860,
+      "sdf": 20029472,
+      "pageName": "ChallengeBrowser",
+      "record": "local:9884:0x194484",
+      "kind": "call",
+      "donor": "local:9884:0x194464",
+      "call": "SceneStop",
+      "expectedSha": "ce0eaedb598f31124cb99e1a762366bb69d3085849683f3633fc9752ac57a8be",
+      "writes": [
+        {
+          "relative": 905452,
+          "before": 660512,
+          "after": 660520,
+          "offset": 20934944,
+          "page": 5742860,
+          "sdf": 20029472,
+          "record": "local:9884:0x194484"
+        },
+        {
+          "relative": 905484,
+          "before": 1702380,
+          "after": 1702296,
+          "offset": 20934976,
+          "page": 5742860,
+          "sdf": 20029472,
+          "record": "local:9884:0x194484"
+        }
+      ]
+    }
+  ],
+  "csharpExecuted": false
+}

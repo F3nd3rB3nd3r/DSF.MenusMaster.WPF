@@ -1,0 +1,71 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V038_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V038_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "logo",
+        "destination": "V038_First",
+        "name": "V038_Logo"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V038_First",
+        "name": "V038_Legal"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V038_First",
+        "op": "copyToPage",
+        "object": "V038_Logo",
+        "destination": "V038_Second",
+        "name": "V038_SecondLogo"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V038_First",
+        "op": "copyToPage",
+        "object": "V038_Legal",
+        "destination": "V038_Second",
+        "name": "V038_SecondLegal"
+      }
+    },
+    {
+      "keyframes": [
+        {
+          "sdf": 20029472,
+          "page": 6913124,
+          "id": "6914288:6917516:6918072",
+          "index": 0,
+          "value": 0.25
+        }
+      ]
+    }
+  ]
+}

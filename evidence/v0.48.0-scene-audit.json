@@ -1,0 +1,79 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 5906464,
+    "pages": 4,
+    "targets": 4,
+    "donors": 1
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "pages": 33,
+    "targets": 33,
+    "donors": 0
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "pages": 86,
+    "targets": 86,
+    "donors": 5
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 28655648,
+    "pages": 6,
+    "targets": 6,
+    "donors": 0
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 8441888,
+    "pages": 4,
+    "targets": 4,
+    "donors": 1
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "pages": 68,
+    "targets": 68,
+    "donors": 3
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 20705312,
+    "pages": 2,
+    "targets": 2,
+    "donors": 0
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2658336,
+    "pages": 6,
+    "targets": 6,
+    "donors": 0
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "pages": 28,
+    "targets": 28,
+    "donors": 1
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 7712800,
+    "pages": 4,
+    "targets": 4,
+    "donors": 1
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "pages": 37,
+    "targets": 37,
+    "donors": 2
+  }
+]

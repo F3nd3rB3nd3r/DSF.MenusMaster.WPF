@@ -1,0 +1,1716 @@
+{
+  "scope": "New experimental raw binary authoring oracle; not historical compiler parity",
+  "cases": [
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "afterWorld": [
+        0.9305076003074646,
+        -0.36627253890037537,
+        1,
+        0.36627253890037537,
+        0.9305076003074646,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 5906464,
+        "page": 4105652,
+        "object": 3524272,
+        "name": "picture_null",
+        "propagate": false,
+        "rotation": 0.375
+      },
+      "oldRotation": 0,
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 9430908,
+          "before": 0,
+          "after": 1052770304
+        }
+      ],
+      "outputSha": "d1644e2292c477dbaccf7a0bae364a774cfbbca9c0b90d95fbd8f2ddc046d119"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        444.4006652832031,
+        482.80029296875
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        440.4006652832031,
+        484.80029296875
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pageName": "grain_and_scratches",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 5906464,
+        "page": 4105652,
+        "object": 3776012,
+        "name": "grain_mark_white",
+        "propagate": false,
+        "anchor": [
+          0.625,
+          0.4375
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 8346816,
+          "before": 1056964608,
+          "after": 1059061760
+        },
+        {
+          "offset": 8346820,
+          "before": 1056964608,
+          "after": 1054867456
+        }
+      ],
+      "outputSha": "0c1cd61f0b8846daf3d7d68b833348f803d78b63c6f77d0284c26a6a5c03d5fd"
+    },
+    {
+      "beforeWorld": [
+        0.9999619126319885,
+        -0.00872688926756382,
+        1,
+        0.00872688926756382,
+        0.9999619126319885,
+        1,
+        791.6763305664062,
+        -137.142822265625
+      ],
+      "afterWorld": [
+        0.971034586429596,
+        0.23893894255161285,
+        1,
+        -0.23893894255161285,
+        0.971034586429596,
+        1,
+        855.15966796875,
+        -132.86602783203125
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 5906464,
+        "page": 4105652,
+        "object": 3776992,
+        "name": "grain_stripe",
+        "propagate": true,
+        "rotation": -0.24127300083637238
+      },
+      "oldRotation": 0.008727000094950199,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 323972,
+          "value": 615948,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 3439864,
+          "value": 3511712,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "writes": [
+        {
+          "offset": 9683628,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 6522432,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 9418196,
+          "before": 1007614897,
+          "after": 3195473989
+        }
+      ],
+      "outputSha": "b008444f8dcba94b52e3fca063c20115ee29a9a06cd9279080692bcfd67aeee6"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        282.9996032714844
+      ],
+      "afterWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        325.99945068359375
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pageName": "Master",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 5906464,
+        "page": 4105020,
+        "object": 3822856,
+        "name": "dare_panel_6",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 5,
+          "track": 537668,
+          "value": 619952,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 5,
+          "node": 3425120,
+          "value": 3482428,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 8484900,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 8484904,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 6526436,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 9388912,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "702698cfcf68cbc5e965e518b3c032330ab8af691e7657d99506e948c37d305f"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -777.31884765625,
+        -22.73400115966797
+      ],
+      "afterWorld": [
+        0.9305076003074646,
+        -0.36627253890037537,
+        1,
+        0.36627253890037537,
+        0.9305076003074646,
+        1,
+        -770.983642578125,
+        127.65718078613281
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pageName": "AchievementsTrophies",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 20029472,
+        "page": 5741280,
+        "object": 4699912,
+        "name": "Msh.main_menu_panel_Rewards.gck",
+        "propagate": false,
+        "rotation": 0.375
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 24729556,
+          "before": 0,
+          "after": 1052770304
+        }
+      ],
+      "outputSha": "8e02ab685613a8b1f90ef0f73794b223ec602a11fbddb6697acd03734a99f72b"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -777.31884765625,
+        -22.73400115966797
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -877.19384765625,
+        -15.421501159667969
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pageName": "AchievementsTrophies",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 20029472,
+        "page": 5741280,
+        "object": 4699912,
+        "name": "Msh.main_menu_panel_Rewards.gck",
+        "propagate": false,
+        "anchor": [
+          0.625,
+          0.4375
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 21836348,
+          "before": 1056964608,
+          "after": 1059061760
+        },
+        {
+          "offset": 21836352,
+          "before": 1056964608,
+          "after": 1054867456
+        }
+      ],
+      "outputSha": "2683e4ef7ff787afe95b798d2842a8a62560794f57d9874f05a6f21c0d2db1b6"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        7.962975025177002,
+        0.10452870279550552,
+        0.9945218563079834,
+        4.999929904937744,
+        150.31333923339844,
+        360.8565368652344
+      ],
+      "afterWorld": [
+        0.9894654154777527,
+        0.14476948976516724,
+        7.962975025177002,
+        -0.14476948976516724,
+        0.9894654154777527,
+        4.999929904937744,
+        152.4876251220703,
+        253.6581573486328
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pageName": "AchievementsTrophies",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 20029472,
+        "page": 5741280,
+        "object": 5355332,
+        "name": "Text.AchievementsDescriptionField2",
+        "propagate": true,
+        "rotation": -0.14528000354766846
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        1,
+        0
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 320740,
+          "value": 458820,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 3665304,
+          "value": 4157724,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "writes": [
+        {
+          "offset": 25384976,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 20488312,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 24187216,
+          "before": 1037465456,
+          "after": 3189032008
+        }
+      ],
+      "outputSha": "d4a82729f2b7b67aaec7c543bde384d4729c39632f7a79b3b5e0d98a774c90fd"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        181.2783966064453,
+        580.2789306640625
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        226.2783966064453,
+        625.2789306640625
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pageName": "BonusContent",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "object": 4704152,
+        "name": "Msh.unlockables_iconBG (5)",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 4,
+          "track": 314548,
+          "value": 458240,
+          "old": 0.5,
+          "next": 0
+        },
+        {
+          "channel": 5,
+          "track": 314572,
+          "value": 458244,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 4,
+          "node": 3668184,
+          "value": 4158684,
+          "old": 0.5,
+          "next": 0
+        },
+        {
+          "channel": 5,
+          "node": 3668196,
+          "value": 4158688,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 21817388,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 21817392,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 21817396,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 20487732,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 20487736,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 24188176,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 24188180,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "d802d551085d8c67ddd988b076ebfb7549f3409e1f4eda7a93cba78ddaa7044e"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "afterWorld": [
+        0.9305076003074646,
+        -0.36627253890037537,
+        1,
+        0.36627253890037537,
+        0.9305076003074646,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 8441888,
+        "page": 4103680,
+        "object": 3522616,
+        "name": "picture_null",
+        "propagate": false,
+        "rotation": 0.375
+      },
+      "oldRotation": 0,
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 11964676,
+          "before": 0,
+          "after": 1052770304
+        }
+      ],
+      "outputSha": "39adc9764d0a6b0acfaf0ecdd0ee2839e212c414e39082e726a2022343d22052"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        444.4006652832031,
+        482.80029296875
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        440.4006652832031,
+        484.80029296875
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pageName": "grain_and_scratches",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 8441888,
+        "page": 4103680,
+        "object": 3774356,
+        "name": "grain_mark_white",
+        "propagate": false,
+        "anchor": [
+          0.625,
+          0.4375
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 10880584,
+          "before": 1056964608,
+          "after": 1059061760
+        },
+        {
+          "offset": 10880588,
+          "before": 1056964608,
+          "after": 1054867456
+        }
+      ],
+      "outputSha": "514fdfeab5c715ee2b86b67b4d6fd50f403502406ec3cb25eaefe3b5b0905c11"
+    },
+    {
+      "beforeWorld": [
+        0.9999619126319885,
+        -0.00872688926756382,
+        1,
+        0.00872688926756382,
+        0.9999619126319885,
+        1,
+        791.6763305664062,
+        -137.142822265625
+      ],
+      "afterWorld": [
+        0.971034586429596,
+        0.23893894255161285,
+        1,
+        -0.23893894255161285,
+        0.971034586429596,
+        1,
+        855.15966796875,
+        -132.86602783203125
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 8441888,
+        "page": 4103680,
+        "object": 3775336,
+        "name": "grain_stripe",
+        "propagate": true,
+        "rotation": -0.24127300083637238
+      },
+      "oldRotation": 0.008727000094950199,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 323972,
+          "value": 615944,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 3324108,
+          "value": 3478864,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "writes": [
+        {
+          "offset": 12217396,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 9057852,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 11920772,
+          "before": 1007614897,
+          "after": 3195473989
+        }
+      ],
+      "outputSha": "10c31a82e3ae1fb2e770befea38d58797f9cf8f23515830fddd5253cb0e7f047"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        282.9996032714844
+      ],
+      "afterWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        325.99945068359375
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pageName": "Master",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 8441888,
+        "page": 4103048,
+        "object": 3821200,
+        "name": "dare_panel_6",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 5,
+          "track": 541724,
+          "value": 619952,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 5,
+          "node": 3444772,
+          "value": 3500900,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 11018708,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 11018712,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 9061860,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 11942808,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "85ae951e49a360940f47aa902d26f0a36320447c9ef795c21098d3af11d22763"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        172.18942260742188,
+        424.5091247558594
+      ],
+      "afterWorld": [
+        0.8871241807937622,
+        -0.46153080463409424,
+        1,
+        0.46153080463409424,
+        0.8871241807937622,
+        1,
+        172.18942260742188,
+        424.5091247558594
+      ],
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pageName": "Error_Message_With_Selection",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 2658336,
+        "page": 189760,
+        "object": 183124,
+        "name": "Text.Error_Message_Selection_Option2",
+        "propagate": false,
+        "rotation": 0.47971999645233154
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0,
+        0
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 2841632,
+          "before": 1037465456,
+          "after": 1056284124
+        }
+      ],
+      "outputSha": "d3da194f1460af6779e024bd4234c7599785bf0738c3be8349304341abdb531f"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        172.18942260742188,
+        424.5091247558594
+      ],
+      "afterWorld": [
+        0.9894654154777527,
+        0.14476948976516724,
+        1,
+        -0.14476948976516724,
+        0.9894654154777527,
+        1,
+        172.18942260742188,
+        424.5091247558594
+      ],
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pageName": "Error_Message_With_Selection",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 2658336,
+        "page": 189760,
+        "object": 183124,
+        "name": "Text.Error_Message_Selection_Option2",
+        "propagate": true,
+        "rotation": -0.14528000354766846
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0,
+        0
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 12940,
+          "value": 16184,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 166964,
+          "value": 168972,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "writes": [
+        {
+          "offset": 2841632,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 2674540,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 2827328,
+          "before": 1037465456,
+          "after": 3189032008
+        }
+      ],
+      "outputSha": "f348ac4a3b161173fa640ed2fb6ef08efbffa1a2e1bbf483b867a95d410c5bb8"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        172.18942260742188,
+        424.5091247558594
+      ],
+      "afterWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        144.53634643554688,
+        428.320556640625
+      ],
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pageName": "Error_Message_With_Selection",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 2658336,
+        "page": 189760,
+        "object": 183124,
+        "name": "Text.Error_Message_Selection_Option2",
+        "propagate": false,
+        "anchor": [
+          0.125,
+          -0.0625
+        ]
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0,
+        0
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 2767824,
+          "before": 0,
+          "after": 1040187392
+        },
+        {
+          "offset": 2767828,
+          "before": 0,
+          "after": 3179282432
+        },
+        {
+          "offset": 2767832,
+          "before": 7,
+          "after": 5
+        }
+      ],
+      "outputSha": "7ecf6eb962a56f7e154c6500e902be8f91fe2d5b43485ff9d684dac3c87ccc71"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        192.37124633789062,
+        323.2592468261719
+      ],
+      "afterWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        193.50015258789062,
+        334.0000915527344
+      ],
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pageName": "socialMedia_AccountLogIn",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 2949152,
+        "page": 814568,
+        "object": 755192,
+        "name": "Text.ButtonPrompt_Clear",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 5,
+          "track": 85932,
+          "value": 93636,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 5,
+          "node": 619280,
+          "value": 652312,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 3393024,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 3393028,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 3042808,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 3601484,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "d889019f9ed7a791c658a9f8a21eea5644ca600d43e4dad9c1bf6bca4877cc08"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "afterWorld": [
+        0.9305076003074646,
+        -0.36627253890037537,
+        1,
+        0.36627253890037537,
+        0.9305076003074646,
+        1,
+        -0.9996800422668457,
+        -1.0000799894332886
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 7712800,
+        "page": 4103680,
+        "object": 3522616,
+        "name": "picture_null",
+        "propagate": false,
+        "rotation": 0.375
+      },
+      "oldRotation": 0,
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 11235588,
+          "before": 0,
+          "after": 1052770304
+        }
+      ],
+      "outputSha": "c9433d5672d972d479a14bebc534cc68d7ef3274a0e5eaaf2089fd390e3d1ea6"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        444.4006652832031,
+        482.80029296875
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0.9999899864196777,
+        440.4006652832031,
+        484.80029296875
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pageName": "grain_and_scratches",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 7712800,
+        "page": 4103680,
+        "object": 3774356,
+        "name": "grain_mark_white",
+        "propagate": false,
+        "anchor": [
+          0.625,
+          0.4375
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 10151496,
+          "before": 1056964608,
+          "after": 1059061760
+        },
+        {
+          "offset": 10151500,
+          "before": 1056964608,
+          "after": 1054867456
+        }
+      ],
+      "outputSha": "1d7f49f2a78fac0cfb907536d2a2bd081baf7b5bfdc3f404c9ea11811093e8be"
+    },
+    {
+      "beforeWorld": [
+        0.9999619126319885,
+        -0.00872688926756382,
+        1,
+        0.00872688926756382,
+        0.9999619126319885,
+        1,
+        791.6763305664062,
+        -137.142822265625
+      ],
+      "afterWorld": [
+        0.971034586429596,
+        0.23893894255161285,
+        1,
+        -0.23893894255161285,
+        0.971034586429596,
+        1,
+        855.15966796875,
+        -132.86602783203125
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pageName": "grain_and_scratches",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 7712800,
+        "page": 4103680,
+        "object": 3775336,
+        "name": "grain_stripe",
+        "propagate": true,
+        "rotation": -0.24127300083637238
+      },
+      "oldRotation": 0.008727000094950199,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 323972,
+          "value": 615944,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 3324108,
+          "value": 3478864,
+          "old": 0.008727000094950199,
+          "next": -0.24127300083637238
+        }
+      ],
+      "writes": [
+        {
+          "offset": 11488308,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 8328764,
+          "before": 1007614897,
+          "after": 3195473989
+        },
+        {
+          "offset": 11191684,
+          "before": 1007614897,
+          "after": 3195473989
+        }
+      ],
+      "outputSha": "6fd9dcccb655857b7813e87f0f0d1a26c1c9f8d8862d0a88c7b2bf60d4bc5e09"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        282.9996032714844
+      ],
+      "afterWorld": [
+        1,
+        0,
+        -1.0000001192092896,
+        0,
+        1,
+        0.9999948143959045,
+        1281.0009765625,
+        325.99945068359375
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pageName": "Master",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 7712800,
+        "page": 4103048,
+        "object": 3821200,
+        "name": "dare_panel_6",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 5,
+          "track": 541724,
+          "value": 619952,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 5,
+          "node": 3444772,
+          "value": 3500900,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 10289620,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 10289624,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 8332772,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 11213720,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "96174d29993a67887fdded7208a8e89122b4e1b9b07115280d19939a2ff50760"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        113.38288116455078,
+        446.0268859863281
+      ],
+      "afterWorld": [
+        0.8871241807937622,
+        -0.46153080463409424,
+        1,
+        0.46153080463409424,
+        0.8871241807937622,
+        1,
+        114.36791229248047,
+        459.3953857421875
+      ],
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pageName": "afterBuyPopUp",
+      "kind": "rotation-base",
+      "edit": {
+        "sdf": 2285600,
+        "page": 1737432,
+        "object": 1636336,
+        "name": "Text.ButtonACross",
+        "propagate": false,
+        "rotation": 0.47971999645233154
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 3922108,
+          "before": 1037465456,
+          "after": 1056284124
+        }
+      ],
+      "outputSha": "14323625bb9960596836b2f4e58af8d586c8f3099f6ce382ae3cba67d92538b9"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        113.38288116455078,
+        446.0268859863281
+      ],
+      "afterWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        104.75786590576172,
+        447.9137878417969
+      ],
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pageName": "afterBuyPopUp",
+      "kind": "anchor-base",
+      "edit": {
+        "sdf": 2285600,
+        "page": 1737432,
+        "object": 1636336,
+        "name": "Text.ButtonACross",
+        "propagate": false,
+        "anchor": [
+          0.625,
+          0.4375
+        ]
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [],
+      "resets": [],
+      "writes": [
+        {
+          "offset": 2982916,
+          "before": 1056964608,
+          "after": 1059061760
+        },
+        {
+          "offset": 2982920,
+          "before": 1056964608,
+          "after": 1054867456
+        }
+      ],
+      "outputSha": "9b706b8545050d7c1f22706a524bcd745b1d5c792d29fc79e9b06eb4f61f64f8"
+    },
+    {
+      "beforeWorld": [
+        1,
+        0,
+        1.25,
+        0,
+        1,
+        1.25,
+        257.99871826171875,
+        380.50048828125
+      ],
+      "afterWorld": [
+        1,
+        0,
+        1.25,
+        0,
+        1,
+        1.25,
+        587.9987182617188,
+        438.00048828125
+      ],
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pageName": "ChallengePopup",
+      "kind": "anchor-propagate",
+      "edit": {
+        "sdf": 2285600,
+        "page": 1739644,
+        "object": 1464284,
+        "name": "Msh.challengePopupHighlight6",
+        "propagate": true,
+        "anchor": [
+          0,
+          0
+        ]
+      },
+      "oldRotation": 0,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 4,
+          "track": 103196,
+          "value": 134132,
+          "old": 0.5,
+          "next": 0
+        },
+        {
+          "channel": 5,
+          "track": 103220,
+          "value": 134136,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "resets": [
+        {
+          "channel": 4,
+          "node": 1178588,
+          "value": 1315672,
+          "old": 0.5,
+          "next": 0
+        },
+        {
+          "channel": 5,
+          "node": 1178600,
+          "value": 1315676,
+          "old": 0.5,
+          "next": 0
+        }
+      ],
+      "writes": [
+        {
+          "offset": 2946716,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 2946720,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 2946724,
+          "before": 5,
+          "after": 7
+        },
+        {
+          "offset": 2419752,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 2419756,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 3601292,
+          "before": 1056964608,
+          "after": 0
+        },
+        {
+          "offset": 3601296,
+          "before": 1056964608,
+          "after": 0
+        }
+      ],
+      "outputSha": "beb2457db00586d81bb645e5e3cf409a0918feafedbd8a4e8a806c71c56c13cb"
+    },
+    {
+      "beforeWorld": [
+        0.9945218563079834,
+        -0.10452870279550552,
+        1,
+        0.10452870279550552,
+        0.9945218563079834,
+        1,
+        1096.7674560546875,
+        457.6773376464844
+      ],
+      "afterWorld": [
+        0.9894654154777527,
+        0.14476948976516724,
+        1,
+        -0.14476948976516724,
+        0.9894654154777527,
+        1,
+        1099.052734375,
+        448.2963562011719
+      ],
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pageName": "ChallengePopup",
+      "kind": "rotation-propagate",
+      "edit": {
+        "sdf": 2285600,
+        "page": 1739644,
+        "object": 1654980,
+        "name": "Text.ButtonSquare",
+        "propagate": true,
+        "rotation": -0.14528000354766846
+      },
+      "oldRotation": 0.10471999645233154,
+      "oldAnchor": [
+        0.5,
+        0.5
+      ],
+      "tracks": [
+        {
+          "channel": 25,
+          "track": 116444,
+          "value": 133840,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "resets": [
+        {
+          "channel": 25,
+          "node": 1178012,
+          "value": 1315480,
+          "old": 0.10471999645233154,
+          "next": -0.14528000354766846
+        }
+      ],
+      "writes": [
+        {
+          "offset": 3940752,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 2419460,
+          "before": 1037465456,
+          "after": 3189032008
+        },
+        {
+          "offset": 3601100,
+          "before": 1037465456,
+          "after": 3189032008
+        }
+      ],
+      "outputSha": "5b2f3ec75a8bada23b8e95a97fae1f94c9b959bea28923c4d059bcc6b6f89b24"
+    }
+  ],
+  "inventory": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "rotation": 1500,
+      "anchor": 1419,
+      "nonzeroRotationIdentity": 713
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "rotation": 1571,
+      "anchor": 1167,
+      "nonzeroRotationIdentity": 1203
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "rotation": 4331,
+      "anchor": 3862,
+      "nonzeroRotationIdentity": 2427
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "rotation": 118,
+      "anchor": 116,
+      "nonzeroRotationIdentity": 240
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "rotation": 2148,
+      "anchor": 1853,
+      "nonzeroRotationIdentity": 1108
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "rotation": 218,
+      "anchor": 195,
+      "nonzeroRotationIdentity": 248
+    }
+  ],
+  "rejections": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "sdf": 5906464,
+      "page": 4105652,
+      "object": 3776208,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630964,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 8441888,
+      "page": 4103680,
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630844,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 7712800,
+      "page": 4103680,
+      "object": 3774552,
+      "name": "grain_circle_white",
+      "track": 324404,
+      "animator": 630844,
+      "rotation": 0.125,
+      "reason": "animated rotation track"
+    }
+  ]
+}

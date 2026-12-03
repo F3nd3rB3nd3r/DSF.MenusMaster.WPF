@@ -1,0 +1,90 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "op": "insert",
+      "sha": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+      "pass": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "op": "remove-after-insert",
+      "sha": "4bb1765de296fc18457c7b7e09bc3e24351f9e999642d0bb540b11df3a020cf2",
+      "pass": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "op": "insert",
+      "sha": "d1206a9fc6d5ab7b214f6f7833cdb36c8ea13bc18450f7670df8903097743df2",
+      "pass": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "op": "remove-after-insert",
+      "sha": "ba8014664aaec9a815841ea5a2249907c413e8b00467432b397f0cfb6eb763c5",
+      "pass": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "op": "remove-original",
+      "sha": "c1f9e60d0108220e6530160f4f7019cb76d01d2716c3ef032fa6377d2f5370a4",
+      "pass": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "op": "insert",
+      "sha": "eca83382f26f3fbbdc611ca496e3a08de2cc9ac21427ce793bdf3f1f89a6fae4",
+      "pass": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "op": "remove-after-insert",
+      "sha": "ddba6d8d86bc77980009a29c8927e922e9e5fa1edec77ac4cde03832afcb4c8d",
+      "pass": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "op": "remove-original",
+      "sha": "d1a00dc417f7f8f955123b163bcb3ea920152747be410893388b27d27eb11d57",
+      "pass": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "op": "insert",
+      "sha": "63856f6cf7de475d6921e85cec79ad6bd4dd067871ff509ce1fb8b721d74abe7",
+      "pass": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "op": "remove-after-insert",
+      "sha": "23aee0bfc2efddef0c8ff8b15e5c665618aa26be31dd39a3d9578a51c1d673e7",
+      "pass": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "op": "remove-original",
+      "sha": "1418c83cfeddde8e7b734b0d81cf4780e3fb1e93ad0cfd9fca93da5408d01d91",
+      "pass": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "op": "insert",
+      "sha": "93f6347462a9758d41e44c76244f27d153bcd7c9ff2d2784ca85d7d55a604192",
+      "pass": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "op": "remove-after-insert",
+      "sha": "9fdc7ee1b28899e18772493900132f4ae7fa18168e95c58e133d5ec6257fd0be",
+      "pass": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "op": "tcb",
+      "sha": "39503b2b8514f76f908b94aa0114019e981a3cd6fc3a57cb4d4fb140961c819d",
+      "pass": true
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "independent binary wrapper, button-event, request and activation checks; numerical evaluation against previously independently authenticated track fixtures",
+  "csharpExecuted": false,
+  "packages": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "main_nodes": 39,
+      "buttons": 84,
+      "pages": 37,
+      "selection_events": 34
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "main_nodes": 94,
+      "selection_events": 173,
+      "buttons": 400,
+      "pages": 92,
+      "activation_cases": 33,
+      "numeric_values": 2673,
+      "numeric_values3d": 114
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "main_nodes": 74,
+      "buttons": 467,
+      "pages": 74,
+      "selection_events": 249,
+      "activation_cases": 3,
+      "numeric_values": 438,
+      "numeric_values3d": 0
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "main_nodes": 34,
+      "selection_events": 16,
+      "buttons": 51,
+      "pages": 34
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "main_nodes": 41,
+      "buttons": 250,
+      "pages": 41,
+      "selection_events": 76,
+      "activation_cases": 6,
+      "numeric_values": 633,
+      "numeric_values3d": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "main_nodes": 19,
+      "selection_events": 86,
+      "buttons": 86,
+      "pages": 19,
+      "activation_cases": 3,
+      "numeric_values": 69,
+      "numeric_values3d": 378
+    }
+  ],
+  "totals": {
+    "main_nodes": 301,
+    "buttons": 1338,
+    "pages": 297,
+    "selection_events": 634,
+    "activation_cases": 45,
+    "numeric_values": 3813,
+    "numeric_values3d": 492
+  }
+}

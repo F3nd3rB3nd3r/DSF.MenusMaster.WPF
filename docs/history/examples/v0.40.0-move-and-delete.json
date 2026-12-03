@@ -1,0 +1,124 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V037_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "blankPage",
+        "name": "V037_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "blankPage",
+        "name": "V037_Third"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "MissionPopup",
+        "op": "copyToPage",
+        "object": "Msh.PopupPanelBGBorderWide",
+        "destination": "V037_First",
+        "name": "V037_Panel"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "ChallengePopup",
+        "op": "copyToPage",
+        "object": "headerHolder",
+        "destination": "V037_First",
+        "name": "V037_Header"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "AchievementsTrophies",
+        "op": "copyToPage",
+        "object": "360_GSHolder",
+        "destination": "V037_First",
+        "name": "V037_Score"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "moveHierarchy",
+        "object": "V037_Header",
+        "parent": null,
+        "index": 0
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "moveHierarchy",
+        "object": "V037_Panel",
+        "parent": "V037_Header",
+        "index": 0
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "moveHierarchy",
+        "object": "V037_Panel",
+        "parent": null,
+        "index": 2
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "moveHierarchy",
+        "object": "V037_Header_1",
+        "parent": "V037_Header",
+        "index": 3
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "moveHierarchy",
+        "object": "V037_Score_1",
+        "parent": "V037_Header",
+        "index": 1
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "deleteHierarchy",
+        "object": "V037_Header"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V037_First",
+        "op": "deleteHierarchy",
+        "object": "V037_Score"
+      }
+    }
+  ]
+}

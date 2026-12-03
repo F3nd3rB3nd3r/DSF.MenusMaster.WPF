@@ -1,0 +1,48 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Build-ManagedOnly.ps1",
+    "Core/DSF.MenusMaster.Core.csproj",
+    "Core/HdrNativeFixture.cs",
+    "Core/HdrNativeFull.cs",
+    "Core/HdrPassLab.cs",
+    "Editor/D3DViewport.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/HdrResolveEvidence.cs",
+    "Editor/HdrResolveWindow.cs",
+    "README_WPF_MANAGED_HDR_RESOLVE_UPDATE.md",
+    "Tests/ManagedHdrResolveTests.cs",
+    "Tests/audit-hdr-resolve-materials.py",
+    "Tests/audit-hdr-resolve.py",
+    "Tests/hdr-resolve-native.cpp",
+    "Tests/verify-hdr-native-resolve.py",
+    "Tests/verify-hdr-resolve-arithmetic.py",
+    "evidence/hdr-resolve-capture.json",
+    "evidence/hdr-resolve-material-bindings.json",
+    "evidence/managed-hdr-native-resolve-oracle.json",
+    "evidence/managed-hdr-resolve-arithmetic.json",
+    "evidence/managed-hdr-resolve-material-regression.json",
+    "evidence/managed-hdr-resolve-sfx-regression.json",
+    "evidence/managed-hdr-resolve-source.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

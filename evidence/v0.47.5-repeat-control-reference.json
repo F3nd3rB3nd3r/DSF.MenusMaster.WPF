@@ -1,0 +1,298 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "Message_Connecting",
+    "kind": "CButton",
+    "auxiliary": true,
+    "steps": [
+      {
+        "firstGeneralControl": {
+          "sdf": 11935776,
+          "page": 871276,
+          "donorPage": 870644,
+          "donor": 41968,
+          "visual": 846408,
+          "visualName": "Text.Message_Connecting_Title",
+          "name": "V475_FirstControl"
+        }
+      },
+      {
+        "generalControl": {
+          "sdf": 11935776,
+          "page": 871276,
+          "donor": 1060180,
+          "visual": 846724,
+          "visualName": "Text.Message_Connecting_Copy",
+          "name": "V475_Second"
+        }
+      }
+    ],
+    "hashes": [
+      "a817e44ef01721cae9f5798106423eabe95efaf5568c57d0f8c77408d552b057",
+      "3599e6f756af3675c90bb276c662ce195526e98754750656f2e5b80d06df6898"
+    ],
+    "outputSha": "3599e6f756af3675c90bb276c662ce195526e98754750656f2e5b80d06df6898",
+    "outputBytes": 13262848,
+    "buttons": [
+      1060180,
+      1061128
+    ],
+    "events": [
+      [
+        1060452,
+        1060476,
+        1060500,
+        1060524,
+        1060548,
+        1060572,
+        1060596,
+        1060620,
+        1060644,
+        1060668,
+        1060692,
+        1060716,
+        1060740,
+        1060764
+      ],
+      [
+        1061392,
+        1061416,
+        1061440,
+        1061464,
+        1061488,
+        1061512,
+        1061536,
+        1061560,
+        1061584,
+        1061608,
+        1061632,
+        1061656,
+        1061680,
+        1061704
+      ]
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "grain_and_scratches",
+    "kind": "CButton",
+    "auxiliary": false,
+    "steps": [
+      {
+        "firstGeneralControl": {
+          "sdf": 11935776,
+          "page": 878544,
+          "donorPage": 879492,
+          "donor": 46868,
+          "visual": 791216,
+          "visualName": "grain_mark_white",
+          "name": "V475_FirstControl"
+        }
+      },
+      {
+        "generalControl": {
+          "sdf": 11935776,
+          "page": 878544,
+          "donor": 1060184,
+          "visual": 791412,
+          "visualName": "grain_circle_white",
+          "name": "V475_Second"
+        }
+      }
+    ],
+    "hashes": [
+      "a3a6c4c6bdc3f40c70b39b2d8b17dae9c2e9990d564821b3d3cd7e75b7d7d1ce",
+      "14148077748e282d8c14b13a4766c0a46f877fc7b128323267d6ba5160dc7c75"
+    ],
+    "outputSha": "14148077748e282d8c14b13a4766c0a46f877fc7b128323267d6ba5160dc7c75",
+    "outputBytes": 13258752,
+    "buttons": [
+      1060184,
+      1060800
+    ],
+    "events": [
+      [
+        1060456,
+        1060480,
+        1060504,
+        1060528,
+        1060552,
+        1060576,
+        1060600,
+        1060624,
+        1060648,
+        1060672,
+        1060696,
+        1060720,
+        1060744,
+        1060768
+      ],
+      [
+        1061064,
+        1061088,
+        1061112,
+        1061136,
+        1061160,
+        1061184,
+        1061208,
+        1061232,
+        1061256,
+        1061280,
+        1061304,
+        1061328,
+        1061352,
+        1061376
+      ]
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "pageName": "Message_Connecting",
+    "kind": "CbuttonBackPage",
+    "auxiliary": true,
+    "steps": [
+      {
+        "firstGeneralControl": {
+          "sdf": 11935776,
+          "page": 871276,
+          "donorPage": 876648,
+          "donor": 980672,
+          "visual": 846408,
+          "visualName": "Text.Message_Connecting_Title",
+          "name": "V475_FirstControl"
+        }
+      },
+      {
+        "generalControl": {
+          "sdf": 11935776,
+          "page": 871276,
+          "donor": 1060180,
+          "visual": 846724,
+          "visualName": "Text.Message_Connecting_Copy",
+          "name": "V475_Second"
+        }
+      }
+    ],
+    "hashes": [
+      "8b6e4129863f9e0ce4507363456241112c8ba68f18d78a9e41fa1578b91cc86c",
+      "2644570b120137ceaecf1dc4f88efa722651622a9a0f0141d42911cb936b619a"
+    ],
+    "outputSha": "2644570b120137ceaecf1dc4f88efa722651622a9a0f0141d42911cb936b619a",
+    "outputBytes": 13262848,
+    "buttons": [
+      1060180,
+      1061132
+    ],
+    "events": [
+      [
+        1060456,
+        1060480,
+        1060504,
+        1060528,
+        1060552,
+        1060576,
+        1060600,
+        1060624,
+        1060648,
+        1060672,
+        1060696,
+        1060720,
+        1060744,
+        1060768
+      ],
+      [
+        1061400,
+        1061424,
+        1061448,
+        1061472,
+        1061496,
+        1061520,
+        1061544,
+        1061568,
+        1061592,
+        1061616,
+        1061640,
+        1061664,
+        1061688,
+        1061712
+      ]
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "pageName": "ControllerOverlays_Presets",
+    "kind": "CbuttonBackPage",
+    "auxiliary": false,
+    "steps": [
+      {
+        "firstGeneralControl": {
+          "sdf": 20029472,
+          "page": 5744756,
+          "donorPage": 5733696,
+          "donor": 6406596,
+          "visual": 5361336,
+          "visualName": "PS3_Slot_4",
+          "name": "V475_FirstControl"
+        }
+      },
+      {
+        "generalControl": {
+          "sdf": 20029472,
+          "page": 5744756,
+          "donor": 6913328,
+          "visual": 5361652,
+          "visualName": "PS3_Btn_4",
+          "name": "V475_Second"
+        }
+      }
+    ],
+    "hashes": [
+      "a5922142d361498e9bfa7d37c7ebbfb94005ea52a60bd4b1bb6437637f327ba7",
+      "bc37c43dfcea5f30acc661444a5eb81e4013068b31a11d2b10e6b9fe116bb6de"
+    ],
+    "outputSha": "bc37c43dfcea5f30acc661444a5eb81e4013068b31a11d2b10e6b9fe116bb6de",
+    "outputBytes": 29376512,
+    "buttons": [
+      6913328,
+      6913948
+    ],
+    "events": [
+      [
+        6913604,
+        6913628,
+        6913652,
+        6913676,
+        6913700,
+        6913724,
+        6913748,
+        6913772,
+        6913796,
+        6913820,
+        6913844,
+        6913868,
+        6913892,
+        6913916
+      ],
+      [
+        6914216,
+        6914240,
+        6914264,
+        6914288,
+        6914312,
+        6914336,
+        6914360,
+        6914384,
+        6914408,
+        6914432,
+        6914456,
+        6914480,
+        6914504,
+        6914528
+      ]
+    ]
+  }
+]

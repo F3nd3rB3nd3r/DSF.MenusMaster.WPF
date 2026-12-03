@@ -1,0 +1,125 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sdf": 20029472,
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "historicalHashes": [
+    "ca2b6d61ceda7c37f2c324727942dce102eed9a55c6565b5768588634433fb01",
+    "139a13b3373f89e933fea7077344e04e263dbf9a58ebc06b3d296c4b1facde6a",
+    "e5b8acc12956bb274681d201521d6fcd6d4ad55873d08ca1258802b52d8ec4a1",
+    "09d3c3a3a7172d9c8656c58111f68c34ac4e0a92c5bc260ffd89516accb24c0c",
+    "988ba2ec30cb8ae89e0cfac37d981489e5d3bc6285032f7de8bbd0dc58fcc093",
+    "3ed0b3033a3d13211e9f307f874040f674fc796763c2b785c3fb9a6ab288bdbd",
+    "ec401a4cbab781f7432fb3dacd8046ee7eee8a5f4ca50ee6a69d96e54eeac02c",
+    "29f1c1aabfd959916359f66b7d9f077c75ea9b0a89fcff21938de4bf39ceeac4",
+    "bbf6e986336252b2d32f72895a9fe020e1abe84a168e95c80c19ed8e1abc8b19",
+    "108487414db24812bfe3250d986ad4d01b8f377ddbb4f346f28533f1acb51c16",
+    "b96af4451f7a2886c1b9f6796ecef0148c5ddb34d9afdaa6cb6484035ad75ea8",
+    "77f1697b0f4dc4c07904e3037d988aafe00cd410f0a2903156ebe7ea093e1865",
+    "00ddd521d7f4998ffbd33c9411f68a0e110ef90146861bab6dcf578cf13b8fca",
+    "dcdfb5cad43672db4434e4847bb1fb062727d150fb9f59d5315b6370b5ece9e0",
+    "b3bb16b838d1fe4d2389228e80b219d466fc0f393f42c339cf1cae6d790e8d56"
+  ],
+  "sourcePage": "V491_CanvasPage",
+  "sourceOffset": 6913124,
+  "setup": [
+    "7a0f94afaddcef52c7433d371a24821c2f59e57848539a6f57985e7b29117668",
+    "186ad56502abce151541dcb56790a3b4745e97627c9a464fce64bbaf1fd7fb2e",
+    "a2a75f3af5e0376f517bb3fb7cea74e04bcc6f000761133c347c9d7ec714a243",
+    "43eb4ec3c158fe0f45269efc53b592ab36c8edd0acb9e65a3d26c8c9f3effc3d",
+    "e8b56e447e67bda6e5106bcedf7271e340989e24a347a55c953e4384b9f00333",
+    "123a1e05e1bf04ae8a18166dd85229e37dec863b0c791081fd6d334c4a26cda5"
+  ],
+  "sourcePageSha": "123a1e05e1bf04ae8a18166dd85229e37dec863b0c791081fd6d334c4a26cda5",
+  "shell": "PC_Reset",
+  "pageName": "V501_DuplicatedPage",
+  "page": 7008668,
+  "blankSha": "1db61b2fe0987fe2e18bad18de51ee59f9d990577581158eba173d9c6caa8569",
+  "placements": [
+    {
+      "sourceObject": "V491_Return",
+      "name": "V491_Return",
+      "object": 7010900,
+      "resource": 6916420,
+      "hashes": [
+        "54967d0f99b5c5c926b25cf57da5cb92e6580b9ae43f93aa05015f2465472412",
+        "20c0ab31220676a816400eb34c6222f872acddd5eb79cc89f412c282366877d2"
+      ],
+      "button": 7012188,
+      "index": 0,
+      "kind": "back",
+      "destination": -1,
+      "outputSha": "20c0ab31220676a816400eb34c6222f872acddd5eb79cc89f412c282366877d2"
+    },
+    {
+      "sourceObject": "V491_Title",
+      "name": "V491_Title",
+      "object": 7012808,
+      "resource": 6939988,
+      "hashes": [
+        "c0843c8bc5c717ba43e3a42c1db5875f25907281be8a55034d692a193bf0a41a"
+      ],
+      "outputSha": "c0843c8bc5c717ba43e3a42c1db5875f25907281be8a55034d692a193bf0a41a"
+    },
+    {
+      "sourceObject": "V491_Confirm",
+      "name": "V491_Confirm",
+      "object": 7013920,
+      "resource": 6962776,
+      "hashes": [
+        "37d83ae335b6d1670ebd28a9263c041993c31eb09a95e76514cb74863f14da89",
+        "af4865fe535f5e54f7cd273807ad1d71edab4417b8f32eab9d2b6520c41f239d"
+      ],
+      "button": 7015064,
+      "index": 1,
+      "kind": "button",
+      "destination": -1,
+      "outputSha": "af4865fe535f5e54f7cd273807ad1d71edab4417b8f32eab9d2b6520c41f239d"
+    },
+    {
+      "sourceObject": "V501_Link",
+      "name": "V501_Link",
+      "object": 7015684,
+      "resource": 6986228,
+      "hashes": [
+        "756e878eb9bd4c3e6173f45c5bf97193c02fd54656408005c7115b19cffd1c6c",
+        "c6ca73fadf597357a49f361a0eb5953161a961cb696e46941fe9744d62ac9a68",
+        "b91b9f25233c4988c9158b5cacdea36ebbfb14be98c8bc5c0aab88d14d768885"
+      ],
+      "button": 7016852,
+      "index": 2,
+      "kind": "page",
+      "destination": 7008668,
+      "sound": "Menu_select",
+      "outputSha": "b91b9f25233c4988c9158b5cacdea36ebbfb14be98c8bc5c0aab88d14d768885"
+    }
+  ],
+  "duplicateSha": "b91b9f25233c4988c9158b5cacdea36ebbfb14be98c8bc5c0aab88d14d768885",
+  "registrationOrdersVerified": [
+    "roots",
+    "saved",
+    "scene",
+    "text",
+    "render:M:10000061",
+    "render:M:20000271",
+    "render:M:20000371",
+    "render:M:10000071",
+    "render:D:10000061"
+  ],
+  "extra": {
+    "sourceObject": "V501_Link",
+    "name": "V501_ExtraLink",
+    "object": 7017620,
+    "resource": 6986228,
+    "hashes": [
+      "006e5def5ac8f026c7194060335040de546f45dccf8957a4a476cb8762a2873d",
+      "a7e76a0355fe57b62f75395928ead09d5eaa6dfc9b7b14cec31cc4653e11bf2c",
+      "c08129e768f731a72f4950221e14acf9e91812ff889aa9e556208864d543a5fd"
+    ],
+    "button": 7018820,
+    "index": 3,
+    "kind": "page",
+    "destination": 6913124,
+    "sound": "Menu_select",
+    "outputSha": "c08129e768f731a72f4950221e14acf9e91812ff889aa9e556208864d543a5fd"
+  }
+}

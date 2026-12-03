@@ -1,0 +1,60 @@
+{
+  "scope": "Offline executed portable C++ parser, Python shader token and closed-form fixtures, legacy reference regressions, static source checks; no managed or GPU execution",
+  "abi": "0x00020005",
+  "nativeGraphParser": {
+    "accepted": 2,
+    "rejected": 240,
+    "nodes": 16,
+    "links": 14,
+    "compiledWith": "c++ -std=c++17 -O2 -Wall -Wextra -Werror -pedantic"
+  },
+  "independentExpectedPixels": 43690,
+  "chainedTokenChecks": 42,
+  "byteIdenticalRepeat": true,
+  "chains": [
+    {
+      "pattern": 0,
+      "requestBytes": 625368,
+      "requestSha256": "aca30e5c3eb97aeb815d0f79dea9870b6640c0282a913f843044be4d46280033",
+      "readbackBytes": 87380,
+      "cpuFinalLuminance": 0.9502595663070679
+    },
+    {
+      "pattern": 1,
+      "requestBytes": 625368,
+      "requestSha256": "ae217227079f8d99e27d4805ec2f26bdf817dc132edd731945ba22965fa414d0",
+      "readbackBytes": 87380,
+      "cpuFinalLuminance": 1.4272699356079102
+    }
+  ],
+  "singlePassRegression": {
+    "accepted": 31,
+    "rejected": 821,
+    "quadCorners": 124,
+    "inputs": 37,
+    "samples": 697
+  },
+  "referenceRegressions": {
+    "material": 11,
+    "sfx": 9
+  },
+  "staticChecks": {
+    "managed": 11,
+    "nativeRequiredExports": 26,
+    "namedXamlControls": 73,
+    "xamlHandlers": 62
+  },
+  "previousArchiveFiles": 514,
+  "previousPathsRetained": true,
+  "csharpExecuted": false,
+  "windowsNativeCompiled": false,
+  "gpuExecuted": false,
+  "inGameTested": false,
+  "fullHistoricalRegressionRun": false,
+  "limitations": [
+    "Explicit hypothesis graph, not proven native resource ownership",
+    "HDP1 payload retained for linked inputs and ignored by GPU executor",
+    "Intermediate readbacks synchronize device",
+    "GPU precision and filtering not validated"
+  ]
+}

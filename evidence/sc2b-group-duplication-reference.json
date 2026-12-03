@@ -1,0 +1,93 @@
+{
+  "file": "GUI_FrontEnd(10).fchunk",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "sdf": 28655648,
+  "page": 459696,
+  "root": 381088,
+  "name": "Screenshots",
+  "newName": "SC2B_Screenshots",
+  "x": 0.125,
+  "y": 0.25,
+  "members": [
+    {
+      "source": 381088,
+      "clone": 585348,
+      "name": "SC2B_Screenshots",
+      "uid": 314
+    },
+    {
+      "source": 407100,
+      "clone": 585764,
+      "name": "SC2B_Screenshots_1",
+      "uid": 315
+    },
+    {
+      "source": 407296,
+      "clone": 586280,
+      "name": "SC2B_Screenshots_2",
+      "uid": 316
+    },
+    {
+      "source": 407492,
+      "clone": 586796,
+      "name": "SC2B_Screenshots_3",
+      "uid": 317
+    },
+    {
+      "source": 407688,
+      "clone": 587312,
+      "name": "SC2B_Screenshots_4",
+      "uid": 318
+    },
+    {
+      "source": 407884,
+      "clone": 587828,
+      "name": "SC2B_Screenshots_5",
+      "uid": 319
+    },
+    {
+      "source": 408080,
+      "clone": 588344,
+      "name": "SC2B_Screenshots_6",
+      "uid": 320
+    },
+    {
+      "source": 408276,
+      "clone": 588860,
+      "name": "SC2B_Screenshots_7",
+      "uid": 321
+    },
+    {
+      "source": 408472,
+      "clone": 589376,
+      "name": "SC2B_Screenshots_8",
+      "uid": 322
+    },
+    {
+      "source": 408668,
+      "clone": 589892,
+      "name": "SC2B_Screenshots_9",
+      "uid": 323
+    },
+    {
+      "source": 408864,
+      "clone": 590408,
+      "name": "SC2B_Screenshots_10",
+      "uid": 324
+    },
+    {
+      "source": 409060,
+      "clone": 590924,
+      "name": "SC2B_Screenshots_11",
+      "uid": 325
+    }
+  ],
+  "privateAllocations": 248,
+  "sceneMemberships": 12,
+  "renderMemberships": 24,
+  "sourceObjects": 214,
+  "outputSha": "c98f002847e21920f0790ffe7a8d5b012711a0dd6824f08ede5846f0e5f5a2d1",
+  "outputBytes": 29388800,
+  "newPayloadSize": 597624,
+  "originalPayloadSize": 585348
+}

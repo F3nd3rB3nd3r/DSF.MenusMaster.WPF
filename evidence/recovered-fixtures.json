@@ -1,0 +1,38 @@
+{
+  "baseline": "DSF_MenusMaster_WPF_Managed_Logic_Update.zip",
+  "fixtureHashes": [
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "bytes": 13258752,
+      "sha256": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "bytes": 29372416,
+      "sha256": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "bytes": 26038272,
+      "sha256": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "bytes": 4182016,
+      "sha256": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "bytes": 16805888,
+      "sha256": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "bytes": 4829184,
+      "sha256": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "journalEvidence": "project-journal-oracle.json",
+  "windowsManagedParityExecuted": false,
+  "nativeValidated": false
+}

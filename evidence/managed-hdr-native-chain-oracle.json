@@ -1,0 +1,326 @@
+{
+  "scope": "Independent HDG1 request bytes and vectorized R32F oracle, actual portable graph parser tests; no GPU or C# execution",
+  "sourceSha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111",
+  "cases": [
+    {
+      "pattern": 0,
+      "previousLuminance": 0.75,
+      "adaptation": 0.375,
+      "requestBytes": 625368,
+      "requestSha256": "aca30e5c3eb97aeb815d0f79dea9870b6640c0282a913f843044be4d46280033",
+      "outputBytes": 87380,
+      "stages": [
+        {
+          "step": 6,
+          "width": 128,
+          "height": 128,
+          "format": 114,
+          "offset": 0,
+          "bytes": 65536,
+          "links": [],
+          "requestSha256": "a8669af0c71837548cc67f0be00620846cb63eac1c13c8039aac5b5c981c2f23",
+          "expectedFile": "hdr-chain-pattern0-step6.r32f",
+          "expectedSha256": "9a21e63b08d82d6d44478d208ac8a633216966cf7d2ed16a2f2ab4c25a499d9b",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 7,
+          "width": 64,
+          "height": 64,
+          "format": 114,
+          "offset": 65536,
+          "bytes": 16384,
+          "links": [
+            [
+              0,
+              0
+            ]
+          ],
+          "requestSha256": "e1682ed7a79eb94cd4728a9211867eabf1759d2e6036bf7b861190270f1e750b",
+          "expectedFile": "hdr-chain-pattern0-step7.r32f",
+          "expectedSha256": "680aca77ba6b819a4489730f3e42f69ba9f6d7a5921e748a8a46eb1974d0867c",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 8,
+          "width": 32,
+          "height": 32,
+          "format": 114,
+          "offset": 81920,
+          "bytes": 4096,
+          "links": [
+            [
+              0,
+              1
+            ]
+          ],
+          "requestSha256": "fd56c6d14576a72052d71bc1be18c61cd4c1f7acd812ebb5a275b9e9ce6590a9",
+          "expectedFile": "hdr-chain-pattern0-step8.r32f",
+          "expectedSha256": "e72bf0fc4428836d51d35ca01b7490e47d33879194b5790ec5c94c6d57001123",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 9,
+          "width": 16,
+          "height": 16,
+          "format": 114,
+          "offset": 86016,
+          "bytes": 1024,
+          "links": [
+            [
+              0,
+              2
+            ]
+          ],
+          "requestSha256": "3115d1c4140eb1873bcdcc2ef017fcfc6a2367197c6195b3ae161d8e3e030537",
+          "expectedFile": "hdr-chain-pattern0-step9.r32f",
+          "expectedSha256": "3550e6853d980fa61e6e0c9b0acb00e60f1594784ec83b46d5e977d0080f6f23",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 10,
+          "width": 8,
+          "height": 8,
+          "format": 114,
+          "offset": 87040,
+          "bytes": 256,
+          "links": [
+            [
+              0,
+              3
+            ]
+          ],
+          "requestSha256": "8a6d645bf46f008747c607ffb8e5f94b0554d1a86fe0ad46a0c6e79f8f58ac97",
+          "expectedFile": "hdr-chain-pattern0-step10.r32f",
+          "expectedSha256": "3afc4fbc010479ae0531a90bf4c473ddfe72fcccce7645874ccd36720947c336",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 11,
+          "width": 4,
+          "height": 4,
+          "format": 114,
+          "offset": 87296,
+          "bytes": 64,
+          "links": [
+            [
+              0,
+              4
+            ]
+          ],
+          "requestSha256": "5990ac5834b37e5cab91c149d3c664cadd17229c7c45cdd20f445f1ef29ac3d6",
+          "expectedFile": "hdr-chain-pattern0-step11.r32f",
+          "expectedSha256": "313bc52b9cc6be460b48c75c785203b699a3d6ec9369e7e329c49b56ae24d26f",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 12,
+          "width": 2,
+          "height": 2,
+          "format": 114,
+          "offset": 87360,
+          "bytes": 16,
+          "links": [
+            [
+              0,
+              5
+            ]
+          ],
+          "requestSha256": "66fc6b21d2e43a6e86684bb2d11326365ad07e26a472e2a1f4d97b736be465b1",
+          "expectedFile": "hdr-chain-pattern0-step12.r32f",
+          "expectedSha256": "2c7ae7c331208ea62631ace51c8f6af74f13c3be4aed8197dcc5e1c5ffdbd9b5",
+          "center": 0.25,
+          "mean": 0.25
+        },
+        {
+          "step": 13,
+          "width": 1,
+          "height": 1,
+          "format": 114,
+          "offset": 87376,
+          "bytes": 4,
+          "links": [
+            [
+              0,
+              6
+            ]
+          ],
+          "requestSha256": "69c887b9840d53e6933f7132a31d7d5dadf4125d2312a590cd87a4bcce53ccd9",
+          "expectedFile": "hdr-chain-pattern0-step13.r32f",
+          "expectedSha256": "df239e8ae14610f1a484e8591a69cd95f92570ae092886b5ea540a1acc7594c6",
+          "center": 0.9502595663070679,
+          "mean": 0.9502595663070679
+        }
+      ]
+    },
+    {
+      "pattern": 1,
+      "previousLuminance": 0.75,
+      "adaptation": 0.375,
+      "requestBytes": 625368,
+      "requestSha256": "ae217227079f8d99e27d4805ec2f26bdf817dc132edd731945ba22965fa414d0",
+      "outputBytes": 87380,
+      "stages": [
+        {
+          "step": 6,
+          "width": 128,
+          "height": 128,
+          "format": 114,
+          "offset": 0,
+          "bytes": 65536,
+          "links": [],
+          "requestSha256": "ddabba4baf92da1babdebbf74b64decbb82d8b5dd312ad98ea767d3379acf8c2",
+          "expectedFile": "hdr-chain-pattern1-step6.r32f",
+          "expectedSha256": "e53f661c516b70946e8ee23fce6f6ca33e7a5742bea9e73835b30ccdc8e3dbf8",
+          "center": 0.699999988079071,
+          "mean": 0.9376457456091885
+        },
+        {
+          "step": 7,
+          "width": 64,
+          "height": 64,
+          "format": 114,
+          "offset": 65536,
+          "bytes": 16384,
+          "links": [
+            [
+              0,
+              0
+            ]
+          ],
+          "requestSha256": "38f090af6674e5bdb58f26f65e971025c53fa8190448d0ec0758bc1e0c9fc3ad",
+          "expectedFile": "hdr-chain-pattern1-step7.r32f",
+          "expectedSha256": "abd82fc13dad692ca2313cc9434222ea843e59439f4188fa60502094e01a2acc",
+          "center": 0.9450001120567322,
+          "mean": 0.9377026736183325
+        },
+        {
+          "step": 8,
+          "width": 32,
+          "height": 32,
+          "format": 114,
+          "offset": 81920,
+          "bytes": 4096,
+          "links": [
+            [
+              0,
+              1
+            ]
+          ],
+          "requestSha256": "7543b4b5fdd5d89ce115909f655f26cd0ec66614ac1f22015c4b175b0f0a0cdd",
+          "expectedFile": "hdr-chain-pattern1-step8.r32f",
+          "expectedSha256": "7f6672ee9511c02f0ffaf7ef0c7eb752368da14085c243ae34b5f242513fa2d4",
+          "center": 0.9970001578330994,
+          "mean": 0.9377324779052287
+        },
+        {
+          "step": 9,
+          "width": 16,
+          "height": 16,
+          "format": 114,
+          "offset": 86016,
+          "bytes": 1024,
+          "links": [
+            [
+              0,
+              2
+            ]
+          ],
+          "requestSha256": "8024bf061cfc242349b23a81c70933d1c3c2c20c759438affe518ad7e93921d2",
+          "expectedFile": "hdr-chain-pattern1-step9.r32f",
+          "expectedSha256": "750f1c689b9f338da17a0d4425e6a0c880b65f3259a53b6803de24d81ac1a355",
+          "center": 0.9378000497817993,
+          "mean": 0.9378914709668607
+        },
+        {
+          "step": 10,
+          "width": 8,
+          "height": 8,
+          "format": 114,
+          "offset": 87040,
+          "bytes": 256,
+          "links": [
+            [
+              0,
+              3
+            ]
+          ],
+          "requestSha256": "e99a375faed1bb9e24ec34643950d0cd143569b2f9fb460f312b9cfb5af9ddd8",
+          "expectedFile": "hdr-chain-pattern1-step10.r32f",
+          "expectedSha256": "4358531c51b31d7f7f1f416471a0b551fe6e1977d69859cc06a46e8ef9e7259a",
+          "center": 0.9431800246238708,
+          "mean": 0.9378632018342614
+        },
+        {
+          "step": 11,
+          "width": 4,
+          "height": 4,
+          "format": 114,
+          "offset": 87296,
+          "bytes": 64,
+          "links": [
+            [
+              0,
+              4
+            ]
+          ],
+          "requestSha256": "f6588c42571deeec2a9beccf4cf9203a0b81291b3293517b83037935bab0445d",
+          "expectedFile": "hdr-chain-pattern1-step11.r32f",
+          "expectedSha256": "b694d01b512d8eefec07acd35a486d45e89f04595bec11b7e088c8344d340535",
+          "center": 0.9419441223144531,
+          "mean": 0.9376503564417362
+        },
+        {
+          "step": 12,
+          "width": 2,
+          "height": 2,
+          "format": 114,
+          "offset": 87360,
+          "bytes": 16,
+          "links": [
+            [
+              0,
+              5
+            ]
+          ],
+          "requestSha256": "cc1b7ab94d18818237a00016ed85d945728b0bba5faa914ed61ac5b7ab5598f7",
+          "expectedFile": "hdr-chain-pattern1-step12.r32f",
+          "expectedSha256": "15122cf9fa2ed270c7a44733b1f47306bcb88c4657b41a923b7d79b532102ed4",
+          "center": 0.9397673010826111,
+          "mean": 0.9381386935710907
+        },
+        {
+          "step": 13,
+          "width": 1,
+          "height": 1,
+          "format": 114,
+          "offset": 87376,
+          "bytes": 4,
+          "links": [
+            [
+              0,
+              6
+            ]
+          ],
+          "requestSha256": "7c4bb0334c6e4a290274eb86c6aba2010d135f3d48c90de9e8d261b62dc0a492",
+          "expectedFile": "hdr-chain-pattern1-step13.r32f",
+          "expectedSha256": "28e2b61605180bc9813045fc6201d33fff9b9c0854650e5f54ff8806dd2ad87e",
+          "center": 1.4272699356079102,
+          "mean": 1.4272699356079102
+        }
+      ]
+    }
+  ],
+  "validGraphs": 2,
+  "nodes": 16,
+  "edges": 14,
+  "malformedRejected": 240,
+  "pixels": 43690,
+  "tokenChecks": 42
+}

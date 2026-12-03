@@ -1,0 +1,229 @@
+{
+  "scope": "Static PE/SDF and reference effect identity checks. Frame is an explicit normalized diagnostic convention, not a native timing result. No managed or GPU execution.",
+  "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+  "driverSha": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+  "calls": [
+    {
+      "address": "0xb1cadb",
+      "target": "0xaec310",
+      "bytes": "e830f8fcff"
+    },
+    {
+      "address": "0xaec38b",
+      "target": "0xaebec0",
+      "bytes": "e830fbffff"
+    },
+    {
+      "address": "0xb1f20c",
+      "target": "0xaeede0",
+      "bytes": "e8cffbfcff"
+    },
+    {
+      "address": "0xb1fa63",
+      "target": "0xaef1c0",
+      "bytes": "e858f7fcff"
+    },
+    {
+      "address": "0xb1fa89",
+      "target": "0xaef1f0",
+      "bytes": "e862f7fcff"
+    },
+    {
+      "address": "0xaef1dc",
+      "target": "0xaeee50",
+      "bytes": "e86ffcffff"
+    },
+    {
+      "address": "0xaef20c",
+      "target": "0xaeee50",
+      "bytes": "e83ffcffff"
+    },
+    {
+      "address": "0xaef18a",
+      "target": "0xb4fe50",
+      "bytes": "e8c10c0600"
+    },
+    {
+      "address": "0xaec039",
+      "target": "0xaef2b0",
+      "bytes": "e872320000"
+    },
+    {
+      "address": "0xaec121",
+      "target": "0xaef2b0",
+      "bytes": "e88a310000"
+    }
+  ],
+  "instructions": [
+    {
+      "address": "0xaebfd6",
+      "bytes": "6689513e",
+      "meaning": "selection related word write +0x3e"
+    },
+    {
+      "address": "0xaebfe1",
+      "bytes": "6689485a",
+      "meaning": "selected list index write +0x5a"
+    },
+    {
+      "address": "0xb1f23f",
+      "bytes": "895148",
+      "meaning": "carousel lower bound +0x48"
+    },
+    {
+      "address": "0xb1f24b",
+      "bytes": "89484c",
+      "meaning": "carousel upper bound +0x4c"
+    },
+    {
+      "address": "0xaef0f7",
+      "bytes": "817848c7cfffff",
+      "meaning": "lower bound sentinel -12345"
+    },
+    {
+      "address": "0xaef11d",
+      "bytes": "81794cc7cfffff",
+      "meaning": "upper bound sentinel -12345"
+    },
+    {
+      "address": "0xaef117",
+      "bytes": "894128",
+      "meaning": "clamp lower into index +0x28"
+    },
+    {
+      "address": "0xaef13d",
+      "bytes": "894a28",
+      "meaning": "clamp upper into index +0x28"
+    }
+  ],
+  "chapter": {
+    "list": 272096,
+    "button": 229552,
+    "storedIndex": 1,
+    "requestedIndex": 4,
+    "count": 7
+  },
+  "mission": {
+    "button": 220340,
+    "list": 273152,
+    "event": 6438656,
+    "wrapper": 3072008,
+    "scene": 5913632,
+    "steps": 19,
+    "wrapperReverseFlag": 1,
+    "storedMinimum": -12345,
+    "storedMaximum": -12345,
+    "storedAnimationIndex": 0,
+    "range": [
+      0,
+      4
+    ],
+    "cases": [
+      {
+        "index": 0,
+        "frame": 0.0,
+        "left": false,
+        "right": true,
+        "visibilityWrites": 67,
+        "texts": [
+          {
+            "resource": 5817460,
+            "text": "CHAPTER 1"
+          },
+          {
+            "resource": 5851732,
+            "text": "1"
+          },
+          {
+            "resource": 5833028,
+            "text": "/5 MissionBrowser_Mission_Amount_Label"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "frame": 14.736842155456543,
+        "left": true,
+        "right": true,
+        "visibilityWrites": 67,
+        "texts": [
+          {
+            "resource": 5817460,
+            "text": "CHAPTER 1"
+          },
+          {
+            "resource": 5851732,
+            "text": "1"
+          },
+          {
+            "resource": 5833028,
+            "text": "/5 MissionBrowser_Mission_Amount_Label"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "frame": 29.473684310913086,
+        "left": true,
+        "right": true,
+        "visibilityWrites": 67,
+        "texts": [
+          {
+            "resource": 5817460,
+            "text": "CHAPTER 1"
+          },
+          {
+            "resource": 5851732,
+            "text": "1"
+          },
+          {
+            "resource": 5833028,
+            "text": "/5 MissionBrowser_Mission_Amount_Label"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "frame": 44.21052551269531,
+        "left": true,
+        "right": true,
+        "visibilityWrites": 67,
+        "texts": [
+          {
+            "resource": 5817460,
+            "text": "CHAPTER 1"
+          },
+          {
+            "resource": 5851732,
+            "text": "1"
+          },
+          {
+            "resource": 5833028,
+            "text": "/5 MissionBrowser_Mission_Amount_Label"
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "frame": 58.94736862182617,
+        "left": true,
+        "right": false,
+        "visibilityWrites": 67,
+        "texts": [
+          {
+            "resource": 5817460,
+            "text": "CHAPTER 1"
+          },
+          {
+            "resource": 5851732,
+            "text": "1"
+          },
+          {
+            "resource": 5833028,
+            "text": "/5 MissionBrowser_Mission_Amount_Label"
+          }
+        ]
+      }
+    ]
+  }
+}

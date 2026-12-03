@@ -1,0 +1,49 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Build-ManagedOnly.ps1",
+    "Core/DSF.MenusMaster.Core.csproj",
+    "Core/RenderMaterials.cs",
+    "Editor/ManagedPreview.cs",
+    "Editor/ManagedWorkspace.cs",
+    "Native/renderer.cpp",
+    "README.md",
+    "Tests/Program.cs",
+    "Tests/managed-material-oracle.js",
+    "Tests/verify-managed-material.py",
+    "evidence/managed-material-independent.json",
+    "evidence/managed-material-oracle.json"
+  ],
+  "added": [
+    "Core/MeshPreshader.cs",
+    "Core/ShaderPassMetadata.cs",
+    "Core/VerifiedMeshProfiles.json",
+    "README_WPF_MANAGED_SHADER_PASS_UPDATE.md",
+    "Tests/ManagedShaderPassTests.cs",
+    "Tests/verify-mesh-preshader.py",
+    "Tests/verify-shader-pass-metadata.py",
+    "evidence/managed-material-independent-before-pass-update.json",
+    "evidence/managed-material-oracle-before-pass-update.json",
+    "evidence/managed-mesh-preshader.json",
+    "evidence/managed-pass-metadata.json",
+    "evidence/managed-shader-pass-material-regression.json",
+    "evidence/managed-shader-pass-sfx-regression.json",
+    "evidence/managed-shader-pass-source.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

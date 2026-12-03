@@ -1,0 +1,1686 @@
+{
+  "acceptance": {
+    "adScope": 137,
+    "currentManagedExecuted": 0,
+    "excluded": [
+      "SDF 171 strict packet parity",
+      "SplitScreen SDF 171 bounded authoring"
+    ],
+    "historicalAllFormatPassed": 117,
+    "registered": 139,
+    "scopedGroups": [
+      "Required original resources",
+      "Aggregate package inventory",
+      "Detailed legacy inventory",
+      "Legacy headless packet smoke",
+      "Structural ownership graph",
+      "Revision-scoped render caching and exact prepared packet parity",
+      "Extended animation payload evidence and bounded sprite dimensions",
+      "Lossless mask occurrences and guarded legacy schedule recovery"
+    ],
+    "selected": [
+      "Required original resources",
+      "Source dependency contract",
+      "Aggregate package inventory",
+      "Detailed legacy inventory",
+      "Legacy batch and journal parity",
+      "Full sprite resource inventory",
+      "Edited sprite preview parity",
+      "Base position and original shader extraction",
+      "Fixed layout and navigation",
+      "Animation keys and inventory",
+      "Animation TCB",
+      "Animation key insertion/removal",
+      "Registered button binary proof",
+      "Sprite UV compiler",
+      "Stored text compiler",
+      "Logic compiler",
+      "Sprite binding compiler",
+      "Logic reference compiler",
+      "Action append compiler",
+      "Legacy action append sequence",
+      "Legacy animation and mixed editing",
+      "Legacy structural key round trips",
+      "Legacy resource rejection and journals",
+      "Legacy SFX dependency packet invariance",
+      "Legacy registered button preview geometry",
+      "Legacy stored scene crosscheck",
+      "Legacy action trace sequence",
+      "Legacy combined material baseline",
+      "Legacy sprite shader descriptors",
+      "Legacy Main pose and host overlay",
+      "Legacy headless compiler sequence",
+      "Legacy headless packet smoke",
+      "Legacy dynamic sprite fixture",
+      "Legacy standalone button export",
+      "ManagedDiscoveryTests.Run",
+      "ManagedTimingTests.Run",
+      "ManagedJournalAuthoringTests.Run",
+      "ManagedPendingEditsTests.Run",
+      "ManagedInspectorTests.Run",
+      "ManagedWorkspaceParityTests.Run",
+      "ManagedVisualLayoutTests.Run",
+      "ManagedTransformAuthoringTests.Run",
+      "ManagedMaterialTests.Run",
+      "ManagedGuiMaterialTests.Run",
+      "ManagedGuiStateReplayTests.Run",
+      "ManagedGuiViewportTests.Run",
+      "ManagedGuiMeshViewportTests.Run",
+      "ManagedGuiDepthViewportTests.Run",
+      "Structural ownership graph",
+      "Serialized child/sibling hierarchy",
+      "Same-parent child sprite duplication",
+      "Empty2D serialized allocation boundary profile",
+      "Flat root group duplication",
+      "Independent group animation duplication",
+      "Recursive same-page subtree duplication",
+      "Mixed subtree and independent resource ownership",
+      "Registered page navigation and independent event commands",
+      "Blank page creation and bounded cross-page copy",
+      "Populated destination and recursive cross-page copy",
+      "Cross-page keyed float animation transfer",
+      "Independent first navigation button and page sound event",
+      "Guarded recursive hierarchy deletion, movement and ordering",
+      "Unified workspace selection and property authoring",
+      "Integrated workspace animation timeline",
+      "Workspace transformation and batch arrangement",
+      "Integrated workspace logic and navigation",
+      "Typed native button event authoring",
+      "Independent manual local action authoring",
+      "Independent named menu integer authoring",
+      "Independent scene creation",
+      "Independent linear float channel creation",
+      "Native button scene animation binding",
+      "Private animation endpoint timing updates",
+      "Integrated visual toolbox placement",
+      "Non-text placement and isolated sprite appearance",
+      "Native controlled subtree transfer and populated-page duplication",
+      "Animated page duplication and native feedback",
+      "Local action and command dependency page transfer",
+      "Cross-SDF static visual transfer",
+      "Cross-package static visual and resource remapping",
+      "Cross-package missing sprite and texture import",
+      "Cross-package sprite dependency merging",
+      "Animated individual subtree transfer",
+      "Render gap diagnostics",
+      "Stock mesh alpha and private material preview",
+      "Partial stock schedule recovery and prepared mask isolation",
+      "Bounded 2D text font-scale animation preview",
+      "Stock camera order recovery and packed 3D model diagnostics",
+      "Revision-scoped render caching and exact prepared packet parity",
+      "Integrated workspace preview policy and object evidence",
+      "Indexed 3D model clipping and authenticated boxmap diagnostics",
+      "Authenticated textured technique alternatives and remapping",
+      "Extended animation payload evidence and bounded sprite dimensions",
+      "Lossless mask occurrences and guarded legacy schedule recovery",
+      "Bounded 2D action resource switch projection",
+      "Independent DDS texture import and sprite binding",
+      "Independent mesh and material resource fork",
+      "Private mesh geometry and material state editing",
+      "Multi-scene placement and animation-aware group translation",
+      "Canvas placement and dependent page authoring",
+      "General cross-object float channel authoring",
+      "Private constant-to-keyed float conversion",
+      "Native control factory and sound presets",
+      "Mixed native controls and historical indices",
+      "Ordinary and back-page control registration",
+      "Dependent and generated page controls",
+      "Main FrontEnd and bounded integer expressions",
+      "Literal action recursion protection",
+      "Independent local action condition authoring",
+      "Terminal local action branch authoring",
+      "Atomic structural sequences and safe retargeting",
+      "ManagedViewportProfileTests.Run",
+      "ManagedGuiStencilViewportTests.Run",
+      "ManagedGuiNativeDrawTests.Run",
+      "ManagedGuiMergeTests.Run",
+      "ManagedGuiCompiledBaseTests.Run",
+      "ManagedGuiDeferredPackingTests.Run",
+      "ManagedShaderPassTests.Run",
+      "ManagedStencilTests.Run",
+      "ManagedHdrLabTests.Run",
+      "ManagedHdrNativeTests.Run",
+      "ManagedHdrChainTests.Run",
+      "ManagedHdrBloomTests.Run",
+      "ManagedHdrFullTests.Run",
+      "ManagedHdrResolveTests.Run",
+      "ManagedActionTests.Run",
+      "ManagedLifecycleTests.Run",
+      "ManagedLifecycleRequestTests.Run",
+      "ManagedBrowserTests.Run",
+      "ManagedRenderTests.Run",
+      "ManagedSceneTests.Run",
+      "ManagedCameraTests.Run",
+      "ProjectJournalTests.Run",
+      "ProjectJournalTests.RunStructure",
+      "RegisteredButtonTests.Run",
+      "Portable layout interaction math",
+      "Acceptance runner reporting"
+    ],
+    "staticABFixtureReferences": {
+      "ActionSpriteProjectionTests.cs": [
+        "v0.69.0-resource-reference"
+      ],
+      "AnimationChannelEvidenceTests.cs": [
+        "v0.67.0-animation-reference"
+      ],
+      "LegacyIntegrationParityTests.cs": [
+        "headless-results",
+        "np5d-headless-packets"
+      ],
+      "LegacyInventoryParityTests.cs": [
+        "native-parity-inventory"
+      ],
+      "LegacySplitScreenAuthoringTests.cs": [
+        "v0.57.0-splitscreen-authoring-reference"
+      ],
+      "LegacySplitScreenParityTests.cs": [
+        "np4-splitscreen-reference"
+      ],
+      "MaskScheduleClosureTests.cs": [
+        "v0.68.0-mask-closure-reference"
+      ],
+      "NativeAcceptanceRun.cs": [
+        "np5-required-resources"
+      ],
+      "Program.cs": [
+        "headless-results"
+      ],
+      "StructuralOwnershipTests.cs": [
+        "sc1-ownership-reference"
+      ],
+      "TextScalePreviewTests.cs": [
+        "v0.61.0-text-scale-reference"
+      ]
+    }
+  },
+  "animation": {
+    "characterized": 63094,
+    "historicalNumeric": 52520,
+    "numericPreviewProfile": 55514,
+    "raw": 63094,
+    "remainingTyped": 7580,
+    "scope": "historical numeric profile plus bounded text scale; experimental dimensions not counted as passes",
+    "textScale": 2994
+  },
+  "camera": {
+    "bounded-recovery": 1,
+    "historical": 8,
+    "protected-model": 4
+  },
+  "classCounts": {
+    "CObject3D": 4,
+    "CObjectCamera": 13,
+    "CObjectCursor": 163,
+    "CObjectEmpty2D": 1758,
+    "CObjectEmpty3D": 242,
+    "CObjectMesh2D": 5527,
+    "CObjectSprite": 5480,
+    "CObjectSprite3D": 1908,
+    "CObjectText": 4776,
+    "CObjectText3D": 328,
+    "CObjectZone3D": 173
+  },
+  "evidenceSha256": {
+    "sc1-ownership-reference.json": "130d5d161546f1fb9767b0f040b18ab3e79f7ffd5e215b7f6fb89470ff1744d4",
+    "v0.45.0-coverage-audit.json": "eab92bcbe438c708da060bfb312795890112ffd1e40856a32bda838169bdabd1",
+    "v0.58.0-render-gap-audit.json": "e6f4491a868fa80bbda1b9ccb46b8d10451143edde4a08f256c566538ec4b995",
+    "v0.62.0-camera-recovery-reference.json": "cc836e8a2656cd1839993f185749daab719a8c4f56fb445a597d1ad2e8936f51",
+    "v0.65.0-model-reference.json": "bb0a65121322b443b125eb0a926191bce30443e8c52b8495377af5c4f6c7abc2",
+    "v0.66.0-textured-technique-reference.json": "5fff5d2bbf88bdf08601e8e1490500b8cfad636b502976d2ebe114b926e37d2e",
+    "v0.67.0-animation-reference.json": "709d86866d3a35ca520e882782772fb8a13976df155384fd59b6a8c9f681313e",
+    "v0.68.0-mask-closure-reference.json": "13ae433d1ad5014225961d20cfb70b9977b16ee30d82d049e737f0d42afd85d7",
+    "v0.69.0-resource-reference.json": "9af407270bb9a2dd2d9e6192f6d318602f8a451c909dca4a4fc5abe66d14b134"
+  },
+  "historicalOwnership": {
+    "completeExtents": 5480,
+    "exclusive": 137668,
+    "incoming": 155576,
+    "objects": 20372
+  },
+  "logic": {
+    "blocks": 12,
+    "boundVisuals": 1017,
+    "buttons": 1338,
+    "commandEvents": 18732,
+    "directLinks": 146,
+    "eventCommandItems": 9732,
+    "eventsWithCommandHeader": 3409,
+    "pages": 297,
+    "resolvedDirectLinks": 88
+  },
+  "managedExecuted": false,
+  "mask": {
+    "exactOccurrenceExtension": 1,
+    "historicalStrict": 288,
+    "partial": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "Master",
+        "page": 4105020,
+        "sdf": 5906464
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "PIP",
+        "page": 4105336,
+        "sdf": 5906464
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "PC_Profiles",
+        "page": 5735592,
+        "sdf": 20029472
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "Master",
+        "page": 4103048,
+        "sdf": 8441888
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "name": "PIP",
+        "page": 4103364,
+        "sdf": 8441888
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "name": "sendingFile",
+        "page": 814252,
+        "sdf": 2949152
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Master",
+        "page": 4103048,
+        "sdf": 7712800
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "PIP",
+        "page": 4103364,
+        "sdf": 7712800
+      }
+    ],
+    "scope": "projected source profiles; native stencil lifetime unverified",
+    "strictOrLossless": 289,
+    "total": 297
+  },
+  "materials": {
+    "authenticatedPassPairs": 7,
+    "historicalClassified": 115,
+    "historicalPasses": 122,
+    "investigatedAlternatePasses": 7,
+    "nativeDispatchValidated": 0
+  },
+  "offlineTools": {
+    "tools/audit_graph.py": "2b88520e816949dd9987cf3d846f3f09b4b6983d35d90cbf223f26c85cbd6d90",
+    "tools/audit_resource_composition.py": "b733a324978ea5e8f2f591b6d35ff27d46e679fab39109d6e8e760d7c151f46e"
+  },
+  "packages": [
+    {
+      "blocks": 2,
+      "file": "GUI_FilmDirector(2).fchunk",
+      "objects": 2777,
+      "pages": 37,
+      "positiveSizeResources": 131,
+      "unanimousSizeResources": 131
+    },
+    {
+      "blocks": 2,
+      "file": "GUI_FrontEnd(10).fchunk",
+      "objects": 4728,
+      "pages": 92,
+      "positiveSizeResources": 52,
+      "unanimousSizeResources": 52
+    },
+    {
+      "blocks": 3,
+      "file": "GUI_Online(3).fchunk",
+      "objects": 7514,
+      "pages": 74,
+      "positiveSizeResources": 220,
+      "unanimousSizeResources": 220
+    },
+    {
+      "blocks": 2,
+      "file": "GUI_Permanent(3).fchunk",
+      "objects": 564,
+      "pages": 34,
+      "positiveSizeResources": 9,
+      "unanimousSizeResources": 9
+    },
+    {
+      "blocks": 2,
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "objects": 3631,
+      "pages": 41,
+      "positiveSizeResources": 91,
+      "unanimousSizeResources": 91
+    },
+    {
+      "blocks": 1,
+      "file": "menusmaster(6).sp",
+      "objects": 1158,
+      "pages": 19,
+      "positiveSizeResources": 7,
+      "unanimousSizeResources": 7
+    }
+  ],
+  "powershellExecuted": false,
+  "resources": {
+    "blocks": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "objects": 2191,
+        "pages": 4,
+        "positiveSizeResources": 78,
+        "sdf": 5906464,
+        "setObjectResourceAtoms": 406,
+        "unanimousSizeResources": 78,
+        "version": 173
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "objects": 586,
+        "pages": 33,
+        "positiveSizeResources": 53,
+        "sdf": 11935776,
+        "setObjectResourceAtoms": 0,
+        "unanimousSizeResources": 53,
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "objects": 4439,
+        "pages": 86,
+        "positiveSizeResources": 34,
+        "sdf": 20029472,
+        "setObjectResourceAtoms": 338,
+        "unanimousSizeResources": 34,
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "objects": 289,
+        "pages": 6,
+        "positiveSizeResources": 18,
+        "sdf": 28655648,
+        "setObjectResourceAtoms": 0,
+        "unanimousSizeResources": 18,
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "objects": 2191,
+        "pages": 4,
+        "positiveSizeResources": 78,
+        "sdf": 8441888,
+        "setObjectResourceAtoms": 406,
+        "unanimousSizeResources": 78,
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "objects": 3049,
+        "pages": 68,
+        "positiveSizeResources": 67,
+        "sdf": 14471200,
+        "setObjectResourceAtoms": 312,
+        "unanimousSizeResources": 67,
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "objects": 2274,
+        "pages": 2,
+        "positiveSizeResources": 75,
+        "sdf": 20705312,
+        "setObjectResourceAtoms": 261,
+        "unanimousSizeResources": 75,
+        "version": 173
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "objects": 65,
+        "pages": 6,
+        "positiveSizeResources": 3,
+        "sdf": 2658336,
+        "setObjectResourceAtoms": 0,
+        "unanimousSizeResources": 3,
+        "version": 173
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "objects": 499,
+        "pages": 28,
+        "positiveSizeResources": 6,
+        "sdf": 2949152,
+        "setObjectResourceAtoms": 92,
+        "unanimousSizeResources": 6,
+        "version": 173
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "objects": 2191,
+        "pages": 4,
+        "positiveSizeResources": 78,
+        "sdf": 7712800,
+        "setObjectResourceAtoms": 406,
+        "unanimousSizeResources": 78,
+        "version": 173
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "objects": 1440,
+        "pages": 37,
+        "positiveSizeResources": 13,
+        "sdf": 13742112,
+        "setObjectResourceAtoms": 325,
+        "unanimousSizeResources": 13,
+        "version": 173
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "objects": 1158,
+        "pages": 19,
+        "positiveSizeResources": 7,
+        "sdf": 2285600,
+        "setObjectResourceAtoms": 19,
+        "unanimousSizeResources": 7,
+        "version": 173
+      }
+    ],
+    "conflictingTextureUids": [],
+    "counts": {
+      "CObject3D": 4,
+      "CObjectCamera": 13,
+      "CObjectCursor": 163,
+      "CObjectEmpty2D": 1758,
+      "CObjectEmpty3D": 242,
+      "CObjectMesh2D": 5527,
+      "CObjectSprite": 5480,
+      "CObjectSprite3D": 1908,
+      "CObjectText": 4776,
+      "CObjectText3D": 328,
+      "CObjectZone3D": 173,
+      "absentFontObjects": 1,
+      "explicitTexturelessSprites": 1802,
+      "layerReferences": 166,
+      "layerResolved": 166,
+      "pages": 297,
+      "resolvedTextureBindings": 5571,
+      "setObjectResourceAtoms": 2565,
+      "texturedSpriteBindings": 5571,
+      "texturelessOrUnresolvedSprites": 1802,
+      "unboundSprites": 15,
+      "uniquePayloadBindings": 5571
+    },
+    "distinctTextureUids": 1255,
+    "files": [
+      {
+        "bytes": 1679360,
+        "file": "Fonts.fchunk",
+        "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2"
+      },
+      {
+        "bytes": 13258752,
+        "file": "GUI_FilmDirector(2).fchunk",
+        "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+      },
+      {
+        "bytes": 29372416,
+        "file": "GUI_FrontEnd(10).fchunk",
+        "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+      },
+      {
+        "bytes": 26038272,
+        "file": "GUI_Online(3).fchunk",
+        "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+      },
+      {
+        "bytes": 4182016,
+        "file": "GUI_Permanent(3).fchunk",
+        "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+      },
+      {
+        "bytes": 16805888,
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+      },
+      {
+        "bytes": 5111808,
+        "file": "SfxMisc(5).fchunk",
+        "sha": "aec519cfabde5d625d4dfe4fe859021b7bbf6e1bcec427d21cc8a11a41621111"
+      },
+      {
+        "bytes": 69632,
+        "file": "SfxSprite(5).fchunk",
+        "sha": "1688e2c7865f7f5a399970b12340723413eea8fa51ea1f4a0249bb414265c651"
+      },
+      {
+        "bytes": 380928,
+        "file": "global(2).fchunk",
+        "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8"
+      },
+      {
+        "bytes": 79419392,
+        "file": "gui(4).sp",
+        "sha": "aadb62925387307af7e2bc5091d5e583823e553c23d4e71c5dd6bb71936da11f"
+      },
+      {
+        "bytes": 446464,
+        "file": "loc(2).sp",
+        "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b"
+      },
+      {
+        "bytes": 4829184,
+        "file": "menusmaster(6).sp",
+        "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+      }
+    ],
+    "fontHashes": [
+      "0a406ed7",
+      "671481df",
+      "6ffb8415"
+    ],
+    "fontRecords": [
+      {
+        "atlas": "00124ab50ac53429",
+        "atlasUnique": true,
+        "hash": "0a406ed7",
+        "payloadSha256": "14cc7ecdf1adb6bd2f36245f70e5c75332d911cae47cb5fcacb105e6f029f746",
+        "textureCount": 1
+      },
+      {
+        "atlas": "0012ad05adad442e",
+        "atlasUnique": true,
+        "hash": "671481df",
+        "payloadSha256": "0b3d84433ac8361e139d5ea1b0db9c352cec0186c8af2a555022db0ba71c0276",
+        "textureCount": 1
+      },
+      {
+        "atlas": "a01221cc4b1eeb2c",
+        "atlasUnique": true,
+        "hash": "6ffb8415",
+        "payloadSha256": "5e1ecd8b648fc6211529b725e242dfd8b1f83e4f5c9d013ab522136bbeb7365a",
+        "textureCount": 1
+      }
+    ],
+    "issues": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.Timeline_Tint",
+        "object": 790432,
+        "page": 880440,
+        "pageName": "FootageEditor_PlaybackSpeedSelect",
+        "resource": null,
+        "sdf": 11935776,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "font": "Buttons",
+        "kind": "absentFont",
+        "name": "Text.ButtonACross",
+        "object": 855256,
+        "page": 872540,
+        "pageName": "No_Storage_Screen",
+        "sdf": 11935776,
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.thumbnail_sprite_large_5",
+        "object": 4873196,
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.background",
+        "object": 4876920,
+        "page": 5742544,
+        "pageName": "CategorySelect_Background",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "gradient_fake_Garage",
+        "object": 4877312,
+        "page": 5742860,
+        "pageName": "ChallengeBrowser",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.gradient_fade",
+        "object": 4892404,
+        "page": 5722636,
+        "pageName": "News_Message",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.Leaderboard_dummy_texture_1",
+        "object": 4896324,
+        "page": 5743492,
+        "pageName": "ChallengePopup",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.Img.Cell_Plate2",
+        "object": 4899068,
+        "page": 5719160,
+        "pageName": "Extras",
+        "resource": null,
+        "sdf": 20029472,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "landscape",
+        "object": 3469816,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "landscape_3",
+        "object": 3470012,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "landscape_2",
+        "object": 3470208,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "oilBg_small",
+        "object": 3470404,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "oilBg_small_2",
+        "object": 3470600,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "oilBg_small_3",
+        "object": 3470796,
+        "page": 3904380,
+        "pageName": "backgroundMain",
+        "resource": null,
+        "sdf": 14471200,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "kind": "unboundSprite",
+        "name": "Spr.ability_nitro",
+        "object": 3322876,
+        "page": 3657856,
+        "pageName": "Online",
+        "resource": null,
+        "sdf": 20705312,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "kind": "unboundSprite",
+        "name": "Spr.Leaderboard_dummy_texture_1",
+        "object": 1513636,
+        "page": 1739644,
+        "pageName": "ChallengePopup",
+        "resource": null,
+        "sdf": 2285600,
+        "size": [
+          0.0,
+          0.0
+        ],
+        "version": 173
+      }
+    ],
+    "testCandidates": [
+      {
+        "destination": 4148920,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "grain_circle_white",
+        "object": 3776208,
+        "page": 4105652,
+        "pageName": "grain_and_scratches",
+        "sdf": 5906464,
+        "source": 4148812,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 4148920,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "perfect_particle_loop_5",
+        "object": 3778168,
+        "page": 4105020,
+        "pageName": "Master",
+        "sdf": 5906464,
+        "source": 4158424,
+        "sourceSize": [
+          14.99957275390625,
+          15.00006103515625
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 895576,
+        "destinationName": "Img.Replay_tint (2)",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "Spr.dropCamLimitIcon",
+        "object": 780632,
+        "page": 879808,
+        "pageName": "FootageEditor_DropCamOptions",
+        "sdf": 11935776,
+        "source": 898168,
+        "sourceSize": [
+          71.99951171875,
+          71.99999237060547
+        ],
+        "texture": "80135398c9e2fa2c"
+      },
+      {
+        "destination": 895576,
+        "destinationName": "Img.Replay_tint (2)",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "GUI_FilmDirector(2).fchunk",
+        "name": "grain_circle_white",
+        "object": 791412,
+        "page": 878544,
+        "pageName": "grain_and_scratches",
+        "sdf": 11935776,
+        "source": 898384,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "80135398c9e2fa2c"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "logo",
+        "object": 4872020,
+        "page": 5740964,
+        "pageName": "360StartScreen",
+        "sdf": 20029472,
+        "source": 5767860,
+        "sourceSize": [
+          512.0,
+          128.0
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5767860,
+        "destinationName": "Img.logo",
+        "destinationSize": [
+          512.0,
+          128.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "Spr.ps3Trophy1",
+        "object": 4873392,
+        "page": 5741280,
+        "pageName": "AchievementsTrophies",
+        "sdf": 20029472,
+        "source": 5785356,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "00122b08838e2829"
+      },
+      {
+        "destination": 5767860,
+        "destinationName": "Img.logo",
+        "destinationSize": [
+          512.0,
+          128.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "Spr.thumbnail_sprite_large_4",
+        "object": 4868688,
+        "page": 5742228,
+        "pageName": "BonusContent",
+        "sdf": 20029472,
+        "source": 5786220,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "00122b08838e2829"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "lockIconSprite5",
+        "object": 4896912,
+        "page": 5744440,
+        "pageName": "ChapterSelect",
+        "sdf": 20029472,
+        "source": 5778768,
+        "sourceSize": [
+          28.99969482421875,
+          36.0
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "logo",
+        "object": 4869080,
+        "page": 5720740,
+        "pageName": "Main Menu",
+        "sdf": 20029472,
+        "source": 5767860,
+        "sourceSize": [
+          512.0,
+          128.0
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "Spr.Img.Mission_Complete",
+        "object": 4891424,
+        "page": 5722004,
+        "pageName": "MissionPopup",
+        "sdf": 20029472,
+        "source": 5778876,
+        "sourceSize": [
+          56.0,
+          56.999935150146484
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "texture_landscape_2",
+        "object": 4885544,
+        "page": 5735592,
+        "pageName": "PC_Profiles",
+        "sdf": 20029472,
+        "source": 5768832,
+        "sourceSize": [
+          1024.0,
+          256.0
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5786220,
+        "destinationName": "thumbnail_sprite_large_4",
+        "destinationSize": [
+          64.0,
+          64.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "logo",
+        "object": 4945324,
+        "page": 5728956,
+        "pageName": "Press_start",
+        "sdf": 20029472,
+        "source": 5767860,
+        "sourceSize": [
+          512.0,
+          128.0
+        ],
+        "texture": "10125adf0cd2e829"
+      },
+      {
+        "destination": 5767860,
+        "destinationName": "Img.logo",
+        "destinationSize": [
+          512.0,
+          128.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "laodIcon",
+        "object": 4949440,
+        "page": 5732748,
+        "pageName": "UniqueKey_PleaseWait",
+        "sdf": 20029472,
+        "source": 5785464,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "00122b08838e2829"
+      },
+      {
+        "destination": 475736,
+        "destinationName": "block",
+        "destinationSize": [
+          4.0,
+          4.0
+        ],
+        "file": "GUI_FrontEnd(10).fchunk",
+        "name": "05_screenshot",
+        "object": 407100,
+        "page": 459696,
+        "pageName": "eManualDetails",
+        "sdf": 28655648,
+        "source": 476924,
+        "sourceSize": [
+          512.0,
+          256.0
+        ],
+        "texture": "00125ad726b24c29"
+      },
+      {
+        "destination": 4154932,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "grain_circle_white",
+        "object": 3774552,
+        "page": 4103680,
+        "pageName": "grain_and_scratches",
+        "sdf": 8441888,
+        "source": 4154824,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 4154932,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "perfect_particle_loop_5",
+        "object": 3776512,
+        "page": 4103048,
+        "pageName": "Master",
+        "sdf": 8441888,
+        "source": 4151368,
+        "sourceSize": [
+          14.99957275390625,
+          15.00006103515625
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.controller (2)",
+        "object": 3471972,
+        "page": 3903432,
+        "pageName": "ControllerOverlays_Presets",
+        "sdf": 14471200,
+        "source": 3941312,
+        "sourceSize": [
+          512.0,
+          512.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.lock_icon_sprite_main (1)",
+        "object": 3475108,
+        "page": 3890160,
+        "pageName": "freeforall_playlist",
+        "sdf": 14471200,
+        "source": 3942608,
+        "sourceSize": [
+          30.48883056640625,
+          36.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.lock1",
+        "object": 3482360,
+        "page": 3897744,
+        "pageName": "icon_select",
+        "sdf": 14471200,
+        "source": 3942608,
+        "sourceSize": [
+          30.48883056640625,
+          36.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.loading_icon",
+        "object": 3498236,
+        "page": 3898376,
+        "pageName": "leaderboards_selected",
+        "sdf": 14471200,
+        "source": 3941528,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.player_icon_a",
+        "object": 3544688,
+        "page": 3884788,
+        "pageName": "player_list",
+        "sdf": 14471200,
+        "source": 3944768,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.lock_01",
+        "object": 3557624,
+        "page": 3887316,
+        "pageName": "tutorials",
+        "sdf": 14471200,
+        "source": 3942608,
+        "sourceSize": [
+          30.48883056640625,
+          36.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.Upgrade_Lock_01",
+        "object": 3559584,
+        "page": 3887948,
+        "pageName": "upgrades",
+        "sdf": 14471200,
+        "source": 3942608,
+        "sourceSize": [
+          30.48883056640625,
+          36.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3936776,
+        "destinationName": "Spr_white",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "Spr.uplay",
+        "object": 3562720,
+        "page": 3888580,
+        "pageName": "vehicle_select",
+        "sdf": 14471200,
+        "source": 3946496,
+        "sourceSize": [
+          56.0,
+          64.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 3684632,
+        "destinationName": "Spr.player1_background",
+        "destinationSize": [
+          16.0,
+          16.0
+        ],
+        "file": "GUI_Online(3).fchunk",
+        "name": "winner_blast",
+        "object": 3310724,
+        "page": 3657856,
+        "pageName": "Online",
+        "sdf": 20705312,
+        "source": 3691220,
+        "sourceSize": [
+          129.0004425048828,
+          128.99993896484375
+        ],
+        "texture": "00123b085bac4622"
+      },
+      {
+        "destination": 834160,
+        "destinationName": "Img.PC_mouse",
+        "destinationSize": [
+          32.0,
+          64.0
+        ],
+        "file": "GUI_Permanent(3).fchunk",
+        "name": "saving_ring_icon",
+        "object": 738888,
+        "page": 818360,
+        "pageName": "loading",
+        "sdf": 2949152,
+        "source": 833728,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "20f22ca84c97ce2d"
+      },
+      {
+        "destination": 4154932,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "grain_circle_white",
+        "object": 3774552,
+        "page": 4103680,
+        "pageName": "grain_and_scratches",
+        "sdf": 7712800,
+        "source": 4154824,
+        "sourceSize": [
+          64.0,
+          64.0
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 4154932,
+        "destinationName": "grain_black_mark_1",
+        "destinationSize": [
+          32.0,
+          32.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "perfect_particle_loop_5",
+        "object": 3776512,
+        "page": 4103048,
+        "pageName": "Master",
+        "sdf": 7712800,
+        "source": 4151368,
+        "sourceSize": [
+          14.99957275390625,
+          15.00006103515625
+        ],
+        "texture": "10122113cce85e2d"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Spr.minimapIcon_5",
+        "object": 1756812,
+        "page": 1952316,
+        "pageName": "backgroundPauseMap",
+        "sdf": 13742112,
+        "source": 1982560,
+        "sourceSize": [
+          32.0,
+          32.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate_head",
+        "object": 1754460,
+        "page": 1954212,
+        "pageName": "PauseMenu",
+        "sdf": 13742112,
+        "source": 1979536,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate_head",
+        "object": 1765632,
+        "page": 1954528,
+        "pageName": "PauseMenu_Options",
+        "sdf": 13742112,
+        "source": 1979536,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate3",
+        "object": 1766416,
+        "page": 1954844,
+        "pageName": "PauseMenu_Options_Controls_Presets",
+        "sdf": 13742112,
+        "source": 1980400,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate3",
+        "object": 1767200,
+        "page": 1955160,
+        "pageName": "PauseMenu_Options_Subtitles",
+        "sdf": 13742112,
+        "source": 1980400,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate_head",
+        "object": 1767984,
+        "page": 1955476,
+        "pageName": "PauseMenu_Options_Vibration",
+        "sdf": 13742112,
+        "source": 1979536,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate3",
+        "object": 1761320,
+        "page": 1955792,
+        "pageName": "PauseMenu_Options_Volumes_Popup",
+        "sdf": 13742112,
+        "source": 1980400,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1982236,
+        "destinationName": "WhiteSquare",
+        "destinationSize": [
+          1.0,
+          1.0
+        ],
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "name": "Cell_Plate_head",
+        "object": 1804440,
+        "page": 1951368,
+        "pageName": "Replays",
+        "sdf": 13742112,
+        "source": 1979536,
+        "sourceSize": [
+          128.0,
+          128.0
+        ],
+        "texture": "001235680f2ab121"
+      },
+      {
+        "destination": 1761192,
+        "destinationName": "minimap",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "menusmaster(6).sp",
+        "name": "Spr.afterBuyPopup_Image",
+        "object": 1505404,
+        "page": 1737432,
+        "pageName": "afterBuyPopUp",
+        "sdf": 2285600,
+        "source": 1758384,
+        "sourceSize": [
+          512.0,
+          256.0
+        ],
+        "texture": "00127c072ae4d02c"
+      },
+      {
+        "destination": 1761192,
+        "destinationName": "minimap",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "menusmaster(6).sp",
+        "name": "Spr.afterBuyPopup_Image",
+        "object": 1505796,
+        "page": 1737748,
+        "pageName": "afterBuyPopUp_noSelection",
+        "sdf": 2285600,
+        "source": 1758384,
+        "sourceSize": [
+          512.0,
+          256.0
+        ],
+        "texture": "00127c072ae4d02c"
+      },
+      {
+        "destination": 1761192,
+        "destinationName": "minimap",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "menusmaster(6).sp",
+        "name": "Spr.playerInGarageIcon",
+        "object": 1505208,
+        "page": 1740276,
+        "pageName": "GarageSelect",
+        "sdf": 2285600,
+        "source": 1761516,
+        "sourceSize": [
+          38.0001220703125,
+          38.0001220703125
+        ],
+        "texture": "00127c072ae4d02c"
+      },
+      {
+        "destination": 1761192,
+        "destinationName": "minimap",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "menusmaster(6).sp",
+        "name": "Spr.lockIconSprite_Garage6",
+        "object": 1507364,
+        "page": 1740592,
+        "pageName": "GarageSelect_OLD",
+        "sdf": 2285600,
+        "source": 1761300,
+        "sourceSize": [
+          49.99987030029297,
+          57.54496765136719
+        ],
+        "texture": "00127c072ae4d02c"
+      },
+      {
+        "destination": 1761192,
+        "destinationName": "minimap",
+        "destinationSize": [
+          8.0,
+          8.0
+        ],
+        "file": "menusmaster(6).sp",
+        "name": "Spr.playerInGarageIcon",
+        "object": 1514812,
+        "page": 1741540,
+        "pageName": "JumpToGarage",
+        "sdf": 2285600,
+        "source": 1761516,
+        "sourceSize": [
+          38.0001220703125,
+          38.0001220703125
+        ],
+        "texture": "00127c072ae4d02c"
+      }
+    ]
+  },
+  "scope": "AD/SDF 173; AB deferred. Fresh binary resource audit and authenticated historical evidence aggregation; static source inspection only.",
+  "structuralClassCeiling": {
+    "classes": [
+      "CObjectEmpty2D",
+      "CObjectSprite",
+      "CObjectMesh2D",
+      "CObjectText"
+    ],
+    "objects": 17541,
+    "scope": "class-level ceiling, not exhaustive planner eligibility",
+    "total": 20372
+  },
+  "version": "0.70.0",
+  "wpfGpuGameExecuted": false
+}

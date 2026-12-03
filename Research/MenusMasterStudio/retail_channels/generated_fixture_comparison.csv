@@ -1,0 +1,7 @@
+﻿file,sha256,payload_index,sdf,menu,channel_table,descriptors,id_count,descriptor_metadata_equal_to_original,tracks,track_delta,unresolved_tracks
+GUI_FrontEnd(10).fchunk,f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28,0,0x131A020,0x2E81A4,0x9A9E8,558,494,True,6648,0,0
+GUI_FrontEnd(10).fchunk,f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28,1,0x1B54020,0x41284,0x117D8,558,494,True,173,0,0
+GUI_FrontEnd_ChapterSelect_Control.fchunk,92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41,0,0x131A020,0x2E81A4,0x9A9E8,558,494,True,6648,0,0
+GUI_FrontEnd_ChapterSelect_Control.fchunk,92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41,1,0x1B54020,0x41284,0x117D8,558,494,True,173,0,0
+GUI_FrontEnd_ChapterSelect_NewButton.fchunk,c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd,0,0x131A020,0x2E81A4,0x9A9E8,558,494,True,6670,22,0
+GUI_FrontEnd_ChapterSelect_NewButton.fchunk,c294d5be2677fcf84779eccb9d52df04a1fc9d65d53a0ddedae005e84713b8bd,1,0x1B5D020,0x41284,0x117D8,558,494,True,173,0,0

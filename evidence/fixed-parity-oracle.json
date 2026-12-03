@@ -1,0 +1,320 @@
+{
+  "platform": "linux",
+  "csharpExecuted": false,
+  "inventory": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "pages": 92,
+      "directLinks": 55,
+      "writable": 55
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "pages": 74,
+      "directLinks": 68,
+      "writable": 68
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "pages": 41,
+      "directLinks": 21,
+      "writable": 21
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+      "pages": 37,
+      "directLinks": 1,
+      "writable": 1
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+      "pages": 34,
+      "directLinks": 0,
+      "writable": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786",
+      "pages": 19,
+      "directLinks": 1,
+      "writable": 1
+    }
+  ],
+  "cases": [
+    {
+      "kind": "navigation",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5741280,
+      "button": 6412644,
+      "name": "button2",
+      "destination": 5740964,
+      "sha": "ff008b2cb9b826f328febb8c468eeaed5aff63ad687c554cab1cad650d34c8a6",
+      "writes": [
+        {
+          "offset": 26442332,
+          "relative": 6412840,
+          "before": 3233336,
+          "after": 3232632,
+          "sdf": 20029472,
+          "page": 5741280,
+          "button": 6412644,
+          "key": "20029472:5741280:6412644",
+          "kind": "button",
+          "destination": "360StartScreen"
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sdf": 20029472,
+      "page": 5740964,
+      "object": 4699700,
+      "name": "Msh.yellowBarUnderline",
+      "scale": [
+        1.3125,
+        1.3125
+      ],
+      "sha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea",
+      "writes": [
+        {
+          "offset": 26280900,
+          "before": 1065772646,
+          "after": 1067974656
+        },
+        {
+          "offset": 26280904,
+          "before": 1065772646,
+          "after": 1067974656
+        }
+      ]
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 14471200,
+      "page": 3904064,
+      "button": 4451500,
+      "name": "Text.PC_Friends",
+      "destination": 3904380,
+      "sha": "3f69421160d54a74a119aa9ce2752368556cf3c3518ecba29ab63200e4759162",
+      "writes": [
+        {
+          "offset": 18922916,
+          "relative": 4451696,
+          "before": 2456108,
+          "after": 2381580,
+          "sdf": 14471200,
+          "page": 3904064,
+          "button": 4451500,
+          "key": "14471200:3904064:4451500",
+          "kind": "button",
+          "destination": "backgroundMain"
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_Online(3).fchunk",
+      "sdf": 8441888,
+      "page": 4103680,
+      "object": 3522616,
+      "name": "picture_null",
+      "scale": [
+        1.25,
+        1.25
+      ],
+      "sha": "634c7b61d72f1429899fbcab786c9086f565ac4e863295cdf986068514b2eb3f",
+      "writes": [
+        {
+          "offset": 12933340,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 12933344,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ]
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 13742112,
+      "page": 1954212,
+      "button": 2220572,
+      "name": "Map",
+      "destination": 1952000,
+      "sha": "a794b651adca6b1f6776cd07859ffa34538c46a47b7a4dc897b8d10ec7374e63",
+      "writes": [
+        {
+          "offset": 15962900,
+          "relative": 2220768,
+          "before": 1226564,
+          "after": 1226368,
+          "sdf": 13742112,
+          "page": 1954212,
+          "button": 2220572,
+          "key": "13742112:1954212:2220572",
+          "kind": "button",
+          "destination": "backgroundMain"
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sdf": 7712800,
+      "page": 4103680,
+      "object": 3522616,
+      "name": "picture_null",
+      "scale": [
+        1.25,
+        1.25
+      ],
+      "sha": "e59e235f518711d906e8b2aedeb9e7bb763eb099b3e096dc47734034e17798ab",
+      "writes": [
+        {
+          "offset": 12204252,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 12204256,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ]
+    },
+    {
+      "kind": "navigation",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 11935776,
+      "page": 879492,
+      "button": 980872,
+      "name": "button3",
+      "destination": 870644,
+      "sha": "18a10d0e76b1a5def942152e2038455426d19c314f4ef66167df7871d5d17449",
+      "writes": [
+        {
+          "offset": 12916864,
+          "relative": 981068,
+          "before": 608360,
+          "after": 600752,
+          "sdf": 11935776,
+          "page": 879492,
+          "button": 980872,
+          "key": "11935776:879492:980872",
+          "kind": "button",
+          "destination": "Changed_Storage_Screen"
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sdf": 5906464,
+      "page": 4105652,
+      "object": 3524272,
+      "name": "picture_null",
+      "scale": [
+        1.25,
+        1.25
+      ],
+      "sha": "b81bda716cf3a76e6f9275dc72bd91fa6c6779c7b7822e521d4e673ea3a482eb",
+      "writes": [
+        {
+          "offset": 10399704,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 10399708,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "GUI_Permanent(3).fchunk",
+      "sdf": 2658336,
+      "page": 189444,
+      "object": 174544,
+      "name": "selected",
+      "scale": [
+        1.25,
+        1.25
+      ],
+      "sha": "65725ef125dd212524641faff83b18d7eaaf7abb52b409ca0f625c4d8f5dfc54",
+      "writes": [
+        {
+          "offset": 2870384,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 2870388,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ]
+    },
+    {
+      "kind": "navigation",
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1738380,
+      "button": 1909116,
+      "name": "item5Field_Garage",
+      "destination": 1737432,
+      "sha": "0b0ba801470fb43f304b70dbb41a6229122e43539c25b05227238b2d8cf25b1b",
+      "writes": [
+        {
+          "offset": 4194932,
+          "relative": 1909312,
+          "before": 1069676,
+          "after": 1087008,
+          "sdf": 2285600,
+          "page": 1738380,
+          "button": 1909116,
+          "key": "2285600:1738380:1909116",
+          "kind": "button",
+          "destination": "afterBuyPopUp"
+        }
+      ]
+    },
+    {
+      "kind": "scale",
+      "file": "menusmaster(6).sp",
+      "sdf": 2285600,
+      "page": 1737432,
+      "object": 1458984,
+      "name": "selected",
+      "scale": [
+        1.25,
+        1.25
+      ],
+      "sha": "684663d0f7a5fff205bf44f3254b1fd1edfbcb9c0c3f4e20add8a63d30c456c5",
+      "writes": [
+        {
+          "offset": 4154496,
+          "before": 1065353216,
+          "after": 1067450368
+        },
+        {
+          "offset": 4154500,
+          "before": 1065353216,
+          "after": 1067450368
+        }
+      ]
+    }
+  ]
+}

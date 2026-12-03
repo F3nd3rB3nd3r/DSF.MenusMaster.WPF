@@ -1,0 +1,72 @@
+{
+  "cases": [
+    {
+      "op": "uv",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "36d8676940c1d016e7d662c909a2582047a0728f16ae04ee64142bc4f47c14b2",
+      "pass": true
+    },
+    {
+      "op": "uv",
+      "file": "GUI_Online(3).fchunk",
+      "sha": "df5f7d26559c6e109fb1204b284f898b92e7850f2e152f88b29245c2b46d5545",
+      "pass": true
+    },
+    {
+      "op": "uv",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "8726b00424bceb23918476fed7e7fab4d8229f6dd3c9264e392692b9a4c53a0e",
+      "pass": true
+    },
+    {
+      "op": "uv",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "d4ad0ae350ab1098681d1d32e7d2b95122f18fb73a2ba17c4b1f9aac585301b8",
+      "pass": true
+    },
+    {
+      "op": "uv",
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "07193d03e11a827571eff2a1c3fbe6e70d68886238e193a7c45725bb5209f2a6",
+      "pass": true
+    },
+    {
+      "op": "uv",
+      "file": "menusmaster(6).sp",
+      "sha": "2aae6f3f3ec6a9923f5d2bc347b42204e4f93fc4e0fae6c74e02870d17e629e4",
+      "pass": true
+    },
+    {
+      "op": "text",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "209c942d808f3be0b5ba26f1350741fe243078d8ca388bedadc5539a307144ec",
+      "pass": true
+    },
+    {
+      "op": "text",
+      "file": "GUI_Online(3).fchunk",
+      "sha": "5be49a1969f3153969eff24868a1b5ecc26fb33f66005e9e4f17998b767ba18c",
+      "pass": true
+    },
+    {
+      "op": "text",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "ab0502b7d0acba9093981405a924f75a00820f1a78f85b066f6ec56462606e50",
+      "pass": true
+    },
+    {
+      "op": "text",
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "6f24c72307ed984d5ac8b9504ce7b1d2924149895d6665711f34887e503a8247",
+      "pass": true
+    },
+    {
+      "op": "text",
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "eb0d077c000bea1a5e89a386de23a07921324b982067aed031e4ae6d79708d7a",
+      "pass": true
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

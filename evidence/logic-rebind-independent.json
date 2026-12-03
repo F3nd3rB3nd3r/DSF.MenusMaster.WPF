@@ -1,0 +1,155 @@
+{
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "integer",
+      "sha": "abcbe6303ee7dfff72f74bb6b87b0fad7f5a1d0cd74a4bc1207da7843862133b",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "comparison",
+      "sha": "86f969fa76185e15182d65631c9978f14ab9859922f6f84b55cc038a470fba93",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "float",
+      "sha": "fb01de9e50e5a7fb5e23f544485d6d06c42fb524badd0b078e91077fed874cdd",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "conditional",
+      "sha": "2299d9799d54dabf3071f2badcf4ca0fcd178e7f6e6df215f8f746d1556d9abe",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "integer",
+      "sha": "bcff5afde332be079ceb2c76e629d2a9a1dc73df1495d3107df515d7c86a025d",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "comparison",
+      "sha": "25f6fbc22e88b0ac79fe664ccd5f0a1e3e0144528f2ace42c8cce6c39e63804e",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "float",
+      "sha": "f992ce1edf2f62588efb63f346aa1c2999efd8b3cbfa908bd698b03796d9975c",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "integer",
+      "sha": "2629e0da72056ae938fafd1accbef5d27c3891c23f1a58bb812722b9861601ab",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "comparison",
+      "sha": "ef40e6cb5d1577e1ff166c3123eaa7438a09a4c5474596049cbabd41f2984d14",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "float",
+      "sha": "feab1686c0a5f891247d0fd34edbd534e1858ae9d5b91a90ce5f4d5203ecd1b5",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "conditional",
+      "sha": "f23333e264bfa51adf09ae3d286c64d156f2a173759d8b29c3ca6c981226abc7",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "integer",
+      "sha": "f1d58dd23fd37080775929efacafe9aaa47b815aec5487a4f74cd5e9ac3006dc",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "comparison",
+      "sha": "e0ca3ac3f12cb48748a3efb341887f1cc0caf293fee96d41811d7ca5bfed6a8a",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "float",
+      "sha": "021364fee12a5a234cb2436de48ea62d459b87db3b5bdfe32b21359dfe7b73aa",
+      "passed": true
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "kind": "conditional",
+      "sha": "48ce22e2708d144afbf239b9567e8cbf8d852d5bd90265ad9e133874ad2299d4",
+      "passed": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "integer",
+      "sha": "d7be3b2ec188bc0597995f15c3539a571c55ed1c2ef49a6baf8c5f44e6e546cb",
+      "passed": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "comparison",
+      "sha": "b8457d718e71082c10d6f328b07eadb74f521dc61942e68b3cd4c10214eb2613",
+      "passed": true
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "kind": "float",
+      "sha": "0d9d488714356ddf297b7c5b8259dc006e8326c217008c9590f8876151d8b4e7",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "integer",
+      "sha": "1f032edea25bce1d4274e3cd2e702decde6a7dcdbffa54d928c0bbc2c3f66be1",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "comparison",
+      "sha": "5fe8cb6ac0259d6081598bc94f3f18557ad2daa93aa49709d2036df784787b64",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "float",
+      "sha": "dff23bf27ca10c59f9fc20c82a0e965bf34265fc9fb59d29fd1c1b4e4f2fca39",
+      "passed": true
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "kind": "conditional",
+      "sha": "0494e0acef1fabfad2f4188cfb1370a1178679d4ecb853a020848399a0a80485",
+      "passed": true
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "kind": "rebind",
+      "sha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+      "passed": true
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "kind": "rebind",
+      "sha": "2c1bfcab8532783ff6483c683f6f01665a4c54bee58ebd7ace2b6b84f50ace34",
+      "passed": true
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "kind": "rebind",
+      "sha": "dd3a345735addd9facb59a7b25ef963c2e0b9a8bc387d556cd5d65a53d7d005b",
+      "passed": true
+    }
+  ],
+  "csharpExecuted": false
+}

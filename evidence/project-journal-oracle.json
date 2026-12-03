@@ -1,0 +1,183 @@
+{
+  "cases": [
+    {
+      "name": "Key insertion then removal",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "verification": "Reference replay completed in this batch; historical output hashes matched",
+      "journal": {
+        "format": "DSF-MM-PC-225",
+        "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "originalBytes": 29372416,
+        "steps": [
+          {
+            "step": {
+              "keyStructure": {
+                "sdf": 20029472,
+                "page": 5740964,
+                "op": "insert",
+                "id": "5892960:4699700:299236",
+                "index": 1,
+                "frame": 25,
+                "value": 0.12300000339746475
+              }
+            },
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+            "outputBytes": 29372416
+          },
+          {
+            "step": {
+              "keyStructure": {
+                "sdf": 20029472,
+                "page": 5740964,
+                "op": "remove",
+                "id": "5892960:4699700:299236",
+                "index": 1
+              }
+            },
+            "inputSha": "43602d5964c9c5d279e5fca1bed6512a3d58abc28170edea8f8b6a3a2cfb155e",
+            "outputSha": "4bb1765de296fc18457c7b7e09bc3e24351f9e999642d0bb540b11df3a020cf2",
+            "outputBytes": 29372416
+          }
+        ]
+      }
+    },
+    {
+      "name": "Combined numeric literal and direct navigation then string reference",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "verification": "Independent Python fixed-word reconstruction; not reference journal execution",
+      "journal": {
+        "format": "DSF-MM-PC-225",
+        "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "originalBytes": 29372416,
+        "steps": [
+          {
+            "step": {
+              "logic": [
+                [
+                  "20029472:5740964:local:10140:condition",
+                  {
+                    "sdf": 20029472,
+                    "page": 5740964,
+                    "record": "local:10140:condition",
+                    "values": {
+                      "0": 0
+                    }
+                  }
+                ]
+              ],
+              "navigation": [
+                [
+                  "20029472:5741280:6412644",
+                  {
+                    "sdf": 20029472,
+                    "page": 5741280,
+                    "button": 6412644,
+                    "destination": 5740964
+                  }
+                ]
+              ]
+            },
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "eb0ca8e56ff8619a31384865a6f9b0439477c5b35145960ae08ff49b500ff389",
+            "outputBytes": 29372416
+          },
+          {
+            "step": {
+              "logic": [
+                [
+                  "20029472:5720740:local:22556:0x18cf64",
+                  {
+                    "sdf": 20029472,
+                    "page": 5720740,
+                    "record": "local:22556:0x18cf64",
+                    "values": {
+                      "1": 646248
+                    }
+                  }
+                ]
+              ]
+            },
+            "inputSha": "eb0ca8e56ff8619a31384865a6f9b0439477c5b35145960ae08ff49b500ff389",
+            "outputSha": "ae96bde46c405a92f308f1094ce80c55fcd6702f959fc2a832fc936061a962cf",
+            "outputBytes": 29372416
+          }
+        ]
+      }
+    },
+    {
+      "name": "Base scale then direct navigation then resource rebind",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "verification": "Independent Python fixed-word reconstruction; not reference journal execution",
+      "journal": {
+        "format": "DSF-MM-PC-225",
+        "originalSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "originalBytes": 29372416,
+        "steps": [
+          {
+            "step": {
+              "layout": [
+                [
+                  "20029472:5740964:4699700",
+                  {
+                    "sdf": 20029472,
+                    "page": 5740964,
+                    "object": 4699700,
+                    "name": "Msh.yellowBarUnderline",
+                    "scale": [
+                      1.3125,
+                      1.3125
+                    ],
+                    "scene185": false
+                  }
+                ]
+              ]
+            },
+            "inputSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+            "outputSha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea",
+            "outputBytes": 29372416
+          },
+          {
+            "step": {
+              "navigation": [
+                [
+                  "20029472:5741280:6412644",
+                  {
+                    "sdf": 20029472,
+                    "page": 5741280,
+                    "button": 6412644,
+                    "destination": 5740964
+                  }
+                ]
+              ]
+            },
+            "inputSha": "0641ae5cb68f5f157bb672a4c31eb532f95abe533dd316ff18d06fb1912ed5ea",
+            "outputSha": "9ccd8ab74374787e9dbb8c5785c73f5e113bd5168aebb1f8a147de264b3ac372",
+            "outputBytes": 29372416
+          },
+          {
+            "step": {
+              "spriteRebind": {
+                "sdf": 20029472,
+                "page": 5741280,
+                "object": 4875744,
+                "name": "Spr.thumbnail_sprite_large_1",
+                "node": 6783484
+              }
+            },
+            "inputSha": "9ccd8ab74374787e9dbb8c5785c73f5e113bd5168aebb1f8a147de264b3ac372",
+            "outputSha": "baf116508cbcfdc2124bf8100de618d6666724ed1f2988911c2505b35a84f0aa",
+            "outputBytes": 29372416
+          }
+        ]
+      }
+    }
+  ],
+  "referenceReplayPassed": 1,
+  "independentFixedJournalCases": 2,
+  "independentOriginalHashChecks": 5,
+  "transactions": 7,
+  "csharpExecuted": false,
+  "nativeValidated": false,
+  "notes": "Full reference journal sweep timed out after first successful replay; no other replay or rejection counts claimed."
+}

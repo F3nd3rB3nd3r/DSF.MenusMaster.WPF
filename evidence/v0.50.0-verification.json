@@ -1,0 +1,65 @@
+{
+  "version": "0.50.0",
+  "baselineVersion": "0.49.2",
+  "baselineSha256": "63f9300e8da65eb5755ba61ae9a979fde02070e0de2bf232383159dacb852dce",
+  "scope": "Non-text construction and private sprite appearance",
+  "independentVerification": {
+    "authenticatedResourceFiles": 13,
+    "sourcePackagesUsedForNewReferences": 2,
+    "blankPages": 1,
+    "dependentPlacements": 3,
+    "containerSourceChildren": 11,
+    "containerNewChildren": 0,
+    "dependentPrivateAppearanceCases": 2,
+    "originalSharedAppearanceCases": 2,
+    "originalSharedConsumerCounts": [
+      2,
+      3
+    ],
+    "historicalSpriteForkHashesReproduced": 2,
+    "distinctNewStageHashes": 16,
+    "references": [
+      "evidence/v0.50.0-visual-resource-reference.json",
+      "evidence/v0.50.0-shared-appearance-reference.json"
+    ]
+  },
+  "managedAcceptance": {
+    "registered": 115,
+    "previousRegistered": 114,
+    "executed": false,
+    "compilation": "not executed (SDK unavailable)"
+  },
+  "WpfExecution": "not executed",
+  "inGameExecution": "not executed",
+  "limitations": [
+    "same-SDF bounded profiles, existing image assets only",
+    "mesh assets remain shared",
+    "container shell uses validated root on different page; children not copied",
+    "old resource records retained",
+    "historical group compiler unchanged; independent candidate scan corrected",
+    "no actual managed/game testing"
+  ],
+  "sourceChanges": {
+    "baselineFilesRetained": 758,
+    "modified": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/CrossPageCopyCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/VisualToolboxCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedInspectorWindow.cs",
+      "Editor/ManagedWorkspace.cs",
+      "Editor/WorkspaceVisualToolboxDialog.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "new": [
+      "Core/PrivateSpriteAppearanceCompiler.cs",
+      "README_WPF_v0.50.0.md",
+      "Tests/VisualResourceAuthoringTests.cs",
+      "evidence/v0.50.0-shared-appearance-reference.json",
+      "evidence/v0.50.0-visual-resource-reference.json",
+      "evidence/v0.50.0-verification.json"
+    ]
+  }
+}

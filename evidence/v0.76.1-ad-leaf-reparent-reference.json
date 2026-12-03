@@ -1,0 +1,772 @@
+{
+  "counts": {
+    "blocks": 12,
+    "eligibleDestinationPairs": 293343,
+    "eligibleObjects": 3026,
+    "eligiblePages": 57,
+    "hierarchyAcceptedPages": 297,
+    "multiSceneEligibleObjects": 2845,
+    "objects": 20372,
+    "pages": 297
+  },
+  "files": [
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 43484,
+        "eligibleObjects": 595,
+        "eligiblePages": 13,
+        "hierarchyAcceptedPages": 37,
+        "multiSceneEligibleObjects": 546,
+        "objects": 2777,
+        "pages": 37
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 2247,
+        "eligibleObjects": 168,
+        "eligiblePages": 17,
+        "hierarchyAcceptedPages": 92,
+        "multiSceneEligibleObjects": 145,
+        "objects": 4728,
+        "pages": 92
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "counts": {
+        "blocks": 3,
+        "eligibleDestinationPairs": 203914,
+        "eligibleObjects": 1594,
+        "eligiblePages": 8,
+        "hierarchyAcceptedPages": 74,
+        "multiSceneEligibleObjects": 1550,
+        "objects": 7514,
+        "pages": 74
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "hierarchyAcceptedPages": 34,
+        "objects": 564,
+        "pages": 34
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 43386,
+        "eligibleObjects": 605,
+        "eligiblePages": 11,
+        "hierarchyAcceptedPages": 41,
+        "multiSceneEligibleObjects": 545,
+        "objects": 3631,
+        "pages": 41
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "counts": {
+        "blocks": 1,
+        "eligibleDestinationPairs": 312,
+        "eligibleObjects": 64,
+        "eligiblePages": 8,
+        "hierarchyAcceptedPages": 19,
+        "multiSceneEligibleObjects": 59,
+        "objects": 1158,
+        "pages": 19
+      },
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "scope": "AD only; nonterminal leaf cross-parent moves; structural screening and independent fixed-size pointer rewrites; native execution not tested",
+  "version": "0.76.1",
+  "witnesses": [
+    {
+      "changes": [
+        {
+          "new": 3777384,
+          "old": 3776012,
+          "slot": 3254760
+        },
+        {
+          "new": 3777580,
+          "old": 3777384,
+          "slot": 3254824
+        },
+        {
+          "new": 3776012,
+          "old": 3777580,
+          "slot": 3254836
+        },
+        {
+          "new": 3531840,
+          "old": 3531668,
+          "slot": 3777444
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "head",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3777384,
+        3776012,
+        3776208,
+        3524272,
+        3776404,
+        3776600,
+        3776796,
+        3776992,
+        3777188
+      ],
+      "newSourceOrder": [
+        3777580,
+        3777776,
+        3777972
+      ],
+      "object": 3777384,
+      "oldDestinationOrder": [
+        3776012,
+        3776208,
+        3524272,
+        3776404,
+        3776600,
+        3776796,
+        3776992,
+        3777188
+      ],
+      "oldIndex": 0,
+      "oldParent": 3531668,
+      "oldSourceOrder": [
+        3777384,
+        3777580,
+        3777776,
+        3777972
+      ],
+      "outputSha": "895de81e5c6eeebbd94386321a08030984790f612acf958d1de2a0ebe9d08a82",
+      "page": 4105652,
+      "pageName": "grain_and_scratches",
+      "parent": 3531840,
+      "sceneCount": 3,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 3777384,
+          "old": 3776208,
+          "slot": 3254772
+        },
+        {
+          "new": 3777580,
+          "old": 3777384,
+          "slot": 3254824
+        },
+        {
+          "new": 3776208,
+          "old": 3777580,
+          "slot": 3254836
+        },
+        {
+          "new": 3531840,
+          "old": 3531668,
+          "slot": 3777444
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 1,
+      "kind": "interior",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3776012,
+        3777384,
+        3776208,
+        3524272,
+        3776404,
+        3776600,
+        3776796,
+        3776992,
+        3777188
+      ],
+      "newSourceOrder": [
+        3777580,
+        3777776,
+        3777972
+      ],
+      "object": 3777384,
+      "oldDestinationOrder": [
+        3776012,
+        3776208,
+        3524272,
+        3776404,
+        3776600,
+        3776796,
+        3776992,
+        3777188
+      ],
+      "oldIndex": 0,
+      "oldParent": 3531668,
+      "oldSourceOrder": [
+        3777384,
+        3777580,
+        3777776,
+        3777972
+      ],
+      "outputSha": "497d93513ec8b406c30027146face05ca7975d6de356a23aaa2d373b8b650b31",
+      "page": 4105652,
+      "pageName": "grain_and_scratches",
+      "parent": 3531840,
+      "sceneCount": 3,
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 4873392,
+          "old": 4699912,
+          "slot": 3584336
+        },
+        {
+          "new": 5343640,
+          "old": 4873392,
+          "slot": 3584360
+        },
+        {
+          "new": 4699912,
+          "old": 5343640,
+          "slot": 3584372
+        },
+        {
+          "new": 4393152,
+          "old": 4393668,
+          "slot": 4873452
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 0,
+      "kind": "head",
+      "name": "Spr.ps3Trophy1",
+      "newDestinationOrder": [
+        4873392,
+        4699912
+      ],
+      "newSourceOrder": [
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "object": 4873392,
+      "oldDestinationOrder": [
+        4699912
+      ],
+      "oldIndex": 0,
+      "oldParent": 4393668,
+      "oldSourceOrder": [
+        4873392,
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "outputSha": "5fd2b6a2605b0f1eda116b42ef72ba85007c40d43ee0c105a7cafe8f2408651a",
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "parent": 4393152,
+      "sceneCount": 4,
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 4873392,
+          "old": 5345536,
+          "slot": 3584012
+        },
+        {
+          "new": 5343640,
+          "old": 4873392,
+          "slot": 3584360
+        },
+        {
+          "new": 5345536,
+          "old": 5343640,
+          "slot": 3584372
+        },
+        {
+          "new": 4393840,
+          "old": 4393668,
+          "slot": 4873452
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 1,
+      "kind": "interior",
+      "name": "Spr.ps3Trophy1",
+      "newDestinationOrder": [
+        5345220,
+        4873392,
+        5345536,
+        5345852,
+        5346168,
+        5346484
+      ],
+      "newSourceOrder": [
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "object": 4873392,
+      "oldDestinationOrder": [
+        5345220,
+        5345536,
+        5345852,
+        5346168,
+        5346484
+      ],
+      "oldIndex": 0,
+      "oldParent": 4393668,
+      "oldSourceOrder": [
+        4873392,
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "outputSha": "848ab38faae028670b201f1c332a4ccb269c33e628947cdc1f116b4ee83e110a",
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "parent": 4393840,
+      "sceneCount": 4,
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 3774356,
+          "slot": 3253112
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 3774356,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522960,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 0,
+      "kind": "head",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3775728,
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "8d3346a0b783efc1e766403820cd6ed9e00c55d4665d5d62b4f755fe125d6441",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522960,
+      "sceneCount": 3,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 3774552,
+          "slot": 3253124
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 3774552,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522960,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 1,
+      "kind": "interior",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3774356,
+        3775728,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "bbc8710e535e1d8016bb4708b5b86648089d9309447025360f037e92475b5fde",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522960,
+      "sceneCount": 3,
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 3774356,
+          "slot": 3253112
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 3774356,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522960,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 0,
+      "kind": "head",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3775728,
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "334d9ab4e66498ececd304dff1a71599f8ca6f86939643a227504d98233a5683",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522960,
+      "sceneCount": 3,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 3774552,
+          "slot": 3253124
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 3774552,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522960,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 1,
+      "kind": "interior",
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3774356,
+        3775728,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [
+        3774356,
+        3774552,
+        3522616,
+        3774748,
+        3774944,
+        3775140,
+        3775336,
+        3775532
+      ],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "1c077a9f5446fa0e78e3e318b0d9413a749e1b64d218b95185a37c2cfa0ac742",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522960,
+      "sceneCount": 3,
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 1461952,
+          "old": 1639496,
+          "slot": 1155472
+        },
+        {
+          "new": 1462164,
+          "old": 1461952,
+          "slot": 1155484
+        },
+        {
+          "new": 1639496,
+          "old": 1462164,
+          "slot": 1155488
+        },
+        {
+          "new": 1384300,
+          "old": 1384128,
+          "slot": 1639556
+        }
+      ],
+      "file": "menusmaster(6).sp",
+      "index": 0,
+      "kind": "head",
+      "name": "Text.ButtonACross",
+      "newDestinationOrder": [
+        1639496,
+        1462164
+      ],
+      "newSourceOrder": [
+        1461952
+      ],
+      "object": 1639496,
+      "oldDestinationOrder": [
+        1462164
+      ],
+      "oldIndex": 0,
+      "oldParent": 1384128,
+      "oldSourceOrder": [
+        1639496,
+        1461952
+      ],
+      "outputSha": "5f2a047dbee57c03f3f00da4339eaa937958098522d1f9d12eb3c2cfc67654f9",
+      "page": 1738380,
+      "pageName": "CategorySelect_Abilities",
+      "parent": 1384300,
+      "sceneCount": 5,
+      "sdf": 2285600,
+      "sourceSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    },
+    {
+      "changes": [
+        {
+          "new": 1656244,
+          "old": 1655928,
+          "slot": 1156336
+        },
+        {
+          "new": 1656560,
+          "old": 1656244,
+          "slot": 1156348
+        },
+        {
+          "new": 1655928,
+          "old": 1656560,
+          "slot": 1156364
+        },
+        {
+          "new": 1385504,
+          "old": 1385332,
+          "slot": 1655988
+        }
+      ],
+      "file": "menusmaster(6).sp",
+      "index": 1,
+      "kind": "interior",
+      "name": "Text.leaderboards_errorMessageTitle",
+      "newDestinationOrder": [
+        1513440,
+        1655928,
+        1656560
+      ],
+      "newSourceOrder": [
+        1656244
+      ],
+      "object": 1655928,
+      "oldDestinationOrder": [
+        1513440,
+        1656560
+      ],
+      "oldIndex": 0,
+      "oldParent": 1385332,
+      "oldSourceOrder": [
+        1655928,
+        1656244
+      ],
+      "outputSha": "c4a34a63dae85690566f05420cd11e8f9cc3c317873bf3660c048514b4cba83d",
+      "page": 1739644,
+      "pageName": "ChallengePopup",
+      "parent": 1385504,
+      "sceneCount": 1,
+      "sdf": 2285600,
+      "sourceSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ]
+}

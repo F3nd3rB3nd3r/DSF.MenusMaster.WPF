@@ -1,0 +1,84 @@
+c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616  /mnt/data/files/Driver(5).exe
+
+/mnt/data/files/Driver(5).exe:     file format pei-i386
+
+
+Disassembly of section .text:
+
+0040a760 <.text+0x9760>:
+  40a760:	b8 80 64 dd 00       	mov    eax,0xdd6480
+  40a765:	c3                   	ret
+
+/mnt/data/files/Driver(5).exe:     file format pei-i386
+
+
+Disassembly of section .text:
+
+006ffca0 <.text+0x2feca0>:
+  6ffca0:	53                   	push   ebx
+  6ffca1:	56                   	push   esi
+  6ffca2:	57                   	push   edi
+  6ffca3:	6a 05                	push   0x5
+  6ffca5:	8b f1                	mov    esi,ecx
+  6ffca7:	e8 f4 a0 fc ff       	call   0x6c9da0
+  6ffcac:	83 c4 04             	add    esp,0x4
+  6ffcaf:	8b f8                	mov    edi,eax
+  6ffcb1:	e8 aa aa d0 ff       	call   0x40a760
+  6ffcb6:	8b 4e 04             	mov    ecx,DWORD PTR [esi+0x4]
+  6ffcb9:	50                   	push   eax
+  6ffcba:	68 7c 31 e2 00       	push   0xe2317c
+  6ffcbf:	e8 ac a8 fc ff       	call   0x6ca570
+  6ffcc4:	8b 07                	mov    eax,DWORD PTR [edi]
+  6ffcc6:	8b 50 18             	mov    edx,DWORD PTR [eax+0x18]
+  6ffcc9:	6a 00                	push   0x0
+  6ffccb:	68 6c 31 e2 00       	push   0xe2316c
+  6ffcd0:	8b cf                	mov    ecx,edi
+  6ffcd2:	ff d2                	call   edx
+
+/mnt/data/files/Driver(5).exe:     file format pei-i386
+
+
+Disassembly of section .text:
+
+006ca570 <.text+0x2c9570>:
+  6ca570:	8b 41 08             	mov    eax,DWORD PTR [ecx+0x8]
+  6ca573:	8b 88 80 02 00 00    	mov    ecx,DWORD PTR [eax+0x280]
+  6ca579:	8b 11                	mov    edx,DWORD PTR [ecx]
+  6ca57b:	8b 44 24 04          	mov    eax,DWORD PTR [esp+0x4]
+  6ca57f:	8b 52 14             	mov    edx,DWORD PTR [edx+0x14]
+  6ca582:	6a ff                	push   0xffffffff
+  6ca584:	6a 02                	push   0x2
+  6ca586:	50                   	push   eax
+  6ca587:	ff d2                	call   edx
+  6ca589:	85 c0                	test   eax,eax
+  6ca58b:	74 2a                	je     0x6ca5b7
+  6ca58d:	56                   	push   esi
+  6ca58e:	8b 70 1c             	mov    esi,DWORD PTR [eax+0x1c]
+  6ca591:	85 f6                	test   esi,esi
+  6ca593:	74 21                	je     0x6ca5b6
+  6ca595:	8b 06                	mov    eax,DWORD PTR [esi]
+  6ca597:	8b 90 ac 00 00 00    	mov    edx,DWORD PTR [eax+0xac]
+  6ca59d:	8b ce                	mov    ecx,esi
+  6ca59f:	ff d2                	call   edx
+  6ca5a1:	85 c0                	test   eax,eax
+  6ca5a3:	75 11                	jne    0x6ca5b6
+  6ca5a5:	8b 4c 24 0c          	mov    ecx,DWORD PTR [esp+0xc]
+  6ca5a9:	8b 06                	mov    eax,DWORD PTR [esi]
+  6ca5ab:	8b 90 bc 00 00 00    	mov    edx,DWORD PTR [eax+0xbc]
+  6ca5b1:	51                   	push   ecx
+  6ca5b2:	8b ce                	mov    ecx,esi
+  6ca5b4:	ff d2                	call   edx
+  6ca5b6:	5e                   	pop    esi
+  6ca5b7:	c2 08 00             	ret    0x8
+
+/mnt/data/files/Driver(5).exe:     file format pei-i386
+
+Contents of section .rdata:
+ dd6480 312e3034 2e313131 3400               1.04.1114.      
+
+/mnt/data/files/Driver(5).exe:     file format pei-i386
+
+Contents of section .rdata:
+ e2316c 656e6162 6c654465 764d656e 75000000  enableDevMenu...
+ e2317c 5478742e 50435f56 65727369 6f6e4e75  Txt.PC_VersionNu
+ e2318c 6d626572                             mber            

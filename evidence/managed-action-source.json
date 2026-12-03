@@ -1,0 +1,44 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Build-ManagedOnly.ps1",
+    "Core/RenderCamera.cs",
+    "Core/RenderGeometry.cs",
+    "Editor/ManagedPreview.cs",
+    "Editor/ManagedWorkspace.cs",
+    "README.md",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/ManagedActionCatalog.cs",
+    "Core/ManagedActionInterpreter.cs",
+    "Core/ManagedRetailHostFixture.cs",
+    "Editor/ManagedActionWindow.cs",
+    "README_WPF_MANAGED_ACTION_UPDATE.md",
+    "Tests/ManagedActionTests.cs",
+    "Tests/managed-action-host-oracle.js",
+    "Tests/managed-action-oracle.js",
+    "Tests/verify-managed-actions.py",
+    "evidence/managed-action-host.json",
+    "evidence/managed-action-independent.json",
+    "evidence/managed-action-oracle.json",
+    "evidence/managed-action-regression.json",
+    "evidence/managed-action-source.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}

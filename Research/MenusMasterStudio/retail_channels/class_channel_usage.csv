@@ -1,0 +1,171 @@
+﻿object_class,id,channel_name,track_count
+CObject3D,14,3D Pos X,15
+CObject3D,15,3D Pos Y,15
+CObject3D,16,3D Pos Z,15
+CObjectCamera,14,3D Pos X,15
+CObjectCamera,15,3D Pos Y,15
+CObjectCamera,16,3D Pos Z,15
+CObjectCamera,23,Rot P,16
+CObjectCamera,24,Rot H,16
+CObjectCamera,25,Rot B,16
+CObjectCursor,62,Drawing method,1
+CObjectEmpty2D,0,2D Pos X,626
+CObjectEmpty2D,1,2D Pos Y,693
+CObjectEmpty2D,25,Rot B,13
+CObjectEmpty2D,29,Enable Target,9
+CObjectEmpty2D,34,Scale X,108
+CObjectEmpty2D,35,Scale Y,108
+CObjectEmpty2D,58,Blending Opacity,18
+CObjectEmpty2D,62,Drawing method,20
+CObjectEmpty3D,14,3D Pos X,84
+CObjectEmpty3D,15,3D Pos Y,84
+CObjectEmpty3D,16,3D Pos Z,84
+CObjectEmpty3D,23,Rot P,6
+CObjectEmpty3D,24,Rot H,1
+CObjectEmpty3D,25,Rot B,1
+CObjectEmpty3D,34,Scale X,6
+CObjectEmpty3D,35,Scale Y,6
+CObjectEmpty3D,36,Scale Z,6
+CObjectEmpty3D,57,Blending Type,6
+CObjectEmpty3D,58,Blending Opacity,6
+CObjectEmpty3D,59,Blending R,46
+CObjectEmpty3D,60,Blending G,46
+CObjectEmpty3D,61,Blending B,46
+CObjectMesh2D,0,2D Pos X,1535
+CObjectMesh2D,1,2D Pos Y,1474
+CObjectMesh2D,2,2D Size X,27
+CObjectMesh2D,3,2D Size Y,27
+CObjectMesh2D,4,2D Anchor X,225
+CObjectMesh2D,5,2D Anchor Y,222
+CObjectMesh2D,6,Mask #1,5
+CObjectMesh2D,7,Mask #2,5
+CObjectMesh2D,8,Mask #3,5
+CObjectMesh2D,9,Mask #4,8
+CObjectMesh2D,10,Mask #5,3
+CObjectMesh2D,25,Rot B,33
+CObjectMesh2D,34,Scale X,925
+CObjectMesh2D,35,Scale Y,925
+CObjectMesh2D,37,Resource 1,374
+CObjectMesh2D,57,Blending Type,89
+CObjectMesh2D,58,Blending Opacity,4430
+CObjectMesh2D,59,Blending R,528
+CObjectMesh2D,60,Blending G,528
+CObjectMesh2D,61,Blending B,528
+CObjectMesh2D,62,Drawing method,146
+CObjectSprite,0,2D Pos X,2330
+CObjectSprite,1,2D Pos Y,2312
+CObjectSprite,2,2D Size X,1593
+CObjectSprite,3,2D Size Y,1173
+CObjectSprite,4,2D Anchor X,113
+CObjectSprite,5,2D Anchor Y,113
+CObjectSprite,6,Mask #1,13
+CObjectSprite,7,Mask #2,1
+CObjectSprite,8,Mask #3,1
+CObjectSprite,9,Mask #4,1
+CObjectSprite,10,Mask #5,1
+CObjectSprite,11,Mask #6,1
+CObjectSprite,12,Mask #7,1
+CObjectSprite,13,Mask #8,1
+CObjectSprite,25,Rot B,1930
+CObjectSprite,29,Enable Target,13
+CObjectSprite,33,Anchor Rot Z,5
+CObjectSprite,34,Scale X,3180
+CObjectSprite,35,Scale Y,3151
+CObjectSprite,37,Resource 1,257
+CObjectSprite,45,Resource 1 data,1
+CObjectSprite,57,Blending Type,299
+CObjectSprite,58,Blending Opacity,2410
+CObjectSprite,59,Blending R,4110
+CObjectSprite,60,Blending G,4126
+CObjectSprite,61,Blending B,4114
+CObjectSprite,62,Drawing method,136
+CObjectSprite,140,Sprite - Vertex0 A,1
+CObjectSprite,141,Sprite - Vertex0 R,1
+CObjectSprite,142,Sprite - Vertex0 G,1
+CObjectSprite,143,Sprite - Vertex0 B,1
+CObjectSprite,144,Sprite - Vertex1 A,1
+CObjectSprite,145,Sprite - Vertex1 R,1
+CObjectSprite,146,Sprite - Vertex1 G,1
+CObjectSprite,147,Sprite - Vertex1 B,1
+CObjectSprite,148,Sprite - Vertex2 A,1
+CObjectSprite,149,Sprite - Vertex2 R,1
+CObjectSprite,150,Sprite - Vertex2 G,1
+CObjectSprite,151,Sprite - Vertex2 B,1
+CObjectSprite,152,Sprite - Vertex3 A,1
+CObjectSprite,153,Sprite - Vertex3 R,1
+CObjectSprite,154,Sprite - Vertex3 G,1
+CObjectSprite,155,Sprite - Vertex3 B,1
+CObjectSprite,156,Sprite - Outline1 A,1
+CObjectSprite,157,Sprite - Outline1 R,1
+CObjectSprite,158,Sprite - Outline1 G,1
+CObjectSprite,159,Sprite - Outline1 B,1
+CObjectSprite,160,Sprite - Outline2 A,1
+CObjectSprite,161,Sprite - Outline2 R,1
+CObjectSprite,162,Sprite - Outline2 G,1
+CObjectSprite,163,Sprite - Outline2 B,1
+CObjectSprite,164,Sprite - U1,1
+CObjectSprite,165,Sprite - V1,1
+CObjectSprite,166,Sprite - U2,1
+CObjectSprite,167,Sprite - V2,1
+CObjectSprite,168,Sprite - U3,1
+CObjectSprite,169,Sprite - V3,1
+CObjectSprite,170,Sprite - U4,1
+CObjectSprite,171,Sprite - V4,1
+CObjectSprite,172,Sprite - Border width,1
+CObjectSprite,173,Sprite - Sub Resource,1
+CObjectSprite3D,14,3D Pos X,50
+CObjectSprite3D,15,3D Pos Y,50
+CObjectSprite3D,16,3D Pos Z,50
+CObjectSprite3D,17,3D Size X,8
+CObjectSprite3D,18,3D Size Y,10
+CObjectSprite3D,19,3D Size Z,2
+CObjectSprite3D,23,Rot P,2
+CObjectSprite3D,34,Scale X,94
+CObjectSprite3D,35,Scale Y,94
+CObjectSprite3D,36,Scale Z,94
+CObjectSprite3D,37,Resource 1,15
+CObjectSprite3D,58,Blending Opacity,116
+CObjectSprite3D,59,Blending R,9
+CObjectSprite3D,60,Blending G,9
+CObjectSprite3D,61,Blending B,9
+CObjectText,0,2D Pos X,1401
+CObjectText,1,2D Pos Y,1415
+CObjectText,2,2D Size X,48
+CObjectText,3,2D Size Y,48
+CObjectText,4,2D Anchor X,293
+CObjectText,5,2D Anchor Y,290
+CObjectText,25,Rot B,480
+CObjectText,29,Enable Target,3
+CObjectText,33,Anchor Rot Z,29
+CObjectText,37,Resource 1,533
+CObjectText,38,Resource 2,521
+CObjectText,57,Blending Type,382
+CObjectText,58,Blending Opacity,3623
+CObjectText,59,Blending R,777
+CObjectText,60,Blending G,905
+CObjectText,61,Blending B,905
+CObjectText,62,Drawing method,22
+CObjectText,107,Text scale X,1450
+CObjectText,108,Text scale Y,1450
+CObjectText,118,Maintain aspect ratio,12
+CObjectText,119,Alignment,92
+CObjectText,120,Vertical ratio alignment,34
+CObjectText,121,Keep spaces,3
+CObjectText,123,Alpha channel defined in ESC sequence,3
+CObjectText3D,14,3D Pos X,40
+CObjectText3D,15,3D Pos Y,40
+CObjectText3D,16,3D Pos Z,40
+CObjectText3D,23,Rot P,4
+CObjectText3D,25,Rot B,2
+CObjectText3D,37,Resource 1,40
+CObjectText3D,38,Resource 2,40
+CObjectText3D,107,Text scale X,40
+CObjectText3D,108,Text scale Y,40
+CObjectZone3D,0,2D Pos X,64
+CObjectZone3D,1,2D Pos Y,64
+CObjectZone3D,2,2D Size X,55
+CObjectZone3D,3,2D Size Y,55
+CObjectZone3D,4,2D Anchor X,5
+CObjectZone3D,5,2D Anchor Y,5
+CObjectZone3D,90,Render Type,22
+CObjectZone3D,91,Camera name,4

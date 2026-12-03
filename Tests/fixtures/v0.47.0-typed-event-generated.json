@@ -1,0 +1,106 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V039_First"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "PC_Reset",
+        "op": "blankPage",
+        "name": "V039_Second"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_First",
+        "name": "V039_Label"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_First",
+        "name": "V039_Label2"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "360StartScreen",
+        "op": "copyToPage",
+        "object": "Text.LegalLine1",
+        "destination": "V039_Second",
+        "name": "V039_Label3"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "V039_First",
+        "op": "firstNavigationButton",
+        "donorPage": "Main Menu",
+        "donor": "button5",
+        "visual": "V039_Label",
+        "name": "V039_Enter",
+        "destination": "V039_Second"
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6922044,
+        "eventId": 1,
+        "donorPage": 5743808,
+        "donor": "event:6477712:0x18b0d4",
+        "arguments": [
+          1,
+          "V039_Label",
+          0
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6922044,
+        "eventId": 2,
+        "donorPage": 5719160,
+        "donor": "event:6517312:0x193b84",
+        "arguments": [
+          1,
+          "V039_Second"
+        ]
+      }
+    },
+    {
+      "typedButtonEvent": {
+        "sdf": 20029472,
+        "page": 6913124,
+        "button": 6922044,
+        "eventId": 2,
+        "donorPage": 6913124,
+        "donor": "event:6922624:0x69a304",
+        "arguments": [
+          1,
+          "V039_Label2",
+          1
+        ]
+      }
+    }
+  ]
+}

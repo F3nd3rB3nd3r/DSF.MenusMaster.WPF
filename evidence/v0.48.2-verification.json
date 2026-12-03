@@ -1,0 +1,61 @@
+{
+  "version": "0.48.2",
+  "baseline": "0.48.1",
+  "baselineSha256": "8ad523ec01a013b6758e9cc8962095348f5579329e31ee9840698941304a5db1",
+  "independent": {
+    "authenticatedInputPackages": 5,
+    "nativeBindingCases": 7,
+    "generatedControlWorkflow": 1,
+    "generatedControlBindings": 2,
+    "endpointTimingEdits": 10,
+    "historicalSceneAndChannelHashesMatched": 10,
+    "historicalControlHashMatched": 1,
+    "authoredEventIds": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "reconstructionAndReparse": "passed independent Python; managed execution not run"
+  },
+  "source": {
+    "baselineFilesRetained": 734,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Core/WorkspaceAnimation.cs",
+      "Core/WorkspaceLogic.cs",
+      "Directory.Build.props",
+      "Editor/WorkspaceAnimationPane.cs",
+      "Editor/WorkspaceLogicPane.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "newFiles": [
+      "Core/ButtonAnimationCompiler.cs",
+      "Core/TimedAnimationKeyCompiler.cs",
+      "README_WPF_v0.48.2.md",
+      "Tests/AnimationBindingTests.cs",
+      "evidence/v0.48.2-button-animation-reference.json",
+      "evidence/v0.48.2-generated-feedback-reference.json",
+      "evidence/v0.48.2-timed-key-reference.json",
+      "evidence/v0.48.2-verification.json"
+    ],
+    "managedAcceptanceGroupsRegistered": 111,
+    "previousGroupsRetained": 109,
+    "nativeRendererChanges": 0,
+    "addedRuntimeScriptDependencies": 0
+  },
+  "execution": {
+    "managedCompilation": "not run (dotnet SDK unavailable)",
+    "managedAcceptance": "not run",
+    "WPF": "not run",
+    "game": "not run"
+  },
+  "limitations": [
+    "Bounded same-SDF donor and local scene wrapper; no replacement of existing binding",
+    "IDs 6/7 numeric; direct activation-specific native event not established",
+    "Endpoint retiming requires a matching private holder profile",
+    "Timeline playback and key dragging implemented in source only; viewport refresh throttled and no live curve shape manipulation"
+  ]
+}

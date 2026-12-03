@@ -1,0 +1,281 @@
+{
+  "checkpoint": "Managed Lifecycle Update",
+  "csharpCompiled": false,
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false,
+  "gpuExecuted": false,
+  "nativeRuntimeExecuted": false,
+  "historicalFullRendererRerun": false,
+  "referenceOracle": {
+    "scope": "experimental JS extension with explicit text getter and same-page sequence; no native execution or C# execution",
+    "cases": 59,
+    "completed": 50,
+    "stopped": 9,
+    "repeatByteIdentical": true,
+    "sha256": "e7e3e2ce29cd4e6e409d7073d9bb2f0a1f810822325c1eeb5eaadff9918e5b38"
+  },
+  "independentAudit": {
+    "scope": "independent binary resource/localization/command/PE anchor audit; reference execution not independent VM parity",
+    "csharpExecuted": false,
+    "nativeRuntimeExecuted": false,
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "driverSha": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+    "totals": {
+      "package_hashes": 5,
+      "localization_records": 6565,
+      "resource_values": 10,
+      "localized_ids": 9,
+      "reference_cases": 59,
+      "completed_cases": 50,
+      "stopped_cases": 9,
+      "command_identities": 4326,
+      "getter_command_occurrences": 249,
+      "channel_targets": 5,
+      "chapter_label_alpha_pairs": 230,
+      "chapter_windows": 46,
+      "native_strings": 5,
+      "native_call_anchors": 5,
+      "native_return_anchor": 1
+    },
+    "chapterPopulation": {
+      "labels": [
+        "CHAPTER 2",
+        "CHAPTER 3",
+        "CHAPTER 4",
+        "CHAPTER 5",
+        "CHAPTER 6"
+      ],
+      "channels": [
+        {
+          "object": 5468144,
+          "channels": {
+            "58": 1
+          }
+        },
+        {
+          "object": 5468776,
+          "channels": {
+            "58": 1
+          }
+        },
+        {
+          "object": 5469092,
+          "channels": {
+            "58": 0.4000000059604645
+          }
+        },
+        {
+          "object": 5469408,
+          "channels": {
+            "58": 0.4000000059604645
+          }
+        },
+        {
+          "object": 5469724,
+          "channels": {
+            "58": 0.4000000059604645
+          }
+        }
+      ]
+    }
+  },
+  "historicalActionRegression": {
+    "cases": [
+      {
+        "name": "Main Menu pageIn complete trace",
+        "pass": true,
+        "calls": 5,
+        "visibility": [
+          {
+            "object": 5422640,
+            "name": "Text.Split_Screen",
+            "visible": true
+          }
+        ]
+      },
+      {
+        "name": "MediaSelect showArrows trace",
+        "pass": true,
+        "calls": 10,
+        "visibility": 4,
+        "texts": 1
+      },
+      {
+        "name": "Main Menu start with explicit retail dev flag completes bounded model",
+        "pass": true,
+        "calls": 42,
+        "buttonStates": [
+          {
+            "button": 210148,
+            "name": "button2",
+            "list": "Button list",
+            "enabled": false
+          },
+          {
+            "button": 210540,
+            "name": "button9",
+            "list": "Button list",
+            "enabled": false
+          }
+        ],
+        "sceneStops": [
+          "button1_deselect",
+          "button2_deselect",
+          "button4_deselect",
+          "button5_deselect",
+          "button7_deselect",
+          "button8_deselect"
+        ]
+      },
+      {
+        "name": "Unspecified live selection stops without committing",
+        "pass": true,
+        "error": "0x188a54: Explicit current-button index required"
+      },
+      {
+        "name": "Explicit current-button index produces one-based saved index",
+        "pass": true,
+        "effects": [
+          {
+            "name": "prevPageMenuIndex",
+            "value": 3
+          }
+        ]
+      },
+      {
+        "name": "Original vs queued sound-event trace",
+        "pass": true,
+        "original": {
+          "name": "PlaySoundEvent",
+          "args": [
+            1,
+            "Menu_select"
+          ]
+        },
+        "modified": {
+          "name": "PlaySoundEvent",
+          "args": [
+            1,
+            "Menu_move"
+          ]
+        },
+        "originalCompleted": false,
+        "modifiedCompleted": false
+      },
+      {
+        "name": "No original file mutation",
+        "pass": true
+      },
+      {
+        "name": "Fixture cannot override selected scope",
+        "pass": true
+      },
+      {
+        "name": "Invalid action identity rejected",
+        "pass": true
+      }
+    ]
+  },
+  "sourceChecks": {
+    "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+    "checks": [
+      "managed build excludes legacy C# files",
+      "managed build excludes legacy XAML",
+      "reference files conditional on full build",
+      "App startup is explicit",
+      "managed startup instantiates managed workspace only",
+      "managed runtime code contains no worker process calls",
+      "managed build requires no node command",
+      "managed publish uses distinct clean output and metadata audit",
+      "lexical delimiters balanced in changed/new C# sources (not compilation)",
+      "ChapterSelect clone output hash",
+      "ChapterSelect redirect control output hash"
+    ],
+    "passed": 11,
+    "changed": [
+      "Build-ManagedOnly.ps1",
+      "Core/ManagedActionInterpreter.cs",
+      "Core/RenderGeometry.cs",
+      "Editor/ManagedActionWindow.cs",
+      "Editor/ManagedPreview.cs",
+      "Editor/ManagedWorkspace.cs",
+      "Tests/ManagedBrowserTests.cs",
+      "Tests/Program.cs"
+    ],
+    "added": [
+      "Core/ManagedActionProjection.cs",
+      "Core/ManagedActionTextResources.cs",
+      "Core/ManagedChapterLabels.cs",
+      "Editor/ManagedChapterWindow.cs",
+      "Tests/ManagedLifecycleTests.cs",
+      "Tests/managed-lifecycle-oracle.js",
+      "Tests/verify-managed-lifecycle.py",
+      "evidence/managed-lifecycle-action-regression.json",
+      "evidence/managed-lifecycle-independent.json",
+      "evidence/managed-lifecycle-oracle.json",
+      "evidence/managed-lifecycle-source.json"
+    ],
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false
+  },
+  "xamlContract": {
+    "namedControls": 73,
+    "eventHandlers": 62,
+    "passed": true
+  },
+  "startupStops": [
+    {
+      "page": "ChapterSelect",
+      "sdf": "0x131a020",
+      "pageOffset": "0x57a738",
+      "getter": false,
+      "error": "0x196c84: 0x197544: Unsupported callback GetTextResource",
+      "visitedCommands": 86
+    },
+    {
+      "page": "ChapterSelect",
+      "sdf": "0x131a020",
+      "pageOffset": "0x57a738",
+      "getter": true,
+      "error": "0x196d54: Unsupported callback ButtonSelect",
+      "visitedCommands": 112
+    },
+    {
+      "page": "MissionBrowser",
+      "sdf": "0x131a020",
+      "pageOffset": "0x574e58",
+      "getter": false,
+      "error": "0x194fa4: Unsupported callback GetTextResource",
+      "visitedCommands": 5
+    },
+    {
+      "page": "MissionBrowser",
+      "sdf": "0x131a020",
+      "pageOffset": "0x574e58",
+      "getter": true,
+      "error": "0x194fd4: Unsupported callback ButtonSetCarouselRange",
+      "visitedCommands": 7
+    },
+    {
+      "page": "ChapterSelect",
+      "sdf": "0x1b54020",
+      "pageOffset": "0x70764",
+      "getter": false,
+      "error": "0x2f450: 0x2fab0: Unsupported callback SetDataListItem",
+      "visitedCommands": 35
+    },
+    {
+      "page": "ChapterSelect",
+      "sdf": "0x1b54020",
+      "pageOffset": "0x70764",
+      "getter": true,
+      "error": "0x2f450: 0x2fab0: Unsupported callback SetDataListItem",
+      "visitedCommands": 35
+    }
+  ],
+  "managedTests": {
+    "status": "authored, not executed",
+    "suite": "--managed-lifecycle-only"
+  },
+  "chapterTestPackagesUnchanged": true
+}

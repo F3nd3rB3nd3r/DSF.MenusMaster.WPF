@@ -1,0 +1,621 @@
+{
+  "platform": "Linux headless",
+  "windowsBuildVerified": false,
+  "windowsGpuExecuted": false,
+  "csharpExecuted": false,
+  "gameValidated": false,
+  "focusedCasesPassed": 56,
+  "focusedCasesTotal": 56,
+  "sourceContract": {
+    "namedControls": 43,
+    "eventHandlers": 45,
+    "passed": true
+  },
+  "gpuCasesConfiguredWithOriginalFrontEndAndSfx": 66,
+  "capture": {
+    "frameCount": 16,
+    "drawCount": 1661,
+    "capturePairs": 20,
+    "assetPairs": 19,
+    "uniquePrograms": 34,
+    "segments": 383,
+    "blits": 29
+  },
+  "hdrFrames": 13,
+  "hdrDrawsPerFrame": 31,
+  "suites": {
+    "sfx-integration.json": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "17 captured SfxMisc effect pairs, 34 token streams authenticated",
+          "pass": true,
+          "pairs": 17,
+          "streams": 34
+        },
+        {
+          "name": "2D shader pair byte-identical across SfxSprite and SfxMisc",
+          "pass": true
+        },
+        {
+          "name": "3D shader pair fallback from SfxMisc is byte-identical",
+          "pass": true
+        },
+        {
+          "name": "Unchanged fallback and normalized 2D projection Main Menu",
+          "pass": true,
+          "packets": 163,
+          "vertices": 1842,
+          "candidates2d": 138,
+          "candidates3d": 0
+        },
+        {
+          "name": "Unchanged fallback and normalized 2D projection ChallengeBrowser",
+          "pass": true,
+          "packets": 891,
+          "vertices": 6789,
+          "candidates2d": 161,
+          "candidates3d": 568
+        },
+        {
+          "name": "Unchanged fallback and normalized 2D projection MediaSelect",
+          "pass": true,
+          "packets": 212,
+          "vertices": 2385,
+          "candidates2d": 58,
+          "candidates3d": 89
+        },
+        {
+          "name": "Unchanged fallback and normalized 2D projection PC_Settings",
+          "pass": true,
+          "packets": 115,
+          "vertices": 1944,
+          "candidates2d": 88,
+          "candidates3d": 0
+        },
+        {
+          "name": "SfxMisc authenticated dependency discovery and ambiguity handling",
+          "pass": true
+        },
+        {
+          "name": "Original files unchanged",
+          "pass": true
+        }
+      ]
+    },
+    "sprite-shader-regression-integrate.json": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "Captured 3D pair exact source, resource identity and stream hashes",
+          "pass": true,
+          "rows": [
+            {
+              "stage": "pixel",
+              "offset": 33640,
+              "bytes": 712,
+              "fnv": "139B9A67",
+              "sha256": "92426d75c8d106196363a215540148631a24acf47b251758ee68200fb4a35ea9",
+              "effect": "be184b1a64000000"
+            },
+            {
+              "stage": "vertex",
+              "offset": 34376,
+              "bytes": 3204,
+              "fnv": "457596DD",
+              "sha256": "83b37204b7978a5aa66446aff49beee8eda1434b6fbe04cc1b54c49520c8ba32",
+              "effect": "be184b1a64000000"
+            }
+          ]
+        },
+        {
+          "name": "Local vertex slot, matrix transposition, pixel offset and invalid input guards",
+          "pass": true
+        },
+        {
+          "name": "Screenshot omissions resolved without adding artwork",
+          "pass": true,
+          "vertices": 6789,
+          "draws": 891,
+          "nonDrawn": {
+            "unbound resource / zero stored size": 50,
+            "transparent constrained rectangle": 5
+          },
+          "skipped": {},
+          "interactionBounds": 5
+        },
+        {
+          "name": "ChallengeBrowser original shader candidate packet parity",
+          "pass": true,
+          "candidates": 568,
+          "draws": 891,
+          "vertices": 6789
+        },
+        {
+          "name": "Camera shader candidates CategorySelect_Background",
+          "pass": true,
+          "candidates": 568,
+          "draws": 628,
+          "vertices": 3768
+        },
+        {
+          "name": "Camera shader candidates MediaSelect",
+          "pass": true,
+          "candidates": 89,
+          "draws": 212,
+          "vertices": 2385
+        },
+        {
+          "name": "Camera shader candidates ChapterSelect",
+          "pass": true,
+          "candidates": 112,
+          "draws": 320,
+          "vertices": 2454
+        },
+        {
+          "name": "Camera shader candidates ChallengeSelect_OLD",
+          "pass": true,
+          "candidates": 1032,
+          "draws": 1294,
+          "vertices": 8262
+        },
+        {
+          "name": "Coordinated challenge fixture with captured shader candidates",
+          "pass": true,
+          "dynamic": {
+            "count": 3,
+            "index": 1,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 158,
+            "visibilityWrites": 6,
+            "frame": 14.736842155456543,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          },
+          "candidates": 54
+        },
+        {
+          "name": "Authenticated dependency discovery and ambiguity handling",
+          "pass": true
+        },
+        {
+          "name": "Source files unchanged",
+          "pass": true
+        }
+      ]
+    },
+    "material-regression-integrate.json": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "Screenshot state mesh tint restoration",
+          "pass": true,
+          "vertices": 1842,
+          "draws": 163,
+          "meshReport": {
+            "tinted": 18,
+            "originalShaderCandidates": 17,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          },
+          "zeroAlphaMeshes": [
+            "button2_deselect",
+            "button3_deselect",
+            "button5_deselect",
+            "button6_deselect",
+            "deselected"
+          ]
+        },
+        {
+          "name": "Original mesh shader packet geometry and tint parity",
+          "pass": true,
+          "materials": [
+            "00125a0400f5d228",
+            "00127c595001d32c"
+          ],
+          "candidates": 17
+        },
+        {
+          "name": "Combined authored Main end pose",
+          "pass": true,
+          "vertices": 1074,
+          "draws": 104,
+          "meshReport": {
+            "tinted": 3,
+            "originalShaderCandidates": 3,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "name": "Explicit Story selection shader candidates",
+          "pass": true,
+          "vertices": 1104,
+          "draws": 105,
+          "meshReport": {
+            "tinted": 4,
+            "originalShaderCandidates": 4,
+            "nonlinearFallback": 0,
+            "unresolved": 0
+          }
+        },
+        {
+          "name": "Explicit verified retail host initialization slice",
+          "pass": true,
+          "host": {
+            "applied": true,
+            "version": "1.04.1114",
+            "versionResource": 5837116,
+            "hiddenObject": 5423588,
+            "disabledButton": "button9",
+            "variable": "enableDevMenu",
+            "value": 0,
+            "exeSha256": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616",
+            "scope": "Explicit partial retail host fixture; version setter and authored dev visibility/enable expression only. Not full start action or live host state."
+          },
+          "vertices": 918,
+          "draws": 74,
+          "textObjects": 7
+        },
+        {
+          "name": "Host fixture isolation, dev selection guard and raw scene restoration",
+          "pass": true
+        },
+        {
+          "name": "Native retail version getter and host flag call-site authentication",
+          "pass": true,
+          "exeSha": "c79987b0548f7130337c3f295c8fe269e120ceddad55c1159e6f5cbc6aa26616"
+        },
+        {
+          "name": "Six original mesh PS branch equations",
+          "pass": true
+        },
+        {
+          "name": "Shader authentication, material, stencil and opacity guards",
+          "pass": true
+        },
+        {
+          "name": "Exact retail SM3 mesh pair authentication",
+          "pass": true
+        },
+        {
+          "name": "Original resource remains byte-identical",
+          "pass": true
+        }
+      ]
+    },
+    "renderer-regression-integrate.json": {
+      "platform": "linux",
+      "windowsGpuTested": false,
+      "csharpExecuted": false,
+      "cases": [
+        {
+          "name": "Reproduce screenshot missing-dependency state",
+          "pass": true,
+          "vertices": 1038,
+          "draws": 29,
+          "text": 0,
+          "missing": {
+            "missing localization ID": 10,
+            "CObjectSprite": 4,
+            "missing font atlas": 2
+          },
+          "files": 0,
+          "localizedStrings": 0,
+          "fontAtlases": 0
+        },
+        {
+          "name": "Restore original bitmap font and localization data",
+          "pass": true,
+          "vertices": 1842,
+          "draws": 163,
+          "text": 12,
+          "missing": {
+            "CObjectSprite": 4
+          },
+          "files": 3,
+          "localizedStrings": 6565,
+          "fontAtlases": 3
+        },
+        {
+          "name": "Authored Main end pose",
+          "pass": true,
+          "vertices": 1074,
+          "draws": 104,
+          "text": 8,
+          "missing": {},
+          "files": 3,
+          "localizedStrings": 6565,
+          "fontAtlases": 3
+        },
+        {
+          "name": "Explicit authored selection button1",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button2",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button4",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button5",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button7",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button8",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Explicit authored selection button9",
+          "pass": true,
+          "vertices": 1104,
+          "conflicts": 0,
+          "skipped": {}
+        },
+        {
+          "name": "Frame clamping and invalid-scene rejection",
+          "pass": true,
+          "scene": "Main",
+          "first": 0,
+          "last": 75
+        },
+        {
+          "name": "Queued layout preview, repeated drag and scene projection",
+          "pass": true,
+          "position": [
+            0.46000704169273376,
+            0.4421299397945404
+          ],
+          "second": [
+            0.4725070595741272,
+            0.45324113965034485
+          ],
+          "sourceUnchanged": true
+        },
+        {
+          "name": "Exact restoration after clearing preview edits",
+          "pass": true
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 0",
+          "pass": true,
+          "vertices": 3006,
+          "draws": 264,
+          "report": {
+            "count": 3,
+            "index": 0,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 158,
+            "visibilityWrites": 6,
+            "frame": 0,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 1",
+          "pass": true,
+          "vertices": 2922,
+          "draws": 244,
+          "report": {
+            "count": 3,
+            "index": 1,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 158,
+            "visibilityWrites": 6,
+            "frame": 14.736842155456543,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ChallengeBrowser fixture index 2",
+          "pass": true,
+          "vertices": 2697,
+          "draws": 210,
+          "report": {
+            "count": 3,
+            "index": 2,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 27,
+            "omittedPanelFormats": [],
+            "selectedItemState": 4,
+            "actionSteps": 176,
+            "visibilityWrites": 6,
+            "frame": 29.473684310913086,
+            "internalTitles": 3,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 0",
+          "pass": true,
+          "vertices": 8286,
+          "draws": 308,
+          "report": {
+            "count": 3,
+            "index": 0,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 2,
+            "actionSteps": 347,
+            "visibilityWrites": 68,
+            "frame": 0,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 1",
+          "pass": true,
+          "vertices": 8274,
+          "draws": 300,
+          "report": {
+            "count": 3,
+            "index": 1,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 1,
+            "actionSteps": 335,
+            "visibilityWrites": 66,
+            "frame": 14.736842155456543,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Coordinated ItemBrowser fixture index 2",
+          "pass": true,
+          "vertices": 3015,
+          "draws": 185,
+          "report": {
+            "count": 3,
+            "index": 2,
+            "art": 2,
+            "substituted": 0,
+            "missingPlaceholder": [
+              3
+            ],
+            "windowStart": 0,
+            "windowCount": 3,
+            "textResources": 6,
+            "panels": 24,
+            "omittedPanelFormats": [
+              "Spr3D.browserPanelBG%d_UL"
+            ],
+            "selectedItemState": 4,
+            "actionSteps": 364,
+            "visibilityWrites": 66,
+            "frame": 29.473684310913086,
+            "internalTitles": 0,
+            "scope": "explicit offline fixture; preview only"
+          }
+        },
+        {
+          "name": "Dependency search avoids ambiguous language and optional spool auto-selection",
+          "pass": true
+        }
+      ]
+    },
+    "compiler-regression-integrate.json": {
+      "cases": [
+        {
+          "name": "Stage 225 existing journal replay",
+          "pass": true,
+          "sha": "34ec84009bc20d8e5a4c82dc9b3d9fac2026513c1b91dfece880c150189f381a"
+        },
+        {
+          "name": "C# position compiler oracle unchanged",
+          "pass": true,
+          "sha": "8c326076888de59bbc5a57de1ff675cbfad7259e7895e7036fd710eeaf1e6413"
+        },
+        {
+          "name": "Tampered journal rejection",
+          "pass": true
+        },
+        {
+          "name": "Untrusted source rejection",
+          "pass": true
+        },
+        {
+          "name": "Invalid destination rejection",
+          "pass": true
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Full native compositor not implemented",
+    "Candidate shader bindings require Windows GPU validation",
+    "Independent C# compiler incomplete",
+    "Full button registration incomplete"
+  ]
+}

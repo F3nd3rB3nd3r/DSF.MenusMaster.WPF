@@ -1,0 +1,14 @@
+using System.Text.Json;
+using DSF.MenusMaster.Core;
+
+public static class ManagedJournalAuthoringTests {
+    static void Need(bool b,string tag){if(!b)throw new InvalidDataException(tag);}
+    static void Reject(Action action,string tag){try{action();}catch(InvalidDataException){return;}catch(NotSupportedException){return;}throw new InvalidDataException("Expected rejection: "+tag);}
+    public static void Run(string resources,string root){string file=Path.Combine(resources,"GUI_FrontEnd(10).fchunk");if(!File.Exists(file))file=Path.Combine(resources,"GUI_FrontEnd.fchunk");var p=Package.Open(file);int cases=0;
+        foreach(string name in new[]{"stage225-project.json","registered-button-project.json","chapterselect-project.json","np5d-headless-project.json"}){using var doc=JsonDocument.Parse(File.ReadAllText(Path.Combine(root,"Tests","fixtures",name)));string? journal=null;ManagedJournalBuildResult? result=null;foreach(var row in doc.RootElement.GetProperty("steps").EnumerateArray()){result=p.AppendManagedJournal(row.GetProperty("step").GetRawText(),journal);Need(result.Sha256==row.GetProperty("outputSha").GetString()&&result.Bytes.Length==row.GetProperty("outputBytes").GetInt32(),name+" compiled transaction hash");journal=result.Journal;cases++;}Need(result!=null&&journal!=null,"Empty test project");var replay=p.ReplayProjectJournal(journal!);Need(replay.Bytes.AsSpan().SequenceEqual(result!.Bytes)&&replay.Sha256==result.Sha256&&replay.Transactions==result.Transactions,name+" generated journal replay");Console.WriteLine("PASS authored project "+name+" "+replay.Sha256);Reject(()=>Package.Parse(result.Bytes).AppendManagedJournal("{}"),"Modified source cannot author");Reject(()=>p.AppendManagedJournal("{\"buttonProof\":{}}",journal),"Proof cannot follow existing edits");}
+        var main=p.Pages.Single(x=>x.Name=="Main Menu"&&x.Sdf==0x131A020);var link=p.ReadDirectPageLinks(main.Sdf,main.Offset).Single(x=>x.Name=="button4");var target=p.Pages.Single(x=>x.Sdf==main.Sdf&&x.Offset==0x57A738);string step=JsonSerializer.Serialize(new{navigation=new[]{new object[]{$"{main.Sdf}:{main.Offset}:{link.Button}",new{sdf=main.Sdf,page=main.Offset,button=link.Button,destination=target.Offset}}}});var control=p.AppendManagedJournal(step);Need(control.Sha256=="92f1ad7872af6d2dfc2ec7f3ee54a243c06b9c61837398dee6fdce613df66f41","ChapterSelect direct navigation control hash");Need(p.ReplayProjectJournal(control.Journal).Bytes.AsSpan().SequenceEqual(control.Bytes),"Control replay");cases++;
+        Reject(()=>p.AppendManagedJournal("{}"),"Empty step");Reject(()=>p.AppendManagedJournal("{\"rawWrites\":[]}"),"Raw writes forbidden");Reject(()=>p.AppendManagedJournal(step,control.Journal),"No-op repeat");Console.WriteLine($"PASS {cases} authored transaction hashes and generated journal replays; rejection cases passed");
+        IncrementalJournalTests.Run(file,root);
+        JournalRevisionCacheTests.Run(file,root);
+    }
+}

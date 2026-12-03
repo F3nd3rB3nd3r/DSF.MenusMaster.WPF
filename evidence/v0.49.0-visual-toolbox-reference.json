@@ -1,0 +1,207 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": -1,
+        "list": -1,
+        "sound": false,
+        "feedbackOffset": 0,
+        "kind": "text"
+      }
+    },
+    "outputSha": "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": -1,
+        "list": -1,
+        "sound": false,
+        "feedbackOffset": 0,
+        "kind": "back"
+      }
+    },
+    "outputSha": "f63edf0f349daba1a08db0d874c583eb9ad118a636dc0d2fae3d5875a40e4ede",
+    "button": 6936820,
+    "index": 7
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": -1,
+        "list": -1,
+        "sound": true,
+        "feedbackOffset": 0,
+        "kind": "back"
+      }
+    },
+    "outputSha": "0c6f881cf85ec42c9e1eedf89381c4389f478dd1efa9f240898f99087395d9d6",
+    "button": 6936820,
+    "index": 7,
+    "sound": "Menu_back"
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": -1,
+        "list": -1,
+        "sound": false,
+        "feedbackOffset": 0,
+        "kind": "button"
+      }
+    },
+    "outputSha": "51f5343c74d90ee8a47dd9c4eead0c2c874391f69ec16f0ebb1e9a18c95567bc",
+    "button": 6936820,
+    "index": 7
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": 5740964,
+        "list": -1,
+        "sound": false,
+        "feedbackOffset": 0,
+        "kind": "page"
+      }
+    },
+    "outputSha": "ac57a4b9c698bc165bfa3157a9f6ad03bf840216cdc0fe25ef08fe34196ca000",
+    "button": 6936820,
+    "index": 7
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "intermediateHashes": [
+      "dcb31db7d11804f30dbb7a027e7e862135355dbac616adacf2643618eb7d395c",
+      "05b86a44222ffad6308d429474f10cbbefa455bd71c0ca490426f83567ac6dae",
+      "d1f9dee3c4ac2594c81c10a26d62a3a3f8a0f97ba41446c194c07730b44db990",
+      "ba6b36099c1af4a6bf5ca5dbf463d15f9cf6923d2fe9813f1010057ecf280190"
+    ],
+    "object": 6913124,
+    "resource": 6915224,
+    "step": {
+      "placeVisualV490": {
+        "sdf": 20029472,
+        "page": 5742228,
+        "sourcePage": 5742228,
+        "sourceObject": 5358176,
+        "sourceName": "Text.BonusContent_Title",
+        "name": "V490_CustomBack",
+        "x": 0.25,
+        "y": 0.375,
+        "text": "RETURN",
+        "destination": 5740964,
+        "list": -1,
+        "sound": false,
+        "feedbackOffset": 0.125,
+        "kind": "page"
+      }
+    },
+    "outputSha": "f539e30203c82e7588fad0a33fa701afd73d892f309bd2089611afd6a6b92bc8",
+    "button": 6936820,
+    "index": 7,
+    "feedbackHashes": [
+      "ca58e186e049fe91dfe90bbf6991dea71cafb863d39ba790b3b4317ae73c2966",
+      "3d6d95b4ac6a3d0c15a9f164c351e276a639203156ebf8940a7016b45b76611c",
+      "ff7e31aee2b4e66e98e95fb4f1de586b277792a0a0af4999d81d9eaf2d083788",
+      "a0351144183ea905683294f73841e90827db00e805475b05cb41963d50d31323",
+      "c2546e71d4fd6001fb1806ab8cea61ef9c8d630add61aa64bbeeca8f870055de",
+      "f539e30203c82e7588fad0a33fa701afd73d892f309bd2089611afd6a6b92bc8"
+    ]
+  }
+]

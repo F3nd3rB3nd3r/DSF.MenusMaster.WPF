@@ -1,0 +1,482 @@
+[
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "workflow": "original populated page",
+    "rows": [
+      {
+        "outputSha": "d20fb81bd330dead11501c5e09a304cfe7f31c93eb681edb04b6b184aba8c38d",
+        "outputBytes": 29372416,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:6913124:0x697d08",
+        "newItem": 6913288,
+        "commandCount": 1,
+        "addedPayload": 124,
+        "action": 6913124,
+        "name": "V471_Manual",
+        "step": {
+          "createLocalAction": {
+            "sdf": 20029472,
+            "page": 5740964,
+            "name": "V471_Manual",
+            "templatePage": 5741280,
+            "template": 10012,
+            "donorPage": 5743176,
+            "donor": "event:6511312:0x194d34",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        },
+        "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+        "shell": {
+          "outputSha": "2ca9e5fd078c0474647dd03f29709ad8982f7cb621201056be0e97469dc0ff31",
+          "outputBytes": 29372416,
+          "addedPayload": 164,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      },
+      {
+        "outputSha": "911b0341e7cd1186ff44e21f976de331e3c5168c072a8d4f26528978eba0cac6",
+        "outputBytes": 29376512,
+        "function": "SetObjectVisible",
+        "cacheCount": 1,
+        "newRecord": "local:6913124:0x697d84",
+        "newItem": 6913412,
+        "commandCount": 2,
+        "addedPayload": 168,
+        "action": 6913124,
+        "name": "V471_Manual",
+        "step": {
+          "appendTypedLocalAction": {
+            "sdf": 20029472,
+            "page": 5740964,
+            "name": "V471_Manual",
+            "donorPage": 5743808,
+            "donor": "event:6477712:0x18b0d4",
+            "arguments": [
+              1,
+              "Msh.yellowBarUnderline",
+              0
+            ]
+          }
+        }
+      },
+      {
+        "outputSha": "4da62dffb230f7ff2d44899b1ced51d70fff3c0e474abc067f10a5872a1f609f",
+        "outputBytes": 29376512,
+        "function": "DoAction",
+        "cacheCount": 1,
+        "newRecord": "event:6466096:0x697e2c",
+        "newItem": 6913580,
+        "commandCount": 1,
+        "addedPayload": 160,
+        "step": {
+          "typedButtonEvent": {
+            "sdf": 20029472,
+            "page": 5740964,
+            "button": 211128,
+            "eventId": 7,
+            "donorPage": 5741280,
+            "donor": "event:6475504:0x188964",
+            "arguments": [
+              1,
+              "V471_Manual"
+            ]
+          }
+        },
+        "name": "V471_Manual"
+      },
+      {
+        "outputSha": "14ba46e804b40aa5a88790058b81fbd83e02c691b1a0e79eafdde82fd68431bf",
+        "outputBytes": 29376512,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:6913740:0x697f70",
+        "newItem": 6913904,
+        "commandCount": 1,
+        "addedPayload": 112,
+        "action": 6913740,
+        "name": "V471_Second",
+        "step": {
+          "createLocalAction": {
+            "sdf": 20029472,
+            "page": 5740964,
+            "name": "V471_Second",
+            "templatePage": 5740964,
+            "template": 6913124,
+            "donorPage": 5740964,
+            "donor": "local:6913124:0x697d08",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        },
+        "sourceSha": "4da62dffb230f7ff2d44899b1ced51d70fff3c0e474abc067f10a5872a1f609f",
+        "shell": {
+          "outputSha": "a56ad63c81ecf00ecc442e1465a5c97ef6ab693d7d753ca50e106ae3dc34e6dd",
+          "outputBytes": 29376512,
+          "addedPayload": 164,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      }
+    ]
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sdf": 20029472,
+    "workflow": "generated page",
+    "prefix": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_First"
+          }
+        },
+        "outputSha": "57663007d036164f3fa62e94cf12e7ec0ab45c63a66d9d258fcc48a50c12957c",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V039_Second"
+          }
+        },
+        "outputSha": "a7f31262ad9a0a15cc477d2ff377289ab66278a4e02e90568bb52934e811d825",
+        "outputBytes": 29380608
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_First",
+            "name": "V039_Label"
+          }
+        },
+        "outputSha": "87bea96f965ef2631b0e440661bfb17ba8d9bd4470f0768d95ebe2fb90029fda",
+        "outputBytes": 29380608
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_First",
+            "name": "V039_Label2"
+          }
+        },
+        "outputSha": "f8202051fd2628a4e58ded5458f574440e486588010fe3078055d3f4f6f13663",
+        "outputBytes": 29380608
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "360StartScreen",
+            "op": "copyToPage",
+            "object": "Text.LegalLine1",
+            "destination": "V039_Second",
+            "name": "V039_Label3"
+          }
+        },
+        "outputSha": "a06e1820858388906a7241a307216b4f1752d06be258c96c6b05165987b03bfc",
+        "outputBytes": 29384704
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V039_First",
+            "op": "firstNavigationButton",
+            "donorPage": "Main Menu",
+            "donor": "button5",
+            "visual": "V039_Label",
+            "name": "V039_Enter",
+            "destination": "V039_Second"
+          }
+        },
+        "outputSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+        "outputBytes": 29384704
+      }
+    ],
+    "rows": [
+      {
+        "outputSha": "81a8f8ebc68c084710d884c11ceb0cebf1722450f79422d414ee6d1f1ea99e22",
+        "outputBytes": 29384704,
+        "function": "SetObjectVisible",
+        "cacheCount": 1,
+        "newRecord": "local:6923012:0x69a3ac",
+        "newItem": 6923180,
+        "commandCount": 1,
+        "addedPayload": 176,
+        "action": 6923012,
+        "name": "V471_HideLabel",
+        "step": {
+          "createLocalAction": {
+            "sdf": 20029472,
+            "page": 6913124,
+            "name": "V471_HideLabel",
+            "templatePage": 5741280,
+            "template": 10012,
+            "donorPage": 5743808,
+            "donor": "event:6477712:0x18b0d4",
+            "arguments": [
+              1,
+              "V039_Label",
+              0
+            ]
+          }
+        },
+        "sourceSha": "aabfb3edeb1e9f08fca777ee9e26c9981abfad244a593a52cdc9aa8242ffa3ac",
+        "shell": {
+          "outputSha": "0c7e66aeb04f0de40bed3bc0de19a50924b531f63ab3c069ec64492a5ff94960",
+          "outputBytes": 29384704,
+          "addedPayload": 168,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      },
+      {
+        "outputSha": "69b6dd96bbeb2585866e53ad48a8d99e24f92657a22552ae8054c6fb15c19b1c",
+        "outputBytes": 29384704,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:6923012:0x69a45c",
+        "newItem": 6923356,
+        "commandCount": 2,
+        "addedPayload": 104,
+        "action": 6923012,
+        "name": "V471_HideLabel",
+        "step": {
+          "appendTypedLocalAction": {
+            "sdf": 20029472,
+            "page": 6913124,
+            "name": "V471_HideLabel",
+            "donorPage": 5743176,
+            "donor": "event:6511312:0x194d34",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        }
+      },
+      {
+        "outputSha": "a1714830f0874d9c0ee08b951b0b3244bba992e81670b7e4bd29d525f384ddf0",
+        "outputBytes": 29384704,
+        "function": "DoAction",
+        "cacheCount": 1,
+        "newRecord": "event:6922624:0x69a4c4",
+        "newItem": 6923460,
+        "commandCount": 1,
+        "addedPayload": 164,
+        "step": {
+          "typedButtonEvent": {
+            "sdf": 20029472,
+            "page": 6913124,
+            "button": 6922044,
+            "eventId": 1,
+            "donorPage": 5741280,
+            "donor": "event:6475504:0x188964",
+            "arguments": [
+              1,
+              "V471_HideLabel"
+            ]
+          }
+        },
+        "name": "V471_HideLabel"
+      }
+    ]
+  },
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sdf": 11935776,
+    "workflow": "cross-package FilmDirector",
+    "rows": [
+      {
+        "outputSha": "c9bca005120a00641ad024bb4b2b2a3458b38fc2b67b012a60b4c1837b611de5",
+        "outputBytes": 13258752,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:1059976:0x102d34",
+        "newItem": 1060148,
+        "commandCount": 1,
+        "addedPayload": 112,
+        "action": 1059976,
+        "name": "V471_FilmDirector",
+        "step": {
+          "createLocalAction": {
+            "sdf": 11935776,
+            "page": 878544,
+            "name": "V471_FilmDirector",
+            "templatePage": 870328,
+            "template": 3236,
+            "donorPage": 870644,
+            "donor": "event:990300:0x55860",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        },
+        "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+        "shell": {
+          "outputSha": "7ab81ff73d81baabce545cbd1e804c05d49bbd9533cd9d74ec0d2f03805f42f9",
+          "outputBytes": 13258752,
+          "addedPayload": 172,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      }
+    ]
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sdf": 14471200,
+    "workflow": "cross-package Online",
+    "rows": [
+      {
+        "outputSha": "f982a7b4834ff23a41810f2eb9f10f1ad334b8bdc03ad7020f4691e5ffe928e4",
+        "outputBytes": 26038272,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:4973584:0x4be4b4",
+        "newItem": 4973748,
+        "commandCount": 1,
+        "addedPayload": 112,
+        "action": 4973584,
+        "name": "V471_Online",
+        "step": {
+          "createLocalAction": {
+            "sdf": 14471200,
+            "page": 3904380,
+            "name": "V471_Online",
+            "templatePage": 3903748,
+            "template": 9000,
+            "donorPage": 3904064,
+            "donor": "event:4550576:0x150868",
+            "arguments": [
+              1,
+              "Menu_move"
+            ]
+          }
+        },
+        "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+        "shell": {
+          "outputSha": "3a84492afab6b5810e7467610d5935a225226a23ce439e8759bd4fb8c46d099e",
+          "outputBytes": 26038272,
+          "addedPayload": 164,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      }
+    ]
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sdf": 2949152,
+    "workflow": "cross-package Permanent",
+    "rows": [
+      {
+        "outputSha": "c5aeca9b695166c694c01ba36dcbeac8499e955480560a6b6296bc38d71fa002",
+        "outputBytes": 4182016,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:993232:0xf2878",
+        "newItem": 993400,
+        "commandCount": 1,
+        "addedPayload": 112,
+        "action": 993232,
+        "name": "V471_Permanent",
+        "step": {
+          "createLocalAction": {
+            "sdf": 2949152,
+            "page": 817096,
+            "name": "V471_Permanent",
+            "templatePage": 817728,
+            "template": 3220,
+            "donorPage": 818044,
+            "donor": "event:926328:0x54974",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        },
+        "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+        "shell": {
+          "outputSha": "6430a832f957c8afc934ec81bb51bd8407c478b7d0bdaa434bd82373796f2648",
+          "outputBytes": 4182016,
+          "addedPayload": 168,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      }
+    ]
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sdf": 13742112,
+    "workflow": "cross-package SinglePlayer",
+    "rows": [
+      {
+        "outputSha": "684ce92e3ed8c89f18bd44474fd1adf4d0c576185af5a75fc7bb20691cf1a30a",
+        "outputBytes": 16805888,
+        "function": "PlaySoundEvent",
+        "cacheCount": 0,
+        "newRecord": "local:2450208:0x2563cc",
+        "newItem": 2450380,
+        "commandCount": 1,
+        "addedPayload": 112,
+        "action": 2450208,
+        "name": "V471_SinglePlayer",
+        "step": {
+          "createLocalAction": {
+            "sdf": 13742112,
+            "page": 1952000,
+            "name": "V471_SinglePlayer",
+            "templatePage": 1952316,
+            "template": 6860,
+            "donorPage": 1954212,
+            "donor": "event:2251808:0xb7540",
+            "arguments": [
+              1,
+              "Menu_select"
+            ]
+          }
+        },
+        "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+        "shell": {
+          "outputSha": "b5dd17a586ac97eaf0515327e21344ca7ea67456b15fe366533a7015bc820f97",
+          "outputBytes": 16805888,
+          "addedPayload": 172,
+          "addedRelocations": 10,
+          "addedClasses": 0,
+          "changedOriginalWords": 1
+        }
+      }
+    ]
+  }
+]

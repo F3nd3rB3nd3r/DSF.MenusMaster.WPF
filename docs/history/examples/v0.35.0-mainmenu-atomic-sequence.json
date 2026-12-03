@@ -1,0 +1,54 @@
+{
+  "sequence": [
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "navigationButton",
+        "donor": "button5",
+        "visual": "Text.MainMenu_Uplay",
+        "name": "V034_Navigation_1",
+        "destination": "ChapterSelect"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "seedButtonEvent",
+        "button": "V034_Navigation_1",
+        "eventId": 2,
+        "donor": "event:6478384:0x18d964"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "seedButtonEvent",
+        "button": "V034_Navigation_1",
+        "eventId": 1,
+        "donor": "event:6478360:0x18d954"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "appendButtonEvent",
+        "button": "V034_Navigation_1",
+        "eventId": 2,
+        "donor": "event:6478336:0x18d934"
+      }
+    },
+    {
+      "named": {
+        "block": 0,
+        "page": "Main Menu",
+        "op": "retargetNavigation",
+        "button": "V034_Navigation_1",
+        "destination": "PC_Settings"
+      }
+    }
+  ]
+}

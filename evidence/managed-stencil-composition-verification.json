@@ -1,0 +1,400 @@
+{
+  "scope": "Managed stencil original shader candidate and read-only capture graph; offline verification only",
+  "baseline": "DSF_MenusMaster_WPF_Managed_Shader_Pass_Update.zip",
+  "nativeAbi": "0x00020003",
+  "stencil": {
+    "scope": "Independent material and authored mask identity verification; worker geometry counts; software editor mask model, no native dispatch or managed execution",
+    "packages": [
+      {
+        "file": "GUI_FilmDirector(2).fchunk",
+        "passes": [
+          {
+            "material": "00122184e1daac28",
+            "offset": 4481440,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00123cee4e9a5e26",
+            "offset": 4486656,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "30127c5f27abde2c",
+            "offset": 4490128,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "601221cf4cd1c22d",
+            "offset": 4493696,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 2,
+        "verifiedPasses": 4,
+        "passShape2": 2,
+        "schedules": 37,
+        "scheduledEvents": 2722,
+        "referenceCases": 3,
+        "packets": 15,
+        "vertices": 1692,
+        "fallback": 12,
+        "mesh-test": 3,
+        "candidateVertices": 1620,
+        "uniqueDrawObjects": 15,
+        "candidateObjects": 3
+      },
+      {
+        "file": "GUI_FrontEnd(10).fchunk",
+        "passes": [
+          {
+            "material": "00122184e1daac28",
+            "offset": 19139520,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00125a0400f5d228",
+            "offset": 19143456,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00127c595001d32c",
+            "offset": 19147216,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "30127c5f27abde2c",
+            "offset": 19150784,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "0012888955938624",
+            "offset": 19154432,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 2,
+        "verifiedPasses": 5,
+        "passShape2": 2,
+        "passShape3": 1,
+        "schedules": 92,
+        "scheduledEvents": 2757,
+        "referenceCases": 3,
+        "packets": 17373,
+        "vertices": 143994,
+        "sprite-write": 9,
+        "candidateVertices": 143994,
+        "sprite-test": 17340,
+        "mesh-test": 24,
+        "uniqueDrawObjects": 142,
+        "candidateObjects": 142
+      },
+      {
+        "file": "GUI_Online(3).fchunk",
+        "passes": [
+          {
+            "material": "00122184e1daac28",
+            "offset": 6470640,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00123cee4e9a5e26",
+            "offset": 6475856,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "30127c5f27abde2c",
+            "offset": 6479328,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00127c595001d32c",
+            "offset": 6482896,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "0012888955938624",
+            "offset": 6486832,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 2,
+        "verifiedPasses": 5,
+        "passShape2": 2,
+        "passShape3": 1,
+        "schedules": 74,
+        "scheduledEvents": 7293,
+        "referenceCases": 3,
+        "packets": 25,
+        "vertices": 3159,
+        "sprite-write": 11,
+        "candidateVertices": 3159,
+        "mesh-test": 14,
+        "uniqueDrawObjects": 25,
+        "candidateObjects": 25
+      },
+      {
+        "file": "GUI_Permanent(3).fchunk",
+        "passes": [
+          {
+            "material": "00122184e1daac28",
+            "offset": 2528864,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "601221cf4cd1c22d",
+            "offset": 2532912,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "30127c5f27abde2c",
+            "offset": 2536480,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00125a0400f5d228",
+            "offset": 2539936,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "0012888955938624",
+            "offset": 2543776,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 2,
+        "verifiedPasses": 5,
+        "passShape2": 2,
+        "passShape3": 1,
+        "schedules": 34,
+        "scheduledEvents": 534,
+        "referenceCases": 1,
+        "packets": 2,
+        "vertices": 12,
+        "fallback": 2,
+        "uniqueDrawObjects": 2,
+        "candidateObjects": 0
+      },
+      {
+        "file": "GUI_SinglePlayer(3).fchunk",
+        "passes": [
+          {
+            "material": "00122184e1daac28",
+            "offset": 5832848,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00123cee4e9a5e26",
+            "offset": 5838064,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "30127c5f27abde2c",
+            "offset": 5841536,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "0012888955938624",
+            "offset": 5845184,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "601221cf4cd1c22d",
+            "offset": 5849136,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 2,
+        "verifiedPasses": 5,
+        "passShape2": 2,
+        "passShape3": 1,
+        "schedules": 41,
+        "scheduledEvents": 3555,
+        "referenceCases": 3,
+        "packets": 24,
+        "vertices": 432,
+        "sprite-write": 12,
+        "candidateVertices": 432,
+        "mesh-test": 12,
+        "uniqueDrawObjects": 24,
+        "candidateObjects": 24
+      },
+      {
+        "file": "menusmaster(6).sp",
+        "passes": [
+          {
+            "material": "00127c595001d32c",
+            "offset": 17296,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "00127c0aedf3d22c",
+            "offset": 20864,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          },
+          {
+            "material": "0012888955938624",
+            "offset": 24512,
+            "technique": 1746154382,
+            "effect": "3d53b8e264000000"
+          }
+        ],
+        "passShape4": 1,
+        "verifiedPasses": 3,
+        "passShape2": 1,
+        "passShape3": 1,
+        "schedules": 19,
+        "scheduledEvents": 530
+      }
+    ],
+    "totals": {
+      "passShape4": 11,
+      "verifiedPasses": 27,
+      "passShape2": 11,
+      "schedules": 297,
+      "scheduledEvents": 17391,
+      "referenceCases": 13,
+      "packets": 17439,
+      "vertices": 149289,
+      "fallback": 14,
+      "mesh-test": 53,
+      "candidateVertices": 149205,
+      "uniqueDrawObjects": 208,
+      "candidateObjects": 194,
+      "passShape3": 5,
+      "sprite-write": 32,
+      "sprite-test": 17340
+    },
+    "softwareCases": 4096,
+    "softwareTests": 32768,
+    "softwareSha": "d035ebfb7f1ee215a9791a32f639355f54c12ad8e840c3e1c005243f881f87fb",
+    "captureStencilDraws": 29,
+    "captureStencilState": {
+      "ZENABLE": 1,
+      "ZWRITEENABLE": 1,
+      "ZFUNC": 8,
+      "ALPHATESTENABLE": 0,
+      "SRCBLEND": 5,
+      "DESTBLEND": 6,
+      "BLENDOP": 1,
+      "ALPHABLENDENABLE": 0,
+      "SEPARATEALPHABLENDENABLE": 0,
+      "SRCBLENDALPHA": 5,
+      "DESTBLENDALPHA": 6,
+      "BLENDOPALPHA": 1,
+      "STENCILENABLE": 1,
+      "STENCILFUNC": 8,
+      "STENCILREF": 0,
+      "STENCILPASS": 3,
+      "STENCILMASK": 255,
+      "STENCILWRITEMASK": 4294967295,
+      "COLORWRITEENABLE": 0,
+      "SRGBWRITEENABLE": 0,
+      "CULLMODE": 1
+    },
+    "csharpExecuted": false,
+    "gpuExecuted": false
+  },
+  "hdr": {
+    "uniqueEffectSteps": 1,
+    "sampleSlots": 61,
+    "candidateEdges": 98,
+    "noEarlierDescriptor": 4,
+    "boundNotDeclaredSlots": 26,
+    "missingDeclaredSlots": 0,
+    "ambiguousEffectSteps": 30,
+    "uniqueEarlierDescriptor": 28,
+    "declaredBoundSlots": 35,
+    "declaredCandidateEdges": 52,
+    "ambiguousEarlierDescriptor": 29,
+    "sameFormatFinalCopies": 16,
+    "steps": 31,
+    "distinctShaderPairs": 13,
+    "copies": 29
+  },
+  "source": {
+    "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+    "checks": [
+      "managed build excludes legacy C# files",
+      "managed build excludes legacy XAML",
+      "reference files conditional on full build",
+      "App startup is explicit",
+      "managed startup instantiates managed workspace only",
+      "managed runtime code contains no worker process calls",
+      "managed build requires no node command",
+      "managed publish uses distinct clean output and metadata audit",
+      "lexical delimiters balanced in changed/new C# sources (not compilation)",
+      "ChapterSelect clone output hash",
+      "ChapterSelect redirect control output hash"
+    ],
+    "passed": 11,
+    "changed": [
+      "Build-ManagedOnly.ps1",
+      "Core/DSF.MenusMaster.Core.csproj",
+      "Core/RenderGeometry.cs",
+      "Editor/D3DViewport.cs",
+      "Editor/GpuSelfTest.cs",
+      "Editor/ManagedPreview.cs",
+      "Editor/ManagedWorkspace.cs",
+      "Native/renderer.cpp",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "added": [
+      "Core/CapturedCompositionGraph.cs",
+      "Core/StencilShaderPlan.cs",
+      "README_WPF_MANAGED_STENCIL_COMPOSITION_UPDATE.md",
+      "Tests/ManagedStencilTests.cs",
+      "Tests/managed-stencil-oracle.js",
+      "Tests/verify-captured-composition.py",
+      "Tests/verify-managed-stencil.py",
+      "evidence/managed-captured-composition.json",
+      "evidence/managed-stencil-independent.json",
+      "evidence/managed-stencil-material-regression.json",
+      "evidence/managed-stencil-oracle.json",
+      "evidence/managed-stencil-sfx-regression.json",
+      "evidence/managed-stencil-source.json"
+    ],
+    "csharpExecuted": false,
+    "windowsBuildExecuted": false
+  },
+  "materialRegressionCases": 11,
+  "sfxRegressionCases": 9,
+  "nativeSourceExports": 24,
+  "xamlNamedControls": 73,
+  "xamlHandlers": 62,
+  "csharpExecuted": false,
+  "nativeCompiled": false,
+  "windowsGpuExecuted": false,
+  "gameExecuted": false,
+  "fullHistoricalRendererSuiteRerun": false,
+  "decisions": [
+    "Reuse prior editor per-bit stencil policy; native state enum and authored bit mapping remain unverified.",
+    "HDR descriptor candidates are not proven edges; shader byte identity does not prove technique selection."
+  ]
+}

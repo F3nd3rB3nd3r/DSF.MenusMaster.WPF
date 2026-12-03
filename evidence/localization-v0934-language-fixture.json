@@ -1,0 +1,29 @@
+{
+  "method": "Independent Python validation of stock binary catalogs and synthetic installation fixture; not C# or Windows execution",
+  "stock": {
+    "loc_sha256": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b",
+    "global_sha256": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8",
+    "loc_ids": 2028,
+    "global_ids": 4537,
+    "cross_role_overlap": 0,
+    "loc_has_root_SSIC": true,
+    "global_has_root_SSIC": false
+  },
+  "synthetic_language": {
+    "label": "Synthetic (not a genuine localized game package)",
+    "loc_sha256": "2598a3028562c0c3c6c0bdb6c5ba163a5bf68d7d8b03cde6228fdac83636a4b4",
+    "same_ids": true,
+    "ID:236686": "TEST EXIT"
+  },
+  "profile_fixture": {
+    "accepted": [
+      "English",
+      "Synthetic"
+    ],
+    "rejected": [
+      "Ambiguous",
+      "Incomplete"
+    ]
+  },
+  "managed_test_execution": "pending"
+}

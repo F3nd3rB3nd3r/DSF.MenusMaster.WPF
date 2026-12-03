@@ -1,0 +1,40 @@
+{
+  "cases": 25,
+  "rows": 102,
+  "corrections": [
+    {
+      "file": "v0.37.0-populated-page-sequence-reference.json",
+      "case": "populated-overlay",
+      "sdf": "0xdcd020",
+      "oldBlock": 0,
+      "newBlock": 1,
+      "namedSteps": 3
+    },
+    {
+      "file": "v0.38.0-cross-page-animation-reference.json",
+      "case": "large-animated-mixed-hierarchy",
+      "sdf": "0xdcd020",
+      "oldBlock": 0,
+      "newBlock": 1,
+      "namedSteps": 2
+    },
+    {
+      "file": "v0.39.0-first-navigation-reference.json",
+      "case": "empty2d-first",
+      "sdf": "0xdcd020",
+      "oldBlock": 0,
+      "newBlock": 1,
+      "namedSteps": 1
+    },
+    {
+      "file": "v0.40.0-hierarchy-edit-reference.json",
+      "case": "large-animated-mixed-hierarchy",
+      "sdf": "0xdcd020",
+      "oldBlock": 0,
+      "newBlock": 1,
+      "namedSteps": 4
+    }
+  ],
+  "outputHashesUnchanged": true,
+  "managedExecution": false
+}

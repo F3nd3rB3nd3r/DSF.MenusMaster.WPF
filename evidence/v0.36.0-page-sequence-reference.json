@@ -1,0 +1,87 @@
+[
+  {
+    "name": "blank-copy-retarget",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V036_New_Menu"
+          }
+        },
+        "outputSha": "81c6e85829dfea6dfd3d661760c78b8441c4f4e0858e1c88a12e20333dc68d83",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "MissionPopup",
+            "op": "copyToPage",
+            "object": "Msh.PopupPanelBGBorderWide",
+            "name": "V036_Panel",
+            "destination": "V036_New_Menu"
+          }
+        },
+        "outputSha": "2a46d1f20eb4998f8b9b6550a79ae826f86a8d2600d6b0253331101150caf9a3",
+        "outputBytes": 29380608
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "Main Menu",
+            "op": "retargetNavigation",
+            "button": "button5",
+            "destination": "V036_New_Menu"
+          }
+        },
+        "outputSha": "a79c6c7c53904014233b6acfbb29185d67f5d6be0aaad5c360f9d7f948445f8e",
+        "outputBytes": 29380608
+      }
+    ],
+    "newPage": "V036_New_Menu",
+    "newObjects": 2,
+    "button": "button5",
+    "buttonPage": "Main Menu",
+    "block": 0
+  },
+  {
+    "name": "second-generation-page",
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "rows": [
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "PC_Reset",
+            "op": "blankPage",
+            "name": "V036_First"
+          }
+        },
+        "outputSha": "76d1139847f65ea5805fde9851fd91d8a9b64c6a0ae23424141c3518dd762f48",
+        "outputBytes": 29376512
+      },
+      {
+        "step": {
+          "named": {
+            "block": 0,
+            "page": "V036_First",
+            "op": "blankPage",
+            "name": "V036_Second"
+          }
+        },
+        "outputSha": "c7fd146f41b8f7a46c430910bfb75a8e49b0e5ccff9a2d5e3b1beffd2cf55de7",
+        "outputBytes": 29380608
+      }
+    ],
+    "newPage": "V036_Second",
+    "newObjects": 0,
+    "block": 0
+  }
+]

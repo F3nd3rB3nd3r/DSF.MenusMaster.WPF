@@ -1,0 +1,1020 @@
+[
+  {
+    "file": "GUI_FilmDirector(2).fchunk",
+    "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "sceneName": "V480_Fade",
+          "object": 3776404,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 5906464,
+          "page": 4105652,
+          "sceneName": "V480_Fade",
+          "object": 3776404,
+          "objectName": "grain_dust",
+          "channel": 1,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      }
+    ],
+    "hashes": [
+      "7aeae755f68e13154691f2adf751e0b87168d405860e5f31c0ac5ec9f120e9c6",
+      "7df07600d85eedbc7c38a28ec16c9a97d23495871b18d3d17d37072d7b278883",
+      "e5740329cf4b0597de7e28d28c3ddd1870300f4eed9a4b0a421456e75ef07245"
+    ],
+    "tracks": [
+      4741960,
+      4742256
+    ],
+    "donors": [
+      {
+        "page": 4105020,
+        "scene": 4338376,
+        "object": 3952412,
+        "track": 563180
+      },
+      {
+        "page": 4105020,
+        "scene": 4345976,
+        "object": 3786008,
+        "track": 610028
+      }
+    ],
+    "scene": 4741536
+  },
+  {
+    "file": "GUI_FrontEnd(10).fchunk",
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4699700,
+          "objectName": "Msh.yellowBarUnderline",
+          "channel": 34,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4699700,
+          "objectName": "Msh.yellowBarUnderline",
+          "channel": 35,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 20029472,
+          "page": 5740964,
+          "sceneName": "V480_Fade",
+          "object": 4872020,
+          "objectName": "logo",
+          "channel": 58,
+          "keys": [
+            {
+              "frame": 1.0,
+              "value": 0.0
+            },
+            {
+              "frame": 1.212598443031311,
+              "value": 0.25
+            },
+            {
+              "frame": 1.425196886062622,
+              "value": 0.5
+            },
+            {
+              "frame": 1.637795329093933,
+              "value": 0.75
+            },
+            {
+              "frame": 1.8503936529159546,
+              "value": 1.0
+            },
+            {
+              "frame": 2.0629920959472656,
+              "value": 0.0
+            },
+            {
+              "frame": 2.275590658187866,
+              "value": 0.25
+            },
+            {
+              "frame": 2.4881889820098877,
+              "value": 0.5
+            },
+            {
+              "frame": 2.700787305831909,
+              "value": 0.75
+            },
+            {
+              "frame": 2.9133858680725098,
+              "value": 1.0
+            },
+            {
+              "frame": 3.1259841918945312,
+              "value": 0.0
+            },
+            {
+              "frame": 3.338582754135132,
+              "value": 0.25
+            },
+            {
+              "frame": 3.5511810779571533,
+              "value": 0.5
+            },
+            {
+              "frame": 3.763779640197754,
+              "value": 0.75
+            },
+            {
+              "frame": 3.9763779640197754,
+              "value": 1.0
+            },
+            {
+              "frame": 4.188976287841797,
+              "value": 0.0
+            },
+            {
+              "frame": 4.401574611663818,
+              "value": 0.25
+            },
+            {
+              "frame": 4.614173412322998,
+              "value": 0.5
+            },
+            {
+              "frame": 4.8267717361450195,
+              "value": 0.75
+            },
+            {
+              "frame": 5.039370059967041,
+              "value": 1.0
+            },
+            {
+              "frame": 5.2519683837890625,
+              "value": 0.0
+            },
+            {
+              "frame": 5.464566707611084,
+              "value": 0.25
+            },
+            {
+              "frame": 5.677165508270264,
+              "value": 0.5
+            },
+            {
+              "frame": 5.889763832092285,
+              "value": 0.75
+            },
+            {
+              "frame": 6.102362155914307,
+              "value": 1.0
+            },
+            {
+              "frame": 6.314960479736328,
+              "value": 0.0
+            },
+            {
+              "frame": 6.527559280395508,
+              "value": 0.25
+            },
+            {
+              "frame": 6.740157604217529,
+              "value": 0.5
+            },
+            {
+              "frame": 6.952755928039551,
+              "value": 0.75
+            },
+            {
+              "frame": 7.165354251861572,
+              "value": 1.0
+            },
+            {
+              "frame": 7.377952575683594,
+              "value": 0.0
+            },
+            {
+              "frame": 7.590551376342773,
+              "value": 0.25
+            },
+            {
+              "frame": 7.803149700164795,
+              "value": 0.5
+            },
+            {
+              "frame": 8.015748023986816,
+              "value": 0.75
+            },
+            {
+              "frame": 8.228346824645996,
+              "value": 1.0
+            },
+            {
+              "frame": 8.44094467163086,
+              "value": 0.0
+            },
+            {
+              "frame": 8.653543472290039,
+              "value": 0.25
+            },
+            {
+              "frame": 8.866141319274902,
+              "value": 0.5
+            },
+            {
+              "frame": 9.078740119934082,
+              "value": 0.75
+            },
+            {
+              "frame": 9.291338920593262,
+              "value": 1.0
+            },
+            {
+              "frame": 9.503936767578125,
+              "value": 0.0
+            },
+            {
+              "frame": 9.716535568237305,
+              "value": 0.25
+            },
+            {
+              "frame": 9.929133415222168,
+              "value": 0.5
+            },
+            {
+              "frame": 10.141732215881348,
+              "value": 0.75
+            },
+            {
+              "frame": 10.354331016540527,
+              "value": 1.0
+            },
+            {
+              "frame": 10.56692886352539,
+              "value": 0.0
+            },
+            {
+              "frame": 10.77952766418457,
+              "value": 0.25
+            },
+            {
+              "frame": 10.992125511169434,
+              "value": 0.5
+            },
+            {
+              "frame": 11.204724311828613,
+              "value": 0.75
+            },
+            {
+              "frame": 11.417323112487793,
+              "value": 1.0
+            },
+            {
+              "frame": 11.629920959472656,
+              "value": 0.0
+            },
+            {
+              "frame": 11.842519760131836,
+              "value": 0.25
+            },
+            {
+              "frame": 12.055118560791016,
+              "value": 0.5
+            },
+            {
+              "frame": 12.267716407775879,
+              "value": 0.75
+            },
+            {
+              "frame": 12.480315208435059,
+              "value": 1.0
+            },
+            {
+              "frame": 12.692913055419922,
+              "value": 0.0
+            },
+            {
+              "frame": 12.905511856079102,
+              "value": 0.25
+            },
+            {
+              "frame": 13.118110656738281,
+              "value": 0.5
+            },
+            {
+              "frame": 13.330708503723145,
+              "value": 0.75
+            },
+            {
+              "frame": 13.543307304382324,
+              "value": 1.0
+            },
+            {
+              "frame": 13.755905151367188,
+              "value": 0.0
+            },
+            {
+              "frame": 13.968503952026367,
+              "value": 0.25
+            },
+            {
+              "frame": 14.181102752685547,
+              "value": 0.5
+            },
+            {
+              "frame": 14.39370059967041,
+              "value": 0.75
+            },
+            {
+              "frame": 14.60629940032959,
+              "value": 1.0
+            },
+            {
+              "frame": 14.818897247314453,
+              "value": 0.0
+            },
+            {
+              "frame": 15.031496047973633,
+              "value": 0.25
+            },
+            {
+              "frame": 15.244094848632812,
+              "value": 0.5
+            },
+            {
+              "frame": 15.456692695617676,
+              "value": 0.75
+            },
+            {
+              "frame": 15.669291496276855,
+              "value": 1.0
+            },
+            {
+              "frame": 15.881889343261719,
+              "value": 0.0
+            },
+            {
+              "frame": 16.0944881439209,
+              "value": 0.25
+            },
+            {
+              "frame": 16.307086944580078,
+              "value": 0.5
+            },
+            {
+              "frame": 16.519685745239258,
+              "value": 0.75
+            },
+            {
+              "frame": 16.732282638549805,
+              "value": 1.0
+            },
+            {
+              "frame": 16.944881439208984,
+              "value": 0.0
+            },
+            {
+              "frame": 17.157480239868164,
+              "value": 0.25
+            },
+            {
+              "frame": 17.370079040527344,
+              "value": 0.5
+            },
+            {
+              "frame": 17.582677841186523,
+              "value": 0.75
+            },
+            {
+              "frame": 17.79527473449707,
+              "value": 1.0
+            },
+            {
+              "frame": 18.00787353515625,
+              "value": 0.0
+            },
+            {
+              "frame": 18.22047233581543,
+              "value": 0.25
+            },
+            {
+              "frame": 18.43307113647461,
+              "value": 0.5
+            },
+            {
+              "frame": 18.64566993713379,
+              "value": 0.75
+            },
+            {
+              "frame": 18.858266830444336,
+              "value": 1.0
+            },
+            {
+              "frame": 19.070865631103516,
+              "value": 0.0
+            },
+            {
+              "frame": 19.283464431762695,
+              "value": 0.25
+            },
+            {
+              "frame": 19.496063232421875,
+              "value": 0.5
+            },
+            {
+              "frame": 19.708662033081055,
+              "value": 0.75
+            },
+            {
+              "frame": 19.9212589263916,
+              "value": 1.0
+            },
+            {
+              "frame": 20.13385772705078,
+              "value": 0.0
+            },
+            {
+              "frame": 20.34645652770996,
+              "value": 0.25
+            },
+            {
+              "frame": 20.55905532836914,
+              "value": 0.5
+            },
+            {
+              "frame": 20.77165412902832,
+              "value": 0.75
+            },
+            {
+              "frame": 20.984251022338867,
+              "value": 1.0
+            },
+            {
+              "frame": 21.196849822998047,
+              "value": 0.0
+            },
+            {
+              "frame": 21.409448623657227,
+              "value": 0.25
+            },
+            {
+              "frame": 21.622047424316406,
+              "value": 0.5
+            },
+            {
+              "frame": 21.834646224975586,
+              "value": 0.75
+            },
+            {
+              "frame": 22.047245025634766,
+              "value": 1.0
+            },
+            {
+              "frame": 22.259841918945312,
+              "value": 0.0
+            },
+            {
+              "frame": 22.472440719604492,
+              "value": 0.25
+            },
+            {
+              "frame": 22.685039520263672,
+              "value": 0.5
+            },
+            {
+              "frame": 22.89763832092285,
+              "value": 0.75
+            },
+            {
+              "frame": 23.11023712158203,
+              "value": 1.0
+            },
+            {
+              "frame": 23.322834014892578,
+              "value": 0.0
+            },
+            {
+              "frame": 23.535432815551758,
+              "value": 0.25
+            },
+            {
+              "frame": 23.748031616210938,
+              "value": 0.5
+            },
+            {
+              "frame": 23.960630416870117,
+              "value": 0.75
+            },
+            {
+              "frame": 24.173229217529297,
+              "value": 1.0
+            },
+            {
+              "frame": 24.385826110839844,
+              "value": 0.0
+            },
+            {
+              "frame": 24.598424911499023,
+              "value": 0.25
+            },
+            {
+              "frame": 24.811023712158203,
+              "value": 0.5
+            },
+            {
+              "frame": 25.023622512817383,
+              "value": 0.75
+            },
+            {
+              "frame": 25.236221313476562,
+              "value": 1.0
+            },
+            {
+              "frame": 25.44881820678711,
+              "value": 0.0
+            },
+            {
+              "frame": 25.66141700744629,
+              "value": 0.25
+            },
+            {
+              "frame": 25.87401580810547,
+              "value": 0.5
+            },
+            {
+              "frame": 26.08661460876465,
+              "value": 0.75
+            },
+            {
+              "frame": 26.299213409423828,
+              "value": 1.0
+            },
+            {
+              "frame": 26.511810302734375,
+              "value": 0.0
+            },
+            {
+              "frame": 26.724409103393555,
+              "value": 0.25
+            },
+            {
+              "frame": 26.937007904052734,
+              "value": 0.5
+            },
+            {
+              "frame": 27.149606704711914,
+              "value": 0.75
+            },
+            {
+              "frame": 27.362205505371094,
+              "value": 1.0
+            },
+            {
+              "frame": 27.57480239868164,
+              "value": 0.0
+            },
+            {
+              "frame": 27.78740119934082,
+              "value": 0.25
+            },
+            {
+              "frame": 28.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      }
+    ],
+    "hashes": [
+      "b41b6f887020393861a2a834299e2f236a05d220865971f5005d51dcc2ad0c96",
+      "0819774a9beef8e825d1cff9d4a58a3e7a49ec2e9ca5fb0f942a517dfe192e39",
+      "9f61ed9e5d098b3c07a27d382c9e2d35617ff93c75f608cec3da9262cb44ef73",
+      "3dfbceaee4ad1876e713af81926807f36ec926aef44bd45fb6a3c9ac886ee60e"
+    ],
+    "tracks": [
+      6913544,
+      6913840,
+      6914152
+    ],
+    "donors": [
+      {
+        "page": 5720108,
+        "scene": 5918800,
+        "object": 4765420,
+        "track": 345604
+      },
+      {
+        "page": 5720108,
+        "scene": 5918800,
+        "object": 4765420,
+        "track": 345580
+      },
+      {
+        "page": 5740964,
+        "scene": 5892960,
+        "object": 4872020,
+        "track": 298180
+      }
+    ],
+    "scene": 6913124
+  },
+  {
+    "file": "GUI_Online(3).fchunk",
+    "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 8441888,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 1,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      }
+    ],
+    "hashes": [
+      "568197cab7bf73a0ea0cee04008cf2661a3d5eef646383dacb4fc2981f1c6e20",
+      "e139d0e7397d785a4fa2c1b58b1af43e712bf1d3875cdcc2ccadb21e4bc60b1a",
+      "357f37be6bb32ebd3c36cadb5a7fedd27d81a0c119f63e632cd4c5960ec31d70"
+    ],
+    "tracks": [
+      4742096,
+      4742392
+    ],
+    "donors": [
+      {
+        "page": 4103048,
+        "scene": 4336720,
+        "object": 3950756,
+        "track": 556676
+      },
+      {
+        "page": 4103048,
+        "scene": 4344320,
+        "object": 3784352,
+        "track": 611612
+      }
+    ],
+    "scene": 4741672
+  },
+  {
+    "file": "GUI_Permanent(3).fchunk",
+    "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 2949152,
+          "page": 817096,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 2949152,
+          "page": 817096,
+          "sceneName": "V480_Fade",
+          "object": 737516,
+          "objectName": "Spr.WhiteSquare",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 2949152,
+          "page": 817096,
+          "sceneName": "V480_Fade",
+          "object": 737516,
+          "objectName": "Spr.WhiteSquare",
+          "channel": 1,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      }
+    ],
+    "hashes": [
+      "55bce43837413db61cd1b219d408cfc78b8d22079dad8d9dc116cfce46facfe6",
+      "0446c393f9dcc9a1aa32f319432731f32a45f1e997f1d1b933c5a4e4d76232a6",
+      "fd027f7a3405a350c74189421e3d0dad1fecb7bc88849e101d09a77f17a29f1a"
+    ],
+    "tracks": [
+      993648,
+      993944
+    ],
+    "donors": [
+      {
+        "page": 818360,
+        "scene": 853640,
+        "object": 740456,
+        "track": 80100
+      },
+      {
+        "page": 818360,
+        "scene": 853640,
+        "object": 740456,
+        "track": 80076
+      }
+    ],
+    "scene": 993232
+  },
+  {
+    "file": "GUI_SinglePlayer(3).fchunk",
+    "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+    "steps": [
+      {
+        "createSceneV480": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "name": "V480_Fade",
+          "first": 0,
+          "last": 30
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 0,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      },
+      {
+        "authorFloatChannelV481": {
+          "sdf": 7712800,
+          "page": 4103680,
+          "sceneName": "V480_Fade",
+          "object": 3774748,
+          "objectName": "grain_dust",
+          "channel": 1,
+          "keys": [
+            {
+              "frame": 0.0,
+              "value": 0.25
+            },
+            {
+              "frame": 7.0,
+              "value": 0.75
+            },
+            {
+              "frame": 18.0,
+              "value": 0.125
+            },
+            {
+              "frame": 30.0,
+              "value": 0.5
+            }
+          ],
+          "convertConstant": false
+        }
+      }
+    ],
+    "hashes": [
+      "6e7c653225588ba06a47de23d4b9bc3ed08b5468f04e949afe51fb7ff199dfc0",
+      "682a4404e39ec6f29bcbd823c61b8877e29058b2c40ca246983610d2d21404a0",
+      "b69fe57979cb3f7d39e266f3381eca36cd3e4b2745ea678d648766d16b57a6ab"
+    ],
+    "tracks": [
+      4742096,
+      4742392
+    ],
+    "donors": [
+      {
+        "page": 4103048,
+        "scene": 4336720,
+        "object": 3950756,
+        "track": 556676
+      },
+      {
+        "page": 4103048,
+        "scene": 4344320,
+        "object": 3784352,
+        "track": 611612
+      }
+    ],
+    "scene": 4741672
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "scope": "independent projection and homogeneous clipping of reference adapter input quads, compared to every submitted worker vertex",
+  "csharpExecuted": false,
+  "gpuExecuted": false,
+  "totals": {
+    "vertices": 50820,
+    "packets": 8416,
+    "clipped_packets": 104,
+    "animation_tracks": 847,
+    "duplicate_animation_writes": 0,
+    "cases": 16
+  },
+  "cases": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "CategorySelect_Background",
+      "scene": null,
+      "vertices": 3768,
+      "packets": 628,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "CategorySelect_Background",
+      "scene": "Main",
+      "vertices": 3768,
+      "packets": 628,
+      "clipped_packets": 0,
+      "animation_tracks": 140,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeBrowser",
+      "scene": null,
+      "vertices": 4296,
+      "packets": 716,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeBrowser",
+      "scene": "Main",
+      "vertices": 4296,
+      "packets": 716,
+      "clipped_packets": 0,
+      "animation_tracks": 146,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeSelect_OLD",
+      "scene": null,
+      "vertices": 7578,
+      "packets": 1240,
+      "clipped_packets": 45,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChallengeSelect_OLD",
+      "scene": "Main",
+      "vertices": 7578,
+      "packets": 1240,
+      "clipped_packets": 45,
+      "animation_tracks": 139,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChapterSelect",
+      "scene": null,
+      "vertices": 720,
+      "packets": 120,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "ChapterSelect",
+      "scene": "Main",
+      "vertices": 720,
+      "packets": 120,
+      "clipped_packets": 0,
+      "animation_tracks": 38,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MediaSelect",
+      "scene": null,
+      "vertices": 858,
+      "packets": 143,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MediaSelect",
+      "scene": "mediaSelect",
+      "animation_tracks": 70,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MissionBrowser",
+      "scene": null,
+      "vertices": 414,
+      "packets": 66,
+      "clipped_packets": 6,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "name": "MissionBrowser",
+      "scene": "transIn",
+      "vertices": 429,
+      "packets": 67,
+      "clipped_packets": 7,
+      "animation_tracks": 56,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Background",
+      "scene": null,
+      "vertices": 3834,
+      "packets": 639,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "name": "CategorySelect_Background",
+      "scene": "Main",
+      "vertices": 3834,
+      "packets": 639,
+      "clipped_packets": 0,
+      "animation_tracks": 120,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "name": "ItemBrowser",
+      "scene": null,
+      "vertices": 4362,
+      "packets": 727,
+      "clipped_packets": 0,
+      "animation_tracks": 0,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "name": "ItemBrowser",
+      "scene": "transIn",
+      "vertices": 4365,
+      "packets": 727,
+      "clipped_packets": 1,
+      "animation_tracks": 138,
+      "duplicate_animation_writes": 0,
+      "cases": 1
+    }
+  ]
+}

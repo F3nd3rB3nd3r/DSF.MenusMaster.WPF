@@ -1,0 +1,192 @@
+[
+  {
+    "arguments": [
+      1,
+      "start"
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "cddaa1508d9c139c2aa39cff7a0dfac9957542f70ff7ece59c5400eedf3ca9b6",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6475504:0x188964",
+    "function": "DoAction",
+    "cacheCount": 1,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913252,
+    "append": false,
+    "addedPayload": 156,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5741280,
+    "pageName": "360StartScreen",
+    "donorPageName": "AchievementsTrophies",
+    "originalArguments": [
+      1,
+      "populateitems"
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Menu_select"
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "47a8466e2ea4684e36870db5aa7d895410da4bd408d555be7c933dfa4c7a2e0e",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6511312:0x194d34",
+    "function": "PlaySoundEvent",
+    "cacheCount": 0,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913216,
+    "append": false,
+    "addedPayload": 124,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743176,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeBrowser_OLD",
+    "originalArguments": [
+      1,
+      "HUD_CursorAdd_Shuffle_OneShot"
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Main",
+      ""
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "3e84bdb578c265910636babc8acf30d79b7ea9dda10e01dcdcc71b6c20fe6a52",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6477712:0x18b0e4",
+    "function": "SceneStop",
+    "cacheCount": 2,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913304,
+    "append": false,
+    "addedPayload": 208,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743808,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeSelect",
+    "originalArguments": [
+      1,
+      "back_select",
+      ""
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "Msh.yellowBarUnderline",
+      0
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "38bc2e6fc96769a3c040f8ef346af2f096863e01904d2763c20bea63b03308a2",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6477712:0x18b0d4",
+    "function": "SetObjectVisible",
+    "cacheCount": 1,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913268,
+    "append": false,
+    "addedPayload": 188,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5743808,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeSelect",
+    "originalArguments": [
+      1,
+      "Msh.main_menu_panel.gck",
+      1
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "AchievementsTrophies"
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "4ff8a6f6377eb0a724d379b29207306eaa6dab00d2b1bedd9165f4b83f97dc03",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "event:6517312:0x193b84",
+    "function": "ChangePage",
+    "cacheCount": 1,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913252,
+    "append": false,
+    "addedPayload": 172,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5719160,
+    "pageName": "360StartScreen",
+    "donorPageName": "Extras",
+    "originalArguments": [
+      1,
+      "Statistics"
+    ]
+  },
+  {
+    "arguments": [
+      1,
+      "savingAnimation"
+    ],
+    "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+    "outputSha": "36d7292160a3dc129692e2c6eaa011dff4ee74e54b37d312bc75719a6102677f",
+    "outputBytes": 29372416,
+    "sdf": 20029472,
+    "page": 5740964,
+    "button": 211128,
+    "eventId": 7,
+    "event": 6466096,
+    "donor": "local:9884:0x194464",
+    "function": "SceneStart",
+    "cacheCount": 1,
+    "newItem": 6913124,
+    "newExpression": 6913140,
+    "newRecord": "event:6466096:0x697c64",
+    "header": 6913252,
+    "append": false,
+    "addedPayload": 164,
+    "file": "GUI_FrontEnd(10).fchunk",
+    "donorPage": 5742860,
+    "pageName": "360StartScreen",
+    "donorPageName": "ChallengeBrowser",
+    "originalArguments": [
+      1,
+      "Main"
+    ]
+  }
+]

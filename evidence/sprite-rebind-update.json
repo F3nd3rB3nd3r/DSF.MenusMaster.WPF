@@ -1,0 +1,133 @@
+{
+  "cases": [
+    {
+      "name": "Rebind GUI_FrontEnd(10).fchunk",
+      "pass": true,
+      "page": "AchievementsTrophies",
+      "object": "Spr.thumbnail_sprite_large_1",
+      "choices": 3,
+      "old": "20125aa0acebac2c",
+      "new": "20125aa60eecac2c",
+      "changedBytes": 2
+    },
+    {
+      "name": "Worker compile and journal replay",
+      "pass": true
+    },
+    {
+      "name": "Reject original, incompatible and wrong identity",
+      "pass": true
+    },
+    {
+      "name": "Reject mixed standalone journal",
+      "pass": true
+    },
+    {
+      "name": "Rebind GUI_Online(3).fchunk",
+      "pass": true,
+      "page": "leaderboards_selected",
+      "object": "Spr.loading_icon",
+      "choices": 9,
+      "old": "20127c46e822d72c",
+      "new": "30f22cb4deca102e",
+      "changedBytes": 2
+    },
+    {
+      "name": "Rebind GUI_SinglePlayer(3).fchunk",
+      "pass": true,
+      "page": "PauseMenu",
+      "object": "Cell_Plate_head",
+      "choices": 1,
+      "old": "001221ee012e5b2d",
+      "new": "001221ead52d5b2d",
+      "changedBytes": 2
+    }
+  ],
+  "inventory": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "eligibleObjects": 21
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "eligibleObjects": 10
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "eligibleObjects": 14
+    },
+    {
+      "file": "GUI_FilmDirector(2).fchunk",
+      "eligibleObjects": 0
+    },
+    {
+      "file": "GUI_Permanent(3).fchunk",
+      "eligibleObjects": 0
+    },
+    {
+      "file": "menusmaster(6).sp",
+      "eligibleObjects": 0
+    }
+  ],
+  "oracle": [
+    {
+      "file": "GUI_FrontEnd(10).fchunk",
+      "source": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5741280,
+      "object": 4875744,
+      "name": "Spr.thumbnail_sprite_large_1",
+      "node": 6783484,
+      "sourceNode": 6784444,
+      "sourceTexture": "20125aa0acebac2c",
+      "destinationTexture": "20125aa60eecac2c",
+      "expectedSha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+      "write": {
+        "offset": 24905424,
+        "before": 6784444,
+        "after": 6783484
+      },
+      "changedBytes": 2
+    },
+    {
+      "file": "GUI_Online(3).fchunk",
+      "source": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "page": 3898376,
+      "object": 3498236,
+      "name": "Spr.loading_icon",
+      "node": 4831032,
+      "sourceNode": 4820672,
+      "sourceTexture": "20127c46e822d72c",
+      "destinationTexture": "30f22cb4deca102e",
+      "expectedSha": "2c1bfcab8532783ff6483c683f6f01665a4c54bee58ebd7ace2b6b84f50ace34",
+      "write": {
+        "offset": 17969644,
+        "before": 4820672,
+        "after": 4831032
+      },
+      "changedBytes": 2
+    },
+    {
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "source": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1954212,
+      "object": 1754460,
+      "name": "Cell_Plate_head",
+      "node": 2393360,
+      "sourceNode": 2393040,
+      "sourceTexture": "001221ee012e5b2d",
+      "destinationTexture": "001221ead52d5b2d",
+      "expectedSha": "dd3a345735addd9facb59a7b25ef963c2e0b9a8bc387d556cd5d65a53d7d005b",
+      "write": {
+        "offset": 15496780,
+        "before": 2393040,
+        "after": 2393360
+      },
+      "changedBytes": 2
+    }
+  ],
+  "csharpExecuted": false,
+  "nativeValidated": false
+}

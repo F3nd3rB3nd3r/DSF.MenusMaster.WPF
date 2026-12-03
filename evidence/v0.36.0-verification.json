@@ -1,0 +1,112 @@
+{
+  "version": "0.36.0",
+  "baseline": "0.35.0",
+  "status": "implemented; independent binary reference verification passed; managed and runtime validation pending",
+  "originalInventory": {
+    "pages": 297,
+    "sdf173Blocks": 12,
+    "emptyPages": 13,
+    "verifiedEmptyDonors": 11,
+    "rejectedEmptyDonors": 2,
+    "privateSpansPerShell": 41,
+    "privateBytesRange": [
+      1828,
+      1952
+    ]
+  },
+  "sourceGraphDescriptors": {
+    "count": 41,
+    "originalDonorsCompared": 11,
+    "result": "exact role graph match"
+  },
+  "preliminaryCrossPageCandidates": {
+    "total": 583,
+    "multiObjectRoots": 7,
+    "byPackage": {
+      "FrontEnd": 171,
+      "Online": 257,
+      "SinglePlayer": 117,
+      "Permanent": 38
+    },
+    "qualification": "preliminary source filter, not full target/resource eligibility"
+  },
+  "independent": {
+    "blankPageReferences": 11,
+    "copyReferences": 6,
+    "copyTotals": {
+      "members": 10,
+      "constantTracks": 19,
+      "sceneMemberships": 9,
+      "renderMemberships": 20,
+      "privateAllocations": 254
+    },
+    "constantIsolationMutations": 19,
+    "atomicSequences": 2,
+    "sequenceOperations": 5,
+    "blankPageHashes": [
+      "59327109f16a298cd30a104bf9dca92cea843e7cfe19117771eca049d908e563",
+      "de02b40ea4d5bdb3a795701232e0471b4c5e33c7caf559c2b5943153f9a3caa7",
+      "54e7d1a3dbea3581175aeb66033cd7a44ee317ffb74fa242241aee6d3c4e3070",
+      "90f699d7e52387cf59c98dc7b167aa430280c17cc709172ee8598842cda797fb",
+      "9d64a012c8082a7d7994e1790a99a5afc78c1f54c0b3c4cd8010e8cac232dae1",
+      "e04614de6efd7c5ff4597547d726d6bb5bcdb9f147426286f1e8b0476b61a717",
+      "c47962906eda4c374e35e33410c144089e22aea3b137e9734af92766a305a7e6",
+      "0b58cc9fedfcb3d8f635c6e122eb848f883372f0c4e587916597c7a34f4c9015",
+      "82acdd3397f94177f2b6e15bcef857ef61fa11c41554561bfc0591a68c94b74d",
+      "fecb8ad3240b6a357c1dfe017e4e802dbf2bbf1019bc0ba247b917a2158615ca",
+      "9fae5fe6efb6a43d079c3107480d91720f6aef89164457654bfe87554ea6750c"
+    ],
+    "copyHashes": [
+      "daba7311f1ed73fb806d32e9fadb62cea0400a010acd1559790006eb008afa5f",
+      "81ade44cc9105c7c49f9d100a4ff656cf9e6fd7068b5d6570283d0d73e7665f2",
+      "c029aeef264318afdc9e13d98824e01ebcb031fde87da65c3945f7471f881cd7",
+      "8873d80fb7c1be44708951842048d71e260657d072f5685a490ae97b097ba983",
+      "d1801ed84290e886f1e26ce16ad44e7b4ebd8996d26da2d7eb6e8169ffcfa1c4",
+      "634e7b8303f1801eead0f4c8b02ccd37c1c1f136e657e63878aee8fb2f9ac9bd"
+    ],
+    "sequenceFinalHashes": [
+      "a79c6c7c53904014233b6acfbb29185d67f5d6be0aaad5c360f9d7f948445f8e",
+      "c7fd146f41b8f7a46c430910bfb75a8e49b0e5ccff9a2d5e3b1beffd2cf55de7"
+    ],
+    "unaffectedChunkBodies": "preserved in independent rebuilds",
+    "classAndRelocationTables": "reparsed and verified",
+    "sourceObjectIdentity": "preserved"
+  },
+  "managed": {
+    "compiled": false,
+    "executed": false,
+    "acceptanceGroupsWired": 85,
+    "focusedFilter": "--structural-page-creation-only",
+    "nativeAbi": "0x0002000C",
+    "windowsGpuExecuted": false,
+    "gameExecuted": false,
+    "blocker": "No .NET SDK or Windows/Direct3D runtime in environment"
+  },
+  "repo": {
+    "baselineFiles": 582,
+    "baselineFilesRetained": 582,
+    "changedBaselineFiles": [
+      "Core/AtomicJournalCompiler.cs",
+      "Core/ManagedWorkspaceSelection.cs",
+      "Core/ProjectJournalCompiler.cs",
+      "Directory.Build.props",
+      "Editor/ManagedAuthoringDialog.cs",
+      "Editor/ManagedWorkspace.cs",
+      "README.md",
+      "Tests/Program.cs"
+    ],
+    "nativeFilesChanged": 0,
+    "scriptRuntimeFiles": 0,
+    "expectedFiles": 591
+  },
+  "limitations": [
+    "exact audited empty page profile only",
+    "one root per empty destination",
+    "same SDF block only",
+    "no keyed scenes, text, buttons or input transfer",
+    "no moves",
+    "old generated shell may lose allocation boundary when page array is retired",
+    "inherited layer names and opaque state",
+    "managed parity unexecuted"
+  ]
+}

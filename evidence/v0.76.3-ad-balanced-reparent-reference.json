@@ -1,0 +1,1528 @@
+{
+  "counts": {
+    "blocks": 12,
+    "eligibleDestinationPairs": 84021,
+    "eligibleGroupRoots": 606,
+    "eligibleObjects": 3489,
+    "eligiblePages": 63,
+    "hierarchyAcceptedPages": 297,
+    "nonterminal-to-emptyPairs": 8186,
+    "nonterminal-to-tailPairs": 67603,
+    "objects": 20372,
+    "pages": 297,
+    "sortedRelocationBlocks": 0,
+    "terminal-to-emptyPairs": 242,
+    "terminal-to-headPairs": 7990
+  },
+  "files": [
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 14195,
+        "eligibleGroupRoots": 78,
+        "eligibleObjects": 618,
+        "eligiblePages": 4,
+        "hierarchyAcceptedPages": 37,
+        "nonterminal-to-emptyPairs": 2338,
+        "nonterminal-to-tailPairs": 10404,
+        "objects": 2777,
+        "pages": 37,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-emptyPairs": 68,
+        "terminal-to-headPairs": 1385
+      },
+      "file": "GUI_FilmDirector(2).fchunk",
+      "sha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 1138,
+        "eligibleGroupRoots": 110,
+        "eligibleObjects": 270,
+        "eligiblePages": 22,
+        "hierarchyAcceptedPages": 92,
+        "nonterminal-to-emptyPairs": 14,
+        "nonterminal-to-tailPairs": 880,
+        "objects": 4728,
+        "pages": 92,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-emptyPairs": 15,
+        "terminal-to-headPairs": 229
+      },
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "counts": {
+        "blocks": 3,
+        "eligibleDestinationPairs": 54355,
+        "eligibleGroupRoots": 312,
+        "eligibleObjects": 1885,
+        "eligiblePages": 23,
+        "hierarchyAcceptedPages": 74,
+        "nonterminal-to-emptyPairs": 3505,
+        "nonterminal-to-tailPairs": 45802,
+        "objects": 7514,
+        "pages": 74,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-emptyPairs": 91,
+        "terminal-to-headPairs": 4957
+      },
+      "file": "GUI_Online(3).fchunk",
+      "sha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 8,
+        "eligibleGroupRoots": 3,
+        "eligibleObjects": 8,
+        "eligiblePages": 5,
+        "hierarchyAcceptedPages": 34,
+        "objects": 564,
+        "pages": 34,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-headPairs": 8
+      },
+      "file": "GUI_Permanent(3).fchunk",
+      "sha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "counts": {
+        "blocks": 2,
+        "eligibleDestinationPairs": 14267,
+        "eligibleGroupRoots": 101,
+        "eligibleObjects": 656,
+        "eligiblePages": 7,
+        "hierarchyAcceptedPages": 41,
+        "nonterminal-to-emptyPairs": 2329,
+        "nonterminal-to-tailPairs": 10467,
+        "objects": 3631,
+        "pages": 41,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-emptyPairs": 68,
+        "terminal-to-headPairs": 1403
+      },
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "counts": {
+        "blocks": 1,
+        "eligibleDestinationPairs": 58,
+        "eligibleGroupRoots": 2,
+        "eligibleObjects": 52,
+        "eligiblePages": 2,
+        "hierarchyAcceptedPages": 19,
+        "nonterminal-to-tailPairs": 50,
+        "objects": 1158,
+        "pages": 19,
+        "sortedRelocationBlocks": 0,
+        "terminal-to-headPairs": 8
+      },
+      "file": "menusmaster(6).sp",
+      "sha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ],
+  "scope": "AD only; balanced relocation-slot migration, no allocation; independent binary checks only; head for terminal sources and append for nonterminal sources",
+  "version": "0.76.3",
+  "witnesses": [
+    {
+      "changes": [
+        {
+          "new": 3777384,
+          "old": 0,
+          "slot": 3254784
+        },
+        {
+          "new": 3777580,
+          "old": 3777384,
+          "slot": 3254824
+        },
+        {
+          "new": 0,
+          "old": 3777580,
+          "slot": 3254836
+        },
+        {
+          "new": 3524272,
+          "old": 3531668,
+          "slot": 3777444
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "nonterminal-to-empty",
+      "members": [
+        3777384
+      ],
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3777384
+      ],
+      "newSourceOrder": [
+        3777580,
+        3777776,
+        3777972
+      ],
+      "object": 3777384,
+      "oldDestinationOrder": [],
+      "oldIndex": 0,
+      "oldParent": 3531668,
+      "oldSourceOrder": [
+        3777384,
+        3777580,
+        3777776,
+        3777972
+      ],
+      "outputSha": "d4006a860d6bb59e327410af854b1030d1b4043d9ffbfbf61590a7e93a653db5",
+      "page": 4105652,
+      "pageName": "grain_and_scratches",
+      "parent": 3524272,
+      "relocation": {
+        "fileOffset": 11230884,
+        "new": 3254784,
+        "old": 3254836
+      },
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 3657268,
+          "old": 0,
+          "slot": 3253980
+        },
+        {
+          "new": 3657480,
+          "old": 3657268,
+          "slot": 3254856
+        },
+        {
+          "new": 0,
+          "old": 3657480,
+          "slot": 3254868
+        },
+        {
+          "new": 3526680,
+          "old": 3524444,
+          "slot": 3657328
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 1,
+      "kind": "nonterminal-to-tail",
+      "members": [
+        3657268
+      ],
+      "name": "mp2_lb_icon_points",
+      "newDestinationOrder": [
+        3526852,
+        3657268
+      ],
+      "newSourceOrder": [
+        3657480
+      ],
+      "object": 3657268,
+      "oldDestinationOrder": [
+        3526852
+      ],
+      "oldIndex": 0,
+      "oldParent": 3524444,
+      "oldSourceOrder": [
+        3657268,
+        3657480
+      ],
+      "outputSha": "7c5545b853c1f20abe61fab04c13fffc35ba0c842dbf011e7a20c02ac03db8df",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3526680,
+      "relocation": {
+        "fileOffset": 11230900,
+        "new": 3253980,
+        "old": 3254868
+      },
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3534248,
+          "slot": 3248284
+        },
+        {
+          "new": 3657268,
+          "old": 0,
+          "slot": 3248468
+        },
+        {
+          "new": 3534248,
+          "old": 3657268,
+          "slot": 3254856
+        },
+        {
+          "new": 3524444,
+          "old": 3533560,
+          "slot": 3534308
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        3534248,
+        3721504,
+        3721716,
+        3721928,
+        3722140,
+        3871072,
+        3871268,
+        3871464,
+        3871660,
+        3871856,
+        3872052,
+        3872248,
+        3872444,
+        3872640,
+        3872836,
+        3873032,
+        3873228,
+        3873424,
+        3873620,
+        3873816,
+        3874012,
+        3874208,
+        3874404,
+        3874600,
+        3874796
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3534248,
+        3657268,
+        3657480
+      ],
+      "newSourceOrder": [
+        3533732,
+        3533904,
+        3534076
+      ],
+      "object": 3534248,
+      "oldDestinationOrder": [
+        3657268,
+        3657480
+      ],
+      "oldIndex": 3,
+      "oldParent": 3533560,
+      "oldSourceOrder": [
+        3533732,
+        3533904,
+        3534076,
+        3534248
+      ],
+      "outputSha": "25218c6a13c948345137e97ca23953f99059c7c3fac8d6eba2d5e22b10a03e95",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3524444,
+      "relocation": {
+        "fileOffset": 11227344,
+        "new": 3248468,
+        "old": 3248284
+      },
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3534248,
+          "slot": 3248284
+        },
+        {
+          "new": 3534248,
+          "old": 0,
+          "slot": 3251848
+        },
+        {
+          "new": 3525820,
+          "old": 3533560,
+          "slot": 3534308
+        }
+      ],
+      "file": "GUI_FilmDirector(2).fchunk",
+      "index": 0,
+      "kind": "terminal-to-empty",
+      "members": [
+        3534248,
+        3721504,
+        3721716,
+        3721928,
+        3722140,
+        3871072,
+        3871268,
+        3871464,
+        3871660,
+        3871856,
+        3872052,
+        3872248,
+        3872444,
+        3872640,
+        3872836,
+        3873032,
+        3873228,
+        3873424,
+        3873620,
+        3873816,
+        3874012,
+        3874208,
+        3874404,
+        3874600,
+        3874796
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3534248
+      ],
+      "newSourceOrder": [
+        3533732,
+        3533904,
+        3534076
+      ],
+      "object": 3534248,
+      "oldDestinationOrder": [],
+      "oldIndex": 3,
+      "oldParent": 3533560,
+      "oldSourceOrder": [
+        3533732,
+        3533904,
+        3534076,
+        3534248
+      ],
+      "outputSha": "7ff1ba0e3296babe01e39621b87c6afc82f98a3b2050ba2bb55495b5cfec4168",
+      "page": 4105020,
+      "pageName": "Master",
+      "parent": 3525820,
+      "relocation": {
+        "fileOffset": 11227344,
+        "new": 3251848,
+        "old": 3248284
+      },
+      "sdf": 5906464,
+      "sourceSha": "ccd5f0e459bf34260172916e2062d7479dde404e114e06359c53477e97e4e8b2"
+    },
+    {
+      "changes": [
+        {
+          "new": 4873392,
+          "old": 0,
+          "slot": 3584044
+        },
+        {
+          "new": 5343640,
+          "old": 4873392,
+          "slot": 3584360
+        },
+        {
+          "new": 0,
+          "old": 5343640,
+          "slot": 3584372
+        },
+        {
+          "new": 4393840,
+          "old": 4393668,
+          "slot": 4873452
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 5,
+      "kind": "nonterminal-to-tail",
+      "members": [
+        4873392
+      ],
+      "name": "Spr.ps3Trophy1",
+      "newDestinationOrder": [
+        5345220,
+        5345536,
+        5345852,
+        5346168,
+        5346484,
+        4873392
+      ],
+      "newSourceOrder": [
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "object": 4873392,
+      "oldDestinationOrder": [
+        5345220,
+        5345536,
+        5345852,
+        5346168,
+        5346484
+      ],
+      "oldIndex": 0,
+      "oldParent": 4393668,
+      "oldSourceOrder": [
+        4873392,
+        5343640,
+        5344272,
+        5344588,
+        5344904,
+        4873588,
+        4873784,
+        4873980,
+        4874176,
+        4874372,
+        4874568
+      ],
+      "outputSha": "9d95e1df0af6688acb92b804a023d9995333820eb4116acfff0f0b4f31c86b0f",
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "parent": 4393840,
+      "relocation": {
+        "fileOffset": 27348996,
+        "new": 3584044,
+        "old": 3584372
+      },
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 5346484,
+          "slot": 3584036
+        },
+        {
+          "new": 4699912,
+          "old": 0,
+          "slot": 3584044
+        },
+        {
+          "new": 5346484,
+          "old": 4699912,
+          "slot": 3584336
+        },
+        {
+          "new": 4393152,
+          "old": 4393840,
+          "slot": 5346544
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        5346484,
+        5346800
+      ],
+      "name": "Text.AchievementsGamerscoreLabel",
+      "newDestinationOrder": [
+        5346484,
+        4699912
+      ],
+      "newSourceOrder": [
+        5345220,
+        5345536,
+        5345852,
+        5346168
+      ],
+      "object": 5346484,
+      "oldDestinationOrder": [
+        4699912
+      ],
+      "oldIndex": 4,
+      "oldParent": 4393840,
+      "oldSourceOrder": [
+        5345220,
+        5345536,
+        5345852,
+        5346168,
+        5346484
+      ],
+      "outputSha": "c0e4e8780f0a938aa760dcd1395e1e5c05f7a0346c3c9550a0dc2660e9b90e09",
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "parent": 4393152,
+      "relocation": {
+        "fileOffset": 27348832,
+        "new": 3584044,
+        "old": 3584036
+      },
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 5442864,
+          "old": 0,
+          "slot": 3584472
+        },
+        {
+          "new": 5421376,
+          "old": 5442864,
+          "slot": 3599032
+        },
+        {
+          "new": 0,
+          "old": 5421376,
+          "slot": 3599044
+        },
+        {
+          "new": 4402784,
+          "old": 4401236,
+          "slot": 5442924
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 0,
+      "kind": "nonterminal-to-empty",
+      "members": [
+        4401408,
+        4401580,
+        4758848,
+        4759060,
+        4870256,
+        5442864
+      ],
+      "name": "Text.QUIT GAME",
+      "newDestinationOrder": [
+        5442864
+      ],
+      "newSourceOrder": [
+        5421376,
+        5421692,
+        5422008,
+        5422324
+      ],
+      "object": 5442864,
+      "oldDestinationOrder": [],
+      "oldIndex": 0,
+      "oldParent": 4401236,
+      "oldSourceOrder": [
+        5442864,
+        5421376,
+        5421692,
+        5422008,
+        5422324
+      ],
+      "outputSha": "5f71097a694b27396ce3a7b9908fcfaec1f5b6ed8bc596ed0627e18727e5b640",
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "parent": 4402784,
+      "relocation": {
+        "fileOffset": 27356992,
+        "new": 3584472,
+        "old": 3599044
+      },
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 5422324,
+          "slot": 3584444
+        },
+        {
+          "new": 5422324,
+          "old": 0,
+          "slot": 3584472
+        },
+        {
+          "new": 4402784,
+          "old": 4401236,
+          "slot": 5422384
+        }
+      ],
+      "file": "GUI_FrontEnd(10).fchunk",
+      "index": 0,
+      "kind": "terminal-to-empty",
+      "members": [
+        4402440,
+        4402612,
+        4705636,
+        4705848,
+        4870844,
+        5422324
+      ],
+      "name": "Text.MainMenu_Extras",
+      "newDestinationOrder": [
+        5422324
+      ],
+      "newSourceOrder": [
+        5442864,
+        5421376,
+        5421692,
+        5422008
+      ],
+      "object": 5422324,
+      "oldDestinationOrder": [],
+      "oldIndex": 4,
+      "oldParent": 4401236,
+      "oldSourceOrder": [
+        5442864,
+        5421376,
+        5421692,
+        5422008,
+        5422324
+      ],
+      "outputSha": "52e45663ecba15631d1acae2be5bc7667a30388f52d3994ed067a5aec2c4f82d",
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "parent": 4402784,
+      "relocation": {
+        "fileOffset": 27349048,
+        "new": 3584472,
+        "old": 3584444
+      },
+      "sdf": 20029472,
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 0,
+          "slot": 3253136
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 0,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522616,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 0,
+      "kind": "nonterminal-to-empty",
+      "members": [
+        3775728
+      ],
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3775728
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "e3082c19efa6431814fdd31949798609781976108b6afcfc560f7a94752337d1",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522616,
+      "relocation": {
+        "fileOffset": 13764820,
+        "new": 3253136,
+        "old": 3253188
+      },
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632716,
+          "old": 0,
+          "slot": 3250756
+        },
+        {
+          "new": 3632928,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 0,
+          "old": 3632928,
+          "slot": 3253220
+        },
+        {
+          "new": 3525368,
+          "old": 3523132,
+          "slot": 3632776
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 1,
+      "kind": "nonterminal-to-tail",
+      "members": [
+        3632716
+      ],
+      "name": "mp2_lb_icon_points",
+      "newDestinationOrder": [
+        3525540,
+        3632716
+      ],
+      "newSourceOrder": [
+        3632928
+      ],
+      "object": 3632716,
+      "oldDestinationOrder": [
+        3525540
+      ],
+      "oldIndex": 0,
+      "oldParent": 3523132,
+      "oldSourceOrder": [
+        3632716,
+        3632928
+      ],
+      "outputSha": "4377f4320c523b39d0c577291e61213efe26d4363de9e960a7069561c7f81582",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3525368,
+      "relocation": {
+        "fileOffset": 13764836,
+        "new": 3250756,
+        "old": 3253220
+      },
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3532592,
+          "slot": 3244628
+        },
+        {
+          "new": 3632716,
+          "old": 0,
+          "slot": 3244812
+        },
+        {
+          "new": 3532592,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3531904,
+          "slot": 3532652
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        3532592,
+        3719848,
+        3720060,
+        3720272,
+        3720484,
+        3869416,
+        3869612,
+        3869808,
+        3870004,
+        3870200,
+        3870396,
+        3870592,
+        3870788,
+        3870984,
+        3871180,
+        3871376,
+        3871572,
+        3871768,
+        3871964,
+        3872160,
+        3872356,
+        3872552,
+        3872748,
+        3872944,
+        3873140
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3532592,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3532076,
+        3532248,
+        3532420
+      ],
+      "object": 3532592,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 3,
+      "oldParent": 3531904,
+      "oldSourceOrder": [
+        3532076,
+        3532248,
+        3532420,
+        3532592
+      ],
+      "outputSha": "5db7e631e992581e7f5fe48ff79b24eb2f9cb3335f7910cad30e70b82ae299e3",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "relocation": {
+        "fileOffset": 13760216,
+        "new": 3244812,
+        "old": 3244628
+      },
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3532592,
+          "slot": 3244628
+        },
+        {
+          "new": 3532592,
+          "old": 0,
+          "slot": 3251688
+        },
+        {
+          "new": 3524508,
+          "old": 3531904,
+          "slot": 3532652
+        }
+      ],
+      "file": "GUI_Online(3).fchunk",
+      "index": 0,
+      "kind": "terminal-to-empty",
+      "members": [
+        3532592,
+        3719848,
+        3720060,
+        3720272,
+        3720484,
+        3869416,
+        3869612,
+        3869808,
+        3870004,
+        3870200,
+        3870396,
+        3870592,
+        3870788,
+        3870984,
+        3871180,
+        3871376,
+        3871572,
+        3871768,
+        3871964,
+        3872160,
+        3872356,
+        3872552,
+        3872748,
+        3872944,
+        3873140
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3532592
+      ],
+      "newSourceOrder": [
+        3532076,
+        3532248,
+        3532420
+      ],
+      "object": 3532592,
+      "oldDestinationOrder": [],
+      "oldIndex": 3,
+      "oldParent": 3531904,
+      "oldSourceOrder": [
+        3532076,
+        3532248,
+        3532420,
+        3532592
+      ],
+      "outputSha": "c07fc869e9fbb4ad8f020c8d40a4c8f2332c83c2d03b5b8cd183b6fb17caf36c",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3524508,
+      "relocation": {
+        "fileOffset": 13760216,
+        "new": 3251688,
+        "old": 3244628
+      },
+      "sdf": 8441888,
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3"
+    },
+    {
+      "changes": [
+        {
+          "new": 183124,
+          "old": 0,
+          "slot": 161632
+        },
+        {
+          "new": 183440,
+          "old": 183124,
+          "slot": 161724
+        },
+        {
+          "new": 0,
+          "old": 183440,
+          "slot": 161732
+        },
+        {
+          "new": 170220,
+          "old": 170048,
+          "slot": 183500
+        }
+      ],
+      "file": "GUI_Permanent(3).fchunk",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        183440
+      ],
+      "name": "Text.Error_Message_Selection_Option1",
+      "newDestinationOrder": [
+        183440,
+        183124
+      ],
+      "newSourceOrder": [],
+      "object": 183440,
+      "oldDestinationOrder": [
+        183124
+      ],
+      "oldIndex": 0,
+      "oldParent": 170048,
+      "oldSourceOrder": [
+        183440
+      ],
+      "outputSha": "ed3520f192633bdb17aa5b56d6e95b1f02b84ae292d411184795dd9b103836cd",
+      "page": 189760,
+      "pageName": "Error_Message_With_Selection",
+      "parent": 170220,
+      "relocation": {
+        "fileOffset": 2923156,
+        "new": 161632,
+        "old": 161732
+      },
+      "sdf": 2658336,
+      "sourceSha": "77eb34d3c66acc9d240b00546dc797ab159bb86dc6f5104a31c695fe482cf3e9"
+    },
+    {
+      "changes": [
+        {
+          "new": 3775728,
+          "old": 0,
+          "slot": 3253136
+        },
+        {
+          "new": 3775924,
+          "old": 3775728,
+          "slot": 3253176
+        },
+        {
+          "new": 0,
+          "old": 3775924,
+          "slot": 3253188
+        },
+        {
+          "new": 3522616,
+          "old": 3522788,
+          "slot": 3775788
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 0,
+      "kind": "nonterminal-to-empty",
+      "members": [
+        3775728
+      ],
+      "name": "grain_black_mark",
+      "newDestinationOrder": [
+        3775728
+      ],
+      "newSourceOrder": [
+        3775924,
+        3776120,
+        3776316
+      ],
+      "object": 3775728,
+      "oldDestinationOrder": [],
+      "oldIndex": 0,
+      "oldParent": 3522788,
+      "oldSourceOrder": [
+        3775728,
+        3775924,
+        3776120,
+        3776316
+      ],
+      "outputSha": "79764ae42ec6fd42ba1ddd94c252ac491a5a03bc21f556d9185af2c10aa0a71d",
+      "page": 4103680,
+      "pageName": "grain_and_scratches",
+      "parent": 3522616,
+      "relocation": {
+        "fileOffset": 13035732,
+        "new": 3253136,
+        "old": 3253188
+      },
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 3632716,
+          "old": 0,
+          "slot": 3250756
+        },
+        {
+          "new": 3632928,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 0,
+          "old": 3632928,
+          "slot": 3253220
+        },
+        {
+          "new": 3525368,
+          "old": 3523132,
+          "slot": 3632776
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 1,
+      "kind": "nonterminal-to-tail",
+      "members": [
+        3632716
+      ],
+      "name": "mp2_lb_icon_points",
+      "newDestinationOrder": [
+        3525540,
+        3632716
+      ],
+      "newSourceOrder": [
+        3632928
+      ],
+      "object": 3632716,
+      "oldDestinationOrder": [
+        3525540
+      ],
+      "oldIndex": 0,
+      "oldParent": 3523132,
+      "oldSourceOrder": [
+        3632716,
+        3632928
+      ],
+      "outputSha": "076986e18d5ebb4177a557de8af848d5bdc0bc66e4affade50f54f3fb5853348",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3525368,
+      "relocation": {
+        "fileOffset": 13035748,
+        "new": 3250756,
+        "old": 3253220
+      },
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3532592,
+          "slot": 3244628
+        },
+        {
+          "new": 3632716,
+          "old": 0,
+          "slot": 3244812
+        },
+        {
+          "new": 3532592,
+          "old": 3632716,
+          "slot": 3253208
+        },
+        {
+          "new": 3523132,
+          "old": 3531904,
+          "slot": 3532652
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        3532592,
+        3719848,
+        3720060,
+        3720272,
+        3720484,
+        3869416,
+        3869612,
+        3869808,
+        3870004,
+        3870200,
+        3870396,
+        3870592,
+        3870788,
+        3870984,
+        3871180,
+        3871376,
+        3871572,
+        3871768,
+        3871964,
+        3872160,
+        3872356,
+        3872552,
+        3872748,
+        3872944,
+        3873140
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3532592,
+        3632716,
+        3632928
+      ],
+      "newSourceOrder": [
+        3532076,
+        3532248,
+        3532420
+      ],
+      "object": 3532592,
+      "oldDestinationOrder": [
+        3632716,
+        3632928
+      ],
+      "oldIndex": 3,
+      "oldParent": 3531904,
+      "oldSourceOrder": [
+        3532076,
+        3532248,
+        3532420,
+        3532592
+      ],
+      "outputSha": "73373374e91c3838b6b677b88e7df5c4935102b689674dffec9767f4e7b16998",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3523132,
+      "relocation": {
+        "fileOffset": 13031128,
+        "new": 3244812,
+        "old": 3244628
+      },
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 0,
+          "old": 3532592,
+          "slot": 3244628
+        },
+        {
+          "new": 3532592,
+          "old": 0,
+          "slot": 3251688
+        },
+        {
+          "new": 3524508,
+          "old": 3531904,
+          "slot": 3532652
+        }
+      ],
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "index": 0,
+      "kind": "terminal-to-empty",
+      "members": [
+        3532592,
+        3719848,
+        3720060,
+        3720272,
+        3720484,
+        3869416,
+        3869612,
+        3869808,
+        3870004,
+        3870200,
+        3870396,
+        3870592,
+        3870788,
+        3870984,
+        3871180,
+        3871376,
+        3871572,
+        3871768,
+        3871964,
+        3872160,
+        3872356,
+        3872552,
+        3872748,
+        3872944,
+        3873140
+      ],
+      "name": "resource_bar_move_01",
+      "newDestinationOrder": [
+        3532592
+      ],
+      "newSourceOrder": [
+        3532076,
+        3532248,
+        3532420
+      ],
+      "object": 3532592,
+      "oldDestinationOrder": [],
+      "oldIndex": 3,
+      "oldParent": 3531904,
+      "oldSourceOrder": [
+        3532076,
+        3532248,
+        3532420,
+        3532592
+      ],
+      "outputSha": "d6ff6258fa3614974473129dc7324e72b782bad400ff08e08681091ae3044287",
+      "page": 4103048,
+      "pageName": "Master",
+      "parent": 3524508,
+      "relocation": {
+        "fileOffset": 13031128,
+        "new": 3251688,
+        "old": 3244628
+      },
+      "sdf": 7712800,
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527"
+    },
+    {
+      "changes": [
+        {
+          "new": 1495236,
+          "old": 1488664,
+          "slot": 1160944
+        },
+        {
+          "new": 0,
+          "old": 1495236,
+          "slot": 1161068
+        },
+        {
+          "new": 1488664,
+          "old": 0,
+          "slot": 1161196
+        },
+        {
+          "new": 1387224,
+          "old": 1387052,
+          "slot": 1495296
+        }
+      ],
+      "file": "menusmaster(6).sp",
+      "index": 0,
+      "kind": "terminal-to-head",
+      "members": [
+        1387568,
+        1495236,
+        1495448,
+        1495660,
+        1495872,
+        1496084,
+        1496296,
+        1496508,
+        1496720,
+        1496932,
+        1497144,
+        1497356,
+        1497568,
+        1497780,
+        1497992,
+        1498204,
+        1498416,
+        1682788
+      ],
+      "name": "2d_stats_bg_bar_thin_01",
+      "newDestinationOrder": [
+        1495236,
+        1488664,
+        1488876,
+        1489088,
+        1489300,
+        1489512,
+        1489724,
+        1489936,
+        1490148,
+        1490360,
+        1490572,
+        1490784,
+        1490996,
+        1491208,
+        1491420,
+        1491632
+      ],
+      "newSourceOrder": [
+        1488240,
+        1488452,
+        1491844
+      ],
+      "object": 1495236,
+      "oldDestinationOrder": [
+        1488664,
+        1488876,
+        1489088,
+        1489300,
+        1489512,
+        1489724,
+        1489936,
+        1490148,
+        1490360,
+        1490572,
+        1490784,
+        1490996,
+        1491208,
+        1491420,
+        1491632
+      ],
+      "oldIndex": 3,
+      "oldParent": 1387052,
+      "oldSourceOrder": [
+        1488240,
+        1488452,
+        1491844,
+        1495236
+      ],
+      "outputSha": "e18144a3ff98dc6e3e89e1cfed641e67f2485d7515c2f372d81fcc9294063b32",
+      "page": 1741224,
+      "pageName": "ItemBrowser",
+      "parent": 1387224,
+      "relocation": {
+        "fileOffset": 4468940,
+        "new": 1161196,
+        "old": 1161068
+      },
+      "sdf": 2285600,
+      "sourceSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    },
+    {
+      "changes": [
+        {
+          "new": 1488876,
+          "old": 1488664,
+          "slot": 1160944
+        },
+        {
+          "new": 0,
+          "old": 1488876,
+          "slot": 1160956
+        },
+        {
+          "new": 1488664,
+          "old": 0,
+          "slot": 1161196
+        },
+        {
+          "new": 1387052,
+          "old": 1387224,
+          "slot": 1488724
+        }
+      ],
+      "file": "menusmaster(6).sp",
+      "index": 4,
+      "kind": "nonterminal-to-tail",
+      "members": [
+        1488664
+      ],
+      "name": "2d_stats_bar03_block1",
+      "newDestinationOrder": [
+        1488240,
+        1488452,
+        1491844,
+        1495236,
+        1488664
+      ],
+      "newSourceOrder": [
+        1488876,
+        1489088,
+        1489300,
+        1489512,
+        1489724,
+        1489936,
+        1490148,
+        1490360,
+        1490572,
+        1490784,
+        1490996,
+        1491208,
+        1491420,
+        1491632
+      ],
+      "object": 1488664,
+      "oldDestinationOrder": [
+        1488240,
+        1488452,
+        1491844,
+        1495236
+      ],
+      "oldIndex": 0,
+      "oldParent": 1387224,
+      "oldSourceOrder": [
+        1488664,
+        1488876,
+        1489088,
+        1489300,
+        1489512,
+        1489724,
+        1489936,
+        1490148,
+        1490360,
+        1490572,
+        1490784,
+        1490996,
+        1491208,
+        1491420,
+        1491632
+      ],
+      "outputSha": "eba379e12813e265d79235b7ee5a567d5c92def5e1e314bd65884a063a2e14d8",
+      "page": 1741224,
+      "pageName": "ItemBrowser",
+      "parent": 1387052,
+      "relocation": {
+        "fileOffset": 4468880,
+        "new": 1161196,
+        "old": 1160956
+      },
+      "sdf": 2285600,
+      "sourceSha": "8e2e8295345882f709a61345c7acac7ca8345525c3a1227f5c38404c1ef40786"
+    }
+  ]
+}

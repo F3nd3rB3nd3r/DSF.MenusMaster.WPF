@@ -1,0 +1,214 @@
+{
+  "format": "DSF-MM-NP5-EDITED-PREVIEW-1",
+  "dependencies": [
+    {
+      "file": "Fonts.fchunk",
+      "sha": "23b1724a878cb9937a764b55f7adcf0e2d7403c0c63e8504a78566d8ee4602f2"
+    },
+    {
+      "file": "loc(2).sp",
+      "sha": "a8bde878aaf0003140a1ab8fa5d08b818cc612742eafd4554fcd421e5487112b"
+    },
+    {
+      "file": "global(2).fchunk",
+      "sha": "ba892e734b66a8aa08b98a19cec32ce1a540792a02205d0ab3fb38bd599a96b8"
+    }
+  ],
+  "cases": [
+    {
+      "kind": "uv",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5720740,
+      "pageName": "Main Menu",
+      "edit": {
+        "resource": 5767860,
+        "uv": [
+          0.10000000149011612,
+          0.10000000149011612,
+          0.8999999761581421,
+          0.10000000149011612,
+          0.10000000149011612,
+          0.8999999761581421,
+          0.8999999761581421,
+          0.8999999761581421
+        ]
+      },
+      "outputSha": "36d8676940c1d016e7d662c909a2582047a0728f16ae04ee64142bc4f47c14b2",
+      "before": {
+        "draws": 163,
+        "vertices": 1842,
+        "identitySha": "7ba429a8992c7384c5f5c0409fadb8a234d8dfcc0f484f1fb735a409cd85bc33",
+        "positionSha": "28ca5830793e472657e57525fdc559637ee46c96330323e6bd7170f7edb01e42",
+        "uvColorSha": "f5dc5bc166c8b26fa4fdfe7fe3d5a6a8391618391460211e249ee8b51cb15a2f"
+      },
+      "after": {
+        "draws": 163,
+        "vertices": 1842,
+        "identitySha": "7ba429a8992c7384c5f5c0409fadb8a234d8dfcc0f484f1fb735a409cd85bc33",
+        "positionSha": "28ca5830793e472657e57525fdc559637ee46c96330323e6bd7170f7edb01e42",
+        "uvColorSha": "8a0dadf4e2ceb3dfceee258ef6468c8d9e88b09abaa6eae1573e3892a6d717f8"
+      },
+      "changedPacketIndices": [
+        119
+      ],
+      "legacyChangedPackets": 18
+    },
+    {
+      "kind": "uv",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5742860,
+      "pageName": "ChallengeBrowser",
+      "edit": {
+        "resource": 5774124,
+        "uv": [
+          0.47812479734420776,
+          0.10625039786100388,
+          0.6390624046325684,
+          0.10625039786100388,
+          0.47812479734420776,
+          0.33437520265579224,
+          0.6390624046325684,
+          0.33437520265579224
+        ]
+      },
+      "outputSha": "44addb02fb437ebcaf7c7e268a538775591e10ce58413b3e1a1cd27b7643b859",
+      "before": {
+        "draws": 891,
+        "vertices": 6789,
+        "identitySha": "2725c30662012e5870e289f072db5a0d6f1253b8fcfde44ee4e1496d8406734a",
+        "positionSha": "635d7de2f2a018e3b0b51cf86aadb28ae30fb08df8b272984fdb9234f899d8ea",
+        "uvColorSha": "4cad48e3ea5e25e9985c0a6775e8ec867f0ad257a92fabcd40006dede249407e"
+      },
+      "after": {
+        "draws": 891,
+        "vertices": 6789,
+        "identitySha": "2725c30662012e5870e289f072db5a0d6f1253b8fcfde44ee4e1496d8406734a",
+        "positionSha": "635d7de2f2a018e3b0b51cf86aadb28ae30fb08df8b272984fdb9234f899d8ea",
+        "uvColorSha": "b9553a9ce0e53c82e15b0805e9539bc140738f9d3dd16987d53a80b41dd5564e"
+      },
+      "changedPacketIndices": [
+        69,
+        111,
+        153,
+        177,
+        217,
+        256,
+        292,
+        333,
+        371,
+        404,
+        435,
+        463,
+        490,
+        527,
+        561,
+        593,
+        630,
+        667,
+        710,
+        743
+      ],
+      "legacyChangedPackets": 31
+    },
+    {
+      "kind": "binding",
+      "file": "GUI_FrontEnd(10).fchunk",
+      "sourceSha": "f122dea701d468424bdb07a44262aed5c2da11f34ed1688b97418853be279d28",
+      "sdf": 20029472,
+      "page": 5741280,
+      "pageName": "AchievementsTrophies",
+      "edit": {
+        "object": 4875744,
+        "name": "Spr.thumbnail_sprite_large_1",
+        "node": 6783484
+      },
+      "outputSha": "aa34f709e71883cb994172655aaf5170b82ffde32a36a47bf84c38c259f878de",
+      "before": {
+        "draws": 216,
+        "vertices": 1737,
+        "identitySha": "4f889733e1d32becdbfbd56a877b274f544304fabb0b7f597ab06c2b6bea0cbe",
+        "positionSha": "0f99cce67bea78a211b2bddf6c612ad4d90a8f39d5664c880368d2221b64440a",
+        "uvColorSha": "f72ad6ec24e13b5d92ff22c862715d274354c14923db0b81bc0b67f46c477067"
+      },
+      "after": {
+        "draws": 216,
+        "vertices": 1737,
+        "identitySha": "ea77cae123affcd8abe73261994216a52043b255ebb55ec276b36d415cedac7f",
+        "positionSha": "0f99cce67bea78a211b2bddf6c612ad4d90a8f39d5664c880368d2221b64440a",
+        "uvColorSha": "f72ad6ec24e13b5d92ff22c862715d274354c14923db0b81bc0b67f46c477067"
+      },
+      "changedPacketIndices": [
+        120
+      ],
+      "legacyChangedPackets": 11
+    },
+    {
+      "kind": "binding",
+      "file": "GUI_Online(3).fchunk",
+      "sourceSha": "8d33fcb803934b962b393e049ae1b65caa611e88ee57d883d4370f239f06e7a3",
+      "sdf": 14471200,
+      "page": 3898376,
+      "pageName": "leaderboards_selected",
+      "edit": {
+        "object": 3498236,
+        "name": "Spr.loading_icon",
+        "node": 4831032
+      },
+      "outputSha": "2c1bfcab8532783ff6483c683f6f01665a4c54bee58ebd7ace2b6b84f50ace34",
+      "before": {
+        "draws": 538,
+        "vertices": 6063,
+        "identitySha": "a13629b3684274d06495a99f3b16e076a7381ad688786be12416ec6a153c3561",
+        "positionSha": "f244a53b6d84befc81dcd14cadaef78e64228e0aaf127e8bd6c11fcbbfae63a4",
+        "uvColorSha": "6a070df3f62ec6d968ecf8ba935f4064292286d2797270fbff70e2819e697de3"
+      },
+      "after": {
+        "draws": 538,
+        "vertices": 6063,
+        "identitySha": "60e35d8215470ad9e8b452e4b523e82004cbe3b3cd5df13955ca3eeb0b93bf83",
+        "positionSha": "f244a53b6d84befc81dcd14cadaef78e64228e0aaf127e8bd6c11fcbbfae63a4",
+        "uvColorSha": "6a070df3f62ec6d968ecf8ba935f4064292286d2797270fbff70e2819e697de3"
+      },
+      "changedPacketIndices": [
+        62
+      ],
+      "legacyChangedPackets": 1
+    },
+    {
+      "kind": "binding",
+      "file": "GUI_SinglePlayer(3).fchunk",
+      "sourceSha": "3be7fc3c08c85b607881e557f3a41e7c1756a4f9e72e597c36cd6285e08bf527",
+      "sdf": 13742112,
+      "page": 1954212,
+      "pageName": "PauseMenu",
+      "edit": {
+        "object": 1754460,
+        "name": "Cell_Plate_head",
+        "node": 2393360
+      },
+      "outputSha": "dd3a345735addd9facb59a7b25ef963c2e0b9a8bc387d556cd5d65a53d7d005b",
+      "before": {
+        "draws": 125,
+        "vertices": 1833,
+        "identitySha": "335f06721ed7c0a67e0314892ca89ff272717843bfce4e07e609db5d3f159123",
+        "positionSha": "9f5ab41f8e63f527a5f85f7977037dc55e388a8e320ba284de35b7860fc3559f",
+        "uvColorSha": "118935dc4cd7dae3d6274d428012fa8e9b7ebb6b77283291139fa063a7f9b2f5"
+      },
+      "after": {
+        "draws": 125,
+        "vertices": 1833,
+        "identitySha": "1689acc4546b6cb0cb0b367755917ca688f56f254d3ffc0433c18fe9dcfbd724",
+        "positionSha": "9f5ab41f8e63f527a5f85f7977037dc55e388a8e320ba284de35b7860fc3559f",
+        "uvColorSha": "118935dc4cd7dae3d6274d428012fa8e9b7ebb6b77283291139fa063a7f9b2f5"
+      },
+      "changedPacketIndices": [
+        102
+      ],
+      "legacyChangedPackets": 1
+    }
+  ]
+}

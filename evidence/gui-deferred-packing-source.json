@@ -1,0 +1,33 @@
+{
+  "scope": "static source/publish configuration checks and existing reference binary authentication; not C# or Windows execution",
+  "checks": [
+    "managed build excludes legacy C# files",
+    "managed build excludes legacy XAML",
+    "reference files conditional on full build",
+    "App startup is explicit",
+    "managed startup instantiates managed workspace only",
+    "managed runtime code contains no worker process calls",
+    "managed build requires no node command",
+    "managed publish uses distinct clean output and metadata audit",
+    "lexical delimiters balanced in changed/new C# sources (not compilation)",
+    "ChapterSelect clone output hash",
+    "ChapterSelect redirect control output hash"
+  ],
+  "passed": 11,
+  "changed": [
+    "Build-ManagedOnly.ps1",
+    "Editor/ManagedWorkspace.cs",
+    "Tests/ManagedGuiCompiledBaseTests.cs",
+    "Tests/Program.cs"
+  ],
+  "added": [
+    "Core/GuiDeferredStatePacking.cs",
+    "Tests/ManagedGuiDeferredPackingTests.cs",
+    "Tests/verify-gui-deferred-packing.py",
+    "evidence/gui-deferred-packing-material-regression.json",
+    "evidence/gui-deferred-packing-sfx-regression.json",
+    "evidence/managed-gui-deferred-packing.json"
+  ],
+  "csharpExecuted": false,
+  "windowsBuildExecuted": false
+}
