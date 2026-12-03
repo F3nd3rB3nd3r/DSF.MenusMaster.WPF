@@ -1,3 +1,5 @@
+Half done project. It was made public so if someone wants to pick it up, then the choice is here. Just download the entire repo, and the .sln file will help you build the project and if you are using AI, then the .md files can be a good base to gather context.
+
 # Driver: San Francisco MenusMaster WPF
 
 Windows editor for retail PC MenusMaster FCHUNK packages. Open a stock menu package to inspect pages and resources, preview stored and composed states, and use the bounded authoring tools. GUI edits use verified journal transactions with undo and redo.
