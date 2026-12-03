@@ -1,0 +1,5 @@
+absent 84101a35c2880574389189f4691e166b05fe19a5584b6ced1b279adaab9ad626 scene 0xf27d0 members []
+trackless 0302ad7ec9a87bcc156a4a80551dab6c01fe0355fc06f841caa812294df07ba0 scene 0xf27d0 members ['0xf2968']
+keyed b22ef2e59a6d27faae4d1d8c6fcbd3ff39ea3923ebcb57a353fa7f586910468e scene 0xf27d0 members ['0xf2968']
+removed dc86fb0691f381c9e35388b7bb3556dd23df9c2e946f5e7c9e5f8ad0dd34cd1b scene 0xf27d0 members []
+PASS independent FCHUNK/SDF reparse, exact registration and removal words/relocations, and keyed position with unchanged stored object.

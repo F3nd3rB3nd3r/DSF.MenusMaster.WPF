@@ -49,6 +49,8 @@ Archived `Editor/WorkspaceDopeSheet.cs` defines only five explicit channel label
 - `static_numeric_ranges.csv` / `static_range_exceptions.csv`: actual numeric evidence.
 - `summary.json` / `skipped_non_ad.csv`: bounded results and exclusions.
 
+The [Studio-to-AD mapping](README-v0.14.0.md) records the source video timestamps and describes the original material definitions behind the comparison tables. The video frames and original XML are local archive inputs. The published mapping, traces, and comparison tables summarize the observations used by the WPF project.
+
 ## Reproduction
 From this directory with the actual GUI files supplied (not bundled):
 ```

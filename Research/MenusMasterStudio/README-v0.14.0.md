@@ -9,7 +9,7 @@
 - AD fixture: independent read-only traversal of three earlier uploaded files, using their exact hashes. This is not a new export from the original Studio or current WPF.
 
 ## Video index
-The supplied 640×480 clip lasts approximately 459 seconds. Extracted reference frames are under `frames/` (timestamps in seconds):
+The supplied 640×480 clip lasts approximately 459 seconds. The local archive stores extracted reference frames under `frames/`. The matching points in the source clip are listed in seconds.
 - 80: Studio XML output, Data Generator, relocatable SDF.
 - 175: object layer/scene/zone tabs, resource browser, UV editor, W/H/Pos/Anchor, static channel.
 - 225: four 3D views, 3D zone, local/world/camera controls, resource Mesh3D viewer.
@@ -41,8 +41,8 @@ The script intentionally validates exact hashes and is not a general parser or c
 
 Retain source names and hashes with every mapping. For AD tests, run existing build/managed gate in Windows using the authenticated game installation, then exercise controlled edits and stock-game checks when appropriate. Keep AD primary, no ASI requirement, no JS/Python runtime dependency; this Python tool is offline evidence only.
 
-## Included supplemental data
-The six original historical material XML documents, original channel terminology differential, missing/changed native signature differential, original material-method name hashes, retail method matches, and shader-effect comparisons are copied from v0.13.0. They are evidence/reference datasets, not current compiler replacements. The historical shader pairs differ from retail; use name evidence without transplanting historical shader behavior.
+## Supplemental data
+The v0.13.0 channel terminology differential, native signature differential, material-method name hashes, retail method matches, and shader-effect comparisons are preserved in this research directory. The six original material XML documents are kept in the local archive under `historical_material_xml/`. The retail comparisons preserve the observed method and effect relationships. The historical shader pairs differ from retail; use name evidence without transplanting historical shader behavior.
 
 ## Limitations
 No original Studio source or original full project XML has been recovered. No native runtime validation, Windows WPF build, or new exports were performed. The current Codex checkout may differ from the archived WPF baseline. Six July compressed packages remain undecoded but are not required to proceed with AD authoring provenance. The frame samples and existing source inspection do not authenticate every field or exact visual unit conversion.

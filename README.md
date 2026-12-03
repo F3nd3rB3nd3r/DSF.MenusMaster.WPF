@@ -39,5 +39,6 @@ Managed coverage includes package validation, compiler and journal parity, and p
 
 - [Current development handover](PROJECT_HANDOVER.md) for design constraints, source entry points, and the next milestone.
 - [Roadmap](ROADMAP.md) for planned features and acceptance status.
+- [Menus Master Studio research](Research/MenusMasterStudio/README.md) for the retail AD channel datasets, binary traces, and offline reproduction steps.
 - [Historical archive](docs/history/README.md) for older release reports, the integrated UI branch, technical checkpoints, and sample journals.
 

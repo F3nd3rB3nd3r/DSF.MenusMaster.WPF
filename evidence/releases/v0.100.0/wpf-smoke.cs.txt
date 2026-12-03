@@ -1,0 +1,45 @@
+﻿using System.Reflection;
+using System.Windows;
+using System.Windows.Controls;
+using DSF.MenusMaster.Core;
+
+static class Program
+{
+    const BindingFlags Instance = BindingFlags.Instance | BindingFlags.NonPublic;
+    static void Check(bool success, string message) { if (!success) throw new InvalidOperationException(message); }
+
+    [STAThread]
+    static void Main(string[] args)
+    {
+        var editor = Assembly.Load("DSF.MenusMaster.Editor");
+        Type Named(string name) => editor.GetType("DSF.MenusMaster.Editor." + name, true)!;
+        var package = Package.Open(args.Single());
+        var page = package.Pages.Single(p => p.Sdf == 0x131a020 && p.Name == "Main Menu");
+        var textObject = page.Objects.Single(o => o.Name == "Text.Txt.PC_VersionNumber");
+        var timeline = WorkspaceAnimation.Read(package, page);
+        var paneType = Named("WorkspaceAnimationPane");
+        var pane = Activator.CreateInstance(paneType)!;
+        paneType.GetMethod("SetPage")!.Invoke(pane, [page, true]);
+        paneType.GetMethod("SetData")!.Invoke(pane, [timeline, null]);
+        var picker = (ComboBox)paneType.GetField("createChannelType", Instance)!.GetValue(pane)!;
+        picker.SelectedValue = 58;
+        Check(picker.Items.Count == 5 && picker.SelectedValue is 58 && picker.SelectedItem!.ToString()!.Contains("Blending Opacity"), "Channel selector binding");
+        var tracks = (ListBox)paneType.GetField("tracks", Instance)!.GetValue(pane)!;
+        Check(tracks.Items.Cast<object>().Any(t => t.ToString()!.Contains("2D Pos X")), "Timeline track label");
+
+        var inspector = Named("InspectorData").GetMethod("Read")!.Invoke(null, [package, page]);
+        var window = (Window)Named("ManagedInspectorWindow").GetConstructors(Instance).Single().Invoke([null, inspector, true, Array.Empty<string>(), false, textObject.Offset, null]);
+        var tabs = ((DockPanel)window.Content).Children.OfType<TabControl>().Single();
+        TabItem Tab(string title) => tabs.Items.Cast<TabItem>().Single(t => t.Header.ToString()!.StartsWith(title));
+        ListBox Rows(TabItem tab) => ((Grid)tab.Content).Children.OfType<DockPanel>().Single().Children.OfType<ListBox>().Single();
+        StackPanel Details(TabItem tab) => (StackPanel)((Grid)tab.Content).Children.OfType<ScrollViewer>().Single().Content;
+        Check(Rows(Tab("AD channels")).Items.Count == 558 && Details(Tab("AD channels")).Children.OfType<TextBox>().Single().Text.Contains("relocation entry"), "Channel tab provenance");
+        var expander = Details(Tab("Objects")).Children.OfType<Expander>().Single(e => Equals(e.Header, "Binary provenance"));
+        expander.IsExpanded = true;
+        Check(((StackPanel)expander.Content).Children.OfType<TextBox>().Single().Text.Contains("Stored text"), "Object provenance expander");
+        var selector = Details(Tab("Authored scenes")).Children.OfType<ComboBox>().Single();
+        Check(selector.Items.Cast<object>().Any(x => x.ToString()!.Contains("2D Pos X")), "Authored scene selector");
+        Console.WriteLine("PASS WPF timeline names, authoring selector, catalog details, object provenance and scene track selection");
+        window.Close();
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "schema":  1,
+    "scope":  "managed build and acceptance only; not WPF/GPU or in-game",
+    "startedUtc":  "2026-12-01T14:09:41.5409891Z",
+    "configuration":  "Release",
+    "resources":  "<local-game-installation>",
+    "groups":  [
+
+               ],
+    "adOnly":  true,
+    "listOnly":  false,
+    "status":  "acceptanceFailed",
+    "buildExit":  0,
+    "acceptanceExit":  -1,
+    "error":  null,
+    "resourceReport":  "build/validation/20261201-140941-edcd4322/resources-resolved.json",
+    "finishedUtc":  "2026-12-01T14:22:21.3250534Z"
+}

@@ -40,3 +40,9 @@
 
 Earlier Windows smoke results, performance measurements, resource research, and historical workflows are available in the [archived handover](docs/history/PROJECT_HANDOVER-v0.94.1.1.md).
 
+## Research and verification records
+
+The Studio research includes the concept map, retail AD channel catalogs, descriptor and track tables, export trace, and offline scanners. See the research README for reproduction inputs and the older mapping report for demonstration timestamps and historical material references. [Studio research](Research/MenusMasterStudio/README.md) · [Studio-to-AD mapping](Research/MenusMasterStudio/README-v0.14.0.md)
+
+The v0.100.0 and v0.101.0 reports link to archived managed acceptance results, WPF smoke-test source, and independent scan or binary comparison results. These files record the original runs. The archived baseline uses a placeholder for the game installation and a repository-relative path for generated output. Stock packages for new runs come from a local game installation and are checked against the resource manifest. [v0.100.0 verification](docs/releases/v0.100.0.md#verification) · [v0.101.0 verification](docs/releases/v0.101.0.md#verification) · [Retail resource hash manifest](evidence/np5-required-resources.json)
+

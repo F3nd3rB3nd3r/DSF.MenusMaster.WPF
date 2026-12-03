@@ -1,0 +1,89 @@
+using System.Globalization;
+using System.Reflection;
+using System.Windows;
+using System.Windows.Controls;
+using DSF.MenusMaster.Core;
+using MenuPage = DSF.MenusMaster.Core.Page;
+
+static class Program
+{
+    const BindingFlags Fields = BindingFlags.Instance | BindingFlags.NonPublic;
+    static T Field<T>(object target, string name) => (T)target.GetType().GetField(name, Fields)!.GetValue(target)!;
+    static void Check(bool success, string message) { if (!success) throw new InvalidOperationException(message); }
+    static void Click(Button b) => b.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+
+    [STAThread]
+    static void Main(string[] args)
+    {
+        var editor = Assembly.Load("DSF.MenusMaster.Editor");
+        Type Named(string name) => editor.GetType("DSF.MenusMaster.Editor." + name, true)!;
+        var source = Package.Open(args[0]);
+        MenuPage PageAt(Package package) => package.Pages.Single(p => p.Sdf == 0x2d0020 && p.Offset == 0xc77c8);
+        var created = source.AppendManagedJournal(WorkspaceAnimation.CreateSceneStep(PageAt(source), "MembershipSmoke", 0, 30, true));
+        var viewportType = Named("ManagedWorkspaceViewport");
+        using var lifetime = (IDisposable)Activator.CreateInstance(viewportType)!;
+        object viewport = lifetime;
+        var pane = viewportType.GetProperty("Animation")!.GetValue(viewport)!;
+        var propertyPane = Field<object>(viewport, "properties");
+        string? submitted = null;
+        bool storedLayoutRequested = false;
+        pane.GetType().GetEvent("EditRequested")!.AddEventHandler(pane, (Action<string>)(step => submitted = step));
+        viewportType.GetEvent("LayoutRequested")!.AddEventHandler(viewport, (Action<string>)(_ => storedLayoutRequested = true));
+
+        MenuObject Bind(Package package, bool preserve)
+        {
+            var page = PageAt(package);
+            var obj = page.Objects.Single(o => o.Name == "Spr.WhiteSquare");
+            viewportType.GetMethod("SetPage")!.Invoke(viewport, [page, package, true, obj, preserve, false]);
+            var timeline = WorkspaceAnimation.Read(package, page);
+            var scene = timeline.Single(s => s.Scene.Name == "MembershipSmoke");
+            var bookmark = new TimelineBookmark(scene.Scene.Offset, scene.Scene.Name, null, obj.Offset, null, null, 15);
+            pane.GetType().GetMethod("SetData")!.Invoke(pane, [timeline, bookmark]);
+            return obj;
+        }
+
+        Bind(Package.Parse(created.Bytes), false);
+        var status = Field<TextBlock>(pane, "membershipStatus");
+        var register = Field<Button>(pane, "registerMember");
+        var unregister = Field<Button>(pane, "unregisterMember");
+        Check(status.Text.Contains("absent") && register.IsEnabled && !unregister.IsEnabled, "Absent membership UI");
+        Click(register);
+        Check(submitted?.Contains("sceneMembershipV1010") == true, "Register emits the scene operation");
+        var added = source.AppendManagedJournal(submitted!, created.Journal);
+        Bind(Package.Parse(added.Bytes), true);
+        Check(status.Text.Contains("registered, no tracks") && !register.IsEnabled && unregister.IsEnabled, "Empty membership UI");
+
+        var autoKey = Field<CheckBox>(pane, "autoKey");
+        Check(autoKey.IsEnabled, "Auto Key available for the selected scene");
+        autoKey.IsChecked = true;
+        var x = Field<TextBox>(propertyPane, "x");
+        var apply = Field<Button>(propertyPane, "apply");
+        Check(!x.IsReadOnly && Equals(apply.Content,"Apply keys at playhead"), "Properties switch to Auto Key");
+        x.Text = (float.Parse(x.Text, CultureInfo.InvariantCulture) + .1f).ToString("R",CultureInfo.InvariantCulture);
+        Check(apply.IsEnabled, "Numeric proposal enabled");
+        submitted = null;
+        Click(apply);
+        Check(!storedLayoutRequested && submitted?.Contains("authorFloatChannelV481") == true, "Numeric change emits a journaled scene key");
+        var keyed = source.AppendManagedJournal(submitted!, added.Journal);
+        Bind(Package.Parse(keyed.Bytes), true);
+        Check(autoKey.IsChecked == true && status.Text.Contains("1 serialized") && !unregister.IsEnabled, "Refresh retains Auto Key and protects tracked membership");
+        autoKey.IsChecked = false;
+        Check(Equals(apply.Content,"Apply position / scale") && !storedLayoutRequested, "Turning off Auto Key restores stored-pose fields");
+        if (args.Length == 2)
+        {
+            System.IO.Directory.CreateDirectory(args[1]);
+            var addedPackage = Package.Parse(added.Bytes);
+            var addedPage = PageAt(addedPackage);
+            var addedScene = WorkspaceAnimation.Read(addedPackage, addedPage).Single(s => s.Scene.Name == "MembershipSmoke");
+            var addedObject = addedPage.Objects.Single(o => o.Name == "Spr.WhiteSquare");
+            var removed = source.AppendManagedJournal(WorkspaceAnimation.SceneMembershipStep(addedPage, addedScene, addedObject, false, true), added.Journal);
+            foreach (var (name, revision) in new[] { ("absent", created), ("trackless", added), ("keyed", keyed), ("removed", removed) })
+            {
+                string path = System.IO.Path.Combine(args[1], name + ".fchunk");
+                System.IO.File.WriteAllBytes(path, revision.Bytes);
+                System.IO.File.WriteAllText(path + ".project.json", revision.Journal);
+            }
+        }
+        Console.WriteLine("PASS WPF scene membership controls, numeric Auto Key route, revision refresh and stored-pose separation");
+    }
+}
